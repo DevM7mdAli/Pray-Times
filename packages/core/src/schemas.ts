@@ -1,7 +1,7 @@
 import { VerificationError } from "./request.js";
 import { PRAYER_KEYS, type Ayah, type City, type PrayerDay, type PrayerKey } from "./types.js";
 import { prayerMethodForCity } from "./cities.js";
-import { parseTime } from "./time.js";
+import { daysInMonth, normalizeTime } from "./time.js";
 
 type UnknownRecord = Record<string, unknown>;
 
@@ -46,8 +46,7 @@ function supplementaryTime(source: UnknownRecord, field: string): string | undef
   const value = source[field];
   if (typeof value !== "string" || value.trim() === "") return undefined;
   try {
-    parseTime(value);
-    return value;
+    return normalizeTime(value);
   } catch {
     return undefined;
   }
@@ -73,20 +72,18 @@ function closeEnough(actual: number, expected: number): boolean {
   return Math.abs(actual - expected) <= 0.06;
 }
 
-export function parsePrayerDayResponse(
-  payload: unknown,
+function parsePrayerDayRecord(
+  data: UnknownRecord,
   city: City,
   requestedDate: string,
-  fetchedAt = new Date().toISOString()
+  fetchedAt: string
 ): PrayerDay {
-  const data = assertApiSuccess(payload);
   const timingsSource = recordField(data, "timings");
   const timings = {} as Record<PrayerKey, string>;
 
   for (const key of PRAYER_KEYS) {
     const value = stringField(timingsSource, key);
-    parseTime(value);
-    timings[key] = value;
+    timings[key] = normalizeTime(value);
   }
 
   const sunrise = supplementaryTime(timingsSource, "Sunrise");
@@ -142,6 +139,40 @@ export function parsePrayerDayResponse(
     },
     fetchedAt,
   };
+}
+
+export function parsePrayerDayResponse(
+  payload: unknown,
+  city: City,
+  requestedDate: string,
+  fetchedAt = new Date().toISOString()
+): PrayerDay {
+  const data = assertApiSuccess(payload);
+  return parsePrayerDayRecord(data, city, requestedDate, fetchedAt);
+}
+
+export function parsePrayerMonthResponse(
+  payload: unknown,
+  city: City,
+  year: number,
+  month: number,
+  fetchedAt = new Date().toISOString()
+): PrayerDay[] {
+  const expectedDays = daysInMonth(year, month);
+  if (!isRecord(payload)) throw new Error("Malformed API response");
+  if (payload.code !== 200 || payload.status !== "OK") {
+    throw new Error("Provider did not confirm a successful response");
+  }
+  const data = payload.data;
+  if (!Array.isArray(data) || data.length !== expectedDays) {
+    throw new VerificationError("date", "Provider returned an incomplete calendar month");
+  }
+  const monthText = String(month).padStart(2, "0");
+  return data.map((entry, index) => {
+    if (!isRecord(entry)) throw new Error("Malformed calendar day in API response");
+    const expectedDate = `${String(index + 1).padStart(2, "0")}-${monthText}-${year}`;
+    return parsePrayerDayRecord(entry, city, expectedDate, fetchedAt);
+  });
 }
 
 export function parseAyahResponse(payload: unknown, requestedNumber: number): Ayah {

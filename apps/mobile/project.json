@@ -71,9 +71,15 @@
     },
     "test": {
       "executor": "nx:run-commands",
+      "inputs": [
+        "...",
+        {
+          "externalDependencies": ["tsx"]
+        }
+      ],
       "options": {
         "cwd": "{projectRoot}",
-        "command": "node --test"
+        "command": "node --import tsx --test tests/*.test.ts"
       }
     },
     "store-release": {

@@ -46,6 +46,11 @@ export function parseTime(value: string): { hour: number; minute: number } {
   return { hour: Number(match.groups.hour), minute: Number(match.groups.minute) };
 }
 
+export function normalizeTime(value: string): string {
+  const { hour, minute } = parseTime(value);
+  return `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")}`;
+}
+
 export function arabicNumerals(value: number | string): string {
   return String(value).replace(/\d/g, (digit) => ARABIC_DIGITS[Number(digit)] ?? digit);
 }
@@ -135,6 +140,43 @@ export function addDaysToLocalDate(value: string, days: number): string {
   const { day, month, year } = dateParts(value);
   const result = new Date(Date.UTC(year, month - 1, day + days));
   return `${String(result.getUTCDate()).padStart(2, "0")}-${String(result.getUTCMonth() + 1).padStart(2, "0")}-${result.getUTCFullYear()}`;
+}
+
+export function daysInMonth(year: number, month: number): number {
+  if (!Number.isInteger(year) || year < 1900 || year > 2200) {
+    throw new RangeError("Year must be an integer from 1900 to 2200");
+  }
+  if (!Number.isInteger(month) || month < 1 || month > 12) {
+    throw new RangeError("Month must be an integer from 1 to 12");
+  }
+  return new Date(Date.UTC(year, month, 0)).getUTCDate();
+}
+
+export function localYearMonth(value: string): { year: number; month: number } {
+  const { year, month } = dateParts(value);
+  return { year, month };
+}
+
+export function addMonthsToYearMonth(
+  year: number,
+  month: number,
+  months: number
+): { year: number; month: number } {
+  daysInMonth(year, month);
+  if (!Number.isInteger(months)) throw new RangeError("Months delta must be an integer");
+  const total = year * 12 + (month - 1) + months;
+  const nextYear = Math.floor(total / 12);
+  const nextMonth = (((total % 12) + 12) % 12) + 1;
+  daysInMonth(nextYear, nextMonth);
+  return { year: nextYear, month: nextMonth };
+}
+
+export function compareLocalDates(left: string, right: string): number {
+  const a = dateParts(left);
+  const b = dateParts(right);
+  if (a.year !== b.year) return a.year - b.year;
+  if (a.month !== b.month) return a.month - b.month;
+  return a.day - b.day;
 }
 
 function zonedParts(timeZone: string, timestamp: number): Record<string, number> {

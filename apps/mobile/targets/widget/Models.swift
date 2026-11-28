@@ -24,6 +24,9 @@ struct ScheduleRow: Codable, Hashable, Identifiable {
 struct WidgetPayloadData: Codable {
     struct DayPayload: Codable {
         let date: String
+        let dayStartMs: Double?
+        let dayEndMs: Double?
+        let hijriDate: String?
         let prayers: [PrayerRow]
         let timeline: [ScheduleRow]?
 
@@ -41,11 +44,23 @@ struct WidgetPayloadData: Codable {
         }
     }
 
+    let version: Int?
     let locale: String
     let isRtl: Bool
     let cityName: String
+    let timeZone: String?
     let hijriDate: String
     let updatedAt: Double
     let today: DayPayload
     let tomorrow: DayPayload
+    let days: [DayPayload]?
+
+    /// Chronological days in the payload, falling back to `[today, tomorrow]`
+    /// for payloads written by earlier app versions.
+    var allDays: [DayPayload] {
+        if let days, !days.isEmpty {
+            return days
+        }
+        return today.date == tomorrow.date ? [today] : [today, tomorrow]
+    }
 }

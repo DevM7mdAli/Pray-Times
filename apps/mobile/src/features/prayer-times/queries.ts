@@ -1,43 +1,99 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useQueries, useQuery } from "@tanstack/react-query";
 import {
   ProviderError,
   VerificationError,
   addDaysToLocalDate,
+  addMonthsToYearMonth,
   fetchAyah,
-  fetchPrayerDay,
   localDateFor,
+  localYearMonth,
   parsePrayerDay,
+  prayerMethodForCity,
   randomAyahNumber,
   searchPlaces,
   type City,
   type PrayerDay,
 } from "@pray-times/core";
+import { extractUpcomingDays } from "./calendar-store";
+import { loadPrayerMonth } from "./repository";
 
 function cityAnchor(city: City) {
-  return [city.id, city.latitude, city.longitude, city.timeZone, city.methodId ?? null] as const;
+  return [
+    city.id,
+    city.latitude,
+    city.longitude,
+    city.timeZone,
+    prayerMethodForCity(city).id,
+  ] as const;
 }
 
-function ensurePrayerDay(day: PrayerDay): PrayerDay {
-  const parsed = parsePrayerDay(day);
-  if (!parsed) throw new Error("The saved prayer day is invalid");
-  return parsed;
+function ensurePrayerMonth(days: PrayerDay[]): PrayerDay[] {
+  const verified: PrayerDay[] = [];
+  for (const day of days) {
+    const parsed = parsePrayerDay(day);
+    if (!parsed) throw new Error("A saved prayer day is invalid");
+    verified.push(parsed);
+  }
+  return verified;
 }
 
 export function usePrayerDays(city: City, now: Date) {
   const todayDate = localDateFor(city.timeZone, now);
   const tomorrowDate = addDaysToLocalDate(todayDate, 1);
+  const currentYM = localYearMonth(todayDate);
+  const tomorrowYM = localYearMonth(tomorrowDate);
+  const nextYM = addMonthsToYearMonth(currentYM.year, currentYM.month, 1);
   const anchor = cityAnchor(city);
-  const [today, tomorrow] = useQueries({
-    queries: [todayDate, tomorrowDate].map((date) => ({
-      queryKey: ["prayer-day", ...anchor, date] as const,
-      queryFn: () => fetchPrayerDay(city, { date }),
-      select: ensurePrayerDay,
-      staleTime: 5 * 60_000,
+
+  const [currentMonth, nextMonth] = useQueries({
+    queries: [currentYM, nextYM].map(({ year, month }) => ({
+      queryKey: ["prayer-month", ...anchor, year, month] as const,
+      queryFn: () => loadPrayerMonth(city, year, month),
+      select: ensurePrayerMonth,
+      staleTime: 6 * 60 * 60_000,
       meta: { persist: true },
     })),
   });
-  return { today: today!, tomorrow: tomorrow!, todayDate, tomorrowDate };
+
+  const upcomingDays = useMemo(
+    () => extractUpcomingDays([currentMonth?.data, nextMonth?.data], todayDate),
+    [currentMonth?.data, nextMonth?.data, todayDate]
+  );
+
+  const todayData = useMemo(
+    () => upcomingDays.find((day) => day.requestedDate === todayDate),
+    [upcomingDays, todayDate]
+  );
+  const tomorrowData = useMemo(
+    () => upcomingDays.find((day) => day.requestedDate === tomorrowDate),
+    [upcomingDays, tomorrowDate]
+  );
+
+  const tomorrowSource =
+    tomorrowYM.year === currentYM.year && tomorrowYM.month === currentYM.month
+      ? currentMonth!
+      : nextMonth!;
+
+  const today = {
+    data: todayData,
+    isPending: currentMonth!.isPending && !todayData,
+    isFetching: currentMonth!.isFetching,
+    isError: currentMonth!.isError && !todayData,
+    error: currentMonth!.error,
+    refetch: currentMonth!.refetch,
+  };
+
+  const tomorrow = {
+    data: tomorrowData,
+    isPending: tomorrowSource.isPending && !tomorrowData,
+    isFetching: tomorrowSource.isFetching,
+    isError: tomorrowSource.isError && !tomorrowData,
+    error: tomorrowSource.error,
+    refetch: tomorrowSource.refetch,
+  };
+
+  return { today, tomorrow, upcomingDays, todayDate, tomorrowDate };
 }
 
 export function useAyah(number: number) {

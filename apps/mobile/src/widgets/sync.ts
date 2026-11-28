@@ -3,7 +3,7 @@ import { Platform } from "react-native";
 import { ExtensionStorage } from "@bacons/apple-targets";
 import type { City, IqamahSettingsByCity, PrayerDay, SupportedLocale } from "@pray-times/core";
 import { appStorage } from "@/lib/storage";
-import { buildWidgetPayload } from "./payload";
+import { buildWidgetPayload, type WidgetPayload } from "./payload";
 import { pushAndroidWidgetUpdate } from "./push-update";
 
 /** Must match `ios.entitlements["com.apple.security.application-groups"]` in app.json. */
@@ -12,29 +12,49 @@ const IOS_PAYLOAD_KEY = "payload";
 
 export const WIDGET_PAYLOAD_STORAGE_KEY = "pray-times:widget-payload:v1";
 
+let lastWrittenFingerprint: string | undefined;
+
+function payloadFingerprint(payload: WidgetPayload): string {
+  const { updatedAt: _ignored, ...stable } = payload;
+  void _ignored;
+  return JSON.stringify(stable);
+}
+
+/** Persists a multi-day widget payload and nudges native widgets to refresh. */
+export async function writeWidgetPayload(
+  payload: WidgetPayload,
+  options: { force?: boolean } = {}
+): Promise<void> {
+  const fingerprint = payloadFingerprint(payload);
+  if (!options.force && fingerprint === lastWrittenFingerprint) return;
+
+  const serialized = JSON.stringify(payload);
+  if (Platform.OS === "ios") {
+    const storage = new ExtensionStorage(IOS_APP_GROUP);
+    storage.set(IOS_PAYLOAD_KEY, serialized);
+    ExtensionStorage.reloadWidget();
+    lastWrittenFingerprint = fingerprint;
+  } else if (Platform.OS === "android") {
+    await appStorage.setItem(WIDGET_PAYLOAD_STORAGE_KEY, serialized);
+    lastWrittenFingerprint = fingerprint;
+    await pushAndroidWidgetUpdate(payload);
+  }
+}
+
 export function useSyncWidgets(options: {
-  today: PrayerDay | undefined;
-  tomorrow: PrayerDay | undefined;
+  days: readonly PrayerDay[];
   city: City;
   locale: SupportedLocale;
   isRtl: boolean;
   iqamahByCity: IqamahSettingsByCity;
 }) {
-  const { today, tomorrow, city, locale, isRtl, iqamahByCity } = options;
+  const { days, city, locale, isRtl, iqamahByCity } = options;
 
   useEffect(() => {
-    if (!today || !tomorrow) return;
-    const payload = buildWidgetPayload({ today, tomorrow, city, locale, isRtl, iqamahByCity });
-    const serialized = JSON.stringify(payload);
-
-    if (Platform.OS === "ios") {
-      const storage = new ExtensionStorage(IOS_APP_GROUP);
-      storage.set(IOS_PAYLOAD_KEY, serialized);
-      ExtensionStorage.reloadWidget();
-    } else if (Platform.OS === "android") {
-      void appStorage.setItem(WIDGET_PAYLOAD_STORAGE_KEY, serialized).then(() => {
-        void pushAndroidWidgetUpdate(payload);
-      });
-    }
-  }, [today, tomorrow, city, locale, isRtl, iqamahByCity]);
+    if (days.length === 0) return;
+    const payload = buildWidgetPayload({ days, city, locale, isRtl, iqamahByCity });
+    void writeWidgetPayload(payload).catch(() => {
+      // Widget syncing is best-effort; never disrupt foreground prayer rendering.
+    });
+  }, [days, city, locale, isRtl, iqamahByCity]);
 }

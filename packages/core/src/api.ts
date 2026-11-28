@@ -1,7 +1,7 @@
-import { parseAyahResponse, parsePrayerDayResponse } from "./schemas.js";
+import { parseAyahResponse, parsePrayerDayResponse, parsePrayerMonthResponse } from "./schemas.js";
 import { prayerMethodForCity } from "./cities.js";
 import { requestJson, type FetchLike } from "./request.js";
-import { localDateFor } from "./time.js";
+import { daysInMonth, localDateFor } from "./time.js";
 import type { Ayah, City, PrayerDay } from "./types.js";
 
 const PRAYER_API_ORIGIN = "https://api.aladhan.com";
@@ -9,6 +9,14 @@ const QURAN_API_ORIGIN = "https://api.alquran.cloud";
 
 function createPrayerUrl(city: City, date: string): URL {
   const url = new URL(`/v1/timings/${date}`, PRAYER_API_ORIGIN);
+  url.searchParams.set("latitude", String(city.latitude));
+  url.searchParams.set("longitude", String(city.longitude));
+  url.searchParams.set("method", String(prayerMethodForCity(city).id));
+  return url;
+}
+
+function createPrayerMonthUrl(city: City, year: number, month: number): URL {
+  const url = new URL(`/v1/calendar/${year}/${month}`, PRAYER_API_ORIGIN);
   url.searchParams.set("latitude", String(city.latitude));
   url.searchParams.set("longitude", String(city.longitude));
   url.searchParams.set("method", String(prayerMethodForCity(city).id));
@@ -26,6 +34,18 @@ export async function fetchPrayerDay(
   const date = options.date ?? localDateFor(city.timeZone, options.now);
   const payload = await requestJson(createPrayerUrl(city, date), options.fetchImpl ?? fetch);
   return parsePrayerDayResponse(payload, city, date);
+}
+
+export async function fetchPrayerMonth(
+  city: City,
+  options: { year: number; month: number; fetchImpl?: FetchLike }
+): Promise<PrayerDay[]> {
+  daysInMonth(options.year, options.month);
+  const payload = await requestJson(
+    createPrayerMonthUrl(city, options.year, options.month),
+    options.fetchImpl ?? fetch
+  );
+  return parsePrayerMonthResponse(payload, city, options.year, options.month);
 }
 
 export function randomAyahNumber(random = Math.random): number {

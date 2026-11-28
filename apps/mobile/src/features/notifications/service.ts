@@ -1,20 +1,11 @@
 import { Platform } from "react-native";
 import * as Notifications from "expo-notifications";
-import {
-  buildPrayerSchedule,
-  cityName,
-  formatPrayerTime,
-  prayerNameForCity,
-  type City,
-  type PrayerDay,
-  type PrayerKey,
-  type SupportedLocale,
-} from "@pray-times/core";
+import type { City, PrayerDay, PrayerKey, SupportedLocale } from "@pray-times/core";
 import { appStorage } from "@/lib/storage";
+import { buildDesiredNotifications, planNotificationReconciliation } from "./planner";
 
 const CHANNEL_ID = "prayer-times";
 const SCHEDULE_IDS_KEY = "pray-times:mobile-notification-ids:v1";
-const MAX_SCHEDULED_DAYS = 7;
 
 type ScheduledIdRecord = { ids: string[] };
 
@@ -26,6 +17,15 @@ Notifications.setNotificationHandler({
     shouldShowList: true,
   }),
 });
+
+async function ensureAndroidChannel(): Promise<void> {
+  if (Platform.OS !== "android") return;
+  await Notifications.setNotificationChannelAsync(CHANNEL_ID, {
+    name: "Prayer times",
+    importance: Notifications.AndroidImportance.HIGH,
+    vibrationPattern: [0, 250, 150, 250],
+  });
+}
 
 async function readScheduledIds(): Promise<string[]> {
   try {
@@ -64,13 +64,7 @@ function serialized(task: () => Promise<void>): Promise<void> {
 }
 
 export async function requestNotificationPermission(): Promise<boolean> {
-  if (Platform.OS === "android") {
-    await Notifications.setNotificationChannelAsync(CHANNEL_ID, {
-      name: "Prayer times",
-      importance: Notifications.AndroidImportance.HIGH,
-      vibrationPattern: [0, 250, 150, 250],
-    });
-  }
+  await ensureAndroidChannel();
   const existing = await Notifications.getPermissionsAsync();
   if (existing.granted) return true;
   const requested = await Notifications.requestPermissionsAsync();
@@ -90,33 +84,73 @@ export async function reconcilePrayerNotifications(input: {
 async function schedulePrayerNotifications(
   input: Parameters<typeof reconcilePrayerNotifications>[0]
 ): Promise<void> {
-  await clearOwnedNotifications();
-  const schedule = buildPrayerSchedule(input.days, input.enabledPrayers).slice(
-    0,
-    MAX_SCHEDULED_DAYS * 5
-  );
-  const ids = await Promise.all(
-    schedule.map((entry) => {
-      const prayer = prayerNameForCity(entry.key, input.city, input.locale);
-      const place = cityName(input.city, input.locale);
-      const time = formatPrayerTime(entry.time, input.locale);
-      return Notifications.scheduleNotificationAsync({
+  const permissions = await Notifications.getPermissionsAsync();
+  if (!permissions.granted) return;
+
+  await ensureAndroidChannel();
+
+  const desired = buildDesiredNotifications({
+    days: input.days,
+    city: input.city,
+    locale: input.locale,
+    enabledPrayers: input.enabledPrayers,
+  });
+
+  const [storedIds, pending] = await Promise.all([
+    readScheduledIds(),
+    Notifications.getAllScheduledNotificationsAsync(),
+  ]);
+
+  const plan = planNotificationReconciliation({
+    desired,
+    storedIds,
+    pending: pending.map((request) => ({
+      identifier: request.identifier,
+      prayerAlarmId:
+        typeof request.content.data?.prayerAlarmId === "string"
+          ? request.content.data.prayerAlarmId
+          : undefined,
+      prayerAlarmSignature:
+        typeof request.content.data?.prayerAlarmSignature === "string"
+          ? request.content.data.prayerAlarmSignature
+          : undefined,
+    })),
+  });
+
+  if (plan.toCancel.length > 0) {
+    await Promise.all(
+      plan.toCancel.map((id) => Notifications.cancelScheduledNotificationAsync(id))
+    );
+  }
+
+  const newlyScheduledIds = await Promise.all(
+    plan.toSchedule.map((entry) =>
+      Notifications.scheduleNotificationAsync({
         // A stable identifier makes rescheduling the same prayer replace it instead of stacking.
         identifier: entry.id,
         content: {
-          title: input.locale === "ar" ? `حان وقت صلاة ${prayer}` : `It’s time for ${prayer}`,
-          body: `${place} · ${time}`,
-          data: { prayerAlarmId: entry.id, url: "/" },
+          title: entry.title,
+          body: entry.body,
+          data: {
+            prayerAlarmId: entry.id,
+            prayerAlarmSignature: entry.signature,
+            url: "/",
+          },
         },
         trigger: {
           type: Notifications.SchedulableTriggerInputTypes.DATE,
           date: new Date(entry.scheduledTime),
           ...(Platform.OS === "android" ? { channelId: CHANNEL_ID } : {}),
         } as Notifications.DateTriggerInput,
-      });
-    })
+      })
+    )
   );
-  await appStorage.setItem(SCHEDULE_IDS_KEY, JSON.stringify({ ids } satisfies ScheduledIdRecord));
+
+  const activeIds = [...new Set([...plan.keptIds, ...newlyScheduledIds])];
+  await appStorage.setItem(
+    SCHEDULE_IDS_KEY,
+    JSON.stringify({ ids: activeIds } satisfies ScheduledIdRecord)
+  );
 }
 
 export function disablePrayerNotifications(): Promise<void> {

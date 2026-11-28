@@ -19,6 +19,7 @@ import {
   requestNotificationPermission,
 } from "@/features/notifications/service";
 import { usePrayerDays } from "@/features/prayer-times/queries";
+import { useCurrentTime } from "@/lib/clock";
 import { selectedCityForPreferences, usePreferencesStore } from "@/store/preferences-store";
 
 function SettingButton({
@@ -104,7 +105,7 @@ export default function SettingsScreen() {
   const setMethodOverride = usePreferencesStore((state) => state.setMethodOverride);
   const setIqamahSetting = usePreferencesStore((state) => state.setIqamahSetting);
   const city = useMemo(() => selectedCityForPreferences(preferences), [preferences]);
-  const now = useMemo(() => new Date(), []);
+  const now = useCurrentTime();
   const { today } = usePrayerDays(city, now);
   const [notificationError, setNotificationError] = useState<string>();
 

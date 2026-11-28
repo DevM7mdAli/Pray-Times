@@ -2,19 +2,19 @@
 import { formatRemainingTime } from "@pray-times/core";
 import { FlexWidget, TextWidget } from "react-native-android-widget";
 import { widgetLabel } from "./labels";
-import { pickNextEntry, type WidgetPayload } from "./payload";
+import { resolveWidgetState, type WidgetPayload } from "./payload";
 import { widgetColors } from "./theme";
 
 export function NextPrayerMediumWidget({ payload }: { payload: WidgetPayload }) {
   const now = Date.now();
-  const next = pickNextEntry(payload, now);
+  const { activeDay, nextPrayer: next } = resolveWidgetState(payload, now);
   const isRtl = payload.isRtl;
   const align = isRtl ? "right" : "left";
-  // Today's full timeline, like the in-app schedule card — not filtered to
-  // "remaining only" — matches app/(tabs)/index.tsx's dayTimeline rendering.
+  // Active day's full timeline, like the in-app schedule card — rolls over at
+  // midnight automatically across all preloaded days in the payload.
   const timeline =
-    payload.today.timeline ??
-    payload.today.prayers.map((entry) => ({
+    activeDay.timeline ??
+    activeDay.prayers.map((entry) => ({
       id: entry.key,
       kind: "prayer" as const,
       prayerKey: entry.key,

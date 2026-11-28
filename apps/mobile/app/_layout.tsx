@@ -1,14 +1,75 @@
 import "../global.css";
 import "@/lib/i18n";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { ActivityIndicator } from "react-native";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useTranslation } from "react-i18next";
+import { useShallow } from "zustand/react/shallow";
 import { AppQueryProvider } from "@/lib/query-provider";
+import { useCurrentTime } from "@/lib/clock";
 import { useAppDirection } from "@/lib/direction";
-import { usePreferencesStore } from "@/store/preferences-store";
+import { reconcilePrayerNotifications } from "@/features/notifications/service";
+import { usePrayerDays } from "@/features/prayer-times/queries";
+import { registerPrayerBackgroundSync } from "@/features/sync/background-sync";
+import { selectedCityForPreferences, usePreferencesStore } from "@/store/preferences-store";
+import { useSyncWidgets } from "@/widgets/sync";
 import { View } from "@/components/primitives";
+
+/**
+ * Keeps the multi-month calendar, rolling 12-day local notifications, home
+ * screen widgets, and OS background refresh in sync regardless of which screen
+ * the user is viewing.
+ */
+function PrayerSyncBridge() {
+  const { isRtl } = useAppDirection();
+  const now = useCurrentTime();
+  const preferences = usePreferencesStore(
+    useShallow((state) => ({
+      locale: state.locale,
+      cityId: state.cityId,
+      savedCities: state.savedCities,
+      methodOverrides: state.methodOverrides,
+      iqamahByCity: state.iqamahByCity,
+      enabledPrayers: state.enabledPrayers,
+      notificationsEnabled: state.notificationsEnabled,
+    }))
+  );
+  const city = useMemo(() => selectedCityForPreferences(preferences), [preferences]);
+  const { upcomingDays } = usePrayerDays(city, now);
+
+  useEffect(() => {
+    void registerPrayerBackgroundSync();
+  }, []);
+
+  useEffect(() => {
+    if (!preferences.notificationsEnabled || upcomingDays.length === 0) return;
+    void reconcilePrayerNotifications({
+      days: upcomingDays,
+      city,
+      locale: preferences.locale,
+      enabledPrayers: preferences.enabledPrayers,
+    }).catch(() => {
+      // Notification scheduling remains optional; verified prayer times must still render.
+    });
+  }, [
+    city,
+    preferences.enabledPrayers,
+    preferences.locale,
+    preferences.notificationsEnabled,
+    upcomingDays,
+  ]);
+
+  useSyncWidgets({
+    days: upcomingDays,
+    city,
+    locale: preferences.locale,
+    isRtl,
+    iqamahByCity: preferences.iqamahByCity,
+  });
+
+  return null;
+}
 
 function HydrationGate() {
   const { i18n } = useTranslation();
@@ -36,13 +97,16 @@ function HydrationGate() {
     );
   }
   return (
-    <Stack screenOptions={{ headerShown: false }}>
-      <Stack.Screen name="(tabs)" />
-      <Stack.Screen
-        name="places"
-        options={{ animation: isRtl ? "slide_from_left" : "slide_from_right" }}
-      />
-    </Stack>
+    <>
+      <PrayerSyncBridge />
+      <Stack screenOptions={{ headerShown: false }}>
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen
+          name="places"
+          options={{ animation: isRtl ? "slide_from_left" : "slide_from_right" }}
+        />
+      </Stack>
+    </>
   );
 }
 

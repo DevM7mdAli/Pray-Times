@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useMemo } from "react";
 import { ActivityIndicator } from "react-native";
 import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
@@ -26,25 +26,15 @@ import {
   Screen,
 } from "@/components/ui";
 import { Pressable, Text, View } from "@/components/primitives";
-import { reconcilePrayerNotifications } from "@/features/notifications/service";
 import { useAyah, useFreshAyahNumber, usePrayerDays } from "@/features/prayer-times/queries";
+import { useCurrentTime } from "@/lib/clock";
 import { useAppDirection } from "@/lib/direction";
 import { selectedCityForPreferences, usePreferencesStore } from "@/store/preferences-store";
-import { useSyncWidgets } from "@/widgets/sync";
-
-function useClock() {
-  const [now, setNow] = useState(() => new Date());
-  useEffect(() => {
-    const timer = setInterval(() => setNow(new Date()), 30_000);
-    return () => clearInterval(timer);
-  }, []);
-  return now;
-}
 
 export default function TodayScreen() {
   const { t } = useTranslation();
   const { isRtl } = useAppDirection();
-  const now = useClock();
+  const now = useCurrentTime();
   const preferences = usePreferencesStore(
     useShallow((state) => ({
       locale: state.locale,
@@ -52,42 +42,12 @@ export default function TodayScreen() {
       savedCities: state.savedCities,
       methodOverrides: state.methodOverrides,
       iqamahByCity: state.iqamahByCity,
-      enabledPrayers: state.enabledPrayers,
-      notificationsEnabled: state.notificationsEnabled,
     }))
   );
   const city = useMemo(() => selectedCityForPreferences(preferences), [preferences]);
   const { today, tomorrow } = usePrayerDays(city, now);
   const [ayahNumber, refreshAyah] = useFreshAyahNumber();
   const ayah = useAyah(ayahNumber);
-
-  useEffect(() => {
-    if (!preferences.notificationsEnabled || !today.data || !tomorrow.data) return;
-    void reconcilePrayerNotifications({
-      days: [today.data, tomorrow.data],
-      city,
-      locale: preferences.locale,
-      enabledPrayers: preferences.enabledPrayers,
-    }).catch(() => {
-      // Notification scheduling remains optional; a verified day must still render.
-    });
-  }, [
-    city,
-    preferences.enabledPrayers,
-    preferences.locale,
-    preferences.notificationsEnabled,
-    today.data,
-    tomorrow.data,
-  ]);
-
-  useSyncWidgets({
-    today: today.data,
-    tomorrow: tomorrow.data,
-    city,
-    locale: preferences.locale,
-    isRtl,
-    iqamahByCity: preferences.iqamahByCity,
-  });
 
   const day = today.data;
   const todayNext = day ? nextPrayerFor(day, now) : undefined;

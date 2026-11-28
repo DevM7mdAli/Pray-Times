@@ -18,7 +18,12 @@ struct PrayTimesWidgetEntryView: View {
         if let payload = entry.payload, let next = entry.nextPrayer {
             switch family {
             case .systemMedium:
-                MediumPrayerView(payload: payload, next: next, isTomorrow: entry.nextIsTomorrow)
+                MediumPrayerView(
+                    payload: payload,
+                    displayDay: entry.displayDay ?? payload.today,
+                    next: next,
+                    isTomorrow: entry.nextIsTomorrow
+                )
             default:
                 SmallPrayerView(payload: payload, next: next, isTomorrow: entry.nextIsTomorrow)
             }
@@ -82,6 +87,7 @@ private struct SmallPrayerView: View {
 
 private struct MediumPrayerView: View {
     let payload: WidgetPayloadData
+    let displayDay: WidgetPayloadData.DayPayload
     let next: PrayerRow
     let isTomorrow: Bool
 
@@ -122,7 +128,7 @@ private struct MediumPrayerView: View {
                     .font(.system(size: 10, weight: .bold))
                     .foregroundStyle(Color("muted"))
 
-                ForEach(payload.today.scheduleRows) { row in
+                ForEach(displayDay.scheduleRows) { row in
                     let isNext = !isTomorrow && row.prayerKey == next.key
                     HStack {
                         Text(row.name)

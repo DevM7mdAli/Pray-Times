@@ -7,11 +7,13 @@ import { PersistQueryClientProvider } from "@tanstack/react-query-persist-client
 import { ProviderError, VerificationError } from "@pray-times/core";
 import { appStorage } from "@/lib/storage";
 
+const MONTH_CACHE_TTL_MS = 35 * 24 * 60 * 60_000;
+
 const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
       staleTime: 60_000,
-      gcTime: 48 * 60 * 60_000,
+      gcTime: MONTH_CACHE_TTL_MS,
       retry: (failureCount, error) => {
         if (error instanceof VerificationError) return false;
         if (error instanceof ProviderError) return error.retryable && failureCount < 1;
@@ -48,10 +50,11 @@ export function AppQueryProvider({ children }: { children: ReactNode }) {
       client={queryClient}
       persistOptions={{
         persister,
-        maxAge: 48 * 60 * 60_000,
+        maxAge: MONTH_CACHE_TTL_MS,
         dehydrateOptions: {
           shouldDehydrateQuery: (query) =>
-            query.state.status === "success" && query.queryKey[0] === "prayer-day",
+            query.state.status === "success" &&
+            (query.queryKey[0] === "prayer-month" || query.queryKey[0] === "prayer-day"),
         },
       }}
     >

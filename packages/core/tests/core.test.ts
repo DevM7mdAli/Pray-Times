@@ -10,6 +10,7 @@ import {
   PRAYER_METHOD_IDS,
   UMM_AL_QURA,
   addDaysToLocalDate,
+  addMonthsToYearMonth,
   allPrayerMethods,
   assertCity,
   assertCityCatalog,
@@ -19,12 +20,15 @@ import {
   cityById,
   cityFromCoordinates,
   cityWithMethod,
+  compareLocalDates,
   countryForTimeZone,
   dayTimeline,
+  daysInMonth,
   defaultMethodForCountry,
   fastingStatusFor,
   fetchAyah,
   fetchPrayerDay,
+  fetchPrayerMonth,
   formatArabicTime,
   formatBadgeCountdown,
   formatHijriDate,
@@ -35,10 +39,13 @@ import {
   isSupportedTimeZone,
   isUsablePrayerDay,
   iqamahTimeFor,
+  localYearMonth,
   nextPrayerFor,
+  normalizeTime,
   parseAyahResponse,
   parseIqamahSettingsByCity,
   parsePrayerDayResponse,
+  parsePrayerMonthResponse,
   prayerCacheKey,
   parseMethodOverrides,
   parseSavedCities,
@@ -1332,4 +1339,123 @@ test("a cached day is checked for shape before anything reads it", () => {
     setItem: (key: string, value: string) => void store.set(key, value),
   };
   assert.equal(readCachedPrayerDay(storage, riyadh, "31-07-2026"), undefined);
+});
+
+function prayerMonthPayload(
+  year: number,
+  month: number,
+  overridesForDay: (dayNumber: number) => Record<string, unknown> = () => ({})
+): unknown {
+  const count = daysInMonth(year, month);
+  const monthText = String(month).padStart(2, "0");
+  return {
+    code: 200,
+    status: "OK",
+    data: Array.from({ length: count }, (_, index) => {
+      const dayNumber = index + 1;
+      const dayText = String(dayNumber).padStart(2, "0");
+      return {
+        timings: {
+          Fajr: "04:41 (+03)",
+          Sunrise: "06:00 (+03)",
+          Sunset: "17:13 (+03)",
+          Dhuhr: "11:37 (+03)",
+          Asr: "14:50 (+03)",
+          Maghrib: "17:13 (+03)",
+          Isha: "18:43 (+03)",
+        },
+        date: {
+          gregorian: { date: `${dayText}-${monthText}-${year}` },
+          hijri: {
+            day: String(dayNumber),
+            month: { number: 5, ar: "جُمادى الأولى", en: "Jumada al-ula" },
+            year: "1448",
+          },
+        },
+        meta: {
+          latitude: riyadh.latitude,
+          longitude: riyadh.longitude,
+          timezone: "Asia/Riyadh",
+          method: { id: 4, name: "Umm Al-Qura University, Makkah" },
+        },
+        ...overridesForDay(dayNumber),
+      };
+    }),
+  };
+}
+
+test("calendar month helpers handle leap years, rollovers, and chronological comparison", () => {
+  assert.equal(normalizeTime("5:05 (+03)"), "05:05");
+  assert.equal(daysInMonth(2026, 2), 28);
+  assert.equal(daysInMonth(2028, 2), 29);
+  assert.equal(daysInMonth(2026, 11), 30);
+  assert.deepEqual(localYearMonth("30-11-2026"), { year: 2026, month: 11 });
+  assert.deepEqual(addMonthsToYearMonth(2026, 12, 1), { year: 2027, month: 1 });
+  assert.deepEqual(addMonthsToYearMonth(2027, 1, -1), { year: 2026, month: 12 });
+  assert.ok(compareLocalDates("30-11-2026", "01-12-2026") < 0);
+  assert.ok(compareLocalDates("02-01-2027", "31-12-2026") > 0);
+  assert.equal(compareLocalDates("22-11-2026", "22-11-2026"), 0);
+});
+
+test("monthly calendar payloads are verified day by day and strip timezone suffixes", async () => {
+  const days = parsePrayerMonthResponse(
+    prayerMonthPayload(2026, 11),
+    riyadh,
+    2026,
+    11,
+    "2026-11-01T00:00:00.000Z"
+  );
+  assert.equal(days.length, 30);
+  assert.equal(days[0]?.requestedDate, "01-11-2026");
+  assert.equal(days[29]?.requestedDate, "30-11-2026");
+  assert.equal(days[0]?.timings.Fajr, "04:41");
+  assert.equal(days[0]?.sunrise, "06:00");
+  assert.equal(days[0]?.sunset, "17:13");
+
+  // An incomplete month is rejected rather than leaving silent gaps.
+  const truncated = prayerMonthPayload(2026, 11) as {
+    code: number;
+    status: string;
+    data: unknown[];
+  };
+  truncated.data.pop();
+  assert.throws(
+    () => parsePrayerMonthResponse(truncated, riyadh, 2026, 11),
+    /incomplete calendar month/
+  );
+
+  // Any single mismatched day rejects the entire month.
+  const badDay = prayerMonthPayload(2026, 11, (dayNumber) =>
+    dayNumber === 15
+      ? {
+          meta: {
+            latitude: riyadh.latitude,
+            longitude: riyadh.longitude,
+            timezone: "Africa/Cairo",
+            method: { id: 4, name: "Umm Al-Qura University, Makkah" },
+          },
+        }
+      : {}
+  );
+  assert.throws(
+    () => parsePrayerMonthResponse(badDay, riyadh, 2026, 11),
+    /timezone does not match/
+  );
+
+  let requestedUrl = "";
+  const fetched = await fetchPrayerMonth(riyadh, {
+    year: 2026,
+    month: 11,
+    fetchImpl: async (input) => {
+      requestedUrl = String(input);
+      return new Response(JSON.stringify(prayerMonthPayload(2026, 11)), { status: 200 });
+    },
+  });
+  assert.equal(fetched.length, 30);
+  assert.match(requestedUrl, /\/v1\/calendar\/2026\/11\?/);
+  assert.match(requestedUrl, /latitude=24.7136/);
+  assert.match(requestedUrl, /longitude=46.6753/);
+  assert.match(requestedUrl, /method=4/);
+
+  await assert.rejects(() => fetchPrayerMonth(riyadh, { year: 2026, month: 13 }), RangeError);
 });

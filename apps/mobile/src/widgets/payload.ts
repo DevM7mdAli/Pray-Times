@@ -1,5 +1,7 @@
 import {
+  addDaysToLocalDate,
   cityName,
+  compareLocalDates,
   dayTimeline,
   formatHijriDate,
   formatPrayerTime,
@@ -9,6 +11,7 @@ import {
   prayerTimestamp,
   sunriseName,
   sunsetName,
+  timestampForLocalTime,
   type City,
   type IqamahSettingsByCity,
   type PrayerDay,
@@ -35,18 +38,32 @@ export type WidgetTimelineEntry = {
 
 export type WidgetDayPayload = {
   date: string;
+  /** Local 00:00 boundary in Unix ms so widgets roll over at the city's midnight without timezone math. */
+  dayStartMs?: number;
+  /** Next local 00:00 boundary in Unix ms. */
+  dayEndMs?: number;
+  hijriDate?: string;
   prayers: WidgetPrayerEntry[];
   timeline: WidgetTimelineEntry[];
 };
 
 export type WidgetPayload = {
+  version?: number;
   locale: SupportedLocale;
   isRtl: boolean;
   cityName: string;
+  timeZone?: string;
   hijriDate: string;
   updatedAt: number;
   today: WidgetDayPayload;
   tomorrow: WidgetDayPayload;
+  /** Chronological multi-day schedule (typically 30-62 days from current + next month). */
+  days?: WidgetDayPayload[];
+};
+
+export type ResolvedWidgetState = {
+  activeDay: WidgetDayPayload;
+  nextPrayer?: WidgetPrayerEntry & { isTomorrow: boolean };
 };
 
 function buildDayPayload(
@@ -55,8 +72,12 @@ function buildDayPayload(
   iqamahByCity: IqamahSettingsByCity
 ): WidgetDayPayload {
   const cityIqamah = iqamahByCity[day.city.id] ?? {};
+  const nextDate = addDaysToLocalDate(day.requestedDate, 1);
   return {
     date: day.requestedDate,
+    dayStartMs: timestampForLocalTime(day.requestedDate, "00:00", day.city.timeZone),
+    dayEndMs: timestampForLocalTime(nextDate, "00:00", day.city.timeZone),
+    hijriDate: formatHijriDate(day.hijri, locale),
     prayers: prayerKeysForCity(day.city).map((key) => {
       const iqamah = cityIqamah[key];
       return {
@@ -94,37 +115,108 @@ function buildDayPayload(
 }
 
 export function buildWidgetPayload(options: {
-  today: PrayerDay;
-  tomorrow: PrayerDay;
+  days: readonly PrayerDay[];
   city: City;
   locale: SupportedLocale;
   isRtl: boolean;
   iqamahByCity: IqamahSettingsByCity;
+  updatedAt?: number;
 }): WidgetPayload {
-  const { today, tomorrow, city, locale, isRtl, iqamahByCity } = options;
+  const { days, city, locale, isRtl, iqamahByCity, updatedAt = Date.now() } = options;
+  const deduped = new Map<string, PrayerDay>();
+  for (const day of days) deduped.set(day.requestedDate, day);
+  const sorted = [...deduped.values()].sort((left, right) =>
+    compareLocalDates(left.requestedDate, right.requestedDate)
+  );
+  if (sorted.length === 0) {
+    throw new Error("Cannot build widget payload without at least one verified prayer day");
+  }
+
+  const builtDays = sorted.map((day) => buildDayPayload(day, locale, iqamahByCity));
+  const today = builtDays[0]!;
+  const tomorrow = builtDays[1] ?? today;
+
   return {
+    version: 2,
     locale,
     isRtl,
     cityName: cityName(city, locale),
-    hijriDate: formatHijriDate(today.hijri, locale),
-    updatedAt: Date.now(),
-    today: buildDayPayload(today, locale, iqamahByCity),
-    tomorrow: buildDayPayload(tomorrow, locale, iqamahByCity),
+    timeZone: city.timeZone,
+    hijriDate: today.hijriDate ?? formatHijriDate(sorted[0]!.hijri, locale),
+    updatedAt,
+    today,
+    tomorrow,
+    days: builtDays,
   };
 }
 
+export function widgetPayloadDays(payload: WidgetPayload): readonly WidgetDayPayload[] {
+  if (payload.days && payload.days.length > 0) return payload.days;
+  return payload.today.date === payload.tomorrow.date
+    ? [payload.today]
+    : [payload.today, payload.tomorrow];
+}
+
 /**
- * Picks the next upcoming prayer purely from precomputed timestamps — no
- * timezone/locale math, so this is safe to run natively or in a headless JS
- * task, not just in the foreground app.
+ * Picks the active calendar day and next upcoming prayer purely from
+ * precomputed timestamps — no timezone or locale math, so this runs safely
+ * inside headless widget tasks and mirrors iOS's `Provider.swift`.
  */
+export function resolveWidgetState(payload: WidgetPayload, now = Date.now()): ResolvedWidgetState {
+  const days = widgetPayloadDays(payload);
+
+  let activeDay = days.find(
+    (day) =>
+      typeof day.dayStartMs === "number" &&
+      typeof day.dayEndMs === "number" &&
+      day.dayStartMs <= now &&
+      now < day.dayEndMs
+  );
+
+  if (!activeDay) {
+    const first = days[0]!;
+    if (typeof first.dayStartMs === "number" && now < first.dayStartMs) {
+      activeDay = first;
+    } else {
+      activeDay =
+        days.find((day) => day.prayers.some((prayer) => prayer.timestampMs > now)) ??
+        days[days.length - 1]!;
+    }
+  }
+
+  for (const day of days) {
+    const upcoming = day.prayers.find((prayer) => prayer.timestampMs > now);
+    if (upcoming) {
+      return {
+        activeDay,
+        nextPrayer: {
+          ...upcoming,
+          isTomorrow: day.date !== activeDay.date,
+        },
+      };
+    }
+  }
+
+  return { activeDay, nextPrayer: undefined };
+}
+
 export function pickNextEntry(
   payload: WidgetPayload,
   now = Date.now()
 ): (WidgetPrayerEntry & { isTomorrow: boolean }) | undefined {
-  const todayEntry = payload.today.prayers.find((entry) => entry.timestampMs >= now);
-  if (todayEntry) return { ...todayEntry, isTomorrow: false };
-  const tomorrowEntry = payload.tomorrow.prayers.find((entry) => entry.timestampMs >= now);
-  if (tomorrowEntry) return { ...tomorrowEntry, isTomorrow: true };
-  return undefined;
+  return resolveWidgetState(payload, now).nextPrayer;
+}
+
+/** Counts how many days in the payload still lie in or after `now`. */
+export function remainingCachedDays(payload: WidgetPayload, now = Date.now()): number {
+  const days = widgetPayloadDays(payload);
+  let count = 0;
+  for (const day of days) {
+    const endMs =
+      typeof day.dayEndMs === "number"
+        ? day.dayEndMs
+        : (day.prayers[day.prayers.length - 1]?.timestampMs ?? 0);
+    if (endMs > now) count += 1;
+  }
+  return count;
 }

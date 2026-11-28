@@ -43,7 +43,9 @@ const preferencesDataSchema = z.object({
   notificationsEnabled: z.boolean(),
 });
 
-type PreferencesData = z.infer<typeof preferencesDataSchema>;
+export type PreferencesData = z.infer<typeof preferencesDataSchema>;
+
+export const PREFERENCES_STORAGE_KEY = "pray-times:mobile-preferences:v1";
 
 type PreferencesStore = PreferencesData & {
   hasHydrated: boolean;
@@ -134,7 +136,7 @@ export const usePreferencesStore = create<PreferencesStore>()(
       setNotificationsEnabled: (notificationsEnabled) => set({ notificationsEnabled }),
     }),
     {
-      name: "pray-times:mobile-preferences:v1",
+      name: PREFERENCES_STORAGE_KEY,
       version: 1,
       storage: createJSONStorage(() => validatedStorage),
       partialize: (state) => ({
@@ -154,6 +156,22 @@ export const usePreferencesStore = create<PreferencesStore>()(
     }
   )
 );
+
+/**
+ * Reads persisted preferences directly from storage for headless contexts
+ * (background sync tasks, Android widget updates) where Zustand hydration has
+ * not run.
+ */
+export async function readPersistedPreferences(): Promise<PreferencesData> {
+  try {
+    const raw = await appStorage.getItem(PREFERENCES_STORAGE_KEY);
+    if (!raw) return initialPreferences;
+    const parsed = envelopeSchema.safeParse(JSON.parse(raw));
+    return parsed.success ? parsed.data.state : initialPreferences;
+  } catch {
+    return initialPreferences;
+  }
+}
 
 export function selectedCityForPreferences(
   state: Pick<PreferencesData, "cityId" | "savedCities" | "methodOverrides">
