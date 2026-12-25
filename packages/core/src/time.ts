@@ -179,6 +179,12 @@ export function compareLocalDates(left: string, right: string): number {
   return a.day - b.day;
 }
 
+/** 0 for Sunday to 6 for Saturday. */
+export function localWeekday(value: string): number {
+  const { day, month, year } = dateParts(value);
+  return new Date(Date.UTC(year, month - 1, day)).getUTCDay();
+}
+
 function zonedParts(timeZone: string, timestamp: number): Record<string, number> {
   const parts = new Intl.DateTimeFormat("en-GB", {
     timeZone,
@@ -223,6 +229,23 @@ export function timestampForLocalTime(date: string, time: string, timeZone: stri
 
 export function prayerTimestamp(day: PrayerDay, key: PrayerKey): number {
   return timestampForLocalTime(day.requestedDate, day.timings[key], day.city.timeZone);
+}
+
+/**
+ * Whether the day's prayers fall in the order they are prayed.
+ *
+ * Where the sun barely rises or sets the provider still answers, with times that
+ * collapse onto each other. Isha alone may pass midnight.
+ */
+export function isInPrayerOrder({ timings }: PrayerDay): boolean {
+  const [fajr, dhuhr, asr, maghrib, isha] = [
+    timings.Fajr,
+    timings.Dhuhr,
+    timings.Asr,
+    timings.Maghrib,
+    timings.Isha,
+  ].map(minutesSinceMidnight) as [number, number, number, number, number];
+  return fajr < dhuhr && dhuhr < asr && asr < maghrib && (isha > maghrib || isha < fajr);
 }
 
 export function prayerAlarmId(day: PrayerDay, key: PrayerKey): string {

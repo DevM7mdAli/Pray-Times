@@ -152,7 +152,7 @@ serving them for the wrong city.
 
 ## Sunrise, Ramadan, and the qibla
 
-Five things are derived rather than displayed verbatim, and all of them live in `@pray-times/core` so the extension and the dashboard cannot disagree.
+Seven things are derived rather than displayed verbatim, and all of them live in `@pray-times/core` so the extension and the dashboard cannot disagree.
 
 **Sunrise** closes the Fajr window. The provider already returns it, and `dayTimeline` places it by its own clock time rather than assuming it follows Fajr. It is deliberately not a `PrayerKey`, so it never becomes notifiable or enters a notification schedule. Sunrise and imsak are both parsed leniently: a provider that omits or mangles them loses only that row, never the verified prayer times.
 
@@ -161,6 +161,10 @@ Five things are derived rather than displayed verbatim, and all of them live in 
 **A detected place** is named by `nameDetectedPlace` from `packages/places/places.json`, so the position is never sent anywhere to be looked up. Where towns overlap, the one whose centre is closest for its size wins; up to 30 km outside a town it reads "Jeddah area", and beyond that it stays "Current location". Rebuild the list with `node --import tsx packages/places/src/build.ts <work directory>`, and put wrong or missing names in `packages/places/src/corrections.ts` rather than in the generated file.
 
 **The Ramadan timetable** is laid out by `ramadanTimetable` from verified months, and gives nothing rather than a month with gaps. It always has thirty rows, because the length of the month is only known on the 29th evening. The provider applies Umm Al-Qura's later Ramadan Isha only on the days its own calendar counts, so core extends it to a 30th day or a shifted start. The chosen first day affects the timetable only: the suhoor and iftar countdown, alerts, and widgets still follow the calculated calendar.
+
+**Duha and the night** come from `duhaWindow` and `nightTimesFor`. Duha runs from 15 minutes after sunrise to 10 minutes before Dhuhr. The night runs from Maghrib to Fajr; the provider's own midnight is ignored because it measures to sunrise.
+
+**Voluntary fasts** come from `voluntaryFastsFor`: Mondays and Thursdays, the White Days, Arafah, Tasu'a and Ashura, and the six of Shawwal. The two Eids and the days of Tashriq are never offered, nothing is listed in Ramadan, and an occasion is left out until the verified days show where it ends. These two follow Sunni practice, so they are hidden under the Ithna-Ashari and Tehran methods.
 
 **The qibla** is the initial great-circle bearing from the city's fixed coordinates to the Kaaba — no provider call, no geolocation prompt, no permission. The compass is north-up by default; "Align with my device" asks for device-orientation access, which iOS grants only from that tap. Standing at the Haram reports no bearing at all, since a direction there would be noise.
 

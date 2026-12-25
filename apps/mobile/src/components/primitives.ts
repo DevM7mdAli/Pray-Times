@@ -41,6 +41,19 @@ const StyledTextInput = createStyled(NativeTextInput as ComponentType<TextInputP
   className: "style",
 });
 
+/**
+ * React Native reads "left" and "right" as start and end, so inside a right-to-left layout they
+ * come out swapped. Swapping them first keeps `align` meaning the side it names.
+ */
+function textAlignFor(
+  align: TextStyle["textAlign"],
+  isRtl: boolean
+): NonNullable<TextStyle["textAlign"]> {
+  const side = align ?? (isRtl ? "right" : "left");
+  if (!isRtl || (side !== "left" && side !== "right")) return side;
+  return side === "right" ? "left" : "right";
+}
+
 export function Text({
   align,
   className = "",
@@ -49,7 +62,6 @@ export function Text({
   ...props
 }: DirectionalTextProps) {
   const { isRtl } = useAppDirection();
-  const textAlign = align ?? (isRtl ? "right" : "left");
 
   return createElement(StyledText, {
     ...props,
@@ -57,7 +69,7 @@ export function Text({
     style: [
       style,
       {
-        textAlign,
+        textAlign: textAlignFor(align, isRtl),
         writingDirection: contentDirection ?? (isRtl ? "rtl" : "ltr"),
       },
     ],
