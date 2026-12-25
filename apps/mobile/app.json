@@ -34,7 +34,7 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "Pray Times uses your location only to calculate and verify prayer times for your current place.",
+          "locationWhenInUsePermission": "Pray Times uses your location only to work out prayer times and the Qibla direction for your current place.",
           "locationAlwaysAndWhenInUsePermission": false,
           "locationAlwaysPermission": false
         }

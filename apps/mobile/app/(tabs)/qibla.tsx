@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useState } from "react";
-import { useWindowDimensions } from "react-native";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { AppState, Linking, useWindowDimensions } from "react-native";
 import * as Location from "expo-location";
+import { useFocusEffect } from "expo-router";
 import Svg, { Circle, G, Line, Path, Text as SvgText } from "react-native-svg";
 import { useTranslation } from "react-i18next";
 import { useShallow } from "zustand/react/shallow";
@@ -16,6 +17,9 @@ import {
 import { Card, DirectionalStack, Kicker, OutlineButton, Screen } from "@/components/ui";
 import { Text, View } from "@/components/primitives";
 import { selectedCityForPreferences, usePreferencesStore } from "@/store/preferences-store";
+
+/** A compass that has not reported within this long is treated as missing. */
+const NO_COMPASS_TIMEOUT_MS = 3000;
 
 export default function QiblaScreen() {
   const { t } = useTranslation();
@@ -33,7 +37,8 @@ export default function QiblaScreen() {
   const [isAccuracyLow, setIsAccuracyLow] = useState(false);
   const [devicePosition, setDevicePosition] = useState<{ latitude: number; longitude: number }>();
   const [isAligned, setIsAligned] = useState(false);
-  const [compassError, setCompassError] = useState<string>();
+  const [isDenied, setIsDenied] = useState(false);
+  const [isMissing, setIsMissing] = useState(false);
   // The live compass must point from where the device is, not from the chosen
   // city, which may be elsewhere or tens of kilometres wide.
   const qibla = isAligned && devicePosition ? qiblaFor(devicePosition) : qiblaForCity(city);
@@ -41,6 +46,36 @@ export default function QiblaScreen() {
   // portrait-only on phones, but an iPad can still rotate the interface.
   const { width, height } = useWindowDimensions();
   const isLandscape = width > height;
+
+  const applyPermission = useCallback((permission: Location.LocationPermissionResponse) => {
+    setIsAligned(permission.granted);
+    setIsDenied(permission.status === Location.PermissionStatus.DENIED);
+  }, []);
+
+  // The compass runs while the screen is open. Tabs stay mounted, so it has to
+  // stop on blur or it would keep the sensor on behind the other tabs.
+  useFocusEffect(
+    useCallback(() => {
+      let active = true;
+      const start = async (canAsk: boolean) => {
+        let permission = await Location.getForegroundPermissionsAsync();
+        if (canAsk && permission.status === Location.PermissionStatus.UNDETERMINED) {
+          permission = await Location.requestForegroundPermissionsAsync();
+        }
+        if (active) applyPermission(permission);
+      };
+      void start(true).catch(() => undefined);
+      // Permission can be granted in the system settings while the app waits.
+      const appState = AppState.addEventListener("change", (status) => {
+        if (status === "active") void start(false).catch(() => undefined);
+      });
+      return () => {
+        active = false;
+        appState.remove();
+        setIsAligned(false);
+      };
+    }, [applyPermission])
+  );
 
   useEffect(() => {
     if (!isAligned) return;
@@ -59,10 +94,10 @@ export default function QiblaScreen() {
         else value.remove();
       })
       .catch(() => {
-        if (!active) return;
-        setCompassError(t("compassDenied"));
-        setIsAligned(false);
+        if (active) setIsMissing(true);
       });
+    // Devices without a compass accept the listener but never report a heading.
+    const timeout = setTimeout(() => setIsMissing(true), NO_COMPASS_TIMEOUT_MS);
     void Location.getLastKnownPositionAsync({ maxAge: 10 * 60_000, requiredAccuracy: 5_000 })
       .then(
         (position) =>
@@ -75,19 +110,21 @@ export default function QiblaScreen() {
       .catch(() => undefined);
     return () => {
       active = false;
+      clearTimeout(timeout);
       subscription?.remove();
       setHeading(undefined);
+      setIsMissing(false);
     };
-  }, [isAligned, t]);
+  }, [isAligned]);
 
-  const enableCompass = async () => {
-    setCompassError(undefined);
-    const permission = await Location.requestForegroundPermissionsAsync();
-    if (!permission.granted) {
-      setCompassError(t("compassDenied"));
-      return;
+  const allowLocation = async () => {
+    const permission = await Location.getForegroundPermissionsAsync();
+    // Once refused for good, the system only lets it be changed in its settings.
+    if (permission.granted || permission.canAskAgain) {
+      applyPermission(await Location.requestForegroundPermissionsAsync());
+    } else {
+      await Linking.openSettings();
     }
-    setIsAligned(true);
   };
 
   const distance =
@@ -177,13 +214,13 @@ export default function QiblaScreen() {
                 </Text>
               </DirectionalStack>
             </View>
-            <OutlineButton onPress={() => void enableCompass()}>{t("alignCompass")}</OutlineButton>
             {isAligned
               ? compassNotices({
                   devicePosition: devicePosition !== undefined,
                   heading: heading !== undefined,
                   isAccuracyLow,
                   isLandscape,
+                  isMissing,
                   isTrueNorth,
                 }).map((key) => (
                   <Text align="center" className="text-muted" key={key}>
@@ -191,10 +228,15 @@ export default function QiblaScreen() {
                   </Text>
                 ))
               : null}
-            {compassError ? (
-              <Text align="center" className="text-fajr">
-                {compassError}
-              </Text>
+            {isDenied ? (
+              <>
+                <Text align="center" className="text-muted">
+                  {t("compassDenied")}
+                </Text>
+                <OutlineButton onPress={() => void allowLocation()}>
+                  {t("allowLocation")}
+                </OutlineButton>
+              </>
             ) : null}
           </>
         )}
@@ -205,6 +247,7 @@ export default function QiblaScreen() {
 
 type CompassNotice =
   | "compassWaiting"
+  | "compassMissing"
   | "compassPortrait"
   | "compassActive"
   | "compassCalibrate"
@@ -216,10 +259,11 @@ function compassNotices(state: {
   heading: boolean;
   isAccuracyLow: boolean;
   isLandscape: boolean;
+  isMissing: boolean;
   isTrueNorth: boolean;
 }): CompassNotice[] {
   if (state.isLandscape) return ["compassPortrait"];
-  if (!state.heading) return ["compassWaiting"];
+  if (!state.heading) return [state.isMissing ? "compassMissing" : "compassWaiting"];
   const notices: CompassNotice[] = [state.isAccuracyLow ? "compassCalibrate" : "compassActive"];
   if (!state.isTrueNorth) notices.push("compassMagnetic");
   if (state.devicePosition) notices.push("compassFromDevice");
