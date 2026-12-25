@@ -43,6 +43,8 @@
   font-weight: 400;
   font-display: swap;
   src: url("./assets/fonts/amiri-400.woff2") format("woff2");
+  /* The file has "(" but not ")", so an Arabic "(" could not be mirrored. */
+  unicode-range: U+0-27, U+29-10FFFF;
 }
 
 @layer base {
@@ -52,7 +54,8 @@
     font-family: theme("fontFamily.body");
     font-synthesis: none;
   }
-  html {
+  /* Only for links within a page. Going back should not scroll all the way there. */
+  html:has(:target) {
     scroll-behavior: smooth;
   }
   body {
@@ -88,7 +91,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
+  html:has(:target) {
     scroll-behavior: auto;
   }
   *,

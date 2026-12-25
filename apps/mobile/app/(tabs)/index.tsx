@@ -250,7 +250,11 @@ export default function TodayScreen() {
             </DirectionalStack>
             {ayah.data ? (
               <DirectionalStack gap={12}>
-                <Text align="right" className="text-22 text-nur leading-10" contentDirection="rtl">
+                <Text
+                  align="right"
+                  className="font-quran text-nur text-2xl leading-12"
+                  contentDirection="rtl"
+                >
                   ﴿{ayah.data.text}﴾
                 </Text>
                 <Text className="text-fajr">

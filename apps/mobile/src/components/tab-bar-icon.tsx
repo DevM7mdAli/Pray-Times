@@ -4,7 +4,7 @@ import Svg, { Circle, Line, Path } from "react-native-svg";
 type TabBarIconProps = {
   color: ColorValue;
   focused: boolean;
-  name: "today" | "qibla" | "settings";
+  name: "today" | "adhkar" | "qibla" | "settings";
   size: number;
 };
 
@@ -33,6 +33,13 @@ export function TabBarIcon({ color, focused, name, size }: TabBarIconProps) {
           <Line x1="17.7" x2="19.1" y1="17.7" y2="19.1" />
           <Line x1="17.7" x2="19.1" y1="6.3" y2="4.9" />
           <Line x1="4.9" x2="6.3" y1="19.1" y2="17.7" />
+        </>
+      ) : null}
+
+      {name === "adhkar" ? (
+        <>
+          <Path d="M12 6.5C10 5 7 4.5 3 4.5V18c4 0 7 .5 9 2 2-1.5 5-2 9-2V4.5c-4 0-7 .5-9 2Z" />
+          <Line x1="12" x2="12" y1="6.5" y2="20" />
         </>
       ) : null}
 

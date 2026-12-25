@@ -3,11 +3,18 @@ import { Link, useLocation } from "react-router";
 import { useTranslation } from "react-i18next";
 import { useToggleLocale } from "../../../i18n/useLocale";
 import { EXTENSION_URL, ICON_URL } from "../../../lib/urls";
-import { HOME_ROUTE, RAMADAN_ROUTE, TODAY_ROUTE } from "../../../routes";
+import { ADHKAR_ROUTE, HOME_ROUTE, RAMADAN_ROUTE, TODAY_ROUTE } from "../../../routes";
 
 export function TodayHeader() {
-  const { t } = useTranslation(["today", "common", "ramadan"]);
-  const onRamadan = useLocation().pathname.startsWith(RAMADAN_ROUTE.slice(0, -1));
+  const { t } = useTranslation(["today", "common", "ramadan", "adhkar"]);
+  const { pathname } = useLocation();
+  // The page's own link is left out. A phone has room for one, back to today's
+  // times; the today page links to the others under its schedule.
+  const pages = [
+    { to: TODAY_ROUTE, label: t("ramadan:todayLink"), onPhone: true },
+    { to: RAMADAN_ROUTE, label: t("ramadan:title"), onPhone: false },
+    { to: ADHKAR_ROUTE, label: t("adhkar:navTitle"), onPhone: false },
+  ].filter(({ to }) => !pathname.startsWith(to.slice(0, -1)));
   const toggleLocale = useToggleLocale();
 
   return (
@@ -32,16 +39,18 @@ export function TodayHeader() {
         >
           {t("back")}
         </Link>
-        <Link
-          className={clsx(
-            "text-muted no-underline hover:text-nur",
-            // No room beside the brand; the today page links to it under the schedule.
-            !onRamadan && "max-mobile:hidden"
-          )}
-          to={onRamadan ? TODAY_ROUTE : RAMADAN_ROUTE}
-        >
-          {onRamadan ? t("ramadan:todayLink") : t("ramadan:title")}
-        </Link>
+        {pages.map(({ to, label, onPhone }) => (
+          <Link
+            key={to}
+            className={clsx(
+              "text-muted no-underline hover:text-nur",
+              !onPhone && "max-mobile:hidden"
+            )}
+            to={to}
+          >
+            {label}
+          </Link>
+        ))}
         <a
           className="rounded-full border border-raml/[0.42] px-[15px] py-2.5 text-raml no-underline max-tablet:hidden"
           href={EXTENSION_URL}

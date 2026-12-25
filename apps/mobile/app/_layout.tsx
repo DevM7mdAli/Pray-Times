@@ -2,6 +2,8 @@ import "../global.css";
 import "@/lib/i18n";
 import { useEffect, useMemo, useState } from "react";
 import { ActivityIndicator } from "react-native";
+import { Amiri_400Regular } from "@expo-google-fonts/amiri/400Regular";
+import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useTranslation } from "react-i18next";
@@ -85,6 +87,8 @@ function PrayerSyncBridge() {
 }
 
 function HydrationGate() {
+  // For vowelled Arabic. The iPhone's own font sets a final kasra beside its letter.
+  const [fontIsLoaded, fontError] = useFonts({ Amiri: Amiri_400Regular });
   const { i18n } = useTranslation();
   const { isRtl, viewStyle } = useAppDirection();
   const hasHydrated = usePreferencesStore((state) => state.hasHydrated);
@@ -102,7 +106,7 @@ function HydrationGate() {
     };
   }, [hasHydrated, i18n, locale]);
 
-  if (!hasHydrated || !initialLanguageIsReady) {
+  if (!hasHydrated || !initialLanguageIsReady || !(fontIsLoaded || fontError)) {
     return (
       <View className="bg-layl flex-1 items-center justify-center" style={viewStyle}>
         <ActivityIndicator color="#f2d6a2" />
@@ -120,6 +124,10 @@ function HydrationGate() {
         />
         <Stack.Screen
           name="ramadan"
+          options={{ animation: isRtl ? "slide_from_left" : "slide_from_right" }}
+        />
+        <Stack.Screen
+          name="adhkar/[chapter]"
           options={{ animation: isRtl ? "slide_from_left" : "slide_from_right" }}
         />
       </Stack>

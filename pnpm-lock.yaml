@@ -126,6 +126,9 @@ importers:
 
   apps/landing-page:
     dependencies:
+      '@pray-times/adhkar':
+        specifier: workspace:*
+        version: link:../../packages/adhkar
       '@pray-times/core':
         specifier: workspace:*
         version: link:../../packages/core
@@ -190,6 +193,12 @@ importers:
       '@bacons/apple-targets':
         specifier: ^5.0.0
         version: 5.0.0(expo@57.0.9)(supports-color@10.2.2)(typescript@5.9.3)
+      '@expo-google-fonts/amiri':
+        specifier: ^0.4.1
+        version: 0.4.1
+      '@pray-times/adhkar':
+        specifier: workspace:*
+        version: link:../../packages/adhkar
       '@pray-times/core':
         specifier: workspace:*
         version: link:../../packages/core
@@ -330,6 +339,12 @@ importers:
       wrangler:
         specifier: ^4.26.1
         version: 4.115.0(@cloudflare/workers-types@4.20260702.1)
+
+  packages/adhkar:
+    dependencies:
+      '@pray-times/core':
+        specifier: workspace:*
+        version: link:../core
 
   packages/core:
     dependencies:
@@ -1572,6 +1587,9 @@ packages:
   '@eslint/plugin-kit@0.4.1':
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@expo-google-fonts/amiri@0.4.1':
+    resolution: {integrity: sha512-JTZUZ4olyqGeXu5UBWVEerrbym/MD9U3wU8qzSg8z4qEtHFKAI3uPg2DuytfeRmJ6EppaHLYsYqpGerMOrpJeA==}
 
   '@expo-google-fonts/material-symbols@0.4.42':
     resolution: {integrity: sha512-KZmHZRcthJ3KFZZlpzHjopA9guZgWR9fb3uVZlTR0BNlvG2pw1bnYBCpkze2PB0vRllwGhAM7lWXsfmcWCbXYg==}
@@ -8628,6 +8646,8 @@ snapshots:
     dependencies:
       '@eslint/core': 0.17.0
       levn: 0.4.1
+
+  '@expo-google-fonts/amiri@0.4.1': {}
 
   '@expo-google-fonts/material-symbols@0.4.42': {}
 
