@@ -11,6 +11,7 @@ export default defineConfig({
         main: fileURLToPath(new URL("./index.html", import.meta.url)),
         today: fileURLToPath(new URL("./today/index.html", import.meta.url)),
         ramadan: fileURLToPath(new URL("./ramadan/index.html", import.meta.url)),
+        adhkar: fileURLToPath(new URL("./adhkar/index.html", import.meta.url)),
       },
     },
   },

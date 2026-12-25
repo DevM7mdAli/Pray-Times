@@ -10,7 +10,7 @@ import { nameSavedPlace } from "./lib/place-names";
 const root = document.getElementById("root");
 if (!root) throw new Error("Missing application root");
 
-// index.html, today/index.html and ramadan/index.html load this same entry, so
+// index.html and the index.html in each page's folder load this same entry, so
 // the pages share one router, one Query client, and one JS chunk — see
 // AppRouter's comment for why the HTML files still exist as static entries.
 createRoot(root).render(

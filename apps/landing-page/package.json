@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "dependencies": {
+    "@pray-times/adhkar": "workspace:*",
     "@pray-times/core": "workspace:*",
     "@pray-times/places": "workspace:*",
     "@tanstack/react-query": "^5.101.4",

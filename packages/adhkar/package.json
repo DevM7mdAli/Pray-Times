@@ -1,0 +1,13 @@
+{
+  "name": "@pray-times/adhkar",
+  "private": true,
+  "version": "0.1.0",
+  "description": "The text of Hisn al-Muslim, and the script that builds it from the author's own file.",
+  "type": "module",
+  "exports": {
+    "./hisn-al-muslim.json": "./hisn-al-muslim.json"
+  },
+  "dependencies": {
+    "@pray-times/core": "workspace:*"
+  }
+}

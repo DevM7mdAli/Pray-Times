@@ -5,6 +5,8 @@
   "main": "./index.ts",
   "dependencies": {
     "@bacons/apple-targets": "^5.0.0",
+    "@expo-google-fonts/amiri": "^0.4.1",
+    "@pray-times/adhkar": "workspace:*",
     "@pray-times/core": "workspace:*",
     "@pray-times/places": "workspace:*",
     "@react-native-community/netinfo": "12.0.1",

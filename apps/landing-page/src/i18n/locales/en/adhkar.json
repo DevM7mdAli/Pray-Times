@@ -1,0 +1,31 @@
+{
+  "navTitle": "Adhkar",
+  "todayLink": "Adhkar from Hisn al-Muslim",
+  "title": "Hisn al-Muslim",
+  "subtitle": "Fortress of the Muslim, from the adhkar of the Qur’an and Sunnah",
+  "author": "By Dr. Sa‘id ibn Ali ibn Wahf al-Qahtani",
+  "waqf": "A waqf (endowment) for Allah Almighty",
+  "dailyTitle": "Every day",
+  "daily": {
+    "1": "Waking up",
+    "25": "After prayer",
+    "27": "Morning and evening",
+    "28": "Before sleep"
+  },
+  "chaptersTitle": "All chapters",
+  "searchLabel": "Search the chapter titles",
+  "noResults": "No chapter title has “{{query}}”. Try a single word, such as travel or sleep.",
+  "source": "The Arabic is the text the author published on IslamHouse, and the English is IslamHouse’s translation of it.",
+  "loading": "Opening the book…",
+  "errorTitle": "The book could not be opened",
+  "errorBody": "Check your connection and try again.",
+  "allChapters": "All chapters",
+  "chapterNav": "Previous and next chapter",
+  "previous": "Previous",
+  "next": "Next",
+  "notes": "Notes for this dhikr",
+  "count": "Count",
+  "counted": "Done",
+  "countLabel": "Counted {{value}} of {{total}}",
+  "countAgain": "Counted {{total}} of {{total}}. Start again"
+}

@@ -10,6 +10,7 @@ A browser extension and web dashboard that show the next prayer in any selected 
 - Sunrise shown alongside the prayers, marking where the Fajr window closes.
 - A Ramadan mode that appears on its own, counting down to imsak and then to iftar.
 - A Ramadan timetable (imsakiyya) at `/ramadan/` and in the mobile app: thirty days for any city, printable on one page, with a choice of first day for places that follow a local moon sighting.
+- The whole of Hisn al-Muslim at `/adhkar/` and in the mobile app, in Arabic and English, with its footnotes, chapter search, and a counter for the adhkar that are repeated.
 - A qibla compass on the dashboard, computed from fixed coordinates without asking for your location.
 - Any city in the world: a curated offline catalog of Saudi cities, place search, and opt-in location detection — each pinned to fixed coordinates before a time is shown.
 - The calculation authority a country follows, chosen automatically and overridable per place.
@@ -49,6 +50,7 @@ This is a pnpm workspace orchestrated by [Nx](https://nx.dev). Each project keep
 | `@pray-times/web-push-worker` | `apps/web-push-worker`     | `type:app`     |
 | `@pray-times/core`            | `packages/core`            | `type:lib`     |
 | `@pray-times/places`          | `packages/places`          | `type:lib`     |
+| `@pray-times/adhkar`          | `packages/adhkar`          | `type:lib`     |
 | `@pray-times/tailwind-preset` | `packages/tailwind-preset` | `type:config`  |
 | `@pray-times/tooling`         | `tooling`                  | `type:tooling` |
 
@@ -167,6 +169,16 @@ Seven things are derived rather than displayed verbatim, and all of them live in
 **Voluntary fasts** come from `voluntaryFastsFor`: Mondays and Thursdays, the White Days, Arafah, Tasu'a and Ashura, and the six of Shawwal. The two Eids and the days of Tashriq are never offered, nothing is listed in Ramadan, and an occasion is left out until the verified days show where it ends. These two follow Sunni practice, so they are hidden under the Ithna-Ashari and Tehran methods.
 
 **The qibla** is the initial great-circle bearing from the city's fixed coordinates to the Kaaba — no provider call, no geolocation prompt, no permission. The compass is north-up by default; "Align with my device" asks for device-orientation access, which iOS grants only from that tap. Standing at the Haram reports no bearing at all, since a direction there would be noise.
+
+## Hisn al-Muslim
+
+The book is `packages/adhkar/hisn-al-muslim.json`. The Arabic comes from the file its author, Dr. Sa'id ibn Ali ibn Wahf al-Qahtani, published on [IslamHouse](https://islamhouse.com), and the English is IslamHouse's own translation. Both apps ship the text, so reading it contacts no one.
+
+**Permission.** The printed book lets anyone reproduce it, on conditions that bind this project too: it is given away free, nothing is removed, added, or changed, and "وقف لله تعالى" is written on the cover. So all of it is here, including the introduction, and the line stands under the title. Never put this feature behind a payment, and never shorten or reword the text. The conditions cover the Arabic; IslamHouse states no licence for the translation.
+
+**The generated file is not edited by hand.** Rebuild it with `node --import tsx packages/adhkar/src/build.ts <work directory>`. The build undoes typesetting only, and stops if the author's file changes, a chapter or entry is missing, or a translation cannot be matched to its Arabic. The few exceptions are in `packages/adhkar/src/corrections.ts`, each with its reason. One of them restores two phrases in entry 32 that the file dropped and the 1436 AH print has.
+
+**Counters** appear only where the book says to repeat a whole entry. Where only part of an entry is repeated, there is none.
 
 ## Landing page
 
@@ -353,7 +365,7 @@ ships beside each font in `apps/extension/public/fonts/` and
 | -------------------- | --------------------- | ------- |
 | Alexandria           | Headings and numerals | OFL 1.1 |
 | IBM Plex Sans Arabic | Interface text        | OFL 1.1 |
-| Amiri                | Qur'anic verse        | OFL 1.1 |
+| Amiri                | Qur'an and adhkar     | OFL 1.1 |
 
 ## The Kaaba coordinates
 

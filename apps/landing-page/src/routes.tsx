@@ -1,5 +1,6 @@
 import type { RouteObject } from "react-router";
 import { RootLayout } from "./app/RootLayout";
+import { AdhkarPage } from "./pages/adhkar/AdhkarPage";
 import { LandingPage } from "./pages/landing/LandingPage";
 import { RamadanPage } from "./pages/ramadan/RamadanPage";
 import { TodayPage } from "./pages/today/TodayPage";
@@ -13,12 +14,14 @@ import { TodayPage } from "./pages/today/TodayPage";
 export const HOME_ROUTE = "/";
 export const TODAY_ROUTE = "/today/";
 export const RAMADAN_ROUTE = "/ramadan/";
+export const ADHKAR_ROUTE = "/adhkar/";
 
 /**
  * The one place a page is registered. Every route is eagerly imported rather
- * than lazy — the static HTML entries (index.html, today/index.html,
- * ramadan/index.html) all load this same module, so Vite emits one shared chunk and there is no route
- * left to defer without adding a round trip to whichever page loaded first.
+ * than lazy — the static HTML entries (index.html and one index.html per page
+ * folder) all load this same module, so Vite emits one shared chunk and there
+ * is no route left to defer without adding a round trip to whichever page
+ * loaded first.
  */
 export const routes: RouteObject[] = [
   {
@@ -27,6 +30,7 @@ export const routes: RouteObject[] = [
       { path: HOME_ROUTE, element: <LandingPage /> },
       { path: TODAY_ROUTE, element: <TodayPage /> },
       { path: RAMADAN_ROUTE, element: <RamadanPage /> },
+      { path: ADHKAR_ROUTE, element: <AdhkarPage /> },
     ],
   },
 ];
