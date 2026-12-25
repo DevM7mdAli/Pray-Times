@@ -58,9 +58,15 @@ export function usePrayerDays(city: City, now: Date) {
   const currentYM = localYearMonth(todayDate);
   const tomorrowYM = localYearMonth(tomorrowDate);
   const nextYM = addMonthsToYearMonth(currentYM.year, currentYM.month, 1);
+  // Until Fajr the night under way began yesterday, which on the first of a
+  // month is in the one before.
+  const yesterdayDate = addDaysToLocalDate(todayDate, -1);
+  const yesterdayYM = localYearMonth(yesterdayDate);
+  const yearMonths =
+    yesterdayYM.month === currentYM.month ? [currentYM, nextYM] : [currentYM, nextYM, yesterdayYM];
 
-  const [currentMonth, nextMonth] = useQueries({
-    queries: [currentYM, nextYM].map((yearMonth) => prayerMonthQuery(city, yearMonth)),
+  const [currentMonth, nextMonth, previousMonth] = useQueries({
+    queries: yearMonths.map((yearMonth) => prayerMonthQuery(city, yearMonth)),
   });
 
   const upcomingDays = useMemo(
@@ -75,6 +81,11 @@ export function usePrayerDays(city: City, now: Date) {
   const tomorrowData = useMemo(
     () => upcomingDays.find((day) => day.requestedDate === tomorrowDate),
     [upcomingDays, tomorrowDate]
+  );
+
+  const yesterday = useMemo(
+    () => (previousMonth ?? currentMonth)?.data?.find((day) => day.requestedDate === yesterdayDate),
+    [currentMonth, previousMonth, yesterdayDate]
   );
 
   const tomorrowSource =
@@ -101,7 +112,7 @@ export function usePrayerDays(city: City, now: Date) {
     refetch: tomorrowSource.refetch,
   };
 
-  return { today, tomorrow, upcomingDays, todayDate, tomorrowDate };
+  return { yesterday, today, tomorrow, upcomingDays, todayDate, tomorrowDate };
 }
 
 function combineMonths(results: UseQueryResult<PrayerDay[]>[]) {

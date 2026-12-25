@@ -4,9 +4,12 @@ import {
   fastingStatusFor,
   localDateFor,
   nextPrayerFor,
+  nightTimesFor,
+  prayerTimestamp,
   type City,
   type FastingStatus,
   type NextPrayer,
+  type NightTimes,
   type PrayerDay,
 } from "@pray-times/core";
 import { useSelectedCity } from "../stores/preferences";
@@ -21,6 +24,8 @@ export type PrayerDays = {
   next: NextPrayer | undefined;
   nextDay: PrayerDay | undefined;
   fasting: FastingStatus | undefined;
+  /** The night under way, or tonight once Fajr has passed. */
+  night: NightTimes | undefined;
   status: LoadStatus;
   retry: () => void;
 };
@@ -40,6 +45,11 @@ export function usePrayerDays(): PrayerDays {
   const tomorrow = useQuery(prayerDayQuery(city, tomorrowDate));
 
   const day = today.data;
+  // Until Fajr the night under way began yesterday.
+  const beforeFajr = day !== undefined && now.getTime() < prayerTimestamp(day, "Fajr");
+  const yesterday = useQuery(
+    prayerDayQuery(city, beforeFajr ? addDaysToLocalDate(localDate, -1) : "")
+  );
   const todayNext = day ? nextPrayerFor(day, now) : undefined;
   const next = todayNext?.isTomorrow
     ? tomorrow.data
@@ -54,6 +64,10 @@ export function usePrayerDays(): PrayerDays {
     next,
     nextDay: todayNext?.isTomorrow ? tomorrow.data : day,
     fasting: day ? fastingStatusFor(day, now) : undefined,
+    night: nightTimesFor(
+      [yesterday.data, day, tomorrow.data].filter((entry) => entry !== undefined),
+      now
+    ),
     status: loadStatusFor(today),
     retry: () => void today.refetch(),
   };

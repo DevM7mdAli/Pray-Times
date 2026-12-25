@@ -15,11 +15,12 @@ import { RamadanPanel } from "./sections/RamadanPanel";
 import { ScheduleCard } from "./sections/ScheduleCard";
 import { TodayIntro } from "./sections/TodayIntro";
 import { VerificationPanel } from "./sections/VerificationPanel";
+import { VoluntaryWorship } from "./sections/VoluntaryWorship";
 import { WebAlertsPanel } from "./sections/WebAlertsPanel";
 
 export function TodayPage() {
   const { t } = useTranslation(["today", "ramadan"]);
-  const { city, day, next, nextDay, fasting, status, retry } = usePrayerDays();
+  const { city, now, day, next, nextDay, fasting, night, status, retry } = usePrayerDays();
 
   useDocumentLocale({ title: t("documentTitle") });
 
@@ -46,6 +47,7 @@ export function TodayPage() {
                 </Link>
               </p>
             ) : null}
+            <VoluntaryWorship city={city} day={day} night={night} now={now} />
             <IqamahSettingsPanel day={day} />
           </>
         ) : (

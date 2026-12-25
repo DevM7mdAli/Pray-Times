@@ -28,6 +28,7 @@ import {
 } from "@/components/ui";
 import { Pressable, Text, View } from "@/components/primitives";
 import { useAyah, useFreshAyahNumber, usePrayerDays } from "@/features/prayer-times/queries";
+import { VoluntaryWorship } from "@/features/prayer-times/voluntary-worship";
 import { useCurrentTime } from "@/lib/clock";
 import { useAppDirection } from "@/lib/direction";
 import { selectedCityForPreferences, usePreferencesStore } from "@/store/preferences-store";
@@ -46,7 +47,7 @@ export default function TodayScreen() {
     }))
   );
   const city = useMemo(() => selectedCityForPreferences(preferences), [preferences]);
-  const { today, tomorrow } = usePrayerDays(city, now);
+  const { yesterday, today, tomorrow, upcomingDays } = usePrayerDays(city, now);
   const [ayahNumber, refreshAyah] = useFreshAyahNumber();
   const ayah = useAyah(ayahNumber);
 
@@ -229,6 +230,14 @@ export default function TodayScreen() {
               })}
             </View>
           </Card>
+
+          <VoluntaryWorship
+            day={day}
+            locale={preferences.locale}
+            now={now}
+            upcomingDays={upcomingDays}
+            yesterday={yesterday}
+          />
 
           {today.isFetching && !today.isPending ? (
             <Text className="text-11 text-muted">{t("cached")}</Text>

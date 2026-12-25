@@ -4,6 +4,7 @@ import {
   addDaysToLocalDate,
   addMonthsToYearMonth,
   arabicNumerals,
+  isInPrayerOrder,
   localYearMonth,
   minutesSinceMidnight,
   type SupportedLocale,
@@ -110,23 +111,6 @@ function ramadanIsha(day: PrayerDay): string {
   if (day.method.id !== UMM_AL_QURA.id || day.hijri.month === RAMADAN_MONTH) return isha;
   const total = (minutesSinceMidnight(isha) + UMM_AL_QURA_RAMADAN_ISHA_EXTRA) % (24 * 60);
   return `${String(Math.floor(total / 60)).padStart(2, "0")}:${String(total % 60).padStart(2, "0")}`;
-}
-
-/**
- * Whether the day's prayers fall in the order they are prayed.
- *
- * Where the sun barely rises or sets the provider still answers, with times that
- * collapse onto each other. Isha alone may pass midnight.
- */
-function isInPrayerOrder({ timings }: PrayerDay): boolean {
-  const [fajr, dhuhr, asr, maghrib, isha] = [
-    timings.Fajr,
-    timings.Dhuhr,
-    timings.Asr,
-    timings.Maghrib,
-    timings.Isha,
-  ].map(minutesSinceMidnight) as [number, number, number, number, number];
-  return fajr < dhuhr && dhuhr < asr && asr < maghrib && (isha > maghrib || isha < fajr);
 }
 
 /**
