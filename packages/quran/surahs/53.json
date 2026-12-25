@@ -1,0 +1,328 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 53,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "وَٱلنَّجْمِ إِذَا هَوَىٰ",
+      "en": "By the star when it sets,"
+    },
+    {
+      "ar": "مَا ضَلَّ صَاحِبُكُمْ وَمَا غَوَىٰ",
+      "en": "Your companion [i.e., the Prophet] has neither strayed nor erred."
+    },
+    {
+      "ar": "وَمَا يَنطِقُ عَنِ ٱلْهَوَىٰٓ",
+      "en": "Nor does he speak out of his own desire."
+    },
+    {
+      "ar": "إِنْ هُوَ إِلَّا وَحْىٌ يُوحَىٰ",
+      "en": "It is but a revelation sent down [to him]."
+    },
+    {
+      "ar": "عَلَّمَهُۥ شَدِيدُ ٱلْقُوَىٰ",
+      "en": "He was taught by [an angel of] mighty power[^1],",
+      "notes": [
+        "i.e., the angel Gabriel."
+      ]
+    },
+    {
+      "ar": "ذُو مِرَّةٍ فَٱسْتَوَىٰ",
+      "en": "and of great strength[^1], who manifested himself [in his true form][^2]",
+      "notes": [
+        "i.e., the strength of body and mind.",
+        "Archangel Gabriel appeared to the Prophet (ﷺ) only twice in his angelic form: once at the outset of the Prophet’s mission (as he manifested himself, filling the horizon, so the Prophet (ﷺ) was so terrified that he fell to the ground), and another time during the Prophet’s ascension, at the Lote Tree of the Utmost Boundary (see 53:13-14), where the Prophet (ﷺ) directly received from Allah the order to pray five times a day. See 17:1."
+      ]
+    },
+    {
+      "ar": "وَهُوَ بِٱلْأُفُقِ ٱلْأَعْلَىٰ",
+      "en": "when he was on the higher horizon[^1].",
+      "notes": [
+        "i.e., above the eastern horizon in the sky where the sun rises."
+      ]
+    },
+    {
+      "ar": "ثُمَّ دَنَا فَتَدَلَّىٰ",
+      "en": "Then he approached [the Prophet] and descended,"
+    },
+    {
+      "ar": "فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَىٰ",
+      "en": "until he was only two bow-lengths away or even closer."
+    },
+    {
+      "ar": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ",
+      "en": "Then he revealed to His slave[^1] what he had to reveal.",
+      "notes": [
+        "i.e., the Prophet Muhammad (ﷺ)."
+      ]
+    },
+    {
+      "ar": "مَا كَذَبَ ٱلْفُؤَادُ مَا رَأَىٰٓ",
+      "en": "The [Prophet’s] heart[^1] did not deny what he saw.",
+      "notes": [
+        "i.e., his mind or perception."
+      ]
+    },
+    {
+      "ar": "أَفَتُمَٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ",
+      "en": "Do you dispute with him concerning what he saw?"
+    },
+    {
+      "ar": "وَلَقَدْ رَءَاهُ نَزْلَةً أُخْرَىٰ",
+      "en": "He certainly saw him a second time[^1]",
+      "notes": [
+        "i.e., During his ascent (al-Mi‘rāj) to the heavens, he saw Gabriel in his true angelic form."
+      ]
+    },
+    {
+      "ar": "عِندَ سِدْرَةِ ٱلْمُنتَهَىٰ",
+      "en": "at the Lote Tree of the Utmost Boundary [in the seventh heaven]"
+    },
+    {
+      "ar": "عِندَهَا جَنَّةُ ٱلْمَأْوَىٰٓ",
+      "en": "near which is the Garden of Abode,"
+    },
+    {
+      "ar": "إِذْ يَغْشَى ٱلسِّدْرَةَ مَا يَغْشَىٰ",
+      "en": "when the Lote Tree was overwhelmed with [divine] splendors."
+    },
+    {
+      "ar": "مَا زَاغَ ٱلْبَصَرُ وَمَا طَغَىٰ",
+      "en": "His gaze did not wander, nor did it look beyond the limit."
+    },
+    {
+      "ar": "لَقَدْ رَأَىٰ مِنْ ءَايَٰتِ رَبِّهِ ٱلْكُبْرَىٰٓ",
+      "en": "He certainly saw some of the greatest signs of his Lord."
+    },
+    {
+      "ar": "أَفَرَءَيْتُمُ ٱللَّٰتَ وَٱلْعُزَّىٰ",
+      "en": "Have you [O disbelievers] thought about [the idols of] Lāt and ‘Uzzā,"
+    },
+    {
+      "ar": "وَمَنَوٰةَ ٱلثَّالِثَةَ ٱلْأُخْرَىٰٓ",
+      "en": "and Manāt, the third one as well[^1]?",
+      "notes": [
+        "These were three well-known idols or goddesses worshiped by Arab pagans before the advent of Islam."
+      ]
+    },
+    {
+      "ar": "أَلَكُمُ ٱلذَّكَرُ وَلَهُ ٱلْأُنثَىٰ",
+      "en": "Do you choose for yourselves males and for Him females?"
+    },
+    {
+      "ar": "تِلْكَ إِذًا قِسْمَةٌ ضِيزَىٰٓ",
+      "en": "That is then an unfair division!"
+    },
+    {
+      "ar": "إِنْ هِىَ إِلَّآ أَسْمَآءٌ سَمَّيْتُمُوهَآ أَنتُمْ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلْطَٰنٍ ۚ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ وَمَا تَهْوَى ٱلْأَنفُسُ ۖ وَلَقَدْ جَآءَهُم مِّن رَّبِّهِمُ ٱلْهُدَىٰٓ",
+      "en": "These [idols] are no more than names you and your forefathers have made up[^1], for which Allah has not sent down any authority. They follow nothing but conjecture and what their souls desire, although there has come to them guidance from their Lord.",
+      "notes": [
+        "i.e., You have considered them gods while in fact, they are not."
+      ]
+    },
+    {
+      "ar": "أَمْ لِلْإِنسَٰنِ مَا تَمَنَّىٰ",
+      "en": "Is it that man can get whatever he wishes for[^1]?",
+      "notes": [
+        "The pagans worshiped these idols wishing that they would intercede for them on the Day of Resurrection. See 39:3."
+      ]
+    },
+    {
+      "ar": "فَلِلَّهِ ٱلْـَٔاخِرَةُ وَٱلْأُولَىٰ",
+      "en": "Rather, to Allah belongs the Hereafter and this world."
+    },
+    {
+      "ar": "۞ وَكَم مِّن مَّلَكٍ فِى ٱلسَّمَٰوَٰتِ لَا تُغْنِى شَفَٰعَتُهُمْ شَيْـًٔا إِلَّا مِنۢ بَعْدِ أَن يَأْذَنَ ٱللَّهُ لِمَن يَشَآءُ وَيَرْضَىٰٓ",
+      "en": "How many angels there are in the heavens whose intercession will be of no avail except after Allah grants permission to whomever He wills and is pleased with."
+    },
+    {
+      "ar": "إِنَّ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْـَٔاخِرَةِ لَيُسَمُّونَ ٱلْمَلَٰٓئِكَةَ تَسْمِيَةَ ٱلْأُنثَىٰ",
+      "en": "Indeed, those who do not believe in the Hereafter give the angels female names."
+    },
+    {
+      "ar": "وَمَا لَهُم بِهِۦ مِنْ عِلْمٍ ۖ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ ۖ وَإِنَّ ٱلظَّنَّ لَا يُغْنِى مِنَ ٱلْحَقِّ شَيْـًٔا",
+      "en": "They have no knowledge about it. They only follow conjecture, but conjecture is of no avail against the truth."
+    },
+    {
+      "ar": "فَأَعْرِضْ عَن مَّن تَوَلَّىٰ عَن ذِكْرِنَا وَلَمْ يُرِدْ إِلَّا ٱلْحَيَوٰةَ ٱلدُّنْيَا",
+      "en": "So pay no heed to those who turn away from Our message[^1] and who only seek the life of this world.",
+      "notes": [
+        "i.e., the Qur’an."
+      ]
+    },
+    {
+      "ar": "ذَٰلِكَ مَبْلَغُهُم مِّنَ ٱلْعِلْمِ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ وَهُوَ أَعْلَمُ بِمَنِ ٱهْتَدَىٰ",
+      "en": "That is the limit of their knowledge. Indeed, your Lord knows best who has strayed from His way, and He knows best who is guided."
+    },
+    {
+      "ar": "وَلِلَّهِ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ لِيَجْزِىَ ٱلَّذِينَ أَسَٰٓـُٔوا۟ بِمَا عَمِلُوا۟ وَيَجْزِىَ ٱلَّذِينَ أَحْسَنُوا۟ بِٱلْحُسْنَى",
+      "en": "To Allah belongs all that is in the heavens and all that is on earth, so that He may recompense the evildoers for what they did, and reward those who do good with the best reward[^1],",
+      "notes": [
+        "i.e., Paradise."
+      ]
+    },
+    {
+      "ar": "ٱلَّذِينَ يَجْتَنِبُونَ كَبَٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ إِلَّا ٱللَّمَمَ ۚ إِنَّ رَبَّكَ وَٰسِعُ ٱلْمَغْفِرَةِ ۚ هُوَ أَعْلَمُ بِكُمْ إِذْ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَإِذْ أَنتُمْ أَجِنَّةٌ فِى بُطُونِ أُمَّهَٰتِكُمْ ۖ فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ",
+      "en": "those who avoid major sins and shameful acts, except for minor lapses. Indeed, your Lord is ample in forgiveness. He knows you best, when He created you from the earth[^1] and when you were fetuses in the wombs of your mothers[^2]. So do not claim purity for yourselves, for He knows best who is truly righteous.",
+      "notes": [
+        "i.e., created your father, Adam.",
+        "See footnote 31:34."
+      ]
+    },
+    {
+      "ar": "أَفَرَءَيْتَ ٱلَّذِى تَوَلَّىٰ",
+      "en": "Have you seen the one who turned away [from Islam],"
+    },
+    {
+      "ar": "وَأَعْطَىٰ قَلِيلًا وَأَكْدَىٰٓ",
+      "en": "who gave a little, and then stopped?"
+    },
+    {
+      "ar": "أَعِندَهُۥ عِلْمُ ٱلْغَيْبِ فَهُوَ يَرَىٰٓ",
+      "en": "Does he have knowledge of the unseen, so he has insight[^1]?",
+      "notes": [
+        "i.e., the knowledge that his wealth will be exhausted if he spends on the poor, while Allah has promised that it nourishes wealth."
+      ]
+    },
+    {
+      "ar": "أَمْ لَمْ يُنَبَّأْ بِمَا فِى صُحُفِ مُوسَىٰ",
+      "en": "Or has he not been informed of what is in the Scriptures of Moses,"
+    },
+    {
+      "ar": "وَإِبْرَٰهِيمَ ٱلَّذِى وَفَّىٰٓ",
+      "en": "and of Abraham, who fulfilled his duty?"
+    },
+    {
+      "ar": "أَلَّا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ",
+      "en": "that no bearer of burden will bear the burden of another,"
+    },
+    {
+      "ar": "وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+      "en": "and that man will have nothing except what he strives for,"
+    },
+    {
+      "ar": "وَأَنَّ سَعْيَهُۥ سَوْفَ يُرَىٰ",
+      "en": "and that his efforts will be examined,"
+    },
+    {
+      "ar": "ثُمَّ يُجْزَىٰهُ ٱلْجَزَآءَ ٱلْأَوْفَىٰ",
+      "en": "then he will be recompensed in full,"
+    },
+    {
+      "ar": "وَأَنَّ إِلَىٰ رَبِّكَ ٱلْمُنتَهَىٰ",
+      "en": "and that to your Lord is the final return,"
+    },
+    {
+      "ar": "وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ",
+      "en": "and that He is the One Who makes people laugh and weep[^1],",
+      "notes": [
+        "i.e., brings happiness or sadness to people."
+      ]
+    },
+    {
+      "ar": "وَأَنَّهُۥ هُوَ أَمَاتَ وَأَحْيَا",
+      "en": "and that He is the One Who causes death and gives life,"
+    },
+    {
+      "ar": "وَأَنَّهُۥ خَلَقَ ٱلزَّوْجَيْنِ ٱلذَّكَرَ وَٱلْأُنثَىٰ",
+      "en": "and that He created the pairs, male and female,"
+    },
+    {
+      "ar": "مِن نُّطْفَةٍ إِذَا تُمْنَىٰ",
+      "en": "from a drop of sperm when it is emitted,"
+    },
+    {
+      "ar": "وَأَنَّ عَلَيْهِ ٱلنَّشْأَةَ ٱلْأُخْرَىٰ",
+      "en": "and it is upon Him to bring about the second creation,"
+    },
+    {
+      "ar": "وَأَنَّهُۥ هُوَ أَغْنَىٰ وَأَقْنَىٰ",
+      "en": "and that He is the One Who enriches and bestows wealth,"
+    },
+    {
+      "ar": "وَأَنَّهُۥ هُوَ رَبُّ ٱلشِّعْرَىٰ",
+      "en": "and that He is the Lord of Sirius[^1],",
+      "notes": [
+        "i.e., a star worshiped by some pagans before Islam."
+      ]
+    },
+    {
+      "ar": "وَأَنَّهُۥٓ أَهْلَكَ عَادًا ٱلْأُولَىٰ",
+      "en": "and that He destroyed the earlier ‘Ād[^1],",
+      "notes": [
+        "i.e., the people of Prophet Hūd."
+      ]
+    },
+    {
+      "ar": "وَثَمُودَا۟ فَمَآ أَبْقَىٰ",
+      "en": "and Thamūd[^1], sparing none,",
+      "notes": [
+        "i.e., the people of Prophet Sālih, who are called second Ād."
+      ]
+    },
+    {
+      "ar": "وَقَوْمَ نُوحٍ مِّن قَبْلُ ۖ إِنَّهُمْ كَانُوا۟ هُمْ أَظْلَمَ وَأَطْغَىٰ",
+      "en": "and [He destroyed] the people of Noah before them; they were indeed more wicked and more rebellious."
+    },
+    {
+      "ar": "وَٱلْمُؤْتَفِكَةَ أَهْوَىٰ",
+      "en": "And He toppled the cities[^1] upside down,",
+      "notes": [
+        "Of Sodom and Gomorrah whose dwellers defied Prophet Lot (عليه السلام)."
+      ]
+    },
+    {
+      "ar": "فَغَشَّىٰهَا مَا غَشَّىٰ",
+      "en": "and they were utterly covered [by stones][^1].",
+      "notes": [
+        "They were rained by stones."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكَ تَتَمَارَىٰ",
+      "en": "Then which of the favors of your Lord do you doubt?"
+    },
+    {
+      "ar": "هَٰذَا نَذِيرٌ مِّنَ ٱلنُّذُرِ ٱلْأُولَىٰٓ",
+      "en": "This [Prophet] is a warner like the earlier warners."
+    },
+    {
+      "ar": "أَزِفَتِ ٱلْـَٔازِفَةُ",
+      "en": "The imminent Hour has drawn near;"
+    },
+    {
+      "ar": "لَيْسَ لَهَا مِن دُونِ ٱللَّهِ كَاشِفَةٌ",
+      "en": "none but Allah can disclose it."
+    },
+    {
+      "ar": "أَفَمِنْ هَٰذَا ٱلْحَدِيثِ تَعْجَبُونَ",
+      "en": "Do you find this discourse astonishing,"
+    },
+    {
+      "ar": "وَتَضْحَكُونَ وَلَا تَبْكُونَ",
+      "en": "and you laugh [at it] and do not weep,"
+    },
+    {
+      "ar": "وَأَنتُمْ سَٰمِدُونَ",
+      "en": "while you are heedlessly lost in amusement?"
+    },
+    {
+      "ar": "فَٱسْجُدُوا۟ لِلَّهِ وَٱعْبُدُوا۟ ۩",
+      "en": "So prostrate to Allah and worship [Him]."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 526
+    },
+    {
+      "from": 27,
+      "page": 527
+    },
+    {
+      "from": 45,
+      "page": 528
+    }
+  ]
+}

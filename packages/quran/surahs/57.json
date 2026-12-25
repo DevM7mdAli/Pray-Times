@@ -1,0 +1,188 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 57,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "سَبَّحَ لِلَّهِ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+      "en": "All that is in the heavens and earth glorifies[^1] Allah, for He is the All-Mighty, the All-Wise.",
+      "notes": [
+        "By praising and exalting Him far above any deficiency or imperfection."
+      ]
+    },
+    {
+      "ar": "لَهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ يُحْىِۦ وَيُمِيتُ ۖ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+      "en": "To Him belongs the dominion of the heavens and earth; He gives life and causes death, and He is Most Capable of all things."
+    },
+    {
+      "ar": "هُوَ ٱلْأَوَّلُ وَٱلْـَٔاخِرُ وَٱلظَّٰهِرُ وَٱلْبَاطِنُ ۖ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+      "en": "He is the First[^1] and the Last[^2], the Manifest[^3] and the Hidden[^4], and He is All-Knowing of everything.",
+      "notes": [
+        "Before Whom nothing existed; the foremost; the uppermost.",
+        "Eternal after Whom nothing remains.",
+        "High, nothing is above Him.",
+        "Nothing is nearer than Him by way of His knowledge; concealed from our physical senses."
+      ]
+    },
+    {
+      "ar": "هُوَ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۚ يَعْلَمُ مَا يَلِجُ فِى ٱلْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعْرُجُ فِيهَا ۖ وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+      "en": "It is He Who created the heavens and earth in six days, and then rose over the Throne. He knows all that goes into the earth and all that comes out of it, and all that descends from the heaven and all that ascends to it. He is with you[^1] wherever you are, and Allah is All-Seeing of what you do.",
+      "notes": [
+        "By His Knowledge - observing and witnessing all."
+      ]
+    },
+    {
+      "ar": "لَّهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ",
+      "en": "To Him belongs the dominion of the heavens and earth, and to Allah will return all matters."
+    },
+    {
+      "ar": "يُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ ۚ وَهُوَ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+      "en": "He causes the night to merge into the day and the day to merge into the night, and He is All-Knowing of what is in the hearts."
+    },
+    {
+      "ar": "ءَامِنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ وَأَنفِقُوا۟ مِمَّا جَعَلَكُم مُّسْتَخْلَفِينَ فِيهِ ۖ فَٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَأَنفَقُوا۟ لَهُمْ أَجْرٌ كَبِيرٌ",
+      "en": "Believe in Allah and His Messenger, and spend [in Allah’s cause] out of what He has entrusted you with. For those among you who believe and spend[^1], there will be a great reward.",
+      "notes": [
+        "In the way of Allah."
+      ]
+    },
+    {
+      "ar": "وَمَا لَكُمْ لَا تُؤْمِنُونَ بِٱللَّهِ ۙ وَٱلرَّسُولُ يَدْعُوكُمْ لِتُؤْمِنُوا۟ بِرَبِّكُمْ وَقَدْ أَخَذَ مِيثَٰقَكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+      "en": "Why is it that you do not believe in Allah when the Messenger is calling you to believe in your Lord, and He has already taken a covenant from you[^1], if you will ever believe?",
+      "notes": [
+        "See 7:172."
+      ]
+    },
+    {
+      "ar": "هُوَ ٱلَّذِى يُنَزِّلُ عَلَىٰ عَبْدِهِۦٓ ءَايَٰتٍۭ بَيِّنَٰتٍ لِّيُخْرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِ ۚ وَإِنَّ ٱللَّهَ بِكُمْ لَرَءُوفٌ رَّحِيمٌ",
+      "en": "It is He Who sends down clear verses to His slave to bring you out of the depths of darkness into the light. Indeed, Allah is Ever Gracious and Most Merciful to you."
+    },
+    {
+      "ar": "وَمَا لَكُمْ أَلَّا تُنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ لَا يَسْتَوِى مِنكُم مَّنْ أَنفَقَ مِن قَبْلِ ٱلْفَتْحِ وَقَٰتَلَ ۚ أُو۟لَٰٓئِكَ أَعْظَمُ دَرَجَةً مِّنَ ٱلَّذِينَ أَنفَقُوا۟ مِنۢ بَعْدُ وَقَٰتَلُوا۟ ۚ وَكُلًّا وَعَدَ ٱللَّهُ ٱلْحُسْنَىٰ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ",
+      "en": "Why is it that you do not spend in the cause of Allah, when Allah alone will inherit the heavens and earth? Those of you who spent and fought before the conquest [of Makkah and those who did not] are not equal. They are much greater in rank than those who spent and fought afterward[^1]. Yet Allah has promised each a fine reward, and Allah is All-Aware of what you do.",
+      "notes": [
+        "Muslims were perceived as weak before the conquest of Makkah. Therefore, those believers who donated and fought in times of weakness and hardship deserve more rewards than those who did so when Muslims were victors and had an upper hand against the enemies."
+      ]
+    },
+    {
+      "ar": "مَّن ذَا ٱلَّذِى يُقْرِضُ ٱللَّهَ قَرْضًا حَسَنًا فَيُضَٰعِفَهُۥ لَهُۥ وَلَهُۥٓ أَجْرٌ كَرِيمٌ",
+      "en": "Who is there to lend Allah a goodly loan, so He will multiply it for him, and for him there will be a generous reward[^1]?",
+      "notes": [
+        "i.e., Paradise."
+      ]
+    },
+    {
+      "ar": "يَوْمَ تَرَى ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ يَسْعَىٰ نُورُهُم بَيْنَ أَيْدِيهِمْ وَبِأَيْمَٰنِهِم بُشْرَىٰكُمُ ٱلْيَوْمَ جَنَّٰتٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَا ۚ ذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ",
+      "en": "[Remember] the Day when you will see the believing men and women, with their light streaming ahead of them and on their right. [They will be told], “Glad tidings for you Today: gardens under which rivers flow, abiding therein forever.” That is the supreme triumph."
+    },
+    {
+      "ar": "يَوْمَ يَقُولُ ٱلْمُنَٰفِقُونَ وَٱلْمُنَٰفِقَٰتُ لِلَّذِينَ ءَامَنُوا۟ ٱنظُرُونَا نَقْتَبِسْ مِن نُّورِكُمْ قِيلَ ٱرْجِعُوا۟ وَرَآءَكُمْ فَٱلْتَمِسُوا۟ نُورًا فَضُرِبَ بَيْنَهُم بِسُورٍ لَّهُۥ بَابٌۢ بَاطِنُهُۥ فِيهِ ٱلرَّحْمَةُ وَظَٰهِرُهُۥ مِن قِبَلِهِ ٱلْعَذَابُ",
+      "en": "On that Day the hypocrite men and women will say to those who believe, “Wait for us, so that we may have some of your light.” It will be said, “Go back and seek light elsewhere[^1].” Then a wall will be placed between them, which will have a gate[^2], on the inside of which there will be mercy and on the outside there will be punishment.",
+      "notes": [
+        "i.e., the worldly life from where the light was acquired.",
+        "This wall is said to be the barrier between Paradise and Hell, which is called Al-A‘rāf (the heights). See 7:46-49."
+      ]
+    },
+    {
+      "ar": "يُنَادُونَهُمْ أَلَمْ نَكُن مَّعَكُمْ ۖ قَالُوا۟ بَلَىٰ وَلَٰكِنَّكُمْ فَتَنتُمْ أَنفُسَكُمْ وَتَرَبَّصْتُمْ وَٱرْتَبْتُمْ وَغَرَّتْكُمُ ٱلْأَمَانِىُّ حَتَّىٰ جَآءَ أَمْرُ ٱللَّهِ وَغَرَّكُم بِٱللَّهِ ٱلْغَرُورُ",
+      "en": "The hypocrites will call out to the believers, “Were we not with you?” They will say, “Yes, but you allowed yourselves[^1] to succumb to temptations, you awaited [some misfortune to befall us], you doubted, and you were deceived by false hopes, until Allah’s decree came to pass. And the deceiver [i.e., Satan] deceived you concerning Allah.",
+      "notes": [
+        "By hypocrisy."
+      ]
+    },
+    {
+      "ar": "فَٱلْيَوْمَ لَا يُؤْخَذُ مِنكُمْ فِدْيَةٌ وَلَا مِنَ ٱلَّذِينَ كَفَرُوا۟ ۚ مَأْوَىٰكُمُ ٱلنَّارُ ۖ هِىَ مَوْلَىٰكُمْ ۖ وَبِئْسَ ٱلْمَصِيرُ",
+      "en": "So this Day no ransom will be accepted from you or from the disbelievers. Your abode is the Fire; it is a fitting place for you – what a wretched destination!”"
+    },
+    {
+      "ar": "۞ أَلَمْ يَأْنِ لِلَّذِينَ ءَامَنُوٓا۟ أَن تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ ٱللَّهِ وَمَا نَزَلَ مِنَ ٱلْحَقِّ وَلَا يَكُونُوا۟ كَٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ مِن قَبْلُ فَطَالَ عَلَيْهِمُ ٱلْأَمَدُ فَقَسَتْ قُلُوبُهُمْ ۖ وَكَثِيرٌ مِّنْهُمْ فَٰسِقُونَ",
+      "en": "Has the time not yet come for those who believe that their hearts should be humbled at the remembrance of Allah and the truth that has been revealed, and that they should not be like those who were given the Scripture before, whose hearts grew hard after the passage of a long time, and many of them are evildoers."
+    },
+    {
+      "ar": "ٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ يُحْىِ ٱلْأَرْضَ بَعْدَ مَوْتِهَا ۚ قَدْ بَيَّنَّا لَكُمُ ٱلْـَٔايَٰتِ لَعَلَّكُمْ تَعْقِلُونَ",
+      "en": "Know that Allah revives the earth after its death[^1]. We have made the signs clear to you so that you may understand.",
+      "notes": [
+        "Similarly, it is easy for Allah to soften the hearts and guide after misguidance."
+      ]
+    },
+    {
+      "ar": "إِنَّ ٱلْمُصَّدِّقِينَ وَٱلْمُصَّدِّقَٰتِ وَأَقْرَضُوا۟ ٱللَّهَ قَرْضًا حَسَنًا يُضَٰعَفُ لَهُمْ وَلَهُمْ أَجْرٌ كَرِيمٌ",
+      "en": "Indeed, those men and women who give in charity and lend to Allah a goodly loan – it will be multiplied for them, and for them there will be a generous reward[^1].",
+      "notes": [
+        "i.e., Paradise."
+      ]
+    },
+    {
+      "ar": "وَٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرُسُلِهِۦٓ أُو۟لَٰٓئِكَ هُمُ ٱلصِّدِّيقُونَ ۖ وَٱلشُّهَدَآءُ عِندَ رَبِّهِمْ لَهُمْ أَجْرُهُمْ وَنُورُهُمْ ۖ وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَٰتِنَآ أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْجَحِيمِ",
+      "en": "Those who believe in Allah and His messengers, it is they who are the people of the truth. And the martyrs will have their reward and their light with their Lord. As for those who disbelieve and reject Our verses, they are the people of the Blazing Fire."
+    },
+    {
+      "ar": "ٱعْلَمُوٓا۟ أَنَّمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌۢ بَيْنَكُمْ وَتَكَاثُرٌ فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَٰدِ ۖ كَمَثَلِ غَيْثٍ أَعْجَبَ ٱلْكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصْفَرًّا ثُمَّ يَكُونُ حُطَٰمًا ۖ وَفِى ٱلْـَٔاخِرَةِ عَذَابٌ شَدِيدٌ وَمَغْفِرَةٌ مِّنَ ٱللَّهِ وَرِضْوَٰنٌ ۚ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
+      "en": "Know that the life of this world is no more than play, amusement, adornment, boasting among yourselves, and competition in wealth and children. It is like plants that flourish after rain, pleasing the sowers, then they wither and you see them turning yellow, and then they crumble. And in the Hereafter there will be severe punishment, or forgiveness from Allah and His pleasure. For the life of this world is no more than an illusory enjoyment."
+    },
+    {
+      "ar": "سَابِقُوٓا۟ إِلَىٰ مَغْفِرَةٍ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا كَعَرْضِ ٱلسَّمَآءِ وَٱلْأَرْضِ أُعِدَّتْ لِلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۚ ذَٰلِكَ فَضْلُ ٱللَّهِ يُؤْتِيهِ مَن يَشَآءُ ۚ وَٱللَّهُ ذُو ٱلْفَضْلِ ٱلْعَظِيمِ",
+      "en": "Race one another towards forgiveness from your Lord and Paradise the width of which is like the width of the heaven and earth, prepared for those who believe in Allah and His messengers. That is the bounty of Allah which He gives to whom He wills, for Allah is the Lord of great bounty."
+    },
+    {
+      "ar": "مَآ أَصَابَ مِن مُّصِيبَةٍ فِى ٱلْأَرْضِ وَلَا فِىٓ أَنفُسِكُمْ إِلَّا فِى كِتَٰبٍ مِّن قَبْلِ أَن نَّبْرَأَهَآ ۚ إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٌ",
+      "en": "No calamity befalls the earth or yourselves but it is already written in a Record[^1] before We bring it into existence. That is indeed easy for Allah –",
+      "notes": [
+        "i.e., the Preserved Tablet."
+      ]
+    },
+    {
+      "ar": "لِّكَيْلَا تَأْسَوْا۟ عَلَىٰ مَا فَاتَكُمْ وَلَا تَفْرَحُوا۟ بِمَآ ءَاتَىٰكُمْ ۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ",
+      "en": "so that you may not grieve over what you have missed, nor exult over what He has given you, for Allah does not love anyone who is conceited and boastful –"
+    },
+    {
+      "ar": "ٱلَّذِينَ يَبْخَلُونَ وَيَأْمُرُونَ ٱلنَّاسَ بِٱلْبُخْلِ ۗ وَمَن يَتَوَلَّ فَإِنَّ ٱللَّهَ هُوَ ٱلْغَنِىُّ ٱلْحَمِيدُ",
+      "en": "those who are stingy and promote stinginess among people. And whoever turns away[^1] – Allah alone is the Self-Sufficient, the Praiseworthy.",
+      "notes": [
+        "Refuse to spend in the way of Allah or refuse obedience to Him."
+      ]
+    },
+    {
+      "ar": "لَقَدْ أَرْسَلْنَا رُسُلَنَا بِٱلْبَيِّنَٰتِ وَأَنزَلْنَا مَعَهُمُ ٱلْكِتَٰبَ وَٱلْمِيزَانَ لِيَقُومَ ٱلنَّاسُ بِٱلْقِسْطِ ۖ وَأَنزَلْنَا ٱلْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَٰفِعُ لِلنَّاسِ وَلِيَعْلَمَ ٱللَّهُ مَن يَنصُرُهُۥ وَرُسُلَهُۥ بِٱلْغَيْبِ ۚ إِنَّ ٱللَّهَ قَوِىٌّ عَزِيزٌ",
+      "en": "We have sent Our messengers with clear proofs, and sent down with them the Scripture and the criteria of justice, so that the people may uphold justice. And We sent down iron, in which there is great might and benefits for people, so that Allah may make known those who help His cause and His messengers without seeing Him. Indeed, Allah is All-Powerful, All-Mighty."
+    },
+    {
+      "ar": "وَلَقَدْ أَرْسَلْنَا نُوحًا وَإِبْرَٰهِيمَ وَجَعَلْنَا فِى ذُرِّيَّتِهِمَا ٱلنُّبُوَّةَ وَٱلْكِتَٰبَ ۖ فَمِنْهُم مُّهْتَدٍ ۖ وَكَثِيرٌ مِّنْهُمْ فَٰسِقُونَ",
+      "en": "We sent Noah and Abraham, and gave prophethood and Scripture to their offspring: some among them are guided, but many of them are evildoers."
+    },
+    {
+      "ar": "ثُمَّ قَفَّيْنَا عَلَىٰٓ ءَاثَٰرِهِم بِرُسُلِنَا وَقَفَّيْنَا بِعِيسَى ٱبْنِ مَرْيَمَ وَءَاتَيْنَٰهُ ٱلْإِنجِيلَ وَجَعَلْنَا فِى قُلُوبِ ٱلَّذِينَ ٱتَّبَعُوهُ رَأْفَةً وَرَحْمَةً وَرَهْبَانِيَّةً ٱبْتَدَعُوهَا مَا كَتَبْنَٰهَا عَلَيْهِمْ إِلَّا ٱبْتِغَآءَ رِضْوَٰنِ ٱللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا ۖ فَـَٔاتَيْنَا ٱلَّذِينَ ءَامَنُوا۟ مِنْهُمْ أَجْرَهُمْ ۖ وَكَثِيرٌ مِّنْهُمْ فَٰسِقُونَ",
+      "en": "Then We sent Our messengers in their footsteps, and We sent after them Jesus, son of Mary; We gave him the Gospel and instilled kindness and mercy in the hearts of those who followed him. As for monasticism, they invented it – We did not prescribe it for them – seeking thereby Allah’s pleasure, yet they did not observe it faithfully. So We gave those who believed among them their reward, but many of them are evildoers."
+    },
+    {
+      "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَءَامِنُوا۟ بِرَسُولِهِۦ يُؤْتِكُمْ كِفْلَيْنِ مِن رَّحْمَتِهِۦ وَيَجْعَل لَّكُمْ نُورًا تَمْشُونَ بِهِۦ وَيَغْفِرْ لَكُمْ ۚ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+      "en": "O you who believe, fear Allah and believe in His Messenger; He will give you a double share of His mercy and will give you a light by which you walk, and forgive you, for Allah is All-Forgiving, Most Merciful."
+    },
+    {
+      "ar": "لِّئَلَّا يَعْلَمَ أَهْلُ ٱلْكِتَٰبِ أَلَّا يَقْدِرُونَ عَلَىٰ شَىْءٍ مِّن فَضْلِ ٱللَّهِ ۙ وَأَنَّ ٱلْفَضْلَ بِيَدِ ٱللَّهِ يُؤْتِيهِ مَن يَشَآءُ ۚ وَٱللَّهُ ذُو ٱلْفَضْلِ ٱلْعَظِيمِ",
+      "en": "[This is] so that the People of the Book may know that they have no power over anything of Allah’s bounty and that all bounty is in the Hand of Allah; He gives it to whom He wills, for Allah is the Lord of great bounty."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 537
+    },
+    {
+      "from": 4,
+      "page": 538
+    },
+    {
+      "from": 12,
+      "page": 539
+    },
+    {
+      "from": 19,
+      "page": 540
+    },
+    {
+      "from": 25,
+      "page": 541
+    }
+  ]
+}

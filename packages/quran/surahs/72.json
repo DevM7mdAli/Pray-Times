@@ -1,0 +1,166 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 72,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "قُلْ أُوحِىَ إِلَىَّ أَنَّهُ ٱسْتَمَعَ نَفَرٌ مِّنَ ٱلْجِنِّ فَقَالُوٓا۟ إِنَّا سَمِعْنَا قُرْءَانًا عَجَبًا",
+      "en": "Say, “It has been revealed to me that a group of jinn listened [to the Qur’an], and they said, ‘Indeed, we have heard a wondrous recitation"
+    },
+    {
+      "ar": "يَهْدِىٓ إِلَى ٱلرُّشْدِ فَـَٔامَنَّا بِهِۦ ۖ وَلَن نُّشْرِكَ بِرَبِّنَآ أَحَدًا",
+      "en": "that guides to the right way, so we have believed in it, and we will never associate anyone with our Lord."
+    },
+    {
+      "ar": "وَأَنَّهُۥ تَعَٰلَىٰ جَدُّ رَبِّنَا مَا ٱتَّخَذَ صَٰحِبَةً وَلَا وَلَدًا",
+      "en": "And that exalted is the majesty of our Lord[^1]; He has taken neither a wife nor offspring;",
+      "notes": [
+        "“Jadd” of our Lord means His Glory, Grandeur, and Command."
+      ]
+    },
+    {
+      "ar": "وَأَنَّهُۥ كَانَ يَقُولُ سَفِيهُنَا عَلَى ٱللَّهِ شَطَطًا",
+      "en": "and that the fool among us [i.e., Satan] used to say outrageous things about Allah[^1],",
+      "notes": [
+        "i.e., Satan tempted humans to believe that Allah has a wife and children, and that the angels are Allah’s daughters."
+      ]
+    },
+    {
+      "ar": "وَأَنَّا ظَنَنَّآ أَن لَّن تَقُولَ ٱلْإِنسُ وَٱلْجِنُّ عَلَى ٱللَّهِ كَذِبًا",
+      "en": "although we thought that humans and jinn would never tell lies about Allah."
+    },
+    {
+      "ar": "وَأَنَّهُۥ كَانَ رِجَالٌ مِّنَ ٱلْإِنسِ يَعُوذُونَ بِرِجَالٍ مِّنَ ٱلْجِنِّ فَزَادُوهُمْ رَهَقًا",
+      "en": "And there were some men who used to seek refuge with some jinn, but they only increased them in burden."
+    },
+    {
+      "ar": "وَأَنَّهُمْ ظَنُّوا۟ كَمَا ظَنَنتُمْ أَن لَّن يَبْعَثَ ٱللَّهُ أَحَدًا",
+      "en": "They thought, just like you [jinn] thought, that Allah would never send any messenger."
+    },
+    {
+      "ar": "وَأَنَّا لَمَسْنَا ٱلسَّمَآءَ فَوَجَدْنَٰهَا مُلِئَتْ حَرَسًا شَدِيدًا وَشُهُبًا",
+      "en": "We have sought to reach heaven but found it filled with stern guards and flaming fire."
+    },
+    {
+      "ar": "وَأَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَٰعِدَ لِلسَّمْعِ ۖ فَمَن يَسْتَمِعِ ٱلْـَٔانَ يَجِدْ لَهُۥ شِهَابًا رَّصَدًا",
+      "en": "We used to take up positions there for eavesdropping, but now anyone who eavesdrops will find a flaming fire waiting for him[^1].",
+      "notes": [
+        "After the Prophet Muhammad (ﷺ) was sent as a messenger, the heavens were guarded more strictly. The devils among the jinn could no longer eavesdrop as they would previously, and whoever of them attempted was pursued by blazing meteors. Yet a fragment of information might occasionally be snatched; it would be mixed with many falsehoods before reaching the fortune-tellers."
+      ]
+    },
+    {
+      "ar": "وَأَنَّا لَا نَدْرِىٓ أَشَرٌّ أُرِيدَ بِمَن فِى ٱلْأَرْضِ أَمْ أَرَادَ بِهِمْ رَبُّهُمْ رَشَدًا",
+      "en": "We do not know whether evil is intended for those on earth, or their Lord intends good for them."
+    },
+    {
+      "ar": "وَأَنَّا مِنَّا ٱلصَّٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًا",
+      "en": "Among us are some who are righteous and some who are otherwise, for we follow divergent ways[^1].",
+      "notes": [
+        "In beliefs and religious duties."
+      ]
+    },
+    {
+      "ar": "وَأَنَّا ظَنَنَّآ أَن لَّن نُّعْجِزَ ٱللَّهَ فِى ٱلْأَرْضِ وَلَن نُّعْجِزَهُۥ هَرَبًا",
+      "en": "We have realized that we can never escape Allah on earth, nor can we ever escape Him by fleeing."
+    },
+    {
+      "ar": "وَأَنَّا لَمَّا سَمِعْنَا ٱلْهُدَىٰٓ ءَامَنَّا بِهِۦ ۖ فَمَن يُؤْمِنۢ بِرَبِّهِۦ فَلَا يَخَافُ بَخْسًا وَلَا رَهَقًا",
+      "en": "When we heard the guidance [of the Qur’an], we believed in it. Whoever believes in his Lord will have no fear of curtailment [from his reward] or injustice[^1].",
+      "notes": [
+        "i.e., nor will the sins of another be placed upon him."
+      ]
+    },
+    {
+      "ar": "وَأَنَّا مِنَّا ٱلْمُسْلِمُونَ وَمِنَّا ٱلْقَٰسِطُونَ ۖ فَمَنْ أَسْلَمَ فَأُو۟لَٰٓئِكَ تَحَرَّوْا۟ رَشَدًا",
+      "en": "Among us are some who are Muslims and some who are deviant[^1]. Those who accepted Islam have sought the true guidance,",
+      "notes": [
+        "i.e., deviant from the right way."
+      ]
+    },
+    {
+      "ar": "وَأَمَّا ٱلْقَٰسِطُونَ فَكَانُوا۟ لِجَهَنَّمَ حَطَبًا",
+      "en": "but those who are deviant will be fuel for Hell.’”"
+    },
+    {
+      "ar": "وَأَلَّوِ ٱسْتَقَٰمُوا۟ عَلَى ٱلطَّرِيقَةِ لَأَسْقَيْنَٰهُم مَّآءً غَدَقًا",
+      "en": "“And [it has been revealed to me] that if they had remained steadfast on the right way, We would have given them abundant rain,"
+    },
+    {
+      "ar": "لِّنَفْتِنَهُمْ فِيهِ ۚ وَمَن يُعْرِضْ عَن ذِكْرِ رَبِّهِۦ يَسْلُكْهُ عَذَابًا صَعَدًا",
+      "en": "as a test for them[^1]. But whoever turns away from the remembrance of his Lord[^2], He will make him suffer an arduous punishment.",
+      "notes": [
+        "As to whether they will be grateful for Allah’s provisions or not.",
+        "i.e., the Qur’an and obedience to Him."
+      ]
+    },
+    {
+      "ar": "وَأَنَّ ٱلْمَسَٰجِدَ لِلَّهِ فَلَا تَدْعُوا۟ مَعَ ٱللَّهِ أَحَدًا",
+      "en": "The mosques[^1] are for Allah alone, so do not supplicate to anyone along with Allah.",
+      "notes": [
+        "\"Masjid\" here means every place of worship on earth."
+      ]
+    },
+    {
+      "ar": "وَأَنَّهُۥ لَمَّا قَامَ عَبْدُ ٱللَّهِ يَدْعُوهُ كَادُوا۟ يَكُونُونَ عَلَيْهِ لِبَدًا",
+      "en": "Yet when the slave of Allah stood up supplicating to Him, they almost swarmed around him[^1].”",
+      "notes": [
+        "Crowding in the manner of locusts on top of one another in order to hear him (ﷺ). It refers to the jinn or to the Arab pagans."
+      ]
+    },
+    {
+      "ar": "قُلْ إِنَّمَآ أَدْعُوا۟ رَبِّى وَلَآ أُشْرِكُ بِهِۦٓ أَحَدًا",
+      "en": "Say [O Prophet], “I only supplicate to my Lord and I do not associate anyone with Him.”"
+    },
+    {
+      "ar": "قُلْ إِنِّى لَآ أَمْلِكُ لَكُمْ ضَرًّا وَلَا رَشَدًا",
+      "en": "Say, “I have no power to harm or guide you aright[^1].”",
+      "notes": [
+        "The Prophet (ﷺ) is commanded to declare that he does not have independent power to harm people or guide them aright. Both harm and guidance ultimately rest in the Hands of Allah alone. The Prophet’s role is only to convey the message, whereas guidance itself comes from Allah."
+      ]
+    },
+    {
+      "ar": "قُلْ إِنِّى لَن يُجِيرَنِى مِنَ ٱللَّهِ أَحَدٌ وَلَنْ أَجِدَ مِن دُونِهِۦ مُلْتَحَدًا",
+      "en": "Say, “None can ever protect me from Allah [if I should disobey Him], nor can I ever find refuge except in Him."
+    },
+    {
+      "ar": "إِلَّا بَلَٰغًا مِّنَ ٱللَّهِ وَرِسَٰلَٰتِهِۦ ۚ وَمَن يَعْصِ ٱللَّهَ وَرَسُولَهُۥ فَإِنَّ لَهُۥ نَارَ جَهَنَّمَ خَٰلِدِينَ فِيهَآ أَبَدًا",
+      "en": "I only convey what I receive from Allah and His messages.” And whoever disobeys Allah and His Messenger will certainly be in the Fire of Hell, abiding therein forever."
+    },
+    {
+      "ar": "حَتَّىٰٓ إِذَا رَأَوْا۟ مَا يُوعَدُونَ فَسَيَعْلَمُونَ مَنْ أَضْعَفُ نَاصِرًا وَأَقَلُّ عَدَدًا",
+      "en": "Until when they see what they were promised, they will realize who is weaker in helpers and fewer in number."
+    },
+    {
+      "ar": "قُلْ إِنْ أَدْرِىٓ أَقَرِيبٌ مَّا تُوعَدُونَ أَمْ يَجْعَلُ لَهُۥ رَبِّىٓ أَمَدًا",
+      "en": "Say, “I do not know if what you are promised is near or my Lord has appointed a distant time for it."
+    },
+    {
+      "ar": "عَٰلِمُ ٱلْغَيْبِ فَلَا يُظْهِرُ عَلَىٰ غَيْبِهِۦٓ أَحَدًا",
+      "en": "[He is] the Knower of the unseen, so He does not reveal His unseen to anyone,"
+    },
+    {
+      "ar": "إِلَّا مَنِ ٱرْتَضَىٰ مِن رَّسُولٍ فَإِنَّهُۥ يَسْلُكُ مِنۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِۦ رَصَدًا",
+      "en": "except a messenger whom He chooses, then He appoints angel-guards before him and behind him[^1]",
+      "notes": [
+        "Protecting him and the revelation so that the devils cannot learn what he has been informed about the unseen."
+      ]
+    },
+    {
+      "ar": "لِّيَعْلَمَ أَن قَدْ أَبْلَغُوا۟ رِسَٰلَٰتِ رَبِّهِمْ وَأَحَاطَ بِمَا لَدَيْهِمْ وَأَحْصَىٰ كُلَّ شَىْءٍ عَدَدًۢا",
+      "en": "to ensure[^1] that the messengers fully conveyed the messages of their Lord. He encompasses in His knowledge all about them, and keeps count of all things.”",
+      "notes": [
+        "Or \"So He may make evident.\""
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 572
+    },
+    {
+      "from": 14,
+      "page": 573
+    }
+  ]
+}

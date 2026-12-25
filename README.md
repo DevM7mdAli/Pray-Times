@@ -10,6 +10,7 @@ A browser extension and web dashboard that show the next prayer in any selected 
 - Sunrise shown alongside the prayers, marking where the Fajr window closes.
 - A Ramadan mode that appears on its own, counting down to imsak and then to iftar.
 - A Ramadan timetable (imsakiyya) at `/ramadan/` and in the mobile app: thirty days for any city, printable on one page, with a choice of first day for places that follow a local moon sighting.
+- The Qur'an at `/quran/` and in the mobile app: page by page as in the Madinah mushaf in Arabic, or verse by verse with an English translation and its footnotes. Both have surah search and remember where the reader stopped.
 - The whole of Hisn al-Muslim at `/adhkar/` and in the mobile app, in Arabic and English, with its footnotes, chapter search, and a counter for the adhkar that are repeated.
 - A qibla compass on the dashboard, computed from fixed coordinates without asking for your location.
 - Any city in the world: a curated offline catalog of Saudi cities, place search, and opt-in location detection — each pinned to fixed coordinates before a time is shown.
@@ -51,6 +52,7 @@ This is a pnpm workspace orchestrated by [Nx](https://nx.dev). Each project keep
 | `@pray-times/core`            | `packages/core`            | `type:lib`     |
 | `@pray-times/places`          | `packages/places`          | `type:lib`     |
 | `@pray-times/adhkar`          | `packages/adhkar`          | `type:lib`     |
+| `@pray-times/quran`           | `packages/quran`           | `type:lib`     |
 | `@pray-times/tailwind-preset` | `packages/tailwind-preset` | `type:config`  |
 | `@pray-times/tooling`         | `tooling`                  | `type:tooling` |
 
@@ -180,6 +182,18 @@ The book is `packages/adhkar/hisn-al-muslim.json`. The Arabic comes from the fil
 
 **Counters** appear only where the book says to repeat a whole entry. Where only part of an entry is repeated, there is none.
 
+## The Qur'an
+
+The text is in `packages/quran/surahs`, one file for each surah, and `surah-list.json` names them. Both apps ship it, so reading contacts no one else, and the website downloads only the surah that is opened.
+
+**The Arabic** is the [Tanzil Project](https://tanzil.net)'s Uthmani text, version 1.1. Its terms allow any website or app to use it, provided that the text is not changed, that Tanzil is named and linked, and that its notice stays in every file made from it.
+
+**The English** is the Rowwad Translation Center's, from [QuranEnc.com](https://quranenc.com/en/browse/english_rwwad). It may be republished if it is not changed, and if the publisher, the site, and the version are named. QuranEnc.com also asks for the latest version to be used, for mistakes to be reported to it, and for no unsuitable advertising. Tanzil offers translations too, but only for non-commercial use, and their rights stay with the translators.
+
+Both credits stand under every surah. **Never edit the text or the translation**, even to fix a mistake: report it to the source.
+
+Rebuild with `node --import tsx packages/quran/src/build.ts <work directory>`. The build stops if Tanzil's text differs from the one checked in, if a verse, page, or juz is missing, or if a footnote has no mark. For a new translation, change `TRANSLATION_VERSION`. The build respells footnote marks from `[1]` to `[^1]`, and corrects the hamza in four surah names (إبراهيم, الإنسان, الانفطار, الانشقاق), which come from Tanzil's list of names and not from the text.
+
 ## Landing page
 
 ```bash
@@ -264,6 +278,7 @@ the project.
 | Calculation method override                    | To respect your chosen authority                      |
 | Interface language                             | To open in the language you last used                 |
 | Notification and toolbar-countdown preferences | To honour the switches you set                        |
+| Where you stopped in the last three surahs     | To continue reading the Qur'an from there             |
 | A recent copy of verified prayer times         | To show today's times when the network is unavailable |
 
 Clearing your browser's site data, or removing the extension, removes all of it.
@@ -344,6 +359,20 @@ Free to use, no key required. <https://aladhan.com/prayer-times-api>
 
 The `quran-uthmani` verse shown in the extension popup. Free to use, no key
 required. <https://alquran.cloud/api>
+
+### Tanzil Project — `tanzil.net`
+
+The Qur'an text in the reader, Uthmani version 1.1. Copyright (C) 2007-2026
+Tanzil Project, licensed under
+[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), and not to be changed.
+The full notice is in every file of `packages/quran/surahs`. The text is bundled,
+so Tanzil is not contacted. Updates: <https://tanzil.net/updates/>
+
+### QuranEnc.com
+
+The English translation in the reader, by the Rowwad Translation Center, version
+1.0.22, republished without changes. It is bundled too.
+<https://quranenc.com/en/browse/english_rwwad>
 
 ### Open-Meteo Geocoding API — `geocoding-api.open-meteo.com`
 

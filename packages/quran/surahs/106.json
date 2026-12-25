@@ -1,0 +1,41 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 106,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "لِإِيلَٰفِ قُرَيْشٍ",
+      "en": "For the accustomed security of the Quraysh[^1],",
+      "notes": [
+        "Allah had given Quraysh the honor of being guardians of the Holy Ka‘bah, which allowed them to travel in peace without fear of being harmed."
+      ]
+    },
+    {
+      "ar": "إِۦلَٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ",
+      "en": "secure in their winter and summer journeys[^1] –",
+      "notes": [
+        "i.e., their trading caravans would travel south to Yemen in winter and north to the Levant in summer."
+      ]
+    },
+    {
+      "ar": "فَلْيَعْبُدُوا۟ رَبَّ هَٰذَا ٱلْبَيْتِ",
+      "en": "Let them worship the Lord of this [Sacred] House[^1],",
+      "notes": [
+        "i.e., the Ka‘bah."
+      ]
+    },
+    {
+      "ar": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+      "en": "Who fed them, [saving them] from hunger, and made them secure against fear[^1].",
+      "notes": [
+        "The people of Quraysh were blessed with provision and security, probably because of the prayer of Abraham. See 14:35-37 and 2:126."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 602
+    }
+  ]
+}

@@ -43,6 +43,11 @@ export function useDocumentLocale(meta: { title: string; description?: string })
     }
     const url = new URL(window.location.href);
     url.searchParams.set("lang", locale);
-    window.history.replaceState(null, "", `${url.pathname}${url.search}${url.hash}`);
+    // The state is the router's own record of this entry, so it stays.
+    window.history.replaceState(
+      window.history.state,
+      "",
+      `${url.pathname}${url.search}${url.hash}`
+    );
   }, [description, locale, title]);
 }

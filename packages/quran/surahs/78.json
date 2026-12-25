@@ -1,0 +1,217 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 78,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "عَمَّ يَتَسَآءَلُونَ",
+      "en": "About what are they asking one another?"
+    },
+    {
+      "ar": "عَنِ ٱلنَّبَإِ ٱلْعَظِيمِ",
+      "en": "About the momentous news[^1],",
+      "notes": [
+        "i.e., the Resurrection."
+      ]
+    },
+    {
+      "ar": "ٱلَّذِى هُمْ فِيهِ مُخْتَلِفُونَ",
+      "en": "that which they differ about[^1].",
+      "notes": [
+        "The pagans of Makkah denied the Qur’an, resurrection, and judgment. They differed as to whether the Qur’an was magic, fortune-telling, or poetry."
+      ]
+    },
+    {
+      "ar": "كَلَّا سَيَعْلَمُونَ",
+      "en": "No indeed; they will come to know."
+    },
+    {
+      "ar": "ثُمَّ كَلَّا سَيَعْلَمُونَ",
+      "en": "Again no; they will come to know."
+    },
+    {
+      "ar": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَٰدًا",
+      "en": "Have We not made the earth a resting place,"
+    },
+    {
+      "ar": "وَٱلْجِبَالَ أَوْتَادًا",
+      "en": "And the mountains as stakes[^1],",
+      "notes": [
+        "Mountains go deep below the surface like pegs and icebergs, stabilizing the earth and slowing tectonic movement."
+      ]
+    },
+    {
+      "ar": "وَخَلَقْنَٰكُمْ أَزْوَٰجًا",
+      "en": "and created you in pairs,"
+    },
+    {
+      "ar": "وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا",
+      "en": "and made your sleep for rest,"
+    },
+    {
+      "ar": "وَجَعَلْنَا ٱلَّيْلَ لِبَاسًا",
+      "en": "and made the night a covering[^1],",
+      "notes": [
+        "Covering you in its darkness as garments cover you."
+      ]
+    },
+    {
+      "ar": "وَجَعَلْنَا ٱلنَّهَارَ مَعَاشًا",
+      "en": "and made the day for seeking a livelihood,"
+    },
+    {
+      "ar": "وَبَنَيْنَا فَوْقَكُمْ سَبْعًا شِدَادًا",
+      "en": "and built above you seven mighty heavens,"
+    },
+    {
+      "ar": "وَجَعَلْنَا سِرَاجًا وَهَّاجًا",
+      "en": "and made [therein] a blazing lamp,"
+    },
+    {
+      "ar": "وَأَنزَلْنَا مِنَ ٱلْمُعْصِرَٰتِ مَآءً ثَجَّاجًا",
+      "en": "and sent down from the rainclouds abundant water,"
+    },
+    {
+      "ar": "لِّنُخْرِجَ بِهِۦ حَبًّا وَنَبَاتًا",
+      "en": "so that We may produce thereby grains and vegetation,"
+    },
+    {
+      "ar": "وَجَنَّٰتٍ أَلْفَافًا",
+      "en": "and gardens with dense foliage?"
+    },
+    {
+      "ar": "إِنَّ يَوْمَ ٱلْفَصْلِ كَانَ مِيقَٰتًا",
+      "en": "Indeed, the Day of Judgment is a time appointed,"
+    },
+    {
+      "ar": "يَوْمَ يُنفَخُ فِى ٱلصُّورِ فَتَأْتُونَ أَفْوَاجًا",
+      "en": "the Day when the Trumpet will be blown and you will come forth in crowds,"
+    },
+    {
+      "ar": "وَفُتِحَتِ ٱلسَّمَآءُ فَكَانَتْ أَبْوَٰبًا",
+      "en": "and the sky will be opened up and will become gateways,"
+    },
+    {
+      "ar": "وَسُيِّرَتِ ٱلْجِبَالُ فَكَانَتْ سَرَابًا",
+      "en": "and the mountains will be set in motion, becoming like a mirage."
+    },
+    {
+      "ar": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا",
+      "en": "Indeed, Hell is lying in wait,"
+    },
+    {
+      "ar": "لِّلطَّٰغِينَ مَـَٔابًا",
+      "en": "a dwelling for the transgressors,"
+    },
+    {
+      "ar": "لَّٰبِثِينَ فِيهَآ أَحْقَابًا",
+      "en": "wherein they will remain for endless ages."
+    },
+    {
+      "ar": "لَّا يَذُوقُونَ فِيهَا بَرْدًا وَلَا شَرَابًا",
+      "en": "They will taste therein neither any coolness nor any drink,"
+    },
+    {
+      "ar": "إِلَّا حَمِيمًا وَغَسَّاقًا",
+      "en": "except scalding water and discharge of wounds,"
+    },
+    {
+      "ar": "جَزَآءً وِفَاقًا",
+      "en": "a fitting recompense[^1].",
+      "notes": [
+        "To their disbelief and evil deeds."
+      ]
+    },
+    {
+      "ar": "إِنَّهُمْ كَانُوا۟ لَا يَرْجُونَ حِسَابًا",
+      "en": "Indeed, they did not expect a reckoning,"
+    },
+    {
+      "ar": "وَكَذَّبُوا۟ بِـَٔايَٰتِنَا كِذَّابًا",
+      "en": "and utterly rejected Our verses."
+    },
+    {
+      "ar": "وَكُلَّ شَىْءٍ أَحْصَيْنَٰهُ كِتَٰبًا",
+      "en": "But We have enumerated everything in a record[^1].",
+      "notes": [
+        "i.e., a record of deeds."
+      ]
+    },
+    {
+      "ar": "فَذُوقُوا۟ فَلَن نَّزِيدَكُمْ إِلَّا عَذَابًا",
+      "en": "“So taste [the punishment], for We will not increase you except in torment[^1].",
+      "notes": [
+        "The addressees are the dwellers of Hell."
+      ]
+    },
+    {
+      "ar": "إِنَّ لِلْمُتَّقِينَ مَفَازًا",
+      "en": "Indeed, the righteous will have ultimate triumph[^1],",
+      "notes": [
+        "i.e., safety from Hell and winning Paradise."
+      ]
+    },
+    {
+      "ar": "حَدَآئِقَ وَأَعْنَٰبًا",
+      "en": "gardens and vineyards,"
+    },
+    {
+      "ar": "وَكَوَاعِبَ أَتْرَابًا",
+      "en": "and full-bosomed maidens of equal age,"
+    },
+    {
+      "ar": "وَكَأْسًا دِهَاقًا",
+      "en": "and a full cup [of wine][^1].",
+      "notes": [
+        "i.e., tasteful wine which neither intoxicates nor causes headache."
+      ]
+    },
+    {
+      "ar": "لَّا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا كِذَّٰبًا",
+      "en": "They will not hear therein vain talk or lies –"
+    },
+    {
+      "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا",
+      "en": "a reward and a generous gift from your Lord[^1],",
+      "notes": [
+        "Or \"a gift adequately calculated\"; as a result of their righteous deeds as well as the ample generosity of Allah."
+      ]
+    },
+    {
+      "ar": "رَّبِّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ٱلرَّحْمَٰنِ ۖ لَا يَمْلِكُونَ مِنْهُ خِطَابًا",
+      "en": "[from] the Lord of the heavens and earth and all that is between them, the Most Compassionate; none will dare to speak to Him[^1].",
+      "notes": [
+        "None can ask or plead on the Day of Judgment except by Allah’s permission."
+      ]
+    },
+    {
+      "ar": "يَوْمَ يَقُومُ ٱلرُّوحُ وَٱلْمَلَٰٓئِكَةُ صَفًّا ۖ لَّا يَتَكَلَّمُونَ إِلَّا مَنْ أَذِنَ لَهُ ٱلرَّحْمَٰنُ وَقَالَ صَوَابًا",
+      "en": "On the Day when the Spirit and the angels will stand in rows, none will dare to speak except those to whom the Most Compassionate grants permission, and they will only speak the truth."
+    },
+    {
+      "ar": "ذَٰلِكَ ٱلْيَوْمُ ٱلْحَقُّ ۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ مَـَٔابًا",
+      "en": "That Day is sure to come. So whoever wills may seek a path leading to his Lord[^1].",
+      "notes": [
+        "i.e., the path of guidance and righteous deeds."
+      ]
+    },
+    {
+      "ar": "إِنَّآ أَنذَرْنَٰكُمْ عَذَابًا قَرِيبًا يَوْمَ يَنظُرُ ٱلْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ ٱلْكَافِرُ يَٰلَيْتَنِى كُنتُ تُرَٰبًۢا",
+      "en": "Indeed, We have warned you of an imminent punishment on the Day when everyone will see what his hands have sent forth[^1], and the disbeliever will say, “Oh, I wish that I were dust!”",
+      "notes": [
+        "i.e., the deeds he did in this world."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 582,
+      "juz": 30
+    },
+    {
+      "from": 31,
+      "page": 583
+    }
+  ]
+}

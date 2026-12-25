@@ -6,6 +6,7 @@ module.exports = {
     "./today/index.html",
     "./ramadan/index.html",
     "./adhkar/index.html",
+    "./quran/index.html",
     "./src/**/*.{ts,tsx}",
   ],
   plugins: [],

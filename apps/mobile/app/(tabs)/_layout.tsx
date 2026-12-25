@@ -7,10 +7,11 @@ export default function TabsLayout() {
   const { t } = useTranslation();
   const { isRtl } = useAppDirection();
   const screens = isRtl
-    ? (["settings", "qibla", "adhkar", "index"] as const)
-    : (["index", "adhkar", "qibla", "settings"] as const);
+    ? (["settings", "qibla", "adhkar", "quran", "index"] as const)
+    : (["index", "quran", "adhkar", "qibla", "settings"] as const);
   const screenDetails = {
     index: { icon: "today", title: t("today") },
+    quran: { icon: "quran", title: t("quran") },
     adhkar: { icon: "adhkar", title: t("adhkar") },
     qibla: { icon: "qibla", title: t("qibla") },
     settings: { icon: "settings", title: t("settings") },

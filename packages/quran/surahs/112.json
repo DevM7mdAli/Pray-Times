@@ -1,0 +1,38 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 112,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "en": "Say, “He is Allah, the One[^1];",
+      "notes": [
+        "He is Alone, without a partner, indivisible and distinct from all else. The only true deity, unique in His essence, attributes, and actions."
+      ]
+    },
+    {
+      "ar": "ٱللَّهُ ٱلصَّمَدُ",
+      "en": "Allah, the Eternal Refuge[^1].",
+      "notes": [
+        "He is absolute, perfect, complete, self-sufficient; the one eternally and constantly required and sought; all existence depend upon Him; all matters ultimately return to Him."
+      ]
+    },
+    {
+      "ar": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "en": "He neither begets nor is He begotten,"
+    },
+    {
+      "ar": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+      "en": "and there is none comparable to Him[^1].”",
+      "notes": [
+        "The Prophet (ﷺ) says that reading this surah (surat al-Ikhlās) equals reading one third of the Qur’an. [Al-Bukhārī: 5013, Muslim: 811]"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 604
+    }
+  ]
+}

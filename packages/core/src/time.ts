@@ -55,6 +55,11 @@ export function arabicNumerals(value: number | string): string {
   return String(value).replace(/\d/g, (digit) => ARABIC_DIGITS[Number(digit)] ?? digit);
 }
 
+/** A number in the digits of the interface's language. */
+export function localizedNumber(value: number | string, locale: SupportedLocale): string {
+  return locale === "ar" ? arabicNumerals(value) : String(value);
+}
+
 export function formatArabicTime(value: string): string {
   const { hour, minute } = parseTime(value);
   const period = hour < 12 ? "ص" : "م";

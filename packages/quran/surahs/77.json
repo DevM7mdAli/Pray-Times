@@ -1,0 +1,235 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 77,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "وَٱلْمُرْسَلَٰتِ عُرْفًا",
+      "en": "By those [winds] sent forth in succession,"
+    },
+    {
+      "ar": "فَٱلْعَٰصِفَٰتِ عَصْفًا",
+      "en": "those that blow violently,"
+    },
+    {
+      "ar": "وَٱلنَّٰشِرَٰتِ نَشْرًا",
+      "en": "and scatter [rainclouds] far and wide,"
+    },
+    {
+      "ar": "فَٱلْفَٰرِقَٰتِ فَرْقًا",
+      "en": "and by those [angels] who bring the criterion[^1],",
+      "notes": [
+        "To Allah’s messengers to distinguish between truth and falsehood."
+      ]
+    },
+    {
+      "ar": "فَٱلْمُلْقِيَٰتِ ذِكْرًا",
+      "en": "and those who deliver revelation,"
+    },
+    {
+      "ar": "عُذْرًا أَوْ نُذْرًا",
+      "en": "leaving no excuse or giving warning –"
+    },
+    {
+      "ar": "إِنَّمَا تُوعَدُونَ لَوَٰقِعٌ",
+      "en": "what you are promised will surely come to pass."
+    },
+    {
+      "ar": "فَإِذَا ٱلنُّجُومُ طُمِسَتْ",
+      "en": "So when the stars are effaced,"
+    },
+    {
+      "ar": "وَإِذَا ٱلسَّمَآءُ فُرِجَتْ",
+      "en": "and when the sky is split apart,"
+    },
+    {
+      "ar": "وَإِذَا ٱلْجِبَالُ نُسِفَتْ",
+      "en": "and when the mountains are blown away,"
+    },
+    {
+      "ar": "وَإِذَا ٱلرُّسُلُ أُقِّتَتْ",
+      "en": "and when the messengers are gathered at their appointed time[^1],",
+      "notes": [
+        "To testify concerning their nations."
+      ]
+    },
+    {
+      "ar": "لِأَىِّ يَوْمٍ أُجِّلَتْ",
+      "en": "until which Day has all this been postponed?"
+    },
+    {
+      "ar": "لِيَوْمِ ٱلْفَصْلِ",
+      "en": "Until the Day of Judgment."
+    },
+    {
+      "ar": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ",
+      "en": "How do you know what the Day of Judgment is?"
+    },
+    {
+      "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Woe on that Day to the deniers[^1]!",
+      "notes": [
+        "i.e., Death and destruction be upon them."
+      ]
+    },
+    {
+      "ar": "أَلَمْ نُهْلِكِ ٱلْأَوَّلِينَ",
+      "en": "Did We not destroy the earlier nations?"
+    },
+    {
+      "ar": "ثُمَّ نُتْبِعُهُمُ ٱلْـَٔاخِرِينَ",
+      "en": "Then We will do likewise to the later ones."
+    },
+    {
+      "ar": "كَذَٰلِكَ نَفْعَلُ بِٱلْمُجْرِمِينَ",
+      "en": "This is how We deal with the wicked."
+    },
+    {
+      "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Woe on that Day to the deniers!"
+    },
+    {
+      "ar": "أَلَمْ نَخْلُقكُّم مِّن مَّآءٍ مَّهِينٍ",
+      "en": "Did We not create you from a lowly fluid,"
+    },
+    {
+      "ar": "فَجَعَلْنَٰهُ فِى قَرَارٍ مَّكِينٍ",
+      "en": "then We placed it in a secure repository"
+    },
+    {
+      "ar": "إِلَىٰ قَدَرٍ مَّعْلُومٍ",
+      "en": "for a determined period[^1]?",
+      "notes": [
+        "See 23:12-14"
+      ]
+    },
+    {
+      "ar": "فَقَدَرْنَا فَنِعْمَ ٱلْقَٰدِرُونَ",
+      "en": "So We determined it; how excellently We determine!"
+    },
+    {
+      "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Woe on that Day to the deniers!"
+    },
+    {
+      "ar": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا",
+      "en": "Have We not made the earth a receptacle[^1]",
+      "notes": [
+        "i.e., a lodging, a container that contains all people."
+      ]
+    },
+    {
+      "ar": "أَحْيَآءً وَأَمْوَٰتًا",
+      "en": "for the living and the dead,"
+    },
+    {
+      "ar": "وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَٰمِخَٰتٍ وَأَسْقَيْنَٰكُم مَّآءً فُرَاتًا",
+      "en": "and placed therein firm towering mountains, and given you fresh water to drink?"
+    },
+    {
+      "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Woe on that Day to the deniers!"
+    },
+    {
+      "ar": "ٱنطَلِقُوٓا۟ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ",
+      "en": "[They will be told,] “Proceed to that [Fire] which you used to deny!"
+    },
+    {
+      "ar": "ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّ ذِى ثَلَٰثِ شُعَبٍ",
+      "en": "Proceed to the shadow [of smoke] ascending in three columns,"
+    },
+    {
+      "ar": "لَّا ظَلِيلٍ وَلَا يُغْنِى مِنَ ٱللَّهَبِ",
+      "en": "that provides neither shade nor protection from the flames.”"
+    },
+    {
+      "ar": "إِنَّهَا تَرْمِى بِشَرَرٍ كَٱلْقَصْرِ",
+      "en": "Indeed, it [i.e., Hell] throws up sparks as big as castles,"
+    },
+    {
+      "ar": "كَأَنَّهُۥ جِمَٰلَتٌ صُفْرٌ",
+      "en": "as if they were yellowish-black camels[^1].",
+      "notes": [
+        "i.e., huge camels of a dark yellowish color, which the Arabs also called black."
+      ]
+    },
+    {
+      "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Woe on that Day to the deniers!"
+    },
+    {
+      "ar": "هَٰذَا يَوْمُ لَا يَنطِقُونَ",
+      "en": "This is a Day on which they will not speak,"
+    },
+    {
+      "ar": "وَلَا يُؤْذَنُ لَهُمْ فَيَعْتَذِرُونَ",
+      "en": "nor will they be allowed to make excuses."
+    },
+    {
+      "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Woe on that Day to the deniers!"
+    },
+    {
+      "ar": "هَٰذَا يَوْمُ ٱلْفَصْلِ ۖ جَمَعْنَٰكُمْ وَٱلْأَوَّلِينَ",
+      "en": "[They will be told,] “This is the Day of Judgment: We have gathered you along with the earlier generations."
+    },
+    {
+      "ar": "فَإِن كَانَ لَكُمْ كَيْدٌ فَكِيدُونِ",
+      "en": "So if you have any scheme, then plot it against Me.”"
+    },
+    {
+      "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Woe on that Day to the deniers!"
+    },
+    {
+      "ar": "إِنَّ ٱلْمُتَّقِينَ فِى ظِلَٰلٍ وَعُيُونٍ",
+      "en": "Indeed, the righteous will be amid shades and springs"
+    },
+    {
+      "ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+      "en": "and will have whatever fruit they desire."
+    },
+    {
+      "ar": "كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَا كُنتُمْ تَعْمَلُونَ",
+      "en": "[They will be told,] “Eat and drink joyfully, as a reward for what you used to do.”"
+    },
+    {
+      "ar": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "en": "This is how We reward those who do good."
+    },
+    {
+      "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Woe on that Day to the deniers!"
+    },
+    {
+      "ar": "كُلُوا۟ وَتَمَتَّعُوا۟ قَلِيلًا إِنَّكُم مُّجْرِمُونَ",
+      "en": "“Eat and enjoy yourselves for a while; you are truly wicked.”"
+    },
+    {
+      "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Woe on that Day to the deniers!"
+    },
+    {
+      "ar": "وَإِذَا قِيلَ لَهُمُ ٱرْكَعُوا۟ لَا يَرْكَعُونَ",
+      "en": "When it is said to them, “Bow [in prayer],” they do not bow."
+    },
+    {
+      "ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Woe on that Day to the deniers!"
+    },
+    {
+      "ar": "فَبِأَىِّ حَدِيثٍۭ بَعْدَهُۥ يُؤْمِنُونَ",
+      "en": "In which message after this [Qur’an] will they believe?"
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 580
+    },
+    {
+      "from": 20,
+      "page": 581
+    }
+  ]
+}

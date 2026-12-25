@@ -1,0 +1,265 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 69,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "ٱلْحَآقَّةُ",
+      "en": "The Inevitable Hour!"
+    },
+    {
+      "ar": "مَا ٱلْحَآقَّةُ",
+      "en": "What is the Inevitable Hour?"
+    },
+    {
+      "ar": "وَمَآ أَدْرَىٰكَ مَا ٱلْحَآقَّةُ",
+      "en": "How do you know what the Inevitable Hour is?"
+    },
+    {
+      "ar": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+      "en": "Thamūd and ‘Ād denied the Striking Calamity [of the Hour][^1].",
+      "notes": [
+        "The Striking Calamity is one of the names of the Day of Judgment."
+      ]
+    },
+    {
+      "ar": "فَأَمَّا ثَمُودُ فَأُهْلِكُوا۟ بِٱلطَّاغِيَةِ",
+      "en": "As for Thamūd, they were destroyed by a dreadful blast."
+    },
+    {
+      "ar": "وَأَمَّا عَادٌ فَأُهْلِكُوا۟ بِرِيحٍ صَرْصَرٍ عَاتِيَةٍ",
+      "en": "And as for ‘Ād, they were destroyed by a furious windstorm[^1]",
+      "notes": [
+        "Or by a cold windstorm."
+      ]
+    },
+    {
+      "ar": "سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍ وَثَمَٰنِيَةَ أَيَّامٍ حُسُومًا فَتَرَى ٱلْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍ",
+      "en": "which He unleashed against them for seven successive nights and eight days, so you would see the people lying dead as if they were hollow trunks of palm trees."
+    },
+    {
+      "ar": "فَهَلْ تَرَىٰ لَهُم مِّنۢ بَاقِيَةٍ",
+      "en": "Do you see any trace of them now?"
+    },
+    {
+      "ar": "وَجَآءَ فِرْعَوْنُ وَمَن قَبْلَهُۥ وَٱلْمُؤْتَفِكَٰتُ بِٱلْخَاطِئَةِ",
+      "en": "Also, Pharaoh and those who came before him, and the overturned cities [of Lot] committed the grave sin,"
+    },
+    {
+      "ar": "فَعَصَوْا۟ رَسُولَ رَبِّهِمْ فَأَخَذَهُمْ أَخْذَةً رَّابِيَةً",
+      "en": "each disobeying the messenger of their Lord, so He seized them with a severe punishment."
+    },
+    {
+      "ar": "إِنَّا لَمَّا طَغَا ٱلْمَآءُ حَمَلْنَٰكُمْ فِى ٱلْجَارِيَةِ",
+      "en": "Indeed, when the floodwater overflowed, We carried you [O humans] in the sailing Ark[^1],",
+      "notes": [
+        "Which was made by Noah with Allah’s command."
+      ]
+    },
+    {
+      "ar": "لِنَجْعَلَهَا لَكُمْ تَذْكِرَةً وَتَعِيَهَآ أُذُنٌ وَٰعِيَةٌ",
+      "en": "so that We might make it a reminder for you, and that attentive ears may take heed."
+    },
+    {
+      "ar": "فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفْخَةٌ وَٰحِدَةٌ",
+      "en": "Then when the Trumpet is blown with a single blast,"
+    },
+    {
+      "ar": "وَحُمِلَتِ ٱلْأَرْضُ وَٱلْجِبَالُ فَدُكَّتَا دَكَّةً وَٰحِدَةً",
+      "en": "and the earth and mountains are lifted up and crushed with a single blow,"
+    },
+    {
+      "ar": "فَيَوْمَئِذٍ وَقَعَتِ ٱلْوَاقِعَةُ",
+      "en": "on that Day the Inevitable Event will occur."
+    },
+    {
+      "ar": "وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوْمَئِذٍ وَاهِيَةٌ",
+      "en": "And the sky will split asunder and will be frail[^1] on that Day,",
+      "notes": [
+        "i.e., weak and unstable."
+      ]
+    },
+    {
+      "ar": "وَٱلْمَلَكُ عَلَىٰٓ أَرْجَآئِهَا ۚ وَيَحْمِلُ عَرْشَ رَبِّكَ فَوْقَهُمْ يَوْمَئِذٍ ثَمَٰنِيَةٌ",
+      "en": "with the angels on all its sides, and on that Day, eight [mighty angels] will bear the Throne of your Lord above them."
+    },
+    {
+      "ar": "يَوْمَئِذٍ تُعْرَضُونَ لَا تَخْفَىٰ مِنكُمْ خَافِيَةٌ",
+      "en": "On that Day, you will be brought forth [before Allah], and none of your secrets will remain hidden."
+    },
+    {
+      "ar": "فَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقْرَءُوا۟ كِتَٰبِيَهْ",
+      "en": "As for the one who is given his Record in his right hand, he will say, “Here is my Record, read it!"
+    },
+    {
+      "ar": "إِنِّى ظَنَنتُ أَنِّى مُلَٰقٍ حِسَابِيَهْ",
+      "en": "I was sure that I would meet my reckoning.”"
+    },
+    {
+      "ar": "فَهُوَ فِى عِيشَةٍ رَّاضِيَةٍ",
+      "en": "So he will be in a pleasant life,"
+    },
+    {
+      "ar": "فِى جَنَّةٍ عَالِيَةٍ",
+      "en": "in a lofty garden,"
+    },
+    {
+      "ar": "قُطُوفُهَا دَانِيَةٌ",
+      "en": "with clustered fruit within his reach."
+    },
+    {
+      "ar": "كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَآ أَسْلَفْتُمْ فِى ٱلْأَيَّامِ ٱلْخَالِيَةِ",
+      "en": "[They will be told,] “Eat and drink joyfully for what you did[^1] in the days gone by.”",
+      "notes": [
+        "Lit., \"advanced\" anticipating the reward in the Hereafter."
+      ]
+    },
+    {
+      "ar": "وَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَٰلَيْتَنِى لَمْ أُوتَ كِتَٰبِيَهْ",
+      "en": "As for the one who is given his Record in his left hand, he will say, “Would that I had not been given my Record,"
+    },
+    {
+      "ar": "وَلَمْ أَدْرِ مَا حِسَابِيَهْ",
+      "en": "nor had I known anything of my reckoning!"
+    },
+    {
+      "ar": "يَٰلَيْتَهَا كَانَتِ ٱلْقَاضِيَةَ",
+      "en": "Would that it [i.e., death] had been the end of me[^1]!",
+      "notes": [
+        "Rather than a gateway to eternal life."
+      ]
+    },
+    {
+      "ar": "مَآ أَغْنَىٰ عَنِّى مَالِيَهْ ۜ",
+      "en": "My wealth has been of no avail to me."
+    },
+    {
+      "ar": "هَلَكَ عَنِّى سُلْطَٰنِيَهْ",
+      "en": "My authority has vanished[^1].”",
+      "notes": [
+        "i.e., I have no valid argument or authority today."
+      ]
+    },
+    {
+      "ar": "خُذُوهُ فَغُلُّوهُ",
+      "en": "[It will be said,] “Seize him and shackle him,"
+    },
+    {
+      "ar": "ثُمَّ ٱلْجَحِيمَ صَلُّوهُ",
+      "en": "then make him burn in the Blazing Fire,"
+    },
+    {
+      "ar": "ثُمَّ فِى سِلْسِلَةٍ ذَرْعُهَا سَبْعُونَ ذِرَاعًا فَٱسْلُكُوهُ",
+      "en": "then tie him up with a chain seventy cubits long."
+    },
+    {
+      "ar": "إِنَّهُۥ كَانَ لَا يُؤْمِنُ بِٱللَّهِ ٱلْعَظِيمِ",
+      "en": "For he did not believe in Allah, the Most Great,"
+    },
+    {
+      "ar": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+      "en": "nor did he encourage feeding the needy."
+    },
+    {
+      "ar": "فَلَيْسَ لَهُ ٱلْيَوْمَ هَٰهُنَا حَمِيمٌ",
+      "en": "So Today he will have no close friend here,"
+    },
+    {
+      "ar": "وَلَا طَعَامٌ إِلَّا مِنْ غِسْلِينٍ",
+      "en": "nor any food except the discharge of wounds,"
+    },
+    {
+      "ar": "لَّا يَأْكُلُهُۥٓ إِلَّا ٱلْخَٰطِـُٔونَ",
+      "en": "none will eat it except the sinners.”"
+    },
+    {
+      "ar": "فَلَآ أُقْسِمُ بِمَا تُبْصِرُونَ",
+      "en": "I swear by what you can see"
+    },
+    {
+      "ar": "وَمَا لَا تُبْصِرُونَ",
+      "en": "and what you cannot see!"
+    },
+    {
+      "ar": "إِنَّهُۥ لَقَوْلُ رَسُولٍ كَرِيمٍ",
+      "en": "Indeed, this is the word of a noble Messenger[^1],",
+      "notes": [
+        "i.e., recited by Prophet Muhammad (ﷺ)."
+      ]
+    },
+    {
+      "ar": "وَمَا هُوَ بِقَوْلِ شَاعِرٍ ۚ قَلِيلًا مَّا تُؤْمِنُونَ",
+      "en": "and it is not the word of a poet; little do you believe!"
+    },
+    {
+      "ar": "وَلَا بِقَوْلِ كَاهِنٍ ۚ قَلِيلًا مَّا تَذَكَّرُونَ",
+      "en": "Nor is it the word of a soothsayer; little do you take heed!"
+    },
+    {
+      "ar": "تَنزِيلٌ مِّن رَّبِّ ٱلْعَٰلَمِينَ",
+      "en": "It is a revelation from the Lord of the worlds."
+    },
+    {
+      "ar": "وَلَوْ تَقَوَّلَ عَلَيْنَا بَعْضَ ٱلْأَقَاوِيلِ",
+      "en": "If he had falsely attributed something to Us,"
+    },
+    {
+      "ar": "لَأَخَذْنَا مِنْهُ بِٱلْيَمِينِ",
+      "en": "We would have surely seized him by the right hand[^1],",
+      "notes": [
+        "Or \"by [Our] Right Hand,\" i.e., Allah would have surely exacted revenge with might and power."
+      ]
+    },
+    {
+      "ar": "ثُمَّ لَقَطَعْنَا مِنْهُ ٱلْوَتِينَ",
+      "en": "then severed his aorta[^1],",
+      "notes": [
+        "i.e., his life artery of the heart; causing immediate death."
+      ]
+    },
+    {
+      "ar": "فَمَا مِنكُم مِّنْ أَحَدٍ عَنْهُ حَٰجِزِينَ",
+      "en": "and none of you could have rescued him."
+    },
+    {
+      "ar": "وَإِنَّهُۥ لَتَذْكِرَةٌ لِّلْمُتَّقِينَ",
+      "en": "This [Qur’an] is indeed a reminder for those who are righteous."
+    },
+    {
+      "ar": "وَإِنَّا لَنَعْلَمُ أَنَّ مِنكُم مُّكَذِّبِينَ",
+      "en": "And We surely know that some of you are deniers,"
+    },
+    {
+      "ar": "وَإِنَّهُۥ لَحَسْرَةٌ عَلَى ٱلْكَٰفِرِينَ",
+      "en": "and it[^1] will certainly be a source of regret for the disbelievers.",
+      "notes": [
+        "i.e., denying this Qur’an."
+      ]
+    },
+    {
+      "ar": "وَإِنَّهُۥ لَحَقُّ ٱلْيَقِينِ",
+      "en": "And this[^1] is indeed the absolute truth.",
+      "notes": [
+        "i.e., this Qur’an."
+      ]
+    },
+    {
+      "ar": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+      "en": "So glorify the name of your Lord, the Most Great."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 566
+    },
+    {
+      "from": 9,
+      "page": 567
+    },
+    {
+      "from": 35,
+      "page": 568
+    }
+  ]
+}

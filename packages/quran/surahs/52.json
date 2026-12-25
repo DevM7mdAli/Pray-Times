@@ -1,0 +1,271 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 52,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "وَٱلطُّورِ",
+      "en": "By Mount Tūr[^1],",
+      "notes": [
+        "Where Allah Almighty communicated with Moses (عليه السلام)."
+      ]
+    },
+    {
+      "ar": "وَكِتَٰبٍ مَّسْطُورٍ",
+      "en": "and by the Book inscribed[^1],",
+      "notes": [
+        "i.e., the Preserved Tablet or the revealed Scriptures, such as the Torah and the Qur’an."
+      ]
+    },
+    {
+      "ar": "فِى رَقٍّ مَّنشُورٍ",
+      "en": "on an unrolled parchment[^1],",
+      "notes": [
+        "i.e., a spread-out scroll."
+      ]
+    },
+    {
+      "ar": "وَٱلْبَيْتِ ٱلْمَعْمُورِ",
+      "en": "and by the much-frequented House[^1],",
+      "notes": [
+        "Which is frequented by angels or the Ka‘bah in Makkah which is frequented by pilgrims."
+      ]
+    },
+    {
+      "ar": "وَٱلسَّقْفِ ٱلْمَرْفُوعِ",
+      "en": "and by the canopy raised high,"
+    },
+    {
+      "ar": "وَٱلْبَحْرِ ٱلْمَسْجُورِ",
+      "en": "and by the sea set on fire[^1].",
+      "notes": [
+        "On the Day of Resurrection, or \"by the overflowed sea.\""
+      ]
+    },
+    {
+      "ar": "إِنَّ عَذَابَ رَبِّكَ لَوَٰقِعٌ",
+      "en": "The punishment of your Lord will surely come to pass;"
+    },
+    {
+      "ar": "مَّا لَهُۥ مِن دَافِعٍ",
+      "en": "there is none who can avert it."
+    },
+    {
+      "ar": "يَوْمَ تَمُورُ ٱلسَّمَآءُ مَوْرًا",
+      "en": "On the Day when the heaven will convulse violently[^1],",
+      "notes": [
+        "The heavens will be shaken violently, indicating the occurrence of the Hour. The word \"maur\" originally means turning round, rotating, swinging, swaying, etc."
+      ]
+    },
+    {
+      "ar": "وَتَسِيرُ ٱلْجِبَالُ سَيْرًا",
+      "en": "and the mountains will move a horrible movement[^1].",
+      "notes": [
+        "They will turn into dust, moving as clouds."
+      ]
+    },
+    {
+      "ar": "فَوَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "en": "Then woe to the deniers on that Day,"
+    },
+    {
+      "ar": "ٱلَّذِينَ هُمْ فِى خَوْضٍ يَلْعَبُونَ",
+      "en": "those who amuse themselves in falsehood."
+    },
+    {
+      "ar": "يَوْمَ يُدَعُّونَ إِلَىٰ نَارِ جَهَنَّمَ دَعًّا",
+      "en": "On the Day when they will be shoved into the Fire of Hell forcefully,"
+    },
+    {
+      "ar": "هَٰذِهِ ٱلنَّارُ ٱلَّتِى كُنتُم بِهَا تُكَذِّبُونَ",
+      "en": "[They will be told,] “This is the Fire which you used to deny."
+    },
+    {
+      "ar": "أَفَسِحْرٌ هَٰذَآ أَمْ أَنتُمْ لَا تُبْصِرُونَ",
+      "en": "Is this [punishment] magic, or do you not see?"
+    },
+    {
+      "ar": "ٱصْلَوْهَا فَٱصْبِرُوٓا۟ أَوْ لَا تَصْبِرُوا۟ سَوَآءٌ عَلَيْكُمْ ۖ إِنَّمَا تُجْزَوْنَ مَا كُنتُمْ تَعْمَلُونَ",
+      "en": "Burn in it; whether you bear it patiently or impatiently, it makes no difference to you[^1]; you are recompensed only for what you used to do.”",
+      "notes": [
+        "He who is patient during afflictions in the life of this world will be rewarded. As for the Hereafter, suffering patiently in Hell will not bring any reward or benefit."
+      ]
+    },
+    {
+      "ar": "إِنَّ ٱلْمُتَّقِينَ فِى جَنَّٰتٍ وَنَعِيمٍ",
+      "en": "Indeed, the righteous will be in gardens and bliss,"
+    },
+    {
+      "ar": "فَٰكِهِينَ بِمَآ ءَاتَىٰهُمْ رَبُّهُمْ وَوَقَىٰهُمْ رَبُّهُمْ عَذَابَ ٱلْجَحِيمِ",
+      "en": "enjoying what their Lord has given them, and their Lord has protected them from the punishment of the Blazing Fire."
+    },
+    {
+      "ar": "كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَا كُنتُمْ تَعْمَلُونَ",
+      "en": "“Eat and drink pleasantly for what you used to do,"
+    },
+    {
+      "ar": "مُتَّكِـِٔينَ عَلَىٰ سُرُرٍ مَّصْفُوفَةٍ ۖ وَزَوَّجْنَٰهُم بِحُورٍ عِينٍ",
+      "en": "reclining on couches arranged in rows.” And We will marry them to houris with wide beautiful eyes."
+    },
+    {
+      "ar": "وَٱلَّذِينَ ءَامَنُوا۟ وَٱتَّبَعَتْهُمْ ذُرِّيَّتُهُم بِإِيمَٰنٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ وَمَآ أَلَتْنَٰهُم مِّنْ عَمَلِهِم مِّن شَىْءٍ ۚ كُلُّ ٱمْرِئٍۭ بِمَا كَسَبَ رَهِينٌ",
+      "en": "As for those who believe and their offspring follow them in faith, We will cause their offspring to join them, and will not detract anything from [the reward of] their deeds. Everyone will be accountable for what he earned[^1].",
+      "notes": [
+        "i.e., None will be held responsible for the burden of another."
+      ]
+    },
+    {
+      "ar": "وَأَمْدَدْنَٰهُم بِفَٰكِهَةٍ وَلَحْمٍ مِّمَّا يَشْتَهُونَ",
+      "en": "And We will provide them with whatever fruit and meat they desire."
+    },
+    {
+      "ar": "يَتَنَٰزَعُونَ فِيهَا كَأْسًا لَّا لَغْوٌ فِيهَا وَلَا تَأْثِيمٌ",
+      "en": "They will pass around to one another a glass [of pure wine] which does not lead to idle talk or sin."
+    },
+    {
+      "ar": "۞ وَيَطُوفُ عَلَيْهِمْ غِلْمَانٌ لَّهُمْ كَأَنَّهُمْ لُؤْلُؤٌ مَّكْنُونٌ",
+      "en": "They will be served by their servant boys, as if they were well-protected pearls."
+    },
+    {
+      "ar": "وَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍ يَتَسَآءَلُونَ",
+      "en": "They will turn to one another with questions[^1].",
+      "notes": [
+        "They will probably ask one another about their worldly lives and what led them to Paradise."
+      ]
+    },
+    {
+      "ar": "قَالُوٓا۟ إِنَّا كُنَّا قَبْلُ فِىٓ أَهْلِنَا مُشْفِقِينَ",
+      "en": "They will say, “Before this, we used to be fearful [of Allah’s punishment] when we were living among our people."
+    },
+    {
+      "ar": "فَمَنَّ ٱللَّهُ عَلَيْنَا وَوَقَىٰنَا عَذَابَ ٱلسَّمُومِ",
+      "en": "Therefore Allah conferred favor upon us and protected us from the punishment of the Scorching Fire."
+    },
+    {
+      "ar": "إِنَّا كُنَّا مِن قَبْلُ نَدْعُوهُ ۖ إِنَّهُۥ هُوَ ٱلْبَرُّ ٱلرَّحِيمُ",
+      "en": "Indeed, we used to call upon Him before. He is indeed the Most Kind, the Most Merciful.”"
+    },
+    {
+      "ar": "فَذَكِّرْ فَمَآ أَنتَ بِنِعْمَتِ رَبِّكَ بِكَاهِنٍ وَلَا مَجْنُونٍ",
+      "en": "So keep exhorting [O Prophet], for you are not, by the favor of your Lord, a soothsayer or a madman."
+    },
+    {
+      "ar": "أَمْ يَقُولُونَ شَاعِرٌ نَّتَرَبَّصُ بِهِۦ رَيْبَ ٱلْمَنُونِ",
+      "en": "Or do they say, “He is a poet for whom we await a deadly calamity[^1]”?",
+      "notes": [
+        "i.e., death or the vicissitudes of time."
+      ]
+    },
+    {
+      "ar": "قُلْ تَرَبَّصُوا۟ فَإِنِّى مَعَكُم مِّنَ ٱلْمُتَرَبِّصِينَ",
+      "en": "Say, “Wait, for I too am among those who wait with you.”"
+    },
+    {
+      "ar": "أَمْ تَأْمُرُهُمْ أَحْلَٰمُهُم بِهَٰذَآ ۚ أَمْ هُمْ قَوْمٌ طَاغُونَ",
+      "en": "Do their minds[^1] prompt them to say such things, or are they transgressing people?",
+      "notes": [
+        "The leaders of pagans in Makkah claimed to be of great minds. Here it questions their intelligence, arguing that a man cannot be a madman and a poet at the same time."
+      ]
+    },
+    {
+      "ar": "أَمْ يَقُولُونَ تَقَوَّلَهُۥ ۚ بَل لَّا يُؤْمِنُونَ",
+      "en": "Or do they say, “He has made this [Qur’an] up”? Rather, they are not willing to believe."
+    },
+    {
+      "ar": "فَلْيَأْتُوا۟ بِحَدِيثٍ مِّثْلِهِۦٓ إِن كَانُوا۟ صَٰدِقِينَ",
+      "en": "Then let them produce a discourse like this, if they are truthful[^1].",
+      "notes": [
+        "Arab pagans were challenged to produce the like of this Qur’an, ten surahs, or one surah, but the challenge has never been met until the present day. See 2:23, 11:13, 52:34."
+      ]
+    },
+    {
+      "ar": "أَمْ خُلِقُوا۟ مِنْ غَيْرِ شَىْءٍ أَمْ هُمُ ٱلْخَٰلِقُونَ",
+      "en": "Were they created by none, or were they the creators [of themselves]?"
+    },
+    {
+      "ar": "أَمْ خَلَقُوا۟ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۚ بَل لَّا يُوقِنُونَ",
+      "en": "Or did they create the heavens and earth? Rather, they are not certain in faith."
+    },
+    {
+      "ar": "أَمْ عِندَهُمْ خَزَآئِنُ رَبِّكَ أَمْ هُمُ ٱلْمُصَۣيْطِرُونَ",
+      "en": "Or do they possess the treasures of your Lord, or do they have full control [of everything]?"
+    },
+    {
+      "ar": "أَمْ لَهُمْ سُلَّمٌ يَسْتَمِعُونَ فِيهِ ۖ فَلْيَأْتِ مُسْتَمِعُهُم بِسُلْطَٰنٍ مُّبِينٍ",
+      "en": "Or do they have a stairway [to the heaven] by which they eavesdrop? Then let those who eavesdrop produce a compelling proof."
+    },
+    {
+      "ar": "أَمْ لَهُ ٱلْبَنَٰتُ وَلَكُمُ ٱلْبَنُونَ",
+      "en": "Or does He have daughters while you have sons[^1]?",
+      "notes": [
+        "See footnote 37:149."
+      ]
+    },
+    {
+      "ar": "أَمْ تَسْـَٔلُهُمْ أَجْرًا فَهُم مِّن مَّغْرَمٍ مُّثْقَلُونَ",
+      "en": "Or are you asking them [O Prophet] for a reward so they are overburdened by debt?"
+    },
+    {
+      "ar": "أَمْ عِندَهُمُ ٱلْغَيْبُ فَهُمْ يَكْتُبُونَ",
+      "en": "Or do they have [the knowledge of] the unseen so they are writing it down?"
+    },
+    {
+      "ar": "أَمْ يُرِيدُونَ كَيْدًا ۖ فَٱلَّذِينَ كَفَرُوا۟ هُمُ ٱلْمَكِيدُونَ",
+      "en": "Or do they intend a plot [against the Prophet]? But the plot of the disbelievers will rebound against themselves."
+    },
+    {
+      "ar": "أَمْ لَهُمْ إِلَٰهٌ غَيْرُ ٱللَّهِ ۚ سُبْحَٰنَ ٱللَّهِ عَمَّا يُشْرِكُونَ",
+      "en": "Or do they have a god other than Allah? Glory be to Allah; [He is] far above what they associate with Him."
+    },
+    {
+      "ar": "وَإِن يَرَوْا۟ كِسْفًا مِّنَ ٱلسَّمَآءِ سَاقِطًا يَقُولُوا۟ سَحَابٌ مَّرْكُومٌ",
+      "en": "If they were to see pieces of the sky falling down[^1], they would still say, “[This is only] a mass of clouds.”",
+      "notes": [
+        "As a sign of the punishment that they requested."
+      ]
+    },
+    {
+      "ar": "فَذَرْهُمْ حَتَّىٰ يُلَٰقُوا۟ يَوْمَهُمُ ٱلَّذِى فِيهِ يُصْعَقُونَ",
+      "en": "So leave them alone until they encounter their Day in which they will be struck down[^1],",
+      "notes": [
+        "i.e., they will be punished on the Day of Judgment."
+      ]
+    },
+    {
+      "ar": "يَوْمَ لَا يُغْنِى عَنْهُمْ كَيْدُهُمْ شَيْـًٔا وَلَا هُمْ يُنصَرُونَ",
+      "en": "the Day their plots will not avail them in the least, nor will they be helped."
+    },
+    {
+      "ar": "وَإِنَّ لِلَّذِينَ ظَلَمُوا۟ عَذَابًا دُونَ ذَٰلِكَ وَلَٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+      "en": "And for the wrongdoers, there will be another punishment before that[^1], but most of them do not know.",
+      "notes": [
+        "In this world such as famine, droughts, or defeat at the battle, or punishment in the grave."
+      ]
+    },
+    {
+      "ar": "وَٱصْبِرْ لِحُكْمِ رَبِّكَ فَإِنَّكَ بِأَعْيُنِنَا ۖ وَسَبِّحْ بِحَمْدِ رَبِّكَ حِينَ تَقُومُ",
+      "en": "Be patient [O Prophet] with your Lord’s decree, for indeed you are under Our [Watchful] Eyes. And glorify [Allah] with the praise of your Lord when you rise."
+    },
+    {
+      "ar": "وَمِنَ ٱلَّيْلِ فَسَبِّحْهُ وَإِدْبَٰرَ ٱلنُّجُومِ",
+      "en": "And glorify Him during part of the night and when the stars fade away[^1].",
+      "notes": [
+        "i.e., the early hours of the morning when the stars set; the time of the Fajr prayer."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 523
+    },
+    {
+      "from": 15,
+      "page": 524
+    },
+    {
+      "from": 32,
+      "page": 525
+    }
+  ]
+}

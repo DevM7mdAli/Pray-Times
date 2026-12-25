@@ -1,0 +1,153 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 71,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "إِنَّآ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦٓ أَنْ أَنذِرْ قَوْمَكَ مِن قَبْلِ أَن يَأْتِيَهُمْ عَذَابٌ أَلِيمٌ",
+      "en": "Indeed, We sent Noah to his people, [saying], “Warn your people before there comes to them a painful punishment.”"
+    },
+    {
+      "ar": "قَالَ يَٰقَوْمِ إِنِّى لَكُمْ نَذِيرٌ مُّبِينٌ",
+      "en": "He said: “O my people, indeed I am a clear warner to you,"
+    },
+    {
+      "ar": "أَنِ ٱعْبُدُوا۟ ٱللَّهَ وَٱتَّقُوهُ وَأَطِيعُونِ",
+      "en": "that you worship Allah and fear Him, and obey me;"
+    },
+    {
+      "ar": "يَغْفِرْ لَكُم مِّن ذُنُوبِكُمْ وَيُؤَخِّرْكُمْ إِلَىٰٓ أَجَلٍ مُّسَمًّى ۚ إِنَّ أَجَلَ ٱللَّهِ إِذَا جَآءَ لَا يُؤَخَّرُ ۖ لَوْ كُنتُمْ تَعْلَمُونَ",
+      "en": "He will forgive you some of your sins and grant you respite until an appointed term[^1]. Indeed, when Allah’s appointed term comes, it cannot be delayed, if you only knew!”",
+      "notes": [
+        "i.e., until the time your life comes to an end."
+      ]
+    },
+    {
+      "ar": "قَالَ رَبِّ إِنِّى دَعَوْتُ قَوْمِى لَيْلًا وَنَهَارًا",
+      "en": "He said, “My Lord, I have surely called my people night and day,"
+    },
+    {
+      "ar": "فَلَمْ يَزِدْهُمْ دُعَآءِىٓ إِلَّا فِرَارًا",
+      "en": "but my call only drove them further away."
+    },
+    {
+      "ar": "وَإِنِّى كُلَّمَا دَعَوْتُهُمْ لِتَغْفِرَ لَهُمْ جَعَلُوٓا۟ أَصَٰبِعَهُمْ فِىٓ ءَاذَانِهِمْ وَٱسْتَغْشَوْا۟ ثِيَابَهُمْ وَأَصَرُّوا۟ وَٱسْتَكْبَرُوا۟ ٱسْتِكْبَارًا",
+      "en": "Every time I call them so that You may forgive them, they thrust their fingers into their ears and cover their faces with their garments[^1], and persist in obstinacy and grow extremely arrogant.",
+      "notes": [
+        "Refusing to see me or listen to my call."
+      ]
+    },
+    {
+      "ar": "ثُمَّ إِنِّى دَعَوْتُهُمْ جِهَارًا",
+      "en": "Then I called them openly,"
+    },
+    {
+      "ar": "ثُمَّ إِنِّىٓ أَعْلَنتُ لَهُمْ وَأَسْرَرْتُ لَهُمْ إِسْرَارًا",
+      "en": "then I addressed them in public and in private,"
+    },
+    {
+      "ar": "فَقُلْتُ ٱسْتَغْفِرُوا۟ رَبَّكُمْ إِنَّهُۥ كَانَ غَفَّارًا",
+      "en": "I said, ‘Seek forgiveness from your Lord. Indeed, He is Most Forgiving."
+    },
+    {
+      "ar": "يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا",
+      "en": "He will shower you with abundant rain from the sky,"
+    },
+    {
+      "ar": "وَيُمْدِدْكُم بِأَمْوَٰلٍ وَبَنِينَ وَيَجْعَل لَّكُمْ جَنَّٰتٍ وَيَجْعَل لَّكُمْ أَنْهَٰرًا",
+      "en": "and He will give you wealth and children, and bestow upon you gardens and rivers."
+    },
+    {
+      "ar": "مَّا لَكُمْ لَا تَرْجُونَ لِلَّهِ وَقَارًا",
+      "en": "What is the matter with you that you do not fear the Majesty of Allah[^1],",
+      "notes": [
+        "While disobeying Him carelessly."
+      ]
+    },
+    {
+      "ar": "وَقَدْ خَلَقَكُمْ أَطْوَارًا",
+      "en": "when He has created you in stages[^1]?",
+      "notes": [
+        "See 22:5 and 23:12-14 for the stages of the embryo."
+      ]
+    },
+    {
+      "ar": "أَلَمْ تَرَوْا۟ كَيْفَ خَلَقَ ٱللَّهُ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا",
+      "en": "Do you not see how Allah has created seven heavens, one above another,"
+    },
+    {
+      "ar": "وَجَعَلَ ٱلْقَمَرَ فِيهِنَّ نُورًا وَجَعَلَ ٱلشَّمْسَ سِرَاجًا",
+      "en": "and has placed the moon therein as a light and the sun as a burning lamp?"
+    },
+    {
+      "ar": "وَٱللَّهُ أَنۢبَتَكُم مِّنَ ٱلْأَرْضِ نَبَاتًا",
+      "en": "Allah has produced you from the earth like a plant[^1],",
+      "notes": [
+        "i.e., your father Adam, whom Allah created from clay."
+      ]
+    },
+    {
+      "ar": "ثُمَّ يُعِيدُكُمْ فِيهَا وَيُخْرِجُكُمْ إِخْرَاجًا",
+      "en": "then He will return you into it and then will bring you out again."
+    },
+    {
+      "ar": "وَٱللَّهُ جَعَلَ لَكُمُ ٱلْأَرْضَ بِسَاطًا",
+      "en": "Allah has made the earth widespread for you"
+    },
+    {
+      "ar": "لِّتَسْلُكُوا۟ مِنْهَا سُبُلًا فِجَاجًا",
+      "en": "so that you may tread its spacious paths[^1].’”",
+      "notes": [
+        "In the pursuit of a lawful livelihood."
+      ]
+    },
+    {
+      "ar": "قَالَ نُوحٌ رَّبِّ إِنَّهُمْ عَصَوْنِى وَٱتَّبَعُوا۟ مَن لَّمْ يَزِدْهُ مَالُهُۥ وَوَلَدُهُۥٓ إِلَّا خَسَارًا",
+      "en": "Noah said, “My Lord, they have disobeyed me and followed those whose wealth and children did not increase them except in loss[^1].",
+      "notes": [
+        "i.e., the lowly people among them followed their wealthy chiefs."
+      ]
+    },
+    {
+      "ar": "وَمَكَرُوا۟ مَكْرًا كُبَّارًا",
+      "en": "They have contrived a mighty plot."
+    },
+    {
+      "ar": "وَقَالُوا۟ لَا تَذَرُنَّ ءَالِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَلَا سُوَاعًا وَلَا يَغُوثَ وَيَعُوقَ وَنَسْرًا",
+      "en": "They said, ‘Do not abandon your gods; and do not abandon Wadd, Suwā‘, Yaghūth, Ya‘ūq, and Nasr[^1].’",
+      "notes": [
+        "These were the names of idols named after pious men of past generations before the time of Noah, to commemorate them. In later generations, people started worshiping these idols."
+      ]
+    },
+    {
+      "ar": "وَقَدْ أَضَلُّوا۟ كَثِيرًا ۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا ضَلَٰلًا",
+      "en": "They have led many astray. So [O Lord], do not increase the wrongdoers except in error.”"
+    },
+    {
+      "ar": "مِّمَّا خَطِيٓـَٰٔتِهِمْ أُغْرِقُوا۟ فَأُدْخِلُوا۟ نَارًا فَلَمْ يَجِدُوا۟ لَهُم مِّن دُونِ ٱللَّهِ أَنصَارًا",
+      "en": "Because of their sins, they were drowned and then were cast into the Fire, and they did not find any helpers against Allah."
+    },
+    {
+      "ar": "وَقَالَ نُوحٌ رَّبِّ لَا تَذَرْ عَلَى ٱلْأَرْضِ مِنَ ٱلْكَٰفِرِينَ دَيَّارًا",
+      "en": "Noah said, “My Lord, do not leave on earth a single disbeliever."
+    },
+    {
+      "ar": "إِنَّكَ إِن تَذَرْهُمْ يُضِلُّوا۟ عِبَادَكَ وَلَا يَلِدُوٓا۟ إِلَّا فَاجِرًا كَفَّارًا",
+      "en": "For if You leave them, they will surely lead Your slaves astray and beget none but wicked disbelievers."
+    },
+    {
+      "ar": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارًۢا",
+      "en": "My Lord, forgive me and my parents, and whoever enters my house as a believer, and all the believing men and women, and do not increase the wrongdoers except in ruin.”"
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 570
+    },
+    {
+      "from": 11,
+      "page": 571
+    }
+  ]
+}

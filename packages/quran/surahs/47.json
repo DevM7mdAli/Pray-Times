@@ -1,0 +1,231 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 47,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "ٱلَّذِينَ كَفَرُوا۟ وَصَدُّوا۟ عَن سَبِيلِ ٱللَّهِ أَضَلَّ أَعْمَٰلَهُمْ",
+      "en": "Those who disbelieve and prevent others from Allah’s way, He will render their deeds void."
+    },
+    {
+      "ar": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَءَامَنُوا۟ بِمَا نُزِّلَ عَلَىٰ مُحَمَّدٍ وَهُوَ ٱلْحَقُّ مِن رَّبِّهِمْ ۙ كَفَّرَ عَنْهُمْ سَيِّـَٔاتِهِمْ وَأَصْلَحَ بَالَهُمْ",
+      "en": "As for those who believe, do righteous deeds, and believe in what has been sent down to Muhammad – which is the truth from their Lord – He will absolve them of their sins and set their condition right."
+    },
+    {
+      "ar": "ذَٰلِكَ بِأَنَّ ٱلَّذِينَ كَفَرُوا۟ ٱتَّبَعُوا۟ ٱلْبَٰطِلَ وَأَنَّ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّبَعُوا۟ ٱلْحَقَّ مِن رَّبِّهِمْ ۚ كَذَٰلِكَ يَضْرِبُ ٱللَّهُ لِلنَّاسِ أَمْثَٰلَهُمْ",
+      "en": "That is because the disbelievers follow falsehood, whereas the believers follow the truth from their Lord. This is how Allah sets forth to people their examples[^1].",
+      "notes": [
+        "So that each party may know the outcome of its choice."
+      ]
+    },
+    {
+      "ar": "فَإِذَا لَقِيتُمُ ٱلَّذِينَ كَفَرُوا۟ فَضَرْبَ ٱلرِّقَابِ حَتَّىٰٓ إِذَآ أَثْخَنتُمُوهُمْ فَشُدُّوا۟ ٱلْوَثَاقَ فَإِمَّا مَنًّۢا بَعْدُ وَإِمَّا فِدَآءً حَتَّىٰ تَضَعَ ٱلْحَرْبُ أَوْزَارَهَا ۚ ذَٰلِكَ وَلَوْ يَشَآءُ ٱللَّهُ لَٱنتَصَرَ مِنْهُمْ وَلَٰكِن لِّيَبْلُوَا۟ بَعْضَكُم بِبَعْضٍ ۗ وَٱلَّذِينَ قُتِلُوا۟ فِى سَبِيلِ ٱللَّهِ فَلَن يُضِلَّ أَعْمَٰلَهُمْ",
+      "en": "When you encounter the disbelievers [in battle], strike [their] necks until you have thoroughly subdued them, then bind the captives firmly[^1]. Later [you may free them] as a favor[^2] or for ransom until the war comes to an end[^3]. That [is Our command]. Had Allah willed, He could have subjected them to punishment, but [He ordered you to fight] to test some of you by means of others. Those who are killed in the way of Allah, He will never render their deeds void.",
+      "notes": [
+        "i.e., seize those remaining fighters as captives.",
+        "i.e., release them without taking any ransom.",
+        "lit., until the war lays down its burdens, its armor."
+      ]
+    },
+    {
+      "ar": "سَيَهْدِيهِمْ وَيُصْلِحُ بَالَهُمْ",
+      "en": "He will guide them, and will set their condition right,"
+    },
+    {
+      "ar": "وَيُدْخِلُهُمُ ٱلْجَنَّةَ عَرَّفَهَا لَهُمْ",
+      "en": "and He will admit them to Paradise, which He has already made known to them[^1].",
+      "notes": [
+        "The believers will recognize their mansions in Paradise just like they recognize their homes in the life of this world."
+      ]
+    },
+    {
+      "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ وَيُثَبِّتْ أَقْدَامَكُمْ",
+      "en": "O you who believe, if you stand up for Allah, He will help you and make your steps firm[^1].",
+      "notes": [
+        "i.e., if you stand up for Allah’s cause, His religion, and for His Prophet with your life and wealth, He will make your feet firm on the battlefield and grant you victory."
+      ]
+    },
+    {
+      "ar": "وَٱلَّذِينَ كَفَرُوا۟ فَتَعْسًا لَّهُمْ وَأَضَلَّ أَعْمَٰلَهُمْ",
+      "en": "As for those who disbelieve, how wretched will be their state! And He will render their deeds void."
+    },
+    {
+      "ar": "ذَٰلِكَ بِأَنَّهُمْ كَرِهُوا۟ مَآ أَنزَلَ ٱللَّهُ فَأَحْبَطَ أَعْمَٰلَهُمْ",
+      "en": "That is because they detest what Allah has sent down, so He rendered their deeds worthless."
+    },
+    {
+      "ar": "۞ أَفَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَيَنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبْلِهِمْ ۚ دَمَّرَ ٱللَّهُ عَلَيْهِمْ ۖ وَلِلْكَٰفِرِينَ أَمْثَٰلُهَا",
+      "en": "Have they not traveled through the land to see what was the end of those before them? Allah destroyed them utterly[^1], and a similar end awaits the disbelievers.",
+      "notes": [
+        "i.e., Allah destroyed them and all their belongings of wealth, property, and offspring."
+      ]
+    },
+    {
+      "ar": "ذَٰلِكَ بِأَنَّ ٱللَّهَ مَوْلَى ٱلَّذِينَ ءَامَنُوا۟ وَأَنَّ ٱلْكَٰفِرِينَ لَا مَوْلَىٰ لَهُمْ",
+      "en": "That is because Allah is the Protector of the believers whereas the disbelievers have no protector."
+    },
+    {
+      "ar": "إِنَّ ٱللَّهَ يُدْخِلُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ ۖ وَٱلَّذِينَ كَفَرُوا۟ يَتَمَتَّعُونَ وَيَأْكُلُونَ كَمَا تَأْكُلُ ٱلْأَنْعَٰمُ وَٱلنَّارُ مَثْوًى لَّهُمْ",
+      "en": "Allah will surely admit those who believe and do righteous deeds to gardens under which rivers flow. As for those who disbelieve, they enjoy themselves [in this world] and they eat as cattle eat[^1]; their final abode is the Fire.",
+      "notes": [
+        "The disbelievers enjoy their life while they are oblivious of their consequences in the Hereafter, just like the cattle that graze in the pasture not knowing that they will probably be slaughtered soon."
+      ]
+    },
+    {
+      "ar": "وَكَأَيِّن مِّن قَرْيَةٍ هِىَ أَشَدُّ قُوَّةً مِّن قَرْيَتِكَ ٱلَّتِىٓ أَخْرَجَتْكَ أَهْلَكْنَٰهُمْ فَلَا نَاصِرَ لَهُمْ",
+      "en": "How many towns We destroyed that were more powerful than your town that expelled you, and there was none to help them!"
+    },
+    {
+      "ar": "أَفَمَن كَانَ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّهِۦ كَمَن زُيِّنَ لَهُۥ سُوٓءُ عَمَلِهِۦ وَٱتَّبَعُوٓا۟ أَهْوَآءَهُم",
+      "en": "Are those who possess clear proof from their Lord like those whose evil deeds are made appealing to them and who follow their own desires?"
+    },
+    {
+      "ar": "مَّثَلُ ٱلْجَنَّةِ ٱلَّتِى وُعِدَ ٱلْمُتَّقُونَ ۖ فِيهَآ أَنْهَٰرٌ مِّن مَّآءٍ غَيْرِ ءَاسِنٍ وَأَنْهَٰرٌ مِّن لَّبَنٍ لَّمْ يَتَغَيَّرْ طَعْمُهُۥ وَأَنْهَٰرٌ مِّنْ خَمْرٍ لَّذَّةٍ لِّلشَّٰرِبِينَ وَأَنْهَٰرٌ مِّنْ عَسَلٍ مُّصَفًّى ۖ وَلَهُمْ فِيهَا مِن كُلِّ ٱلثَّمَرَٰتِ وَمَغْفِرَةٌ مِّن رَّبِّهِمْ ۖ كَمَنْ هُوَ خَٰلِدٌ فِى ٱلنَّارِ وَسُقُوا۟ مَآءً حَمِيمًا فَقَطَّعَ أَمْعَآءَهُمْ",
+      "en": "The likeness of Paradise promised to the righteous is that of a [garden which has] rivers of fresh water[^1]; rivers of milk the taste of which never changes; rivers of wine delicious to drink; and rivers of pure honey. They will have therein all kinds of fruit and forgiveness from their Lord. Can they be like those who will abide in the Fire forever, and will be given boiling water to drink that tears apart their intestines?",
+      "notes": [
+        "Neither stagnant nor polluted."
+      ]
+    },
+    {
+      "ar": "وَمِنْهُم مَّن يَسْتَمِعُ إِلَيْكَ حَتَّىٰٓ إِذَا خَرَجُوا۟ مِنْ عِندِكَ قَالُوا۟ لِلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ مَاذَا قَالَ ءَانِفًا ۚ أُو۟لَٰٓئِكَ ٱلَّذِينَ طَبَعَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ وَٱتَّبَعُوٓا۟ أَهْوَآءَهُمْ",
+      "en": "Among these [hypocrites] are some who listen to you [O Prophet], but when they leave your presence, they say to those who were given knowledge[^1], “What did he just say[^2]?” It is they whose hearts Allah has sealed up and who follow their desires.",
+      "notes": [
+        "From among the companions of the Prophet (ﷺ).",
+        "In an ignoring and indifferent manner."
+      ]
+    },
+    {
+      "ar": "وَٱلَّذِينَ ٱهْتَدَوْا۟ زَادَهُمْ هُدًى وَءَاتَىٰهُمْ تَقْوَىٰهُمْ",
+      "en": "As for those who follow guidance, He increases them in guidance and blesses them with righteousness[^1].",
+      "notes": [
+        "Taqwa: It means piety, fear and consciousness of Allah, and care to avoid displeasing Him."
+      ]
+    },
+    {
+      "ar": "فَهَلْ يَنظُرُونَ إِلَّا ٱلسَّاعَةَ أَن تَأْتِيَهُم بَغْتَةً ۖ فَقَدْ جَآءَ أَشْرَاطُهَا ۚ فَأَنَّىٰ لَهُمْ إِذَا جَآءَتْهُمْ ذِكْرَىٰهُمْ",
+      "en": "Are they but waiting for the Hour to come upon them by surprise? Already [some of] its signs have appeared[^1]. What good will it do them to take heed when it actually befalls them?",
+      "notes": [
+        "Such as the coming of Prophet Muhammad (ﷺ), and the splitting of the moon after the pagans of Makkah challenged the Prophet (ﷺ) which was fulfilled before their eyes, yet they denied that miracle."
+      ]
+    },
+    {
+      "ar": "فَٱعْلَمْ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱللَّهُ وَٱسْتَغْفِرْ لِذَنۢبِكَ وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ ۗ وَٱللَّهُ يَعْلَمُ مُتَقَلَّبَكُمْ وَمَثْوَىٰكُمْ",
+      "en": "Then know [O Prophet] that none has the right to be worshiped except Allah, and seek forgiveness for your sins[^1] and for the [sins of the] believing men and women, for Allah knows your movements and your places of rest.",
+      "notes": [
+        "If the Prophet (ﷺ) himself is urged to seek forgiveness, the believers are in far greater need of seeking Allah’s forgiveness."
+      ]
+    },
+    {
+      "ar": "وَيَقُولُ ٱلَّذِينَ ءَامَنُوا۟ لَوْلَا نُزِّلَتْ سُورَةٌ ۖ فَإِذَآ أُنزِلَتْ سُورَةٌ مُّحْكَمَةٌ وَذُكِرَ فِيهَا ٱلْقِتَالُ ۙ رَأَيْتَ ٱلَّذِينَ فِى قُلُوبِهِم مَّرَضٌ يَنظُرُونَ إِلَيْكَ نَظَرَ ٱلْمَغْشِىِّ عَلَيْهِ مِنَ ٱلْمَوْتِ ۖ فَأَوْلَىٰ لَهُمْ",
+      "en": "Those who believe say, “If only a Chapter were sent down [about fighting]!” But when a precise Chapter is sent down and fighting[^1] is mentioned therein, you see those in whose hearts is sickness looking at you like someone who is about to die. It would have been better for them[^2]",
+      "notes": [
+        "The believers longed for a Qur’anic revelation that would permit them to fight their enemies.",
+        "It could also mean “Woe to them!” if disconnected from the next verse."
+      ]
+    },
+    {
+      "ar": "طَاعَةٌ وَقَوْلٌ مَّعْرُوفٌ ۚ فَإِذَا عَزَمَ ٱلْأَمْرُ فَلَوْ صَدَقُوا۟ ٱللَّهَ لَكَانَ خَيْرًا لَّهُمْ",
+      "en": "to obey and say good words. Once the fighting was ordained, it would have been better for them had they been true to Allah."
+    },
+    {
+      "ar": "فَهَلْ عَسَيْتُمْ إِن تَوَلَّيْتُمْ أَن تُفْسِدُوا۟ فِى ٱلْأَرْضِ وَتُقَطِّعُوٓا۟ أَرْحَامَكُمْ",
+      "en": "Then if you turn away[^1], what else can be expected but that you will spread corruption in the land and sever your ties of kinship[^2]?",
+      "notes": [
+        "From Islam or from struggling in the way of Allah.",
+        "As you used to do in the pre-Islamic period of ignorance."
+      ]
+    },
+    {
+      "ar": "أُو۟لَٰٓئِكَ ٱلَّذِينَ لَعَنَهُمُ ٱللَّهُ فَأَصَمَّهُمْ وَأَعْمَىٰٓ أَبْصَٰرَهُمْ",
+      "en": "These are the ones whom Allah has cursed and made deaf and blinded their sight."
+    },
+    {
+      "ar": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَآ",
+      "en": "Do they not reflect upon the Qur’an, or are there locks upon their hearts?"
+    },
+    {
+      "ar": "إِنَّ ٱلَّذِينَ ٱرْتَدُّوا۟ عَلَىٰٓ أَدْبَٰرِهِم مِّنۢ بَعْدِ مَا تَبَيَّنَ لَهُمُ ٱلْهُدَى ۙ ٱلشَّيْطَٰنُ سَوَّلَ لَهُمْ وَأَمْلَىٰ لَهُمْ",
+      "en": "Indeed, those who turn back [to disbelief] after guidance had become clear to them, it is Satan who has tempted them and deceived them with false hopes of a long life."
+    },
+    {
+      "ar": "ذَٰلِكَ بِأَنَّهُمْ قَالُوا۟ لِلَّذِينَ كَرِهُوا۟ مَا نَزَّلَ ٱللَّهُ سَنُطِيعُكُمْ فِى بَعْضِ ٱلْأَمْرِ ۖ وَٱللَّهُ يَعْلَمُ إِسْرَارَهُمْ",
+      "en": "That is because they say to those[^1] who hate what Allah has sent down, “We will obey you in some matters[^2].” But Allah knows their secret schemes.",
+      "notes": [
+        "i.e., the Jews of Madinah.",
+        "i.e., your hostility to the Prophet (ﷺ) and hindering people from participation in Jihad."
+      ]
+    },
+    {
+      "ar": "فَكَيْفَ إِذَا تَوَفَّتْهُمُ ٱلْمَلَٰٓئِكَةُ يَضْرِبُونَ وُجُوهَهُمْ وَأَدْبَٰرَهُمْ",
+      "en": "How will they feel when the angels take their souls, striking their faces and their backs?"
+    },
+    {
+      "ar": "ذَٰلِكَ بِأَنَّهُمُ ٱتَّبَعُوا۟ مَآ أَسْخَطَ ٱللَّهَ وَكَرِهُوا۟ رِضْوَٰنَهُۥ فَأَحْبَطَ أَعْمَٰلَهُمْ",
+      "en": "That is because they follow what incurs Allah’s wrath and they hate what pleases Him, so He will render their deeds worthless."
+    },
+    {
+      "ar": "أَمْ حَسِبَ ٱلَّذِينَ فِى قُلُوبِهِم مَّرَضٌ أَن لَّن يُخْرِجَ ٱللَّهُ أَضْغَٰنَهُمْ",
+      "en": "Do those in whose hearts is sickness think that Allah will never expose their malice?"
+    },
+    {
+      "ar": "وَلَوْ نَشَآءُ لَأَرَيْنَٰكَهُمْ فَلَعَرَفْتَهُم بِسِيمَٰهُمْ ۚ وَلَتَعْرِفَنَّهُمْ فِى لَحْنِ ٱلْقَوْلِ ۚ وَٱللَّهُ يَعْلَمُ أَعْمَٰلَكُمْ",
+      "en": "If We willed, We could show them to you [O Prophet], so you would recognize them by their faces, but you will surely recognize them by the manner of their speech. And Allah knows all that you do."
+    },
+    {
+      "ar": "وَلَنَبْلُوَنَّكُمْ حَتَّىٰ نَعْلَمَ ٱلْمُجَٰهِدِينَ مِنكُمْ وَٱلصَّٰبِرِينَ وَنَبْلُوَا۟ أَخْبَارَكُمْ",
+      "en": "We will certainly test you so as to reveal those of you who struggle [in Allah’s way] and remain patient, and We will test the sincerity of your assertions."
+    },
+    {
+      "ar": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ وَصَدُّوا۟ عَن سَبِيلِ ٱللَّهِ وَشَآقُّوا۟ ٱلرَّسُولَ مِنۢ بَعْدِ مَا تَبَيَّنَ لَهُمُ ٱلْهُدَىٰ لَن يَضُرُّوا۟ ٱللَّهَ شَيْـًٔا وَسَيُحْبِطُ أَعْمَٰلَهُمْ",
+      "en": "Those who disbelieve and prevent others from Allah’s way, and oppose the Messenger after guidance had become clear to them, they will never harm Allah in the least, and He will render their deeds worthless."
+    },
+    {
+      "ar": "۞ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَلَا تُبْطِلُوٓا۟ أَعْمَٰلَكُمْ",
+      "en": "O you who believe, obey Allah and obey the Messenger, and do not cause your deeds to be nullified."
+    },
+    {
+      "ar": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ وَصَدُّوا۟ عَن سَبِيلِ ٱللَّهِ ثُمَّ مَاتُوا۟ وَهُمْ كُفَّارٌ فَلَن يَغْفِرَ ٱللَّهُ لَهُمْ",
+      "en": "Those who disbelieve and prevent others from Allah’s way, and then die as disbelievers, Allah will never forgive them."
+    },
+    {
+      "ar": "فَلَا تَهِنُوا۟ وَتَدْعُوٓا۟ إِلَى ٱلسَّلْمِ وَأَنتُمُ ٱلْأَعْلَوْنَ وَٱللَّهُ مَعَكُمْ وَلَن يَتِرَكُمْ أَعْمَٰلَكُمْ",
+      "en": "Do not lose heart or call for peace, for you will have the upper hand and Allah is with you. And He will never deprive you of [the reward of] your deeds."
+    },
+    {
+      "ar": "إِنَّمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا لَعِبٌ وَلَهْوٌ ۚ وَإِن تُؤْمِنُوا۟ وَتَتَّقُوا۟ يُؤْتِكُمْ أُجُورَكُمْ وَلَا يَسْـَٔلْكُمْ أَمْوَٰلَكُمْ",
+      "en": "The life of this world is only play and amusement. But if you believe and fear Allah, He will give you your rewards, and He does not ask you for all your wealth[^1].",
+      "notes": [
+        "He only asks you for zakah (obligatory charity)."
+      ]
+    },
+    {
+      "ar": "إِن يَسْـَٔلْكُمُوهَا فَيُحْفِكُمْ تَبْخَلُوا۟ وَيُخْرِجْ أَضْغَٰنَكُمْ",
+      "en": "If He were to ask you for it[^1] and insist that you give it, you would greedily withhold, and He would expose your resentment [for spending].",
+      "notes": [
+        "i.e., all your wealth."
+      ]
+    },
+    {
+      "ar": "هَٰٓأَنتُمْ هَٰٓؤُلَآءِ تُدْعَوْنَ لِتُنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ فَمِنكُم مَّن يَبْخَلُ ۖ وَمَن يَبْخَلْ فَإِنَّمَا يَبْخَلُ عَن نَّفْسِهِۦ ۚ وَٱللَّهُ ٱلْغَنِىُّ وَأَنتُمُ ٱلْفُقَرَآءُ ۚ وَإِن تَتَوَلَّوْا۟ يَسْتَبْدِلْ قَوْمًا غَيْرَكُمْ ثُمَّ لَا يَكُونُوٓا۟ أَمْثَٰلَكُم",
+      "en": "O you who are being called to spend in Allah’s way; among you are some who greedily withhold, but whoever withholds, he in fact withholds against himself, for Allah is the Self-Sufficient, whereas you are in need [of Him]. If you turn away, He will replace you with other people, then they will not be like you."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 507
+    },
+    {
+      "from": 12,
+      "page": 508
+    },
+    {
+      "from": 20,
+      "page": 509
+    },
+    {
+      "from": 30,
+      "page": 510
+    }
+  ]
+}

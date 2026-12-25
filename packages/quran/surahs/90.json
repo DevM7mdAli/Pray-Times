@@ -1,0 +1,108 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 90,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+      "en": "I do swear by this city [of Makkah] –"
+    },
+    {
+      "ar": "وَأَنتَ حِلٌّۢ بِهَٰذَا ٱلْبَلَدِ",
+      "en": "and you are free of restriction [for a while] in this city[^1] –",
+      "notes": [
+        "To punish the enemies of Islam on the Conquest Day."
+      ]
+    },
+    {
+      "ar": "وَوَالِدٍ وَمَا وَلَدَ",
+      "en": "and by every parent[^1] and his offspring,",
+      "notes": [
+        "i.e., Adam."
+      ]
+    },
+    {
+      "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ",
+      "en": "We have certainly created man in hardship."
+    },
+    {
+      "ar": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ",
+      "en": "Does he think that none can ever have power over him?"
+    },
+    {
+      "ar": "يَقُولُ أَهْلَكْتُ مَالًا لُّبَدًا",
+      "en": "He [boastfully] says, “I have spent enormous wealth!”"
+    },
+    {
+      "ar": "أَيَحْسَبُ أَن لَّمْ يَرَهُۥٓ أَحَدٌ",
+      "en": "Does he think that no one sees him?"
+    },
+    {
+      "ar": "أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ",
+      "en": "Have We not given him two eyes,"
+    },
+    {
+      "ar": "وَلِسَانًا وَشَفَتَيْنِ",
+      "en": "and a tongue and two lips,"
+    },
+    {
+      "ar": "وَهَدَيْنَٰهُ ٱلنَّجْدَيْنِ",
+      "en": "and shown him the two ways [of right and wrong]?"
+    },
+    {
+      "ar": "فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ",
+      "en": "Yet he did not make his way through the steep path[^1],",
+      "notes": [
+        "He did not spend for the sake of Allah but to show off."
+      ]
+    },
+    {
+      "ar": "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ",
+      "en": "and how do you know what the steep path is?"
+    },
+    {
+      "ar": "فَكُّ رَقَبَةٍ",
+      "en": "It is freeing a slave,"
+    },
+    {
+      "ar": "أَوْ إِطْعَٰمٌ فِى يَوْمٍ ذِى مَسْغَبَةٍ",
+      "en": "or giving food on a day of hunger,"
+    },
+    {
+      "ar": "يَتِيمًا ذَا مَقْرَبَةٍ",
+      "en": "to an orphan relative,"
+    },
+    {
+      "ar": "أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ",
+      "en": "or to a needy person in misery,"
+    },
+    {
+      "ar": "ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ",
+      "en": "then [most importantly] being one of those who believe and exhort one another to patience and exhort one another to compassion."
+    },
+    {
+      "ar": "أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْمَيْمَنَةِ",
+      "en": "Such are the people of the Right[^1].",
+      "notes": [
+        "i.e., those who receive the records of their deeds in the right hand and proceed to Paradise."
+      ]
+    },
+    {
+      "ar": "وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَٰتِنَا هُمْ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ",
+      "en": "As for those who reject Our signs, they are the people of the Left[^1],",
+      "notes": [
+        "i.e., those who receive the records of their deeds in the left hand and proceed to Hellfire."
+      ]
+    },
+    {
+      "ar": "عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌۢ",
+      "en": "who will be locked up in the Fire."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 594
+    }
+  ]
+}

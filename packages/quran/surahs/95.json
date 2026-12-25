@@ -1,0 +1,60 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 95,
+  "basmala": "بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "وَٱلتِّينِ وَٱلزَّيْتُونِ",
+      "en": "By the fig and the olive[^1],",
+      "notes": [
+        "Of Jerusalem."
+      ]
+    },
+    {
+      "ar": "وَطُورِ سِينِينَ",
+      "en": "and by Mount Sinai[^1],",
+      "notes": [
+        "Of Egypt."
+      ]
+    },
+    {
+      "ar": "وَهَٰذَا ٱلْبَلَدِ ٱلْأَمِينِ",
+      "en": "and by this secure city [of Makkah][^1],",
+      "notes": [
+        "This passage refers to the land of the three great prophets of Allah: Jesus (ﷺ) lived in the land of figs and olives, Moses (ﷺ) communicated with Allah on Mount Sinai, and Muhammad's (ﷺ) birthplace was Makkah. There is a similar reference in Deuteronomy 33:1, [Moses said:] “The Lord came from Sinai. Rising from Seir upon us, and he shone forth from Mount Paran.” Seir is a mountain near Jerusalem, and Paran is a mountain near Makkah."
+      ]
+    },
+    {
+      "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ",
+      "en": "Surely We have created man in the best form[^1],",
+      "notes": [
+        "i.e., in upright and balanced form and nature."
+      ]
+    },
+    {
+      "ar": "ثُمَّ رَدَدْنَٰهُ أَسْفَلَ سَٰفِلِينَ",
+      "en": "then We reduced him to the lowest of the low[^1],",
+      "notes": [
+        "i.e., to the depths of Hell due to deviation from uprightness, or to decrepit old age."
+      ]
+    },
+    {
+      "ar": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ",
+      "en": "except those who believe and do righteous deeds; they will have a never-ending reward."
+    },
+    {
+      "ar": "فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ",
+      "en": "Then, what makes you deny the Judgment Day after [all] this?"
+    },
+    {
+      "ar": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ",
+      "en": "Is not Allah the Most Just of all judges?"
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 597
+    }
+  ]
+}

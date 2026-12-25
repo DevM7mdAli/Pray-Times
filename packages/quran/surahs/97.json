@@ -1,0 +1,42 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 97,
+  "basmala": "بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+      "en": "Indeed, We sent this [Qur’an] down on the Night of Decree[^1].",
+      "notes": [
+        "The Qur’an was first revealed completely to the lowest heaven on this night. Also, its revelation on the Prophet (ﷺ) started on this night."
+      ]
+    },
+    {
+      "ar": "وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ",
+      "en": "How do you know what the Night of Decree is?"
+    },
+    {
+      "ar": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ",
+      "en": "The Night of Decree is better than a thousand months."
+    },
+    {
+      "ar": "تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ",
+      "en": "On that night the angels and the Spirit [i.e., Gabriel] descend by their Lord’s permission with all decrees[^1].",
+      "notes": [
+        "Bringing down the exact provisions, life, death, and other things destined for the creatures for the coming year by Allah’s permission."
+      ]
+    },
+    {
+      "ar": "سَلَٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ",
+      "en": "It is all peace[^1] until the break of dawn.",
+      "notes": [
+        "Upon the believers."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 598
+    }
+  ]
+}

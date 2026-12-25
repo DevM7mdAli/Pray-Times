@@ -135,6 +135,9 @@ importers:
       '@pray-times/places':
         specifier: workspace:*
         version: link:../../packages/places
+      '@pray-times/quran':
+        specifier: workspace:*
+        version: link:../../packages/quran
       '@tanstack/react-query':
         specifier: ^5.101.4
         version: 5.101.4(react@19.2.8)
@@ -205,6 +208,9 @@ importers:
       '@pray-times/places':
         specifier: workspace:*
         version: link:../../packages/places
+      '@pray-times/quran':
+        specifier: workspace:*
+        version: link:../../packages/quran
       '@react-native-community/netinfo':
         specifier: 12.0.1
         version: 12.0.1(react-native@0.86.2(@babel/core@7.29.7(supports-color@10.2.2))(@react-native/metro-config@0.86.2(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2))(@types/react@19.2.17)(react@19.2.3)(supports-color@10.2.2))(react@19.2.3)
@@ -353,6 +359,12 @@ importers:
         version: 4.4.3
 
   packages/places:
+    dependencies:
+      '@pray-times/core':
+        specifier: workspace:*
+        version: link:../core
+
+  packages/quran:
     dependencies:
       '@pray-times/core':
         specifier: workspace:*

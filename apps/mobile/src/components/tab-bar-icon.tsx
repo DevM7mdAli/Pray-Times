@@ -4,9 +4,14 @@ import Svg, { Circle, Line, Path } from "react-native-svg";
 type TabBarIconProps = {
   color: ColorValue;
   focused: boolean;
-  name: "today" | "adhkar" | "qibla" | "settings";
+  name: "today" | "quran" | "adhkar" | "qibla" | "settings";
   size: number;
 };
+
+const BEADS = Array.from({ length: 9 }, (_, index) => {
+  const angle = (index / 9) * 2 * Math.PI;
+  return { x: 12 + 7 * Math.sin(angle), y: 9.8 + 7 * Math.cos(angle) };
+});
 
 export function TabBarIcon({ color, focused, name, size }: TabBarIconProps) {
   const strokeWidth = focused ? 2.25 : 1.8;
@@ -36,10 +41,20 @@ export function TabBarIcon({ color, focused, name, size }: TabBarIconProps) {
         </>
       ) : null}
 
-      {name === "adhkar" ? (
+      {name === "quran" ? (
         <>
           <Path d="M12 6.5C10 5 7 4.5 3 4.5V18c4 0 7 .5 9 2 2-1.5 5-2 9-2V4.5c-4 0-7 .5-9 2Z" />
           <Line x1="12" x2="12" y1="6.5" y2="20" />
+        </>
+      ) : null}
+
+      {name === "adhkar" ? (
+        // A string of prayer beads.
+        <>
+          {BEADS.map(({ x, y }) => (
+            <Circle cx={x} cy={y} fill={focused ? color : "none"} key={`${x} ${y}`} r="1.6" />
+          ))}
+          <Path d="M12 18.4V22" />
         </>
       ) : null}
 
