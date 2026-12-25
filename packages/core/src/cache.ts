@@ -50,13 +50,16 @@ export function readCachedPrayerDay(
       // are checked too rather than trusting the id alone.
       day.city?.latitude !== city.latitude ||
       day.city?.longitude !== city.longitude ||
+      day.city?.timeZone !== city.timeZone ||
       // A cached day calculated by a different authority is stale, which is how
       // a changed method override invalidates itself.
       day.method?.id !== prayerMethodForCity(city).id
     ) {
       return undefined;
     }
-    return day;
+    // Named as the place is now, since a detected one can be named after the day
+    // was stored.
+    return { ...day, city };
   } catch {
     return undefined;
   }

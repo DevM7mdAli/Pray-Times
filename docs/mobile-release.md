@@ -114,6 +114,8 @@ double-check them against the code you ship:
   collected, for app functionality only, not linked to the user (no accounts), and not used for
   tracking. Google additionally asks whether it is shared with a third party: yes, with the data
   provider, and it is optional because a city can be chosen by hand.
+- The name shown for a detected location is found on the device in a bundled list; nothing is sent
+  to look it up.
 - City search text goes to `geocoding-api.open-meteo.com` only while searching; it is not
   stored.
 - No advertising, no analytics SDK in the app, no account, nothing else leaves the device.

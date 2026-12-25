@@ -16,6 +16,7 @@ import {
   formatUpdatedAt,
   iqamahTimeFor,
   isPrayerMethodId,
+  isRamadanSeason,
   isSupportedLocale,
   localeDirection,
   localDateFor,
@@ -25,6 +26,7 @@ import {
   prayerMethodName,
   prayerName,
   prayerNameForCity,
+  ramadanTimetableUrl,
   readCachedPrayerDay,
   resolveCity,
   searchPlaces,
@@ -54,6 +56,7 @@ import {
   writeStoredPrayerDay,
   type ExtensionSettings,
 } from "./extension-state.js";
+import { nameSavedPlace, withPlaceName } from "./place-names.js";
 
 const CITY_STORAGE_KEY = "pray-times:city-id";
 const LOCALE_STORAGE_KEY = "pray-times:extension-locale";
@@ -98,6 +101,7 @@ const detectButton = requiredElement<HTMLButtonElement>("detect-button");
 const prayerPanel = requiredElement<HTMLElement>("prayer-panel");
 const ayahContent = requiredElement<HTMLElement>("ayah-content");
 const dateLine = requiredElement<HTMLElement>("date-line");
+const ramadanTimetableLink = requiredElement<HTMLAnchorElement>("ramadan-timetable-link");
 const statusLine = requiredElement<HTMLElement>("status-line");
 const sourceLine = requiredElement<HTMLElement>("source-line");
 const refreshButton = requiredElement<HTMLButtonElement>("refresh-button");
@@ -250,22 +254,22 @@ function detectLocation(): void {
   detectButton.disabled = true;
   setSearchStatus("detecting");
   navigator.geolocation.getCurrentPosition(
-    (position) => {
-      detectButton.disabled = false;
+    async (position) => {
       try {
-        void selectPlace(
+        const place = await withPlaceName(
           cityFromCoordinates({
             latitude: position.coords.latitude,
             longitude: position.coords.longitude,
             // The device zone is the anchor; the provider must agree with it or
             // the response is rejected like any other.
             timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
-            nameAr: EXTENSION_COPY.ar.detectedName,
-            nameEn: EXTENSION_COPY.en.detectedName,
           })
         );
+        void selectPlace(place);
       } catch {
         setSearchStatus("detectFailed");
+      } finally {
+        detectButton.disabled = false;
       }
     },
     (error) => {
@@ -302,6 +306,19 @@ function runSearch(): void {
 function renderDate(day: PrayerDay): void {
   dateLine.textContent = `${cityName(day.city, locale)} · ${formatHijriDate(day.hijri, locale)}`;
   sourceLine.textContent = `${prayerMethodName(day.method, locale)} · ${text("updated")} ${formatUpdatedAt(day.fetchedAt, day.city.timeZone, locale)}`;
+}
+
+/**
+ * Kept in the markup and only toggled here, so the once-a-minute redraw of the
+ * prayer panel never takes keyboard focus away from it.
+ */
+function renderRamadanTimetableLink(): void {
+  const day = currentDay && isRamadanSeason(currentDay) ? currentDay : undefined;
+  ramadanTimetableLink.hidden = !day;
+  if (!day) return;
+  const url = new URL(ramadanTimetableUrl(day.city));
+  url.searchParams.set("lang", locale);
+  ramadanTimetableLink.href = url.href;
 }
 
 /** The suhoor or iftar countdown, shown only during Ramadan. */
@@ -526,6 +543,7 @@ function renderView(): void {
   else if (viewState.kind === "loading") renderLoading(viewState.city);
   else if (viewState.kind === "error") renderError(viewState.city);
   else renderNoCity();
+  renderRamadanTimetableLink();
   renderAyah();
   statusLine.textContent = status.key ? text(status.key) : "";
   statusLine.dataset.state = status.key ? (status.state ?? "info") : "";
@@ -959,6 +977,7 @@ async function initialize(): Promise<void> {
   } catch {
     /* Start without a city when legacy storage is unavailable. */
   }
+  await nameSavedPlace();
   extensionSettings = await migrateLegacySettings(legacyCity, locale);
   locale = extensionSettings.locale;
   applyLocale();

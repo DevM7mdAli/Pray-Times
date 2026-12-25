@@ -3,16 +3,18 @@ import arLanding from "./locales/ar/landing.json";
 import arToday from "./locales/ar/today.json";
 import arLocation from "./locales/ar/location.json";
 import arQibla from "./locales/ar/qibla.json";
+import arRamadan from "./locales/ar/ramadan.json";
 import enCommon from "./locales/en/common.json";
 import enLanding from "./locales/en/landing.json";
 import enToday from "./locales/en/today.json";
 import enLocation from "./locales/en/location.json";
 import enQibla from "./locales/en/qibla.json";
+import enRamadan from "./locales/en/ramadan.json";
 
 /** Where the language preference has been stored since before i18next. */
 export const LOCALE_STORAGE_KEY = "pray-times:landing-locale";
 
-export const NAMESPACES = ["common", "landing", "today", "location", "qibla"] as const;
+export const NAMESPACES = ["common", "landing", "today", "location", "qibla", "ramadan"] as const;
 
 export const DEFAULT_NAMESPACE = "common";
 
@@ -23,6 +25,7 @@ export const resources = {
     today: arToday,
     location: arLocation,
     qibla: arQibla,
+    ramadan: arRamadan,
   },
   en: {
     common: enCommon,
@@ -30,5 +33,6 @@ export const resources = {
     today: enToday,
     location: enLocation,
     qibla: enQibla,
+    ramadan: enRamadan,
   },
 } as const;

@@ -1,11 +1,13 @@
-import { Link } from "react-router";
+import clsx from "clsx";
+import { Link, useLocation } from "react-router";
 import { useTranslation } from "react-i18next";
 import { useToggleLocale } from "../../../i18n/useLocale";
 import { EXTENSION_URL, ICON_URL } from "../../../lib/urls";
-import { HOME_ROUTE } from "../../../routes";
+import { HOME_ROUTE, RAMADAN_ROUTE, TODAY_ROUTE } from "../../../routes";
 
 export function TodayHeader() {
-  const { t } = useTranslation(["today", "common"]);
+  const { t } = useTranslation(["today", "common", "ramadan"]);
+  const onRamadan = useLocation().pathname.startsWith(RAMADAN_ROUTE.slice(0, -1));
   const toggleLocale = useToggleLocale();
 
   return (
@@ -30,8 +32,18 @@ export function TodayHeader() {
         >
           {t("back")}
         </Link>
+        <Link
+          className={clsx(
+            "text-muted no-underline hover:text-nur",
+            // No room beside the brand; the today page links to it under the schedule.
+            !onRamadan && "max-mobile:hidden"
+          )}
+          to={onRamadan ? TODAY_ROUTE : RAMADAN_ROUTE}
+        >
+          {onRamadan ? t("ramadan:todayLink") : t("ramadan:title")}
+        </Link>
         <a
-          className="rounded-full border border-raml/[0.42] px-[15px] py-2.5 text-raml no-underline max-mobile:hidden"
+          className="rounded-full border border-raml/[0.42] px-[15px] py-2.5 text-raml no-underline max-tablet:hidden"
           href={EXTENSION_URL}
           target="_blank"
           rel="noreferrer"

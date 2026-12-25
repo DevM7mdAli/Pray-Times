@@ -136,11 +136,14 @@ export async function readStoredPrayerDay(
     // checked too rather than trusting the id alone.
     day.city?.latitude !== city.latitude ||
     day.city?.longitude !== city.longitude ||
+    day.city?.timeZone !== city.timeZone ||
     day.method?.id !== prayerMethodForCity(city).id
   ) {
     return undefined;
   }
-  return day;
+  // Named as the place is now, since a detected one can be named after the day
+  // was stored.
+  return { ...day, city };
 }
 
 /** The place the reader has chosen, whether bundled or saved by search. */

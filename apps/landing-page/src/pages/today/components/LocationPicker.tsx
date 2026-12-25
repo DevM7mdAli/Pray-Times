@@ -1,18 +1,30 @@
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { CITIES, cityFromCoordinates, cityName, type PlaceSuggestion } from "@pray-times/core";
 import { useDebouncedValue } from "../../../hooks/useDebouncedValue";
 import { useLocale } from "../../../i18n/useLocale";
+import { withPlaceName } from "../../../lib/place-names";
 import { MIN_SEARCH_LENGTH, placesQuery } from "../../../queries/places";
 import { usePreferences } from "../../../stores/preferences";
 
 type DetectState = "idle" | "detecting" | "denied" | "failed" | "unsupported";
 
-export function LocationPicker() {
+export function LocationPicker({
+  shownCityId,
+  onPick,
+}: {
+  /**
+   * The city on screen when it is not the reader's own, as from a shared link.
+   * Empty when none is chosen yet, so that any option counts as a choice.
+   */
+  shownCityId?: string;
+  /** Called after the reader picks a place, even the one they already had. */
+  onPick?: () => void;
+} = {}) {
   const cityId = usePreferences((state) => state.cityId);
   const savedCities = usePreferences((state) => state.savedCities);
-  const onSelect = usePreferences((state) => state.selectCity);
+  const selectCity = usePreferences((state) => state.selectCity);
   const onSave = usePreferences((state) => state.savePlace);
   const { t } = useTranslation(["location", "common"]);
   const locale = useLocale();
@@ -30,6 +42,21 @@ export function LocationPicker() {
   const searching = long && (term !== trimmed || search.isFetching);
   const failed = long && !searching && search.isError;
 
+  // A position can arrive after the reader has left. The place is still theirs,
+  // but the page that asked is gone and must not be told to navigate.
+  const mounted = useRef(false);
+  useEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+    };
+  }, []);
+
+  const onSelect = (id: string) => {
+    selectCity(id);
+    if (mounted.current) onPick?.();
+  };
+
   const detect = () => {
     if (!("geolocation" in navigator)) {
       setDetectState("unsupported");
@@ -37,19 +64,16 @@ export function LocationPicker() {
     }
     setDetectState("detecting");
     navigator.geolocation.getCurrentPosition(
-      (position) => {
+      async (position) => {
         try {
-          const place = cityFromCoordinates({
+          const detected = cityFromCoordinates({
             latitude: position.coords.latitude,
             longitude: position.coords.longitude,
             // The device's own zone is the anchor; the provider must agree with
             // it or the response is rejected like any other.
             timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
-            // A saved place carries both names, so it stays readable after the
-            // reader switches language.
-            nameAr: t("detectedName", { lng: "ar" }),
-            nameEn: t("detectedName", { lng: "en" }),
           });
+          const place = await withPlaceName(detected);
           onSave(place);
           onSelect(place.id);
           setDetectState("idle");
@@ -78,10 +102,15 @@ export function LocationPicker() {
         <span>{t("common:city")}</span>
         <select
           className="min-h-[54px] w-full rounded-15 border border-nur/[0.18] bg-layl-soft px-[17px] font-body text-15 font-bold text-nur"
-          value={cityId}
+          value={shownCityId ?? cityId}
           onChange={(event) => onSelect(event.target.value)}
           aria-label={t("selectCity")}
         >
+          {shownCityId === "" ? (
+            <option value="" disabled>
+              {t("selectCity")}
+            </option>
+          ) : null}
           <optgroup label={t("presets")}>
             {CITIES.map((option) => (
               <option key={option.id} value={option.id}>

@@ -27,7 +27,12 @@ function cachedDay(city: City, date: string): PrayerDay | undefined {
   }
 }
 
-export function prayerDayQuery(city: City, date: string) {
+/**
+ * `persist: false` is for a place the reader is only visiting, as from a shared
+ * link: the offline copy is keyed by city alone, so writing one calculated by
+ * the link's method would replace the reader's own.
+ */
+export function prayerDayQuery(city: City, date: string, { persist = true } = {}) {
   return queryOptions({
     // The method is part of the key because two methods give the same city
     // different times, and the cache check keys on it too.
@@ -41,6 +46,7 @@ export function prayerDayQuery(city: City, date: string) {
     ],
     queryFn: async () => {
       const day = await fetchPrayerDay(city, { date });
+      if (!persist) return day;
       try {
         cachePrayerDay(localStorage, day);
       } catch {

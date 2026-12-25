@@ -34,6 +34,7 @@ import {
   writeStoredPrayerDay,
   writeStoredSchedule,
 } from "./extension-state.js";
+import { nameSavedPlace } from "./place-names.js";
 
 const RECONCILE_ALARM = "pray-times:reconcile";
 const RETRY_ALARM = "pray-times:retry";
@@ -293,6 +294,7 @@ async function sendTestNotification(): Promise<void> {
 }
 
 async function start(): Promise<void> {
+  await nameSavedPlace();
   await reconcileSchedule();
   await refreshBadge();
 }

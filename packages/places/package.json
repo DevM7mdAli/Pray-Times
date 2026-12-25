@@ -1,0 +1,13 @@
+{
+  "name": "@pray-times/places",
+  "private": true,
+  "version": "0.1.0",
+  "description": "The towns a detected position is named from, and the script that builds the list.",
+  "type": "module",
+  "exports": {
+    "./places.json": "./places.json"
+  },
+  "dependencies": {
+    "@pray-times/core": "workspace:*"
+  }
+}

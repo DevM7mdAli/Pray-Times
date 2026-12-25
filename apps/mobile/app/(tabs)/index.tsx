@@ -12,6 +12,7 @@ import {
   formatPrayerTime,
   formatRemainingTime,
   iqamahTimeFor,
+  isRamadanSeason,
   nextPrayerFor,
   prayerNameForCity,
   sunriseName,
@@ -158,10 +159,28 @@ export default function TodayScreen() {
             </Card>
           ) : null}
 
+          {isRamadanSeason(day) ? (
+            <Pressable
+              accessibilityRole="link"
+              className="rounded-15 border-nur/15 bg-layl-soft flex-row items-center justify-between border p-4"
+              onPress={() => router.push("/ramadan")}
+            >
+              <Text className="text-17 text-nur font-bold">{t("ramadanTimetable")}</Text>
+              <Text
+                accessibilityElementsHidden
+                className="text-raml"
+                contentDirection="ltr"
+                importantForAccessibility="no"
+              >
+                {isRtl ? "‹" : "›"}
+              </Text>
+            </Pressable>
+          ) : null}
+
           <Card className="gap-4">
             <View className="flex-row items-end justify-between gap-4">
               <View className="gap-1">
-                <Text className="text-13 text-muted">{cityName(day.city, preferences.locale)}</Text>
+                <Text className="text-13 text-muted">{cityName(city, preferences.locale)}</Text>
                 <Text className="text-22 text-nur font-bold">{t("schedule")}</Text>
               </View>
               <Text className="text-11 text-muted">

@@ -58,6 +58,8 @@ async function buildTarget(target: ExtensionTarget, base: Manifest): Promise<voi
     ),
     cp(sharedStyles, path.join(targetRoot, "styles.css")),
     cp(path.join(extensionRoot, "src", "popup.html"), path.join(targetRoot, "popup.html")),
+    // Read by both the popup and the background, so neither bundle carries it.
+    cp(path.join(root, "packages", "places", "places.json"), path.join(targetRoot, "places.json")),
     cp(path.join(extensionRoot, "_locales"), path.join(targetRoot, "_locales"), {
       recursive: true,
     }),

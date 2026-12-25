@@ -13,7 +13,7 @@ import {
 } from "@pray-times/core";
 import { Card } from "../../../components/Card";
 import { useLocale } from "../../../i18n/useLocale";
-import { usePreferences } from "../../../stores/preferences";
+import { usePreferences, useSelectedCity } from "../../../stores/preferences";
 
 const ROW = "grid min-h-[57px] grid-cols-[14px_1fr_auto] items-center gap-3";
 
@@ -29,13 +29,14 @@ export function ScheduleCard({
 }) {
   const { t } = useTranslation("today");
   const locale = useLocale();
+  const city = useSelectedCity();
   const iqamahByCity = usePreferences((state) => state.iqamahByCity);
 
   return (
     <Card className="bg-layl-soft/[0.72] p-7.5" aria-labelledby="today-schedule-title">
       <div className="mb-4 flex items-end justify-between gap-6 max-mobile:flex-col max-mobile:items-start max-mobile:gap-2">
         <div>
-          <p className="m-0 text-[12px] text-muted">{cityName(day.city, locale)}</p>
+          <p className="m-0 text-[12px] text-muted">{cityName(city, locale)}</p>
           <h2 className="m-0 mt-0.75 font-display text-2xl font-bold" id="today-schedule-title">
             {t("schedule")}
           </h2>

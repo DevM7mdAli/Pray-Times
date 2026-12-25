@@ -56,7 +56,8 @@ export function VerificationPanel({
             {formatUpdatedAt(day.fetchedAt, day.city.timeZone, locale)}
           </dd>
         </div>
-        <div className="grid gap-0.75">
+        {/* The select is as wide as its longest option, so its column has to be allowed to shrink. */}
+        <div className="grid min-w-0 max-w-full grid-cols-1 gap-0.75">
           <dt className="text-11 text-muted">
             <label htmlFor="method-select">
               {locale === "ar" ? "طريقة الحساب" : "Calculation"}

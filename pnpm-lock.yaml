@@ -107,6 +107,9 @@ importers:
       '@pray-times/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@pray-times/places':
+        specifier: workspace:*
+        version: link:../../packages/places
     devDependencies:
       '@pray-times/tailwind-preset':
         specifier: workspace:*
@@ -126,6 +129,9 @@ importers:
       '@pray-times/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@pray-times/places':
+        specifier: workspace:*
+        version: link:../../packages/places
       '@tanstack/react-query':
         specifier: ^5.101.4
         version: 5.101.4(react@19.2.8)
@@ -187,6 +193,9 @@ importers:
       '@pray-times/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@pray-times/places':
+        specifier: workspace:*
+        version: link:../../packages/places
       '@react-native-community/netinfo':
         specifier: 12.0.1
         version: 12.0.1(react-native@0.86.2(@babel/core@7.29.7(supports-color@10.2.2))(@react-native/metro-config@0.86.2(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2))(@types/react@19.2.17)(react@19.2.3)(supports-color@10.2.2))(react@19.2.3)
@@ -327,6 +336,12 @@ importers:
       zod:
         specifier: ^4.3.6
         version: 4.4.3
+
+  packages/places:
+    dependencies:
+      '@pray-times/core':
+        specifier: workspace:*
+        version: link:../core
 
   packages/tailwind-preset: {}
 
