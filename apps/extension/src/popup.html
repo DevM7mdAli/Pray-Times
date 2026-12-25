@@ -132,9 +132,18 @@
         </div>
       </section>
 
-      <p class="mx-0.5 mb-0 mt-[15px] text-xs text-muted" id="date-line" aria-live="polite">
-        اختر مدينة لعرض مواقيت اليوم
-      </p>
+      <div class="mx-0.5 mt-[15px] flex items-baseline justify-between gap-3 text-xs">
+        <p class="m-0 text-muted" id="date-line" aria-live="polite">اختر مدينة لعرض مواقيت اليوم</p>
+        <a
+          class="-my-1 flex-none py-1 text-raml underline decoration-raml/40 underline-offset-4 hover:decoration-raml"
+          id="ramadan-timetable-link"
+          target="_blank"
+          rel="noreferrer"
+          data-i18n="ramadanTimetable"
+          hidden
+          >إمساكية رمضان</a
+        >
+      </div>
       <p
         class="mx-0.5 mb-0 mt-0.75 min-h-5 text-xs text-raml data-[state=error]:text-fajr-pale"
         id="status-line"

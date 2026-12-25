@@ -9,9 +9,9 @@ import { queryClient } from "./app/queryClient";
 const root = document.getElementById("root");
 if (!root) throw new Error("Missing application root");
 
-// Both index.html and today/index.html load this same entry, so the two
-// pages share one router, one Query client, and one JS chunk — see
-// AppRouter's comment for why both HTML files still exist as static entries.
+// index.html, today/index.html and ramadan/index.html load this same entry, so
+// the pages share one router, one Query client, and one JS chunk — see
+// AppRouter's comment for why the HTML files still exist as static entries.
 createRoot(root).render(
   <StrictMode>
     <QueryClientProvider client={queryClient}>

@@ -63,6 +63,7 @@
     stroke-linecap: round;
     stroke-linejoin: round;
   }
+  a:focus-visible,
   button:focus-visible,
   select:focus-visible {
     outline: 2px solid theme("colors.raml.DEFAULT");

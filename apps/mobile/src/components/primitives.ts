@@ -1,4 +1,4 @@
-import { createElement, type ComponentType } from "react";
+import { createElement, type ComponentType, type Ref } from "react";
 import {
   Pressable as NativePressable,
   ScrollView as NativeScrollView,
@@ -92,7 +92,7 @@ export const Pressable = createStyled(NativePressable as ComponentType<Pressable
 export const SafeAreaView = createStyled(NativeSafeAreaView as ComponentType<SafeAreaViewProps>, {
   className: "style",
 });
-export const ScrollView = createStyled(NativeScrollView as ComponentType<ScrollViewProps>, {
-  className: "style",
-  contentContainerClassName: "contentContainerStyle",
-});
+export const ScrollView = createStyled(
+  NativeScrollView as ComponentType<ScrollViewProps & { ref?: Ref<NativeScrollView> }>,
+  { className: "style", contentContainerClassName: "contentContainerStyle" }
+);

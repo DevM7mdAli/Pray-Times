@@ -9,6 +9,7 @@ A browser extension and web dashboard that show the next prayer in any selected 
 - Opt-in prayer notifications scheduled by a background service worker, with per-prayer controls and duplicate protection.
 - Sunrise shown alongside the prayers, marking where the Fajr window closes.
 - A Ramadan mode that appears on its own, counting down to imsak and then to iftar.
+- A Ramadan timetable (imsakiyya) at `/ramadan/` and in the mobile app: thirty days for any city, printable on one page, with a choice of first day for places that follow a local moon sighting.
 - A qibla compass on the dashboard, computed from fixed coordinates without asking for your location.
 - Any city in the world: a curated offline catalog of Saudi cities, place search, and opt-in location detection — each pinned to fixed coordinates before a time is shown.
 - The calculation authority a country follows, chosen automatically and overridable per place.
@@ -150,11 +151,13 @@ serving them for the wrong city.
 
 ## Sunrise, Ramadan, and the qibla
 
-Three things are derived rather than displayed verbatim, and all three live in `@pray-times/core` so the extension and the dashboard cannot disagree.
+Four things are derived rather than displayed verbatim, and all of them live in `@pray-times/core` so the extension and the dashboard cannot disagree.
 
 **Sunrise** closes the Fajr window. The provider already returns it, and `dayTimeline` places it by its own clock time rather than assuming it follows Fajr. It is deliberately not a `PrayerKey`, so it never becomes notifiable or enters a notification schedule. Sunrise and imsak are both parsed leniently: a provider that omits or mangles them loses only that row, never the verified prayer times.
 
 **Ramadan mode** is decided by the Hijri month _number_, never the month name, so it does not depend on the provider's transliteration. `fastingStatusFor` reports suhoor until imsak, fasting until Maghrib, and completed after that. Once the fast is complete no countdown to tomorrow's suhoor is shown, because that time is not in the day the app has verified. When the provider omits imsak, Fajr closes suhoor instead.
+
+**The Ramadan timetable** is laid out by `ramadanTimetable` from verified months, and gives nothing rather than a month with gaps. It always has thirty rows, because the length of the month is only known on the 29th evening. The provider applies Umm Al-Qura's later Ramadan Isha only on the days its own calendar counts, so core extends it to a 30th day or a shifted start. The chosen first day affects the timetable only: the suhoor and iftar countdown, alerts, and widgets still follow the calculated calendar.
 
 **The qibla** is the initial great-circle bearing from the city's fixed coordinates to the Kaaba — no provider call, no geolocation prompt, no permission. The compass is north-up by default; "Align with my device" asks for device-orientation access, which iOS grants only from that tap. Standing at the Haram reports no bearing at all, since a direction there would be noise.
 

@@ -71,6 +71,7 @@ export const EXTENSION_COPY = {
     verificationDetail: "نرفض النتيجة إذا اختلف التاريخ أو الإحداثيات أو المنطقة الزمنية",
     accuracyNote: "قد تختلف المواقيت المحسوبة دقائق عن إعلان المسجد أو الجهة المحلية.",
     ramadanKicker: "رمضان",
+    ramadanTimetable: "إمساكية رمضان",
     suhoorLabel: "يتبقى على الإمساك",
     iftarLabel: "يتبقى على الإفطار",
     fastCompleted: "تقبل الله صيامكم",
@@ -174,6 +175,7 @@ export const EXTENSION_COPY = {
     accuracyNote:
       "Calculated times can differ by minutes from a mosque or local authority announcement.",
     ramadanKicker: "RAMADAN",
+    ramadanTimetable: "Ramadan timetable",
     suhoorLabel: "Until imsak",
     iftarLabel: "Until iftar",
     fastCompleted: "May your fast be accepted",

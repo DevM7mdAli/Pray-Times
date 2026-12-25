@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { useQueries, useQuery } from "@tanstack/react-query";
+import { queryOptions, useQueries, useQuery, type UseQueryResult } from "@tanstack/react-query";
 import {
   ProviderError,
   VerificationError,
@@ -10,12 +10,16 @@ import {
   localYearMonth,
   parsePrayerDay,
   prayerMethodForCity,
+  ramadanMonthsFor,
   randomAyahNumber,
   searchPlaces,
   type City,
   type PrayerDay,
+  type RamadanStart,
+  type YearMonth,
 } from "@pray-times/core";
 import { extractUpcomingDays } from "./calendar-store";
+import { collectMonths, ramadanStateFor } from "./ramadan";
 import { loadPrayerMonth } from "./repository";
 
 function cityAnchor(city: City) {
@@ -38,22 +42,25 @@ function ensurePrayerMonth(days: PrayerDay[]): PrayerDay[] {
   return verified;
 }
 
+function prayerMonthQuery(city: City, { year, month }: YearMonth) {
+  return queryOptions({
+    queryKey: ["prayer-month", ...cityAnchor(city), year, month] as const,
+    queryFn: () => loadPrayerMonth(city, year, month),
+    select: ensurePrayerMonth,
+    staleTime: 6 * 60 * 60_000,
+    meta: { persist: true },
+  });
+}
+
 export function usePrayerDays(city: City, now: Date) {
   const todayDate = localDateFor(city.timeZone, now);
   const tomorrowDate = addDaysToLocalDate(todayDate, 1);
   const currentYM = localYearMonth(todayDate);
   const tomorrowYM = localYearMonth(tomorrowDate);
   const nextYM = addMonthsToYearMonth(currentYM.year, currentYM.month, 1);
-  const anchor = cityAnchor(city);
 
   const [currentMonth, nextMonth] = useQueries({
-    queries: [currentYM, nextYM].map(({ year, month }) => ({
-      queryKey: ["prayer-month", ...anchor, year, month] as const,
-      queryFn: () => loadPrayerMonth(city, year, month),
-      select: ensurePrayerMonth,
-      staleTime: 6 * 60 * 60_000,
-      meta: { persist: true },
-    })),
+    queries: [currentYM, nextYM].map((yearMonth) => prayerMonthQuery(city, yearMonth)),
   });
 
   const upcomingDays = useMemo(
@@ -78,6 +85,7 @@ export function usePrayerDays(city: City, now: Date) {
   const today = {
     data: todayData,
     isPending: currentMonth!.isPending && !todayData,
+    isPaused: currentMonth!.isPaused,
     isFetching: currentMonth!.isFetching,
     isError: currentMonth!.isError && !todayData,
     error: currentMonth!.error,
@@ -94,6 +102,37 @@ export function usePrayerDays(city: City, now: Date) {
   };
 
   return { today, tomorrow, upcomingDays, todayDate, tomorrowDate };
+}
+
+function combineMonths(results: UseQueryResult<PrayerDay[]>[]) {
+  return {
+    ...collectMonths(results),
+    refetch: () => Promise.all(results.map((result) => result.refetch())),
+  };
+}
+
+/**
+ * The timetable for the Ramadan nearest `today`.
+ *
+ * The months go through the same query as the daily times, so opening this ahead
+ * of Ramadan fills the cache those screens will read, and it works offline after.
+ */
+export function useRamadanTimetable(
+  city: City,
+  today: PrayerDay | undefined,
+  start: RamadanStart | undefined
+) {
+  const months = useMemo(() => (today && ramadanMonthsFor(today)) ?? [], [today]);
+  const { days, isLoading, hasEveryMonth, refetch } = useQueries({
+    queries: months.map((yearMonth) => prayerMonthQuery(city, yearMonth)),
+    combine: combineMonths,
+  });
+  const state = useMemo(
+    () => ramadanStateFor({ days, isLoading, hasEveryMonth }, start),
+    [days, hasEveryMonth, isLoading, start]
+  );
+
+  return { state, refetch };
 }
 
 export function useAyah(number: number) {

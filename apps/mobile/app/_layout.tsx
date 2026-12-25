@@ -105,6 +105,10 @@ function HydrationGate() {
           name="places"
           options={{ animation: isRtl ? "slide_from_left" : "slide_from_right" }}
         />
+        <Stack.Screen
+          name="ramadan"
+          options={{ animation: isRtl ? "slide_from_left" : "slide_from_right" }}
+        />
       </Stack>
     </>
   );

@@ -1,7 +1,10 @@
+import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
+import { isRamadanSeason } from "@pray-times/core";
 import { SiteFooter } from "../../components/SiteFooter";
 import { usePrayerDays } from "../../hooks/usePrayerDays";
 import { useDocumentLocale } from "../../i18n/useLocale";
+import { RAMADAN_ROUTE } from "../../routes";
 import { QiblaCompass } from "./components/QiblaCompass";
 import { TodayHeader } from "./components/TodayHeader";
 import { AyahPanel } from "./sections/AyahPanel";
@@ -15,7 +18,7 @@ import { VerificationPanel } from "./sections/VerificationPanel";
 import { WebAlertsPanel } from "./sections/WebAlertsPanel";
 
 export function TodayPage() {
-  const { t } = useTranslation("today");
+  const { t } = useTranslation(["today", "ramadan"]);
   const { city, day, next, nextDay, fasting, status, retry } = usePrayerDays();
 
   useDocumentLocale({ title: t("documentTitle") });
@@ -36,6 +39,13 @@ export function TodayPage() {
               <NextPrayerCard day={day} next={next} nextDay={nextDay} />
               <ScheduleCard day={day} next={next} isNextToday={nextDay === day} />
             </div>
+            {isRamadanSeason(day) ? (
+              <p className="mb-0 mt-4">
+                <Link className="text-raml underline underline-offset-4" to={RAMADAN_ROUTE}>
+                  {t("ramadan:title")}
+                </Link>
+              </p>
+            ) : null}
             <IqamahSettingsPanel day={day} />
           </>
         ) : (

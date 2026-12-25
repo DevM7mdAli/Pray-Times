@@ -1,49 +1,26 @@
 import { getLocales } from "expo-localization";
 import { create } from "zustand";
 import { createJSONStorage, persist, type StateStorage } from "zustand/middleware";
-import { z } from "zod";
 import {
   CITIES,
   PRAYER_KEYS,
-  SUPPORTED_LOCALES,
-  citySchema,
   cityWithMethod,
-  iqamahSettingsByCitySchema,
-  isPrayerMethodId,
   resolveCity,
   type City,
   type IqamahTimeSetting,
   type PrayerKey,
   type PrayerMethodId,
+  type RamadanStart,
   type SupportedLocale,
 } from "@pray-times/core";
 import { appStorage } from "@/lib/storage";
+import {
+  preferencesDataSchema,
+  preferencesEnvelopeSchema,
+  type PreferencesData,
+} from "@/store/preferences-schema";
 
-const enabledPrayersSchema = z.object({
-  Fajr: z.boolean(),
-  Dhuhr: z.boolean(),
-  Asr: z.boolean(),
-  Maghrib: z.boolean(),
-  Isha: z.boolean(),
-});
-
-const preferencesDataSchema = z.object({
-  locale: z.enum(SUPPORTED_LOCALES),
-  cityId: z.string().min(1),
-  savedCities: z.array(citySchema),
-  methodOverrides: z.record(
-    z.string().min(1),
-    z
-      .number()
-      .int()
-      .refine((value): value is PrayerMethodId => isPrayerMethodId(value))
-  ),
-  iqamahByCity: iqamahSettingsByCitySchema.default({}),
-  enabledPrayers: enabledPrayersSchema,
-  notificationsEnabled: z.boolean(),
-});
-
-export type PreferencesData = z.infer<typeof preferencesDataSchema>;
+export type { PreferencesData };
 
 export const PREFERENCES_STORAGE_KEY = "pray-times:mobile-preferences:v1";
 
@@ -57,6 +34,7 @@ type PreferencesStore = PreferencesData & {
   setIqamahSetting: (cityId: string, key: PrayerKey, setting?: IqamahTimeSetting) => void;
   setPrayerEnabled: (key: PrayerKey, enabled: boolean) => void;
   setNotificationsEnabled: (enabled: boolean) => void;
+  setRamadanStart: (start: RamadanStart) => void;
 };
 
 const ALL_PRAYERS_ENABLED: Record<PrayerKey, boolean> = {
@@ -81,15 +59,13 @@ const initialPreferences: PreferencesData = {
   notificationsEnabled: false,
 };
 
-const envelopeSchema = z.object({ state: preferencesDataSchema, version: z.number().int() });
-
 /** Zustand does not validate JSON persistence itself; reject corrupt or stale state at the boundary. */
 const validatedStorage: StateStorage = {
   async getItem(name) {
     try {
       const raw = await appStorage.getItem(name);
       if (!raw) return null;
-      const parsed = envelopeSchema.safeParse(JSON.parse(raw));
+      const parsed = preferencesEnvelopeSchema.safeParse(JSON.parse(raw));
       return parsed.success ? JSON.stringify(parsed.data) : null;
     } catch {
       return null;
@@ -134,6 +110,7 @@ export const usePreferencesStore = create<PreferencesStore>()(
       setPrayerEnabled: (key, enabled) =>
         set((state) => ({ enabledPrayers: { ...state.enabledPrayers, [key]: enabled } })),
       setNotificationsEnabled: (notificationsEnabled) => set({ notificationsEnabled }),
+      setRamadanStart: (ramadanStart) => set({ ramadanStart }),
     }),
     {
       name: PREFERENCES_STORAGE_KEY,
@@ -147,6 +124,7 @@ export const usePreferencesStore = create<PreferencesStore>()(
         iqamahByCity: state.iqamahByCity,
         enabledPrayers: state.enabledPrayers,
         notificationsEnabled: state.notificationsEnabled,
+        ramadanStart: state.ramadanStart,
       }),
       migrate: (persisted) => {
         const parsed = preferencesDataSchema.safeParse(persisted);
@@ -166,7 +144,7 @@ export async function readPersistedPreferences(): Promise<PreferencesData> {
   try {
     const raw = await appStorage.getItem(PREFERENCES_STORAGE_KEY);
     if (!raw) return initialPreferences;
-    const parsed = envelopeSchema.safeParse(JSON.parse(raw));
+    const parsed = preferencesEnvelopeSchema.safeParse(JSON.parse(raw));
     return parsed.success ? parsed.data.state : initialPreferences;
   } catch {
     return initialPreferences;
