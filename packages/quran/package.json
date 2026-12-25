@@ -1,0 +1,17 @@
+{
+  "name": "@pray-times/quran",
+  "private": true,
+  "version": "0.1.0",
+  "description": "The Quran from the Tanzil Project with an English translation, one file per surah, and the script that builds them.",
+  "type": "module",
+  "exports": {
+    "./surah-list.json": "./surah-list.json",
+    "./surahs": {
+      "types": "./surahs/index.d.ts",
+      "default": "./surahs/index.js"
+    }
+  },
+  "dependencies": {
+    "@pray-times/core": "workspace:*"
+  }
+}

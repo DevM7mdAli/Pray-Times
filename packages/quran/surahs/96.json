@@ -1,0 +1,110 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 96,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+      "en": "Read in the name of your Lord Who created,"
+    },
+    {
+      "ar": "خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ",
+      "en": "created man from a clinging clot."
+    },
+    {
+      "ar": "ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ",
+      "en": "Read, and your Lord is the Most Generous,"
+    },
+    {
+      "ar": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+      "en": "Who taught by the pen,"
+    },
+    {
+      "ar": "عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ",
+      "en": "taught man what he did not know[^1].",
+      "notes": [
+        "These five verses (1-5) are the first ever verses revealed of the Qur’an. The Prophet (ﷺ) was retreating at a cave in the outskirts of Makkah when the angel Gabriel appeared before him, and ordered him to read. Since the Prophet (ﷺ) was unlettered, he would respond, “I cannot read.” Gabriel would then squeeze him tightly and order him again to read. Ultimately, Gabriel said to him: “Read in the name of your Lord …”."
+      ]
+    },
+    {
+      "ar": "كَلَّآ إِنَّ ٱلْإِنسَٰنَ لَيَطْغَىٰٓ",
+      "en": "Indeed, man transgresses"
+    },
+    {
+      "ar": "أَن رَّءَاهُ ٱسْتَغْنَىٰٓ",
+      "en": "when he deems himself to be self-sufficient."
+    },
+    {
+      "ar": "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ",
+      "en": "Indeed, to your Lord is the return."
+    },
+    {
+      "ar": "أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ",
+      "en": "Have you seen the one who prevents[^1]",
+      "notes": [
+        "i.e., Abu Jahl was a pagan leader of the Makkah who was an arch-enemy of Islam."
+      ]
+    },
+    {
+      "ar": "عَبْدًا إِذَا صَلَّىٰٓ",
+      "en": "a slave [of Allah] from praying[^1]?",
+      "notes": [
+        "Abu Jahl abused the Prophet (ﷺ) when he prayed in the Holy Mosque."
+      ]
+    },
+    {
+      "ar": "أَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ",
+      "en": "What if this [slave] is rightly guided,"
+    },
+    {
+      "ar": "أَوْ أَمَرَ بِٱلتَّقْوَىٰٓ",
+      "en": "and enjoins righteousness?"
+    },
+    {
+      "ar": "أَرَءَيْتَ إِن كَذَّبَ وَتَوَلَّىٰٓ",
+      "en": "What if he [the forbidder] denies and turns away[^1]?",
+      "notes": [
+        "i.e., turns away from what the Prophet (ﷺ) brought. Does he not fear Allah?"
+      ]
+    },
+    {
+      "ar": "أَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
+      "en": "Does he not know that Allah sees all?"
+    },
+    {
+      "ar": "كَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًۢا بِٱلنَّاصِيَةِ",
+      "en": "No indeed; if he does not desist, We will surely drag him by the forelock[^1] –",
+      "notes": [
+        "To the Hellfire."
+      ]
+    },
+    {
+      "ar": "نَاصِيَةٍ كَٰذِبَةٍ خَاطِئَةٍ",
+      "en": "a lying, sinful forelock[^1].",
+      "notes": [
+        "It alludes to the frontal lobe of the brain, where reasoning is processed."
+      ]
+    },
+    {
+      "ar": "فَلْيَدْعُ نَادِيَهُۥ",
+      "en": "So let him call his associates;"
+    },
+    {
+      "ar": "سَنَدْعُ ٱلزَّبَانِيَةَ",
+      "en": "We will call the wardens of Hellfire[^1].",
+      "notes": [
+        "i.e., the coarse, rigorous, and harsh angels assigned for the Hellfire."
+      ]
+    },
+    {
+      "ar": "كَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب ۩",
+      "en": "No indeed; do not obey him, but prostrate and draw near [to Allah]."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 597
+    }
+  ]
+}

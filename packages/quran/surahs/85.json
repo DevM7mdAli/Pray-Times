@@ -1,0 +1,110 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 85,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "وَٱلسَّمَآءِ ذَاتِ ٱلْبُرُوجِ",
+      "en": "By the sky full of constellations,"
+    },
+    {
+      "ar": "وَٱلْيَوْمِ ٱلْمَوْعُودِ",
+      "en": "and by the promised Day,"
+    },
+    {
+      "ar": "وَشَاهِدٍ وَمَشْهُودٍ",
+      "en": "and by the witness and the witnessed,"
+    },
+    {
+      "ar": "قُتِلَ أَصْحَٰبُ ٱلْأُخْدُودِ",
+      "en": "cursed be the makers of the trench[^1],",
+      "notes": [
+        "Those who worked for a tyrannical king and did not allow the people to believe in Allah. Their blind obedience to their ruler incurred upon them the curse of Allah."
+      ]
+    },
+    {
+      "ar": "ٱلنَّارِ ذَاتِ ٱلْوَقُودِ",
+      "en": "the fire full of fuel,"
+    },
+    {
+      "ar": "إِذْ هُمْ عَلَيْهَا قُعُودٌ",
+      "en": "when they sat around it,"
+    },
+    {
+      "ar": "وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِٱلْمُؤْمِنِينَ شُهُودٌ",
+      "en": "and were witnessing what they did to the believers[^1].",
+      "notes": [
+        "After the believers were casted into a trench of fire, they sat around it watching them burn to death. It occurred long before Prophet Muhammad's (ﷺ) time."
+      ]
+    },
+    {
+      "ar": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+      "en": "Their only grievance against them was that they believed in Allah, the All-Mighty, the Praiseworthy,"
+    },
+    {
+      "ar": "ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ شَهِيدٌ",
+      "en": "to Whom belongs the dominion of the heavens and earth, and Allah is Witness over all things."
+    },
+    {
+      "ar": "إِنَّ ٱلَّذِينَ فَتَنُوا۟ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ ثُمَّ لَمْ يَتُوبُوا۟ فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ ٱلْحَرِيقِ",
+      "en": "Indeed, for those who tortured the believing men and women, and then did not repent, there will be the punishment of Hell and the punishment of the burning fire[^1].",
+      "notes": [
+        "Those who burned the believers will be punished with the burning fire in the Hereafter."
+      ]
+    },
+    {
+      "ar": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَهُمْ جَنَّٰتٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ ۚ ذَٰلِكَ ٱلْفَوْزُ ٱلْكَبِيرُ",
+      "en": "But those who believed and did righteous deeds will certainly have gardens under which rivers flow; that is the great triumph."
+    },
+    {
+      "ar": "إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ",
+      "en": "Indeed, your Lord's grip is truly severe."
+    },
+    {
+      "ar": "إِنَّهُۥ هُوَ يُبْدِئُ وَيُعِيدُ",
+      "en": "Indeed, it is He Who originates [the creation] and then resurrects all,"
+    },
+    {
+      "ar": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
+      "en": "and He is the All-Forgiving, the Most Affectionate,"
+    },
+    {
+      "ar": "ذُو ٱلْعَرْشِ ٱلْمَجِيدُ",
+      "en": "the Lord of the Throne, the All-Glorious;"
+    },
+    {
+      "ar": "فَعَّالٌ لِّمَا يُرِيدُ",
+      "en": "He does whatever He wills."
+    },
+    {
+      "ar": "هَلْ أَتَىٰكَ حَدِيثُ ٱلْجُنُودِ",
+      "en": "Has there come to you the story of the forces"
+    },
+    {
+      "ar": "فِرْعَوْنَ وَثَمُودَ",
+      "en": "of Pharaoh and Thamūd?"
+    },
+    {
+      "ar": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍ",
+      "en": "But the disbelievers are in persistent denial,"
+    },
+    {
+      "ar": "وَٱللَّهُ مِن وَرَآئِهِم مُّحِيطٌۢ",
+      "en": "although Allah encompasses them from all sides."
+    },
+    {
+      "ar": "بَلْ هُوَ قُرْءَانٌ مَّجِيدٌ",
+      "en": "But this is a glorious Qur’an,"
+    },
+    {
+      "ar": "فِى لَوْحٍ مَّحْفُوظٍۭ",
+      "en": "[inscribed] in a Preserved Tablet."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 590
+    }
+  ]
+}

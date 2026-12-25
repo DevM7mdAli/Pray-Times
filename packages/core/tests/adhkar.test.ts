@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { adhkarTextParts, findAdhkarChapters, type AdhkarChapter } from "../src/index.js";
+import { footnotedParts, findAdhkarChapters, type AdhkarChapter } from "../src/index.js";
 
 const chapter = (id: string, ar: string, en: string): AdhkarChapter => ({
   id,
@@ -15,7 +15,7 @@ const chapters = [
 const found = (query: string) => findAdhkarChapters(chapters, query).map(({ id }) => id);
 
 test("a text splits at its footnote marks", () => {
-  assert.deepEqual(adhkarTextParts("one[^1] two [3] three[^12]"), [
+  assert.deepEqual(footnotedParts("one[^1] two [3] three[^12]"), [
     { kind: "text", text: "one" },
     { kind: "note", number: 1 },
     { kind: "text", text: " two [3] three" },

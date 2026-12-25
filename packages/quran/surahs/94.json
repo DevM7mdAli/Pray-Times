@@ -1,0 +1,60 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 94,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+      "en": "Have We not reassured your heart for you [O Prophet][^1],",
+      "notes": [
+        "i.e., enlightened and gladdened your heart for receiving the revelation."
+      ]
+    },
+    {
+      "ar": "وَوَضَعْنَا عَنكَ وِزْرَكَ",
+      "en": "and relieved you of your burden[^1]",
+      "notes": [
+        "forgave your previous or future errors, or relieved you of the anxiety you experienced at the beginning of your mission."
+      ]
+    },
+    {
+      "ar": "ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ",
+      "en": "that weighed down your back,"
+    },
+    {
+      "ar": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+      "en": "and raised high your fame for you[^1]?",
+      "notes": [
+        "Allah raised the Prophet's name in numerous ways, such as his name is mentioned twice in the call to prayer five times a day, as well the second call to prayer; at the end of each of the five daily prayers; believers invoke Allah’s blessings upon him and his family; and upon reverting to Islam, his name is mentioned, etc."
+      ]
+    },
+    {
+      "ar": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "en": "For indeed, with hardship comes ease[^1],",
+      "notes": [
+        "In Arabic grammar, if a definite noun is repeated, it is referring to the same thing. However, if an indefinite noun is repeated, it is referring to two different things. So here in this and the coming verse they refer to one hardship (a definite noun) and two eases (an indefinite noun), which manifests Allah’s favors upon His servants even in times of hardships."
+      ]
+    },
+    {
+      "ar": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "en": "indeed, with hardship comes ease."
+    },
+    {
+      "ar": "فَإِذَا فَرَغْتَ فَٱنصَبْ",
+      "en": "So whenever you are free[^1], strive in worship,",
+      "notes": [
+        "Of your duties."
+      ]
+    },
+    {
+      "ar": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+      "en": "and to your Lord [alone] turn in devotion."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 596
+    }
+  ]
+}

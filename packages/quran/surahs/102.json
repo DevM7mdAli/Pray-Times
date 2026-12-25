@@ -1,0 +1,51 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 102,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "أَلْهَىٰكُمُ ٱلتَّكَاثُرُ",
+      "en": "Competition for worldly gains distracts you [from Allah],"
+    },
+    {
+      "ar": "حَتَّىٰ زُرْتُمُ ٱلْمَقَابِرَ",
+      "en": "until you come to your graves."
+    },
+    {
+      "ar": "كَلَّا سَوْفَ تَعْلَمُونَ",
+      "en": "No indeed! You will come to know."
+    },
+    {
+      "ar": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+      "en": "Again no! You will come to know."
+    },
+    {
+      "ar": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ ٱلْيَقِينِ",
+      "en": "No indeed! If only you knew for certain[^1].",
+      "notes": [
+        "The conclusion of this verse, \"...you would not have been distracted from preparing for the Hereafter by wealth and children.\""
+      ]
+    },
+    {
+      "ar": "لَتَرَوُنَّ ٱلْجَحِيمَ",
+      "en": "You will surely see the Blazing Fire,"
+    },
+    {
+      "ar": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ ٱلْيَقِينِ",
+      "en": "then you will surely see it with absolute certainty."
+    },
+    {
+      "ar": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+      "en": "Then on that Day you will surely be asked about your worldly pleasures[^1].",
+      "notes": [
+        "i.e., of health and wealth and other comforts of the worldly life."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 600
+    }
+  ]
+}

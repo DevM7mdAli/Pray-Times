@@ -4,7 +4,7 @@ import { isRamadanSeason } from "@pray-times/core";
 import { SiteFooter } from "../../components/SiteFooter";
 import { usePrayerDays } from "../../hooks/usePrayerDays";
 import { useDocumentLocale } from "../../i18n/useLocale";
-import { ADHKAR_ROUTE, RAMADAN_ROUTE } from "../../routes";
+import { ADHKAR_ROUTE, QURAN_ROUTE, RAMADAN_ROUTE } from "../../routes";
 import { QiblaCompass } from "./components/QiblaCompass";
 import { TodayHeader } from "./components/TodayHeader";
 import { AyahPanel } from "./sections/AyahPanel";
@@ -19,7 +19,7 @@ import { VoluntaryWorship } from "./sections/VoluntaryWorship";
 import { WebAlertsPanel } from "./sections/WebAlertsPanel";
 
 export function TodayPage() {
-  const { t } = useTranslation(["today", "ramadan", "adhkar"]);
+  const { t } = useTranslation(["today", "ramadan", "adhkar", "quran"]);
   const { city, now, day, next, nextDay, fasting, night, status, retry } = usePrayerDays();
 
   useDocumentLocale({ title: t("documentTitle") });
@@ -41,6 +41,9 @@ export function TodayPage() {
               <ScheduleCard day={day} next={next} isNextToday={nextDay === day} />
             </div>
             <p className="mb-0 mt-4 flex flex-wrap gap-x-6 gap-y-2">
+              <Link className="text-raml underline underline-offset-4" to={QURAN_ROUTE}>
+                {t("quran:todayLink")}
+              </Link>
               <Link className="text-raml underline underline-offset-4" to={ADHKAR_ROUTE}>
                 {t("adhkar:todayLink")}
               </Link>

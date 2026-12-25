@@ -1,0 +1,208 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 80,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "عَبَسَ وَتَوَلَّىٰٓ",
+      "en": "He frowned and turned away,"
+    },
+    {
+      "ar": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+      "en": "when the blind man came to him[^1].",
+      "notes": [
+        "Abdullah ibn Um Maktūm, an early Muslim who was blind, came to the Prophet (ﷺ) seeking knowledge and guidance, while the Prophet (ﷺ) was in the middle of a discussion with some leading pagans of Makkah, calling them to Islam. The Prophet (ﷺ) frowned and turned his attention from him. So this Makkan surah was revealed."
+      ]
+    },
+    {
+      "ar": "وَمَا يُدْرِيكَ لَعَلَّهُۥ يَزَّكَّىٰٓ",
+      "en": "How would you know? Perhaps he might be purified[^1],",
+      "notes": [
+        "Through the knowledge he learns from you."
+      ]
+    },
+    {
+      "ar": "أَوْ يَذَّكَّرُ فَتَنفَعَهُ ٱلذِّكْرَىٰٓ",
+      "en": "or he might take heed and benefit from the reminder."
+    },
+    {
+      "ar": "أَمَّا مَنِ ٱسْتَغْنَىٰ",
+      "en": "But as for him who thought himself self-sufficient[^1],",
+      "notes": [
+        "Towards faith. Here it is referring to that influential pagan of the Quraysh whom the Prophet (ﷺ) had hoped would embrace Islam."
+      ]
+    },
+    {
+      "ar": "فَأَنتَ لَهُۥ تَصَدَّىٰ",
+      "en": "you give him your full attention,"
+    },
+    {
+      "ar": "وَمَا عَلَيْكَ أَلَّا يَزَّكَّىٰ",
+      "en": "although you are not to be blamed if he does not purify himself[^1].",
+      "notes": [
+        "The Prophets are only responsible to convey the message, not for people’s guidance."
+      ]
+    },
+    {
+      "ar": "وَأَمَّا مَن جَآءَكَ يَسْعَىٰ",
+      "en": "But as for the one who came to you striving [for purification],"
+    },
+    {
+      "ar": "وَهُوَ يَخْشَىٰ",
+      "en": "while fearing [Allah],"
+    },
+    {
+      "ar": "فَأَنتَ عَنْهُ تَلَهَّىٰ",
+      "en": "you let yourself be distracted from him."
+    },
+    {
+      "ar": "كَلَّآ إِنَّهَا تَذْكِرَةٌ",
+      "en": "No indeed; this is a reminder –"
+    },
+    {
+      "ar": "فَمَن شَآءَ ذَكَرَهُۥ",
+      "en": "so whoever wills may give heed to it –"
+    },
+    {
+      "ar": "فِى صُحُفٍ مُّكَرَّمَةٍ",
+      "en": "on venerable pages,"
+    },
+    {
+      "ar": "مَّرْفُوعَةٍ مُّطَهَّرَةٍۭ",
+      "en": "exalted and purified,"
+    },
+    {
+      "ar": "بِأَيْدِى سَفَرَةٍ",
+      "en": "[preserved] in the hands of angel-scribes,"
+    },
+    {
+      "ar": "كِرَامٍۭ بَرَرَةٍ",
+      "en": "honorable and obedient."
+    },
+    {
+      "ar": "قُتِلَ ٱلْإِنسَٰنُ مَآ أَكْفَرَهُۥ",
+      "en": "Cursed be man; how ungrateful he is[^1]!",
+      "notes": [
+        "i.e., the disbelievers."
+      ]
+    },
+    {
+      "ar": "مِنْ أَىِّ شَىْءٍ خَلَقَهُۥ",
+      "en": "From what did He create him?"
+    },
+    {
+      "ar": "مِن نُّطْفَةٍ خَلَقَهُۥ فَقَدَّرَهُۥ",
+      "en": "He created him from a drop of semen and proportioned him[^1],",
+      "notes": [
+        "His creation, provisions, life span, etc."
+      ]
+    },
+    {
+      "ar": "ثُمَّ ٱلسَّبِيلَ يَسَّرَهُۥ",
+      "en": "then He made the way easy for him[^1];",
+      "notes": [
+        "i.e., the way out of his mothers’ wombs (his birth), or the way to guidance."
+      ]
+    },
+    {
+      "ar": "ثُمَّ أَمَاتَهُۥ فَأَقْبَرَهُۥ",
+      "en": "then He caused him to die and be buried;"
+    },
+    {
+      "ar": "ثُمَّ إِذَا شَآءَ أَنشَرَهُۥ",
+      "en": "then when He wills, He will resurrect him."
+    },
+    {
+      "ar": "كَلَّا لَمَّا يَقْضِ مَآ أَمَرَهُۥ",
+      "en": "No indeed! He has not fulfilled what He commanded him."
+    },
+    {
+      "ar": "فَلْيَنظُرِ ٱلْإِنسَٰنُ إِلَىٰ طَعَامِهِۦٓ",
+      "en": "Let man consider the food he eats:"
+    },
+    {
+      "ar": "أَنَّا صَبَبْنَا ٱلْمَآءَ صَبًّا",
+      "en": "How We pour down rainwater in torrents,"
+    },
+    {
+      "ar": "ثُمَّ شَقَقْنَا ٱلْأَرْضَ شَقًّا",
+      "en": "and cause the soil to split open [for sprouts],"
+    },
+    {
+      "ar": "فَأَنۢبَتْنَا فِيهَا حَبًّا",
+      "en": "and cause grains to grow in it,"
+    },
+    {
+      "ar": "وَعِنَبًا وَقَضْبًا",
+      "en": "as well as grapes and fodder,"
+    },
+    {
+      "ar": "وَزَيْتُونًا وَنَخْلًا",
+      "en": "and olive trees and date palms,"
+    },
+    {
+      "ar": "وَحَدَآئِقَ غُلْبًا",
+      "en": "and dense orchards,"
+    },
+    {
+      "ar": "وَفَٰكِهَةً وَأَبًّا",
+      "en": "and fruits and grass,"
+    },
+    {
+      "ar": "مَّتَٰعًا لَّكُمْ وَلِأَنْعَٰمِكُمْ",
+      "en": "as provision for you and your livestock."
+    },
+    {
+      "ar": "فَإِذَا جَآءَتِ ٱلصَّآخَّةُ",
+      "en": "But when the Deafening Blast[^1] comes,",
+      "notes": [
+        "The piercing Blast; the second Blast for resurrection."
+      ]
+    },
+    {
+      "ar": "يَوْمَ يَفِرُّ ٱلْمَرْءُ مِنْ أَخِيهِ",
+      "en": "on that Day everyone will flee from his brother,"
+    },
+    {
+      "ar": "وَأُمِّهِۦ وَأَبِيهِ",
+      "en": "and from his mother and father,"
+    },
+    {
+      "ar": "وَصَٰحِبَتِهِۦ وَبَنِيهِ",
+      "en": "and from his wife and children."
+    },
+    {
+      "ar": "لِكُلِّ ٱمْرِئٍ مِّنْهُمْ يَوْمَئِذٍ شَأْنٌ يُغْنِيهِ",
+      "en": "On that Day, everyone will have enough concern of his own[^1].",
+      "notes": [
+        "Thus, forgetting all others."
+      ]
+    },
+    {
+      "ar": "وُجُوهٌ يَوْمَئِذٍ مُّسْفِرَةٌ",
+      "en": "On that Day, some faces will be bright,"
+    },
+    {
+      "ar": "ضَاحِكَةٌ مُّسْتَبْشِرَةٌ",
+      "en": "cheerful and rejoicing;"
+    },
+    {
+      "ar": "وَوُجُوهٌ يَوْمَئِذٍ عَلَيْهَا غَبَرَةٌ",
+      "en": "while other faces will be dust-stained on that Day,"
+    },
+    {
+      "ar": "تَرْهَقُهَا قَتَرَةٌ",
+      "en": "covered in darkness."
+    },
+    {
+      "ar": "أُو۟لَٰٓئِكَ هُمُ ٱلْكَفَرَةُ ٱلْفَجَرَةُ",
+      "en": "Such are the disbelievers, the wicked."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 585
+    }
+  ]
+}

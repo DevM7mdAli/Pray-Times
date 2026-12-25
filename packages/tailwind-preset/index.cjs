@@ -63,6 +63,9 @@ module.exports = {
         22: ["22px", { lineHeight: "1.3" }],
         27: ["27px", { lineHeight: "1.15" }],
         29: ["29px", { lineHeight: "1.1" }],
+        // Quran text. The pause marks stand high above the words, so closer
+        // lines would run into them.
+        ayah: ["24px", { lineHeight: "2.65" }],
         // Fluid display scale. Four steps, named by position in the scale —
         // never after the component that happens to use them.
         "display-sm": ["clamp(19px, 2.4vw, 26px)", { lineHeight: "1.65" }],

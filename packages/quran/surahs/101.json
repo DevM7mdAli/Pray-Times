@@ -1,0 +1,69 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 101,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "ٱلْقَارِعَةُ",
+      "en": "The Striking Calamity!"
+    },
+    {
+      "ar": "مَا ٱلْقَارِعَةُ",
+      "en": "What is the Striking Calamity?"
+    },
+    {
+      "ar": "وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ",
+      "en": "How do you know what the Striking Calamity is?"
+    },
+    {
+      "ar": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ",
+      "en": "On that Day people will be like scattered moths[^1],",
+      "notes": [
+        "After having been thrown out of their graves."
+      ]
+    },
+    {
+      "ar": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ",
+      "en": "and the mountains will be like carded wool[^1].",
+      "notes": [
+        "As they disintegrate."
+      ]
+    },
+    {
+      "ar": "فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ",
+      "en": "Then as for the one whose scales of good deeds are heavy"
+    },
+    {
+      "ar": "فَهُوَ فِى عِيشَةٍ رَّاضِيَةٍ",
+      "en": "he will have a pleasant life[^1].",
+      "notes": [
+        "In Paradise."
+      ]
+    },
+    {
+      "ar": "وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ",
+      "en": "But as for the one whose scales of good deeds are light,"
+    },
+    {
+      "ar": "فَأُمُّهُۥ هَاوِيَةٌ",
+      "en": "his abode will be the abyss[^1].",
+      "notes": [
+        "Hāwiyah: the pit of Hellfire."
+      ]
+    },
+    {
+      "ar": "وَمَآ أَدْرَىٰكَ مَا هِيَهْ",
+      "en": "And how do you know what it is?"
+    },
+    {
+      "ar": "نَارٌ حَامِيَةٌۢ",
+      "en": "It is a Blazing Fire."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 600
+    }
+  ]
+}

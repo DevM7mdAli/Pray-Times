@@ -3,16 +3,17 @@ import { Link, useLocation } from "react-router";
 import { useTranslation } from "react-i18next";
 import { useToggleLocale } from "../../../i18n/useLocale";
 import { EXTENSION_URL, ICON_URL } from "../../../lib/urls";
-import { ADHKAR_ROUTE, HOME_ROUTE, RAMADAN_ROUTE, TODAY_ROUTE } from "../../../routes";
+import { ADHKAR_ROUTE, HOME_ROUTE, QURAN_ROUTE, RAMADAN_ROUTE, TODAY_ROUTE } from "../../../routes";
 
 export function TodayHeader() {
-  const { t } = useTranslation(["today", "common", "ramadan", "adhkar"]);
+  const { t } = useTranslation(["today", "common", "ramadan", "adhkar", "quran"]);
   const { pathname } = useLocation();
   // The page's own link is left out. A phone has room for one, back to today's
   // times; the today page links to the others under its schedule.
   const pages = [
     { to: TODAY_ROUTE, label: t("ramadan:todayLink"), onPhone: true },
     { to: RAMADAN_ROUTE, label: t("ramadan:title"), onPhone: false },
+    { to: QURAN_ROUTE, label: t("quran:navTitle"), onPhone: false },
     { to: ADHKAR_ROUTE, label: t("adhkar:navTitle"), onPhone: false },
   ].filter(({ to }) => !pathname.startsWith(to.slice(0, -1)));
   const toggleLocale = useToggleLocale();
@@ -52,7 +53,7 @@ export function TodayHeader() {
           </Link>
         ))}
         <a
-          className="rounded-full border border-raml/[0.42] px-[15px] py-2.5 text-raml no-underline max-tablet:hidden"
+          className="rounded-full border border-raml/[0.42] px-[15px] py-2.5 text-raml no-underline max-nav:hidden"
           href={EXTENSION_URL}
           target="_blank"
           rel="noreferrer"

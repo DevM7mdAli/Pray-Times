@@ -1,0 +1,126 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 88,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَٰشِيَةِ",
+      "en": "Has there come to you the story of the Overwhelming Event?"
+    },
+    {
+      "ar": "وُجُوهٌ يَوْمَئِذٍ خَٰشِعَةٌ",
+      "en": "On that Day, some faces will be humiliated,"
+    },
+    {
+      "ar": "عَامِلَةٌ نَّاصِبَةٌ",
+      "en": "overburdened and weary[^1],",
+      "notes": [
+        "They will be burdened with the heavy shackles in the Hereafter, or they performed deeds in their worldly life which were bereft of faith or not done for the sake of Allah."
+      ]
+    },
+    {
+      "ar": "تَصْلَىٰ نَارًا حَامِيَةً",
+      "en": "as they burn in a scorching Fire."
+    },
+    {
+      "ar": "تُسْقَىٰ مِنْ عَيْنٍ ءَانِيَةٍ",
+      "en": "They will be made to drink from a boiling spring,"
+    },
+    {
+      "ar": "لَّيْسَ لَهُمْ طَعَامٌ إِلَّا مِن ضَرِيعٍ",
+      "en": "and they will have no food except bitter thorny plants,"
+    },
+    {
+      "ar": "لَّا يُسْمِنُ وَلَا يُغْنِى مِن جُوعٍ",
+      "en": "which neither nourish nor satisfy hunger."
+    },
+    {
+      "ar": "وُجُوهٌ يَوْمَئِذٍ نَّاعِمَةٌ",
+      "en": "Other faces on that Day will be joyful,"
+    },
+    {
+      "ar": "لِّسَعْيِهَا رَاضِيَةٌ",
+      "en": "well-pleased with their past striving,"
+    },
+    {
+      "ar": "فِى جَنَّةٍ عَالِيَةٍ",
+      "en": "in an elevated garden,"
+    },
+    {
+      "ar": "لَّا تَسْمَعُ فِيهَا لَٰغِيَةً",
+      "en": "wherein no idle talk will be heard[^1].",
+      "notes": [
+        "Rather than an insult, falsehood, immorality, etc."
+      ]
+    },
+    {
+      "ar": "فِيهَا عَيْنٌ جَارِيَةٌ",
+      "en": "There will be a flowing spring;"
+    },
+    {
+      "ar": "فِيهَا سُرُرٌ مَّرْفُوعَةٌ",
+      "en": "and couches raised high,"
+    },
+    {
+      "ar": "وَأَكْوَابٌ مَّوْضُوعَةٌ",
+      "en": "and cups placed ready,"
+    },
+    {
+      "ar": "وَنَمَارِقُ مَصْفُوفَةٌ",
+      "en": "and cushions lined up,"
+    },
+    {
+      "ar": "وَزَرَابِىُّ مَبْثُوثَةٌ",
+      "en": "and splendid carpets spread out."
+    },
+    {
+      "ar": "أَفَلَا يَنظُرُونَ إِلَى ٱلْإِبِلِ كَيْفَ خُلِقَتْ",
+      "en": "Do they not reflect on the camel, how it is created;"
+    },
+    {
+      "ar": "وَإِلَى ٱلسَّمَآءِ كَيْفَ رُفِعَتْ",
+      "en": "and the sky, how it is raised high;"
+    },
+    {
+      "ar": "وَإِلَى ٱلْجِبَالِ كَيْفَ نُصِبَتْ",
+      "en": "and the mountains, how they are firmly set up;"
+    },
+    {
+      "ar": "وَإِلَى ٱلْأَرْضِ كَيْفَ سُطِحَتْ",
+      "en": "and the earth, how it is spread out?"
+    },
+    {
+      "ar": "فَذَكِّرْ إِنَّمَآ أَنتَ مُذَكِّرٌ",
+      "en": "So remind [O Prophet]; your duty is only to remind;"
+    },
+    {
+      "ar": "لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ",
+      "en": "you are not assigned to compel them."
+    },
+    {
+      "ar": "إِلَّا مَن تَوَلَّىٰ وَكَفَرَ",
+      "en": "But whoever turns away and disbelieves,"
+    },
+    {
+      "ar": "فَيُعَذِّبُهُ ٱللَّهُ ٱلْعَذَابَ ٱلْأَكْبَرَ",
+      "en": "Allah will inflict upon him the greatest punishment[^1].",
+      "notes": [
+        "i.e., the greatest punishment is the Hellfire. The minor punishment includes disasters in worldly life and grave punishment."
+      ]
+    },
+    {
+      "ar": "إِنَّ إِلَيْنَآ إِيَابَهُمْ",
+      "en": "Indeed, to Us is their return,"
+    },
+    {
+      "ar": "ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُم",
+      "en": "then it is for Us to call them to account."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 592
+    }
+  ]
+}

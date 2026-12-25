@@ -1,0 +1,381 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 55,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "ٱلرَّحْمَٰنُ",
+      "en": "The Most Compassionate,"
+    },
+    {
+      "ar": "عَلَّمَ ٱلْقُرْءَانَ",
+      "en": "has taught the Qur’an,"
+    },
+    {
+      "ar": "خَلَقَ ٱلْإِنسَٰنَ",
+      "en": "He created man,"
+    },
+    {
+      "ar": "عَلَّمَهُ ٱلْبَيَانَ",
+      "en": "and taught him speech."
+    },
+    {
+      "ar": "ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ",
+      "en": "The sun and the moon follow their precise courses,"
+    },
+    {
+      "ar": "وَٱلنَّجْمُ وَٱلشَّجَرُ يَسْجُدَانِ",
+      "en": "and the stars[^1] and trees prostrate [to Allah][^2].",
+      "notes": [
+        "\"Najm\" is also a vegetation without a trunk, stalk, or stem.",
+        "i.e., they obediently submit to the laws of Allah. See 22:18."
+      ]
+    },
+    {
+      "ar": "وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ ٱلْمِيزَانَ",
+      "en": "He raised the sky and enjoined justice"
+    },
+    {
+      "ar": "أَلَّا تَطْغَوْا۟ فِى ٱلْمِيزَانِ",
+      "en": "so that you may not transgress the limits of justice."
+    },
+    {
+      "ar": "وَأَقِيمُوا۟ ٱلْوَزْنَ بِٱلْقِسْطِ وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ",
+      "en": "Therefore maintain the weight with justice, and do not give short measure."
+    },
+    {
+      "ar": "وَٱلْأَرْضَ وَضَعَهَا لِلْأَنَامِ",
+      "en": "He has spread out the earth for all creatures,"
+    },
+    {
+      "ar": "فِيهَا فَٰكِهَةٌ وَٱلنَّخْلُ ذَاتُ ٱلْأَكْمَامِ",
+      "en": "in which there are fruits and palm trees with sheathed clusters,"
+    },
+    {
+      "ar": "وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَٱلرَّيْحَانُ",
+      "en": "and grain having chaff, and fragrant plants."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you[^1] deny?",
+      "notes": [
+        "i.e., men and jinn."
+      ]
+    },
+    {
+      "ar": "خَلَقَ ٱلْإِنسَٰنَ مِن صَلْصَٰلٍ كَٱلْفَخَّارِ",
+      "en": "He created man from dry clay like pottery,"
+    },
+    {
+      "ar": "وَخَلَقَ ٱلْجَآنَّ مِن مَّارِجٍ مِّن نَّارٍ",
+      "en": "and He created the jinn from a smokeless flame of fire."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ",
+      "en": "[He is] Lord of the two sunrises and Lord of the two sunsets[^1].",
+      "notes": [
+        "i.e., the points of sunrise in the east and sunset in the west in both summer and winter."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "مَرَجَ ٱلْبَحْرَيْنِ يَلْتَقِيَانِ",
+      "en": "He released the two seas meeting one another[^1],",
+      "notes": [
+        "i.e., two bodies of water: one fresh and the other salty."
+      ]
+    },
+    {
+      "ar": "بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ",
+      "en": "yet between them is a barrier so that neither encroaches upon the other[^1].",
+      "notes": [
+        "See footnote 25:53."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ",
+      "en": "Out of both of them emerge pearls and coral."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "وَلَهُ ٱلْجَوَارِ ٱلْمُنشَـَٔاتُ فِى ٱلْبَحْرِ كَٱلْأَعْلَٰمِ",
+      "en": "To Him belong the sailing ships raised up in the sea like mountains."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "كُلُّ مَنْ عَلَيْهَا فَانٍ",
+      "en": "Everyone on earth will perish,"
+    },
+    {
+      "ar": "وَيَبْقَىٰ وَجْهُ رَبِّكَ ذُو ٱلْجَلَٰلِ وَٱلْإِكْرَامِ",
+      "en": "but there will remain the Face of your Lord[^1], full of Majesty and Honor.",
+      "notes": [
+        "i.e., your Lord Himself."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "يَسْـَٔلُهُۥ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ كُلَّ يَوْمٍ هُوَ فِى شَأْنٍ",
+      "en": "All those in the heavens and earth ask of Him; every day He brings about some matter[^1].",
+      "notes": [
+        "Such as giving life and causing death, enriching some and impoverishing others, elevating some and debasing others, etc."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "سَنَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ",
+      "en": "We will attend to you, O two multitudes [of men and jinn]."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "يَٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ إِنِ ٱسْتَطَعْتُمْ أَن تَنفُذُوا۟ مِنْ أَقْطَارِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ فَٱنفُذُوا۟ ۚ لَا تَنفُذُونَ إِلَّا بِسُلْطَٰنٍ",
+      "en": "O assembly of jinn and mankind, if you are able to pass beyond the realms of the heavens and earth, then pass; you cannot pass without [Our] authority."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "يُرْسَلُ عَلَيْكُمَا شُوَاظٌ مِّن نَّارٍ وَنُحَاسٌ فَلَا تَنتَصِرَانِ",
+      "en": "There will be sent against you a flame of fire and smoke[^1], and you will not be able to defend yourselves.",
+      "notes": [
+        "It could also mean liquefied brass or copper."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتْ وَرْدَةً كَٱلدِّهَانِ",
+      "en": "When the heaven is split asunder and becomes crimson like [burnt] oil[^1] – [how terrible will that be]!",
+      "notes": [
+        "Or like tanned skin or molten brass."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌ وَلَا جَآنٌّ",
+      "en": "On that Day no human or jinn will be asked about his sin[^1].",
+      "notes": [
+        "For Allah knows their sins; they will only be interrogated as a form of punishment."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "يُعْرَفُ ٱلْمُجْرِمُونَ بِسِيمَٰهُمْ فَيُؤْخَذُ بِٱلنَّوَٰصِى وَٱلْأَقْدَامِ",
+      "en": "The wicked will be known by their marks and will be seized by their forelocks and their feet."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "هَٰذِهِۦ جَهَنَّمُ ٱلَّتِى يُكَذِّبُ بِهَا ٱلْمُجْرِمُونَ",
+      "en": "[They will be told], “This is Hell that the wicked used to deny.”"
+    },
+    {
+      "ar": "يَطُوفُونَ بَيْنَهَا وَبَيْنَ حَمِيمٍ ءَانٍ",
+      "en": "They will go round between it and scalding water, intensely hot."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny[^1]?",
+      "notes": [
+        "Warning of the punishment in Hell is listed here as a favor as a reminder that the believers should be cautious of it and be saved of it on the Day of Judgment."
+      ]
+    },
+    {
+      "ar": "وَلِمَنْ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ",
+      "en": "For those who fear standing before their Lord[^1] there will be two Gardens.",
+      "notes": [
+        "On the Day of Judgment."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "ذَوَاتَآ أَفْنَانٍ",
+      "en": "Shaded by spreading branches."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "فِيهِمَا عَيْنَانِ تَجْرِيَانِ",
+      "en": "In each there are two flowing springs."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "فِيهِمَا مِن كُلِّ فَٰكِهَةٍ زَوْجَانِ",
+      "en": "In each there are two kinds of every fruit."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "مُتَّكِـِٔينَ عَلَىٰ فُرُشٍۭ بَطَآئِنُهَا مِنْ إِسْتَبْرَقٍ ۚ وَجَنَى ٱلْجَنَّتَيْنِ دَانٍ",
+      "en": "They will recline on couches lined with rich brocade, with the fruits of both Gardens within reach."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "فِيهِنَّ قَٰصِرَٰتُ ٱلطَّرْفِ لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ",
+      "en": "In them there will be maidens of restrained gaze[^1], untouched[^2] before them by any man or jinn.",
+      "notes": [
+        "To their own mates, being chaste and modest.",
+        "Lit., the maidens have not been caused to bleed by loss of virginity."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ",
+      "en": "As if they were rubies and coral[^1].",
+      "notes": [
+        "In purity and beauty."
+      ]
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "هَلْ جَزَآءُ ٱلْإِحْسَٰنِ إِلَّا ٱلْإِحْسَٰنُ",
+      "en": "Is the reward for goodness anything but goodness?"
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "وَمِن دُونِهِمَا جَنَّتَانِ",
+      "en": "And besides these two there will be two other gardens."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "مُدْهَآمَّتَانِ",
+      "en": "Both of the deepest green."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ",
+      "en": "In each there are two gushing springs."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "فِيهِمَا فَٰكِهَةٌ وَنَخْلٌ وَرُمَّانٌ",
+      "en": "In each there are fruits, palm trees, and pomegranates."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "فِيهِنَّ خَيْرَٰتٌ حِسَانٌ",
+      "en": "In them there are beautiful noble women."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "حُورٌ مَّقْصُورَٰتٌ فِى ٱلْخِيَامِ",
+      "en": "Maidens with beautiful dark eyes, reserved in pavilions."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ",
+      "en": "No human or jinn has ever touched them before them [i.e., their husbands]."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "مُتَّكِـِٔينَ عَلَىٰ رَفْرَفٍ خُضْرٍ وَعَبْقَرِىٍّ حِسَانٍ",
+      "en": "[They will be] reclining on green cushions and splendid carpets."
+    },
+    {
+      "ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "en": "Then which of the favors of your Lord will you deny?"
+    },
+    {
+      "ar": "تَبَٰرَكَ ٱسْمُ رَبِّكَ ذِى ٱلْجَلَٰلِ وَٱلْإِكْرَامِ",
+      "en": "Blessed is the Name of your Lord, full of Majesty and Honor."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 531
+    },
+    {
+      "from": 17,
+      "page": 532
+    },
+    {
+      "from": 41,
+      "page": 533
+    },
+    {
+      "from": 68,
+      "page": 534
+    }
+  ]
+}

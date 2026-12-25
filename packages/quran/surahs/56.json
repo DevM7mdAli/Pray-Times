@@ -1,0 +1,451 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 56,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "إِذَا وَقَعَتِ ٱلْوَاقِعَةُ",
+      "en": "When the Inevitable Event comes to pass,"
+    },
+    {
+      "ar": "لَيْسَ لِوَقْعَتِهَا كَاذِبَةٌ",
+      "en": "there will be none to deny its occurrence;"
+    },
+    {
+      "ar": "خَافِضَةٌ رَّافِعَةٌ",
+      "en": "it will bring some low and raise others up[^1].",
+      "notes": [
+        "According to their deeds rather than wealth and social position, as is the case in this world. The righteous will be elevated in Paradise and the wicked will be debased in Hell."
+      ]
+    },
+    {
+      "ar": "إِذَا رُجَّتِ ٱلْأَرْضُ رَجًّا",
+      "en": "When the earth is shaken violently,"
+    },
+    {
+      "ar": "وَبُسَّتِ ٱلْجِبَالُ بَسًّا",
+      "en": "and the mountains are crushed to pieces,"
+    },
+    {
+      "ar": "فَكَانَتْ هَبَآءً مُّنۢبَثًّا",
+      "en": "and turn to scattered dust,"
+    },
+    {
+      "ar": "وَكُنتُمْ أَزْوَٰجًا ثَلَٰثَةً",
+      "en": "then you are sorted into three groups:"
+    },
+    {
+      "ar": "فَأَصْحَٰبُ ٱلْمَيْمَنَةِ مَآ أَصْحَٰبُ ٱلْمَيْمَنَةِ",
+      "en": "the people of the right – how blessed will be the people of the right[^1]!",
+      "notes": [
+        "i.e., those who receive their record of deeds in the right hand and are destined for Paradise."
+      ]
+    },
+    {
+      "ar": "وَأَصْحَٰبُ ٱلْمَشْـَٔمَةِ مَآ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ",
+      "en": "The people of the left – how miserable will be the people of the left[^1]!",
+      "notes": [
+        "i.e., those who receive their record of deeds in the left hand and are destined for Hell."
+      ]
+    },
+    {
+      "ar": "وَٱلسَّٰبِقُونَ ٱلسَّٰبِقُونَ",
+      "en": "And the forerunners [in faith] are the forerunners [in Paradise]."
+    },
+    {
+      "ar": "أُو۟لَٰٓئِكَ ٱلْمُقَرَّبُونَ",
+      "en": "They are the nearest ones [to Allah],"
+    },
+    {
+      "ar": "فِى جَنَّٰتِ ٱلنَّعِيمِ",
+      "en": "in Gardens of Bliss,"
+    },
+    {
+      "ar": "ثُلَّةٌ مِّنَ ٱلْأَوَّلِينَ",
+      "en": "many from the early generations,"
+    },
+    {
+      "ar": "وَقَلِيلٌ مِّنَ ٱلْـَٔاخِرِينَ",
+      "en": "and a few from the later generations."
+    },
+    {
+      "ar": "عَلَىٰ سُرُرٍ مَّوْضُونَةٍ",
+      "en": "[They will be seated] on jeweled couches,"
+    },
+    {
+      "ar": "مُّتَّكِـِٔينَ عَلَيْهَا مُتَقَٰبِلِينَ",
+      "en": "reclining on them, facing one another."
+    },
+    {
+      "ar": "يَطُوفُ عَلَيْهِمْ وِلْدَٰنٌ مُّخَلَّدُونَ",
+      "en": "They will be served by immortal youths"
+    },
+    {
+      "ar": "بِأَكْوَابٍ وَأَبَارِيقَ وَكَأْسٍ مِّن مَّعِينٍ",
+      "en": "with cups, pitchers, and glasses [of wine] from a flowing spring,"
+    },
+    {
+      "ar": "لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزِفُونَ",
+      "en": "which will cause neither headache nor intoxication,"
+    },
+    {
+      "ar": "وَفَٰكِهَةٍ مِّمَّا يَتَخَيَّرُونَ",
+      "en": "along with fruits of their choice,"
+    },
+    {
+      "ar": "وَلَحْمِ طَيْرٍ مِّمَّا يَشْتَهُونَ",
+      "en": "and flesh of birds that they may desire."
+    },
+    {
+      "ar": "وَحُورٌ عِينٌ",
+      "en": "And [they will have] maidens with wide gorgeous eyes,"
+    },
+    {
+      "ar": "كَأَمْثَٰلِ ٱللُّؤْلُؤِ ٱلْمَكْنُونِ",
+      "en": "like pristine pearls,"
+    },
+    {
+      "ar": "جَزَآءًۢ بِمَا كَانُوا۟ يَعْمَلُونَ",
+      "en": "as a reward for what they used to do."
+    },
+    {
+      "ar": "لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا تَأْثِيمًا",
+      "en": "They will not hear therein any idle talk or sinful speech,"
+    },
+    {
+      "ar": "إِلَّا قِيلًا سَلَٰمًا سَلَٰمًا",
+      "en": "except the words of peace, peace[^1].",
+      "notes": [
+        "i.e., only exchanging greetings of peace."
+      ]
+    },
+    {
+      "ar": "وَأَصْحَٰبُ ٱلْيَمِينِ مَآ أَصْحَٰبُ ٱلْيَمِينِ",
+      "en": "The people of the right – how blessed will be the people of the right!"
+    },
+    {
+      "ar": "فِى سِدْرٍ مَّخْضُودٍ",
+      "en": "[They will be] in the midst of thornless lote trees,"
+    },
+    {
+      "ar": "وَطَلْحٍ مَّنضُودٍ",
+      "en": "and clusters of bananas,"
+    },
+    {
+      "ar": "وَظِلٍّ مَّمْدُودٍ",
+      "en": "and extended shade,"
+    },
+    {
+      "ar": "وَمَآءٍ مَّسْكُوبٍ",
+      "en": "and flowing water,"
+    },
+    {
+      "ar": "وَفَٰكِهَةٍ كَثِيرَةٍ",
+      "en": "and abundant fruit –"
+    },
+    {
+      "ar": "لَّا مَقْطُوعَةٍ وَلَا مَمْنُوعَةٍ",
+      "en": "neither ceasing nor restricted –"
+    },
+    {
+      "ar": "وَفُرُشٍ مَّرْفُوعَةٍ",
+      "en": "and elevated mattresses [on beds]."
+    },
+    {
+      "ar": "إِنَّآ أَنشَأْنَٰهُنَّ إِنشَآءً",
+      "en": "Indeed, We have perfectly created them [i.e., their spouses],"
+    },
+    {
+      "ar": "فَجَعَلْنَٰهُنَّ أَبْكَارًا",
+      "en": "and have made them virgins,"
+    },
+    {
+      "ar": "عُرُبًا أَتْرَابًا",
+      "en": "loving and of equal age,"
+    },
+    {
+      "ar": "لِّأَصْحَٰبِ ٱلْيَمِينِ",
+      "en": "for the people of the right,"
+    },
+    {
+      "ar": "ثُلَّةٌ مِّنَ ٱلْأَوَّلِينَ",
+      "en": "many from the early generations,"
+    },
+    {
+      "ar": "وَثُلَّةٌ مِّنَ ٱلْـَٔاخِرِينَ",
+      "en": "and many from the later generations."
+    },
+    {
+      "ar": "وَأَصْحَٰبُ ٱلشِّمَالِ مَآ أَصْحَٰبُ ٱلشِّمَالِ",
+      "en": "And the people of the left – how wretched will be the people of the left!"
+    },
+    {
+      "ar": "فِى سَمُومٍ وَحَمِيمٍ",
+      "en": "[They will be] in scorching wind and scalding water,"
+    },
+    {
+      "ar": "وَظِلٍّ مِّن يَحْمُومٍ",
+      "en": "in the shade of black smoke,"
+    },
+    {
+      "ar": "لَّا بَارِدٍ وَلَا كَرِيمٍ",
+      "en": "neither cool nor refreshing."
+    },
+    {
+      "ar": "إِنَّهُمْ كَانُوا۟ قَبْلَ ذَٰلِكَ مُتْرَفِينَ",
+      "en": "Indeed, they used to live in luxury before that,"
+    },
+    {
+      "ar": "وَكَانُوا۟ يُصِرُّونَ عَلَى ٱلْحِنثِ ٱلْعَظِيمِ",
+      "en": "and persisted in the gravest sin[^1].",
+      "notes": [
+        "i.e., Shirk (associating partners with Allah) or disbelief."
+      ]
+    },
+    {
+      "ar": "وَكَانُوا۟ يَقُولُونَ أَئِذَا مِتْنَا وَكُنَّا تُرَابًا وَعِظَٰمًا أَءِنَّا لَمَبْعُوثُونَ",
+      "en": "They used to say, “When we die and become dust and bones, will we really be raised again?"
+    },
+    {
+      "ar": "أَوَءَابَآؤُنَا ٱلْأَوَّلُونَ",
+      "en": "And our forefathers as well?”"
+    },
+    {
+      "ar": "قُلْ إِنَّ ٱلْأَوَّلِينَ وَٱلْـَٔاخِرِينَ",
+      "en": "Say, [O Prophet], “Indeed, the former and later generations"
+    },
+    {
+      "ar": "لَمَجْمُوعُونَ إِلَىٰ مِيقَٰتِ يَوْمٍ مَّعْلُومٍ",
+      "en": "will be gathered on a predetermined Day."
+    },
+    {
+      "ar": "ثُمَّ إِنَّكُمْ أَيُّهَا ٱلضَّآلُّونَ ٱلْمُكَذِّبُونَ",
+      "en": "Then you, O misguided deniers,"
+    },
+    {
+      "ar": "لَـَٔاكِلُونَ مِن شَجَرٍ مِّن زَقُّومٍ",
+      "en": "will surely eat from the tree of Zaqqūm[^1],",
+      "notes": [
+        "See footnote 37:62."
+      ]
+    },
+    {
+      "ar": "فَمَالِـُٔونَ مِنْهَا ٱلْبُطُونَ",
+      "en": "filling your bellies with it,"
+    },
+    {
+      "ar": "فَشَٰرِبُونَ عَلَيْهِ مِنَ ٱلْحَمِيمِ",
+      "en": "and drinking scalding water on top of it,"
+    },
+    {
+      "ar": "فَشَٰرِبُونَ شُرْبَ ٱلْهِيمِ",
+      "en": "drinking like thirsty camels do.”"
+    },
+    {
+      "ar": "هَٰذَا نُزُلُهُمْ يَوْمَ ٱلدِّينِ",
+      "en": "This will be their welcome on the Day of Judgment."
+    },
+    {
+      "ar": "نَحْنُ خَلَقْنَٰكُمْ فَلَوْلَا تُصَدِّقُونَ",
+      "en": "It is We Who created you; why do you not then believe [in resurrection]?"
+    },
+    {
+      "ar": "أَفَرَءَيْتُم مَّا تُمْنُونَ",
+      "en": "Have you thought about the semen that you emit?"
+    },
+    {
+      "ar": "ءَأَنتُمْ تَخْلُقُونَهُۥٓ أَمْ نَحْنُ ٱلْخَٰلِقُونَ",
+      "en": "Is it you who create it, or is it We Who are the Creators?"
+    },
+    {
+      "ar": "نَحْنُ قَدَّرْنَا بَيْنَكُمُ ٱلْمَوْتَ وَمَا نَحْنُ بِمَسْبُوقِينَ",
+      "en": "We have ordained death among you, and nothing can prevent Us"
+    },
+    {
+      "ar": "عَلَىٰٓ أَن نُّبَدِّلَ أَمْثَٰلَكُمْ وَنُنشِئَكُمْ فِى مَا لَا تَعْلَمُونَ",
+      "en": "from replacing you with others like you and recreating you in forms that you do not know[^1].",
+      "notes": [
+        "Or \"from replacing you with others like yourselves [in this life] and creating you [in the Hereafter] in that which you do not know.\""
+      ]
+    },
+    {
+      "ar": "وَلَقَدْ عَلِمْتُمُ ٱلنَّشْأَةَ ٱلْأُولَىٰ فَلَوْلَا تَذَكَّرُونَ",
+      "en": "You are well aware of the first creation; why do you not then take heed?"
+    },
+    {
+      "ar": "أَفَرَءَيْتُم مَّا تَحْرُثُونَ",
+      "en": "Have you thought about what you sow?"
+    },
+    {
+      "ar": "ءَأَنتُمْ تَزْرَعُونَهُۥٓ أَمْ نَحْنُ ٱلزَّٰرِعُونَ",
+      "en": "Is it you who cause it to grow, or is it We Who make it grow?"
+    },
+    {
+      "ar": "لَوْ نَشَآءُ لَجَعَلْنَٰهُ حُطَٰمًا فَظَلْتُمْ تَفَكَّهُونَ",
+      "en": "If We willed, We could reduce your harvest to chaff, leaving you to wonder and lament,"
+    },
+    {
+      "ar": "إِنَّا لَمُغْرَمُونَ",
+      "en": "“We suffered loss,"
+    },
+    {
+      "ar": "بَلْ نَحْنُ مَحْرُومُونَ",
+      "en": "rather, we are deprived.”"
+    },
+    {
+      "ar": "أَفَرَءَيْتُمُ ٱلْمَآءَ ٱلَّذِى تَشْرَبُونَ",
+      "en": "Have you thought about the water that you drink?"
+    },
+    {
+      "ar": "ءَأَنتُمْ أَنزَلْتُمُوهُ مِنَ ٱلْمُزْنِ أَمْ نَحْنُ ٱلْمُنزِلُونَ",
+      "en": "Is it you who bring it down from the clouds, or is it We Who bring it down?"
+    },
+    {
+      "ar": "لَوْ نَشَآءُ جَعَلْنَٰهُ أُجَاجًا فَلَوْلَا تَشْكُرُونَ",
+      "en": "If We willed, We could make it salty and bitter; will you not then give thanks?"
+    },
+    {
+      "ar": "أَفَرَءَيْتُمُ ٱلنَّارَ ٱلَّتِى تُورُونَ",
+      "en": "Have you thought about the fire that you kindle?"
+    },
+    {
+      "ar": "ءَأَنتُمْ أَنشَأْتُمْ شَجَرَتَهَآ أَمْ نَحْنُ ٱلْمُنشِـُٔونَ",
+      "en": "Is it you who produced its trees[^1], or is it We Who produced them?",
+      "notes": [
+        "Referring to Arabian trees, markh and ‘afār, which produce fire when their green branches are rubbed against each other."
+      ]
+    },
+    {
+      "ar": "نَحْنُ جَعَلْنَٰهَا تَذْكِرَةً وَمَتَٰعًا لِّلْمُقْوِينَ",
+      "en": "We made it a reminder [of the Hellfire] and a benefit for the travelers[^1].",
+      "notes": [
+        "By which they ignite fire. Travelers are mentioned in particular because it is of special convenience to them, although it is of use for all people in general."
+      ]
+    },
+    {
+      "ar": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+      "en": "So glorify the name of your Lord, the Most Great."
+    },
+    {
+      "ar": "۞ فَلَآ أُقْسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ",
+      "en": "I do swear[^1] by the positions of the stars –",
+      "notes": [
+        "The negative article \"la\" (nay) means: The truth is not what is said or thought by disbelievers or others. The oath refutes certain objections of the disbelievers with regard to the Qur’an."
+      ]
+    },
+    {
+      "ar": "وَإِنَّهُۥ لَقَسَمٌ لَّوْ تَعْلَمُونَ عَظِيمٌ",
+      "en": "and this is indeed a great oath, if only you knew –"
+    },
+    {
+      "ar": "إِنَّهُۥ لَقُرْءَانٌ كَرِيمٌ",
+      "en": "that this is indeed a noble Qur’an,"
+    },
+    {
+      "ar": "فِى كِتَٰبٍ مَّكْنُونٍ",
+      "en": "in a well-preserved Record[^1],",
+      "notes": [
+        "i.e., the Preserved Tablet."
+      ]
+    },
+    {
+      "ar": "لَّا يَمَسُّهُۥٓ إِلَّا ٱلْمُطَهَّرُونَ",
+      "en": "that none can touch except the purified ones[^1] –",
+      "notes": [
+        "i.e., angels. It refutes the claim of the pagans that the Qur’an was sent down by devils. (See 26:210-212). Based on this verse, many Muslim jurists held that one should perform ablution prior to reading the Qur’an."
+      ]
+    },
+    {
+      "ar": "تَنزِيلٌ مِّن رَّبِّ ٱلْعَٰلَمِينَ",
+      "en": "a revelation from the Lord of the worlds."
+    },
+    {
+      "ar": "أَفَبِهَٰذَا ٱلْحَدِيثِ أَنتُم مُّدْهِنُونَ",
+      "en": "Do you take this discourse lightly,"
+    },
+    {
+      "ar": "وَتَجْعَلُونَ رِزْقَكُمْ أَنَّكُمْ تُكَذِّبُونَ",
+      "en": "and instead [of thanking Allah] for the provision you are given, you deny [Him]?"
+    },
+    {
+      "ar": "فَلَوْلَآ إِذَا بَلَغَتِ ٱلْحُلْقُومَ",
+      "en": "Then why [are you helpless] when the soul reaches the throat,"
+    },
+    {
+      "ar": "وَأَنتُمْ حِينَئِذٍ تَنظُرُونَ",
+      "en": "while you are looking on,"
+    },
+    {
+      "ar": "وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنكُمْ وَلَٰكِن لَّا تُبْصِرُونَ",
+      "en": "when We are closer[^1] to him than you, but you do not see?",
+      "notes": [
+        "We are closer to him in terms of Knowledge and Power; Our angels are closer in person."
+      ]
+    },
+    {
+      "ar": "فَلَوْلَآ إِن كُنتُمْ غَيْرَ مَدِينِينَ",
+      "en": "If you are not subject to retribution, then why do you not"
+    },
+    {
+      "ar": "تَرْجِعُونَهَآ إِن كُنتُمْ صَٰدِقِينَ",
+      "en": "bring that [soul] back, if you are truthful?"
+    },
+    {
+      "ar": "فَأَمَّآ إِن كَانَ مِنَ ٱلْمُقَرَّبِينَ",
+      "en": "If that dying person is one of those who will be brought near to Allah,"
+    },
+    {
+      "ar": "فَرَوْحٌ وَرَيْحَانٌ وَجَنَّتُ نَعِيمٍ",
+      "en": "then [he will have] comfort, fragrance[^1], and a Garden of Bliss.",
+      "notes": [
+        "lit., fragrant basil. Paradise is described in the Qur’an as being pleasant to the eye, the heart, and the ear. Here it also emphasizes the scent."
+      ]
+    },
+    {
+      "ar": "وَأَمَّآ إِن كَانَ مِنْ أَصْحَٰبِ ٱلْيَمِينِ",
+      "en": "If he is one of the people of the right,"
+    },
+    {
+      "ar": "فَسَلَٰمٌ لَّكَ مِنْ أَصْحَٰبِ ٱلْيَمِينِ",
+      "en": "[He will be told], “Peace be to you, for being one of the people of the right.”"
+    },
+    {
+      "ar": "وَأَمَّآ إِن كَانَ مِنَ ٱلْمُكَذِّبِينَ ٱلضَّآلِّينَ",
+      "en": "But if he is one of the misguided deniers,"
+    },
+    {
+      "ar": "فَنُزُلٌ مِّنْ حَمِيمٍ",
+      "en": "then he will be welcomed with scalding water,"
+    },
+    {
+      "ar": "وَتَصْلِيَةُ جَحِيمٍ",
+      "en": "and he will burn in the Blazing Fire."
+    },
+    {
+      "ar": "إِنَّ هَٰذَا لَهُوَ حَقُّ ٱلْيَقِينِ",
+      "en": "This is indeed the absolute truth."
+    },
+    {
+      "ar": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+      "en": "So glorify the Name of your Lord, the Most Great."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 534
+    },
+    {
+      "from": 17,
+      "page": 535
+    },
+    {
+      "from": 51,
+      "page": 536
+    },
+    {
+      "from": 77,
+      "page": 537
+    }
+  ]
+}

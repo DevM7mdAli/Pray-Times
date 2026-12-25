@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { DAILY_ADHKAR_CHAPTERS, adhkarTextParts, type AdhkarBook } from "@pray-times/core";
+import { DAILY_ADHKAR_CHAPTERS, footnotedParts, type AdhkarBook } from "@pray-times/core";
 
 const { chapters } = JSON.parse(
   readFileSync(new URL("../hisn-al-muslim.json", import.meta.url), "utf8")
@@ -34,7 +34,7 @@ test("everything has both languages", () => {
 test("each footnote is marked once in the Arabic, in order", () => {
   for (const { text, notes } of entries) {
     const marks = (value: string) =>
-      adhkarTextParts(value).flatMap((part) => (part.kind === "note" ? part.number : []));
+      footnotedParts(value).flatMap((part) => (part.kind === "note" ? part.number : []));
     assert.deepEqual(
       marks(text.ar),
       notes.map((_, index) => index + 1),

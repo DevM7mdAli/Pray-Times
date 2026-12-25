@@ -1,0 +1,463 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 38,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "صٓ ۚ وَٱلْقُرْءَانِ ذِى ٱلذِّكْرِ",
+      "en": "Sād[^1]. By the Qur’an, full of reminder[^2],",
+      "notes": [
+        "See footnote 2:1.",
+        "The oath's completion is that the Qur’an is inimitable and thus Allah’s miracle."
+      ]
+    },
+    {
+      "ar": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى عِزَّةٍ وَشِقَاقٍ",
+      "en": "yet those who disbelieve are in arrogance and dissension."
+    },
+    {
+      "ar": "كَمْ أَهْلَكْنَا مِن قَبْلِهِم مِّن قَرْنٍ فَنَادَوا۟ وَّلَاتَ حِينَ مَنَاصٍ",
+      "en": "How many generations have We destroyed before them, and they cried out when it was too late for deliverance."
+    },
+    {
+      "ar": "وَعَجِبُوٓا۟ أَن جَآءَهُم مُّنذِرٌ مِّنْهُمْ ۖ وَقَالَ ٱلْكَٰفِرُونَ هَٰذَا سَٰحِرٌ كَذَّابٌ",
+      "en": "They wonder that a warner has come to them from among themselves[^1], and the disbelievers say, “This is a magician and a liar!",
+      "notes": [
+        "The disbelievers demanded that an angel be sent to them to convey the message of Allah, not a human like themselves."
+      ]
+    },
+    {
+      "ar": "أَجَعَلَ ٱلْـَٔالِهَةَ إِلَٰهًا وَٰحِدًا ۖ إِنَّ هَٰذَا لَشَىْءٌ عُجَابٌ",
+      "en": "Has he made all gods into one God? Indeed, this is something strange!”"
+    },
+    {
+      "ar": "وَٱنطَلَقَ ٱلْمَلَأُ مِنْهُمْ أَنِ ٱمْشُوا۟ وَٱصْبِرُوا۟ عَلَىٰٓ ءَالِهَتِكُمْ ۖ إِنَّ هَٰذَا لَشَىْءٌ يُرَادُ",
+      "en": "The leaders among them departed, saying, “Carry on as you are, and stay faithful to your gods. Indeed, there is a motive behind it[^1].",
+      "notes": [
+        "i.e., The Prophet (ﷺ) only wants to gain influence and prestige for himself."
+      ]
+    },
+    {
+      "ar": "مَا سَمِعْنَا بِهَٰذَا فِى ٱلْمِلَّةِ ٱلْـَٔاخِرَةِ إِنْ هَٰذَآ إِلَّا ٱخْتِلَٰقٌ",
+      "en": "We have not heard of this in the last religion[^1]. This is nothing but a fabrication.",
+      "notes": [
+        "It refers to Christianity or pagan Arab beliefs."
+      ]
+    },
+    {
+      "ar": "أَءُنزِلَ عَلَيْهِ ٱلذِّكْرُ مِنۢ بَيْنِنَا ۚ بَلْ هُمْ فِى شَكٍّ مِّن ذِكْرِى ۖ بَل لَّمَّا يَذُوقُوا۟ عَذَابِ",
+      "en": "Has the Reminder been sent down to him from among us?” Rather, they are in doubt about My Reminder[^1], for they have not yet tasted My punishment.",
+      "notes": [
+        "They do not question the Prophet's (ﷺ) honesty; rather, they question the Qur’an itself. See 6:33."
+      ]
+    },
+    {
+      "ar": "أَمْ عِندَهُمْ خَزَآئِنُ رَحْمَةِ رَبِّكَ ٱلْعَزِيزِ ٱلْوَهَّابِ",
+      "en": "Or do they possess the treasuries of the mercy of your Lord, the All-Mighty, the Bestower?"
+    },
+    {
+      "ar": "أَمْ لَهُم مُّلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ۖ فَلْيَرْتَقُوا۟ فِى ٱلْأَسْبَٰبِ",
+      "en": "Or do they have the dominion of the heavens and earth and all that is between them? Then let them ascend through ways of access [to the heavens][^1].",
+      "notes": [
+        "To manage the affairs of their dominion."
+      ]
+    },
+    {
+      "ar": "جُندٌ مَّا هُنَالِكَ مَهْزُومٌ مِّنَ ٱلْأَحْزَابِ",
+      "en": "This is only a small army[^1] – one of several armies[^2] – that will soon be defeated.",
+      "notes": [
+        "It alludes to the defeat of the pagans of Makkah at Badr.",
+        "i.e., the defeated armies of the past who rejected their messengers."
+      ]
+    },
+    {
+      "ar": "كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ وَعَادٌ وَفِرْعَوْنُ ذُو ٱلْأَوْتَادِ",
+      "en": "The people of Noah rejected [their messengers] before them, as did ‘Ād and Pharaoh, the owner of stakes[^1];",
+      "notes": [
+        "It refers to the stakes by which he used to torture people, or the pyramids which are like stakes into the earth."
+      ]
+    },
+    {
+      "ar": "وَثَمُودُ وَقَوْمُ لُوطٍ وَأَصْحَٰبُ لْـَٔيْكَةِ ۚ أُو۟لَٰٓئِكَ ٱلْأَحْزَابُ",
+      "en": "and Thamūd and the people of Lot, and the dwellers of the Forest – such were the [denier] parties."
+    },
+    {
+      "ar": "إِن كُلٌّ إِلَّا كَذَّبَ ٱلرُّسُلَ فَحَقَّ عِقَابِ",
+      "en": "Each of them did nothing but deny the messengers, so My punishment became inevitable."
+    },
+    {
+      "ar": "وَمَا يَنظُرُ هَٰٓؤُلَآءِ إِلَّا صَيْحَةً وَٰحِدَةً مَّا لَهَا مِن فَوَاقٍ",
+      "en": "They are only waiting for a single Blast that cannot be postponed[^1].",
+      "notes": [
+        "Fawāq: \"respite\", more literally, \"a period between two milkings of a she-camel,\" which also alludes to \"return\" or \"repetition.\""
+      ]
+    },
+    {
+      "ar": "وَقَالُوا۟ رَبَّنَا عَجِّل لَّنَا قِطَّنَا قَبْلَ يَوْمِ ٱلْحِسَابِ",
+      "en": "They say, “Our Lord, hasten for us our share [of punishment] before the Day of Reckoning.”"
+    },
+    {
+      "ar": "ٱصْبِرْ عَلَىٰ مَا يَقُولُونَ وَٱذْكُرْ عَبْدَنَا دَاوُۥدَ ذَا ٱلْأَيْدِ ۖ إِنَّهُۥٓ أَوَّابٌ",
+      "en": "Bear with patience whatever they say, and remember Our slave David, the man of strength who constantly turned [to Allah]."
+    },
+    {
+      "ar": "إِنَّا سَخَّرْنَا ٱلْجِبَالَ مَعَهُۥ يُسَبِّحْنَ بِٱلْعَشِىِّ وَٱلْإِشْرَاقِ",
+      "en": "We subjected the mountains to join him in glorifying Allah in the evening and the morning,"
+    },
+    {
+      "ar": "وَٱلطَّيْرَ مَحْشُورَةً ۖ كُلٌّ لَّهُۥٓ أَوَّابٌ",
+      "en": "and the birds, in their flocks, would all echo his praise [of Allah]."
+    },
+    {
+      "ar": "وَشَدَدْنَا مُلْكَهُۥ وَءَاتَيْنَٰهُ ٱلْحِكْمَةَ وَفَصْلَ ٱلْخِطَابِ",
+      "en": "We strengthened his kingdom and gave him wisdom and sound judgment and speech."
+    },
+    {
+      "ar": "۞ وَهَلْ أَتَىٰكَ نَبَؤُا۟ ٱلْخَصْمِ إِذْ تَسَوَّرُوا۟ ٱلْمِحْرَابَ",
+      "en": "Has there come to you the story of the adversaries, when they climbed the wall of his chamber?"
+    },
+    {
+      "ar": "إِذْ دَخَلُوا۟ عَلَىٰ دَاوُۥدَ فَفَزِعَ مِنْهُمْ ۖ قَالُوا۟ لَا تَخَفْ ۖ خَصْمَانِ بَغَىٰ بَعْضُنَا عَلَىٰ بَعْضٍ فَٱحْكُم بَيْنَنَا بِٱلْحَقِّ وَلَا تُشْطِطْ وَٱهْدِنَآ إِلَىٰ سَوَآءِ ٱلصِّرَٰطِ",
+      "en": "When they entered upon David, he was frightened. They said, “Do not be afraid. We are two adversaries: one of us has wronged the other, so judge between us with fairness, and do not be unjust, and guide us to the straight path."
+    },
+    {
+      "ar": "إِنَّ هَٰذَآ أَخِى لَهُۥ تِسْعٌ وَتِسْعُونَ نَعْجَةً وَلِىَ نَعْجَةٌ وَٰحِدَةٌ فَقَالَ أَكْفِلْنِيهَا وَعَزَّنِى فِى ٱلْخِطَابِ",
+      "en": "This is my brother[^1]. He has ninety-nine ewes while I have only one. He said, ‘Give her into my charge,’ and he overpowered me in speech.”",
+      "notes": [
+        "i.e., brother in faith, business partner, or biological brother."
+      ]
+    },
+    {
+      "ar": "قَالَ لَقَدْ ظَلَمَكَ بِسُؤَالِ نَعْجَتِكَ إِلَىٰ نِعَاجِهِۦ ۖ وَإِنَّ كَثِيرًا مِّنَ ٱلْخُلَطَآءِ لَيَبْغِى بَعْضُهُمْ عَلَىٰ بَعْضٍ إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَقَلِيلٌ مَّا هُمْ ۗ وَظَنَّ دَاوُۥدُ أَنَّمَا فَتَنَّٰهُ فَٱسْتَغْفَرَ رَبَّهُۥ وَخَرَّ رَاكِعًا وَأَنَابَ ۩",
+      "en": "David said, “He has certainly wronged you by demanding that your ewe be added to his flock. Indeed, many partners oppress one another, except those who believe and do righteous deeds – and how few they are.” Then David realized that We were only testing him, so he asked his Lord for forgiveness[^1], fell down in prostration, and turned to Him in repentance.",
+      "notes": [
+        "For fear of the two men or the misjudgment he made."
+      ]
+    },
+    {
+      "ar": "فَغَفَرْنَا لَهُۥ ذَٰلِكَ ۖ وَإِنَّ لَهُۥ عِندَنَا لَزُلْفَىٰ وَحُسْنَ مَـَٔابٍ",
+      "en": "So We forgave that for him, and he certainly has a status of nearness to Us and a good place of return."
+    },
+    {
+      "ar": "يَٰدَاوُۥدُ إِنَّا جَعَلْنَٰكَ خَلِيفَةً فِى ٱلْأَرْضِ فَٱحْكُم بَيْنَ ٱلنَّاسِ بِٱلْحَقِّ وَلَا تَتَّبِعِ ٱلْهَوَىٰ فَيُضِلَّكَ عَن سَبِيلِ ٱللَّهِ ۚ إِنَّ ٱلَّذِينَ يَضِلُّونَ عَن سَبِيلِ ٱللَّهِ لَهُمْ عَذَابٌ شَدِيدٌۢ بِمَا نَسُوا۟ يَوْمَ ٱلْحِسَابِ",
+      "en": "“O David, We have made you a ruler on earth, so judge between people with justice, and do not follow your desires lest they lead you astray from Allah’s way. Those who go astray from Allah’s way will have a severe punishment because of their forgetting the Day of Reckoning.”"
+    },
+    {
+      "ar": "وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا بَٰطِلًا ۚ ذَٰلِكَ ظَنُّ ٱلَّذِينَ كَفَرُوا۟ ۚ فَوَيْلٌ لِّلَّذِينَ كَفَرُوا۟ مِنَ ٱلنَّارِ",
+      "en": "We have not created the heavens and earth and all that is between them in vain. That is the assumption of those who disbelieve. So woe to the disbelievers from the Fire!"
+    },
+    {
+      "ar": "أَمْ نَجْعَلُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ كَٱلْمُفْسِدِينَ فِى ٱلْأَرْضِ أَمْ نَجْعَلُ ٱلْمُتَّقِينَ كَٱلْفُجَّارِ",
+      "en": "Should We make those who believe and do righteous deeds equal to those who spread corruption on earth? Or should We make the righteous equal to the wicked?"
+    },
+    {
+      "ar": "كِتَٰبٌ أَنزَلْنَٰهُ إِلَيْكَ مُبَٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَٰتِهِۦ وَلِيَتَذَكَّرَ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+      "en": "This is a blessed Book that We have sent down to you [O Prophet] so that they may reflect upon its verses, and so that people of understanding may take heed."
+    },
+    {
+      "ar": "وَوَهَبْنَا لِدَاوُۥدَ سُلَيْمَٰنَ ۚ نِعْمَ ٱلْعَبْدُ ۖ إِنَّهُۥٓ أَوَّابٌ",
+      "en": "And to David We gave Solomon, an excellent and faithful slave who constantly turned [to Us]."
+    },
+    {
+      "ar": "إِذْ عُرِضَ عَلَيْهِ بِٱلْعَشِىِّ ٱلصَّٰفِنَٰتُ ٱلْجِيَادُ",
+      "en": "One evening, well-trained and swift horses of noble breed were presented before him."
+    },
+    {
+      "ar": "فَقَالَ إِنِّىٓ أَحْبَبْتُ حُبَّ ٱلْخَيْرِ عَن ذِكْرِ رَبِّى حَتَّىٰ تَوَارَتْ بِٱلْحِجَابِ",
+      "en": "He then said, “I gave preference to the love of fine things over the remembrance of my Lord,” until the sun went out of sight."
+    },
+    {
+      "ar": "رُدُّوهَا عَلَىَّ ۖ فَطَفِقَ مَسْحًۢا بِٱلسُّوقِ وَٱلْأَعْنَاقِ",
+      "en": "[He ordered], “Bring them back to me,” and he began striking [their] shanks and necks[^1].",
+      "notes": [
+        "With his sword as expiation, for it might have been permissible in their law, especially if it had been for the sake of Allah such as missing prayer or the like; this is a more correct view. However, Ibn Jarīr favored the view that Solomon began to rub down their legs and necks with the hand, not by the sword."
+      ]
+    },
+    {
+      "ar": "وَلَقَدْ فَتَنَّا سُلَيْمَٰنَ وَأَلْقَيْنَا عَلَىٰ كُرْسِيِّهِۦ جَسَدًا ثُمَّ أَنَابَ",
+      "en": "Indeed, We tested Solomon and cast upon his throne a body, then he turned [to Allah][^1].",
+      "notes": [
+        "The Prophet (ﷺ) said that one night Solomon said that each one of his wives would conceive a boy who would fight for the sake of Allah. He forgot to say ‘Allah willing,’ so only one of them gave birth to a deformed, dead baby. So Solomon sought Allah’s forgiveness. [Al-Bukhārī]"
+      ]
+    },
+    {
+      "ar": "قَالَ رَبِّ ٱغْفِرْ لِى وَهَبْ لِى مُلْكًا لَّا يَنۢبَغِى لِأَحَدٍ مِّنۢ بَعْدِىٓ ۖ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+      "en": "He said, “My Lord, forgive me and grant me a kingdom, the like of which will never be granted to anyone after me. You are indeed the Bestower.”"
+    },
+    {
+      "ar": "فَسَخَّرْنَا لَهُ ٱلرِّيحَ تَجْرِى بِأَمْرِهِۦ رُخَآءً حَيْثُ أَصَابَ",
+      "en": "So We subjected to him the wind blowing gently by his command to wherever he wished,"
+    },
+    {
+      "ar": "وَٱلشَّيَٰطِينَ كُلَّ بَنَّآءٍ وَغَوَّاصٍ",
+      "en": "and [We subjected to him] the devils, all kinds of builders and divers[^1],",
+      "notes": [
+        "They dived to bring him pearls."
+      ]
+    },
+    {
+      "ar": "وَءَاخَرِينَ مُقَرَّنِينَ فِى ٱلْأَصْفَادِ",
+      "en": "and others bound in chains."
+    },
+    {
+      "ar": "هَٰذَا عَطَآؤُنَا فَٱمْنُنْ أَوْ أَمْسِكْ بِغَيْرِ حِسَابٍ",
+      "en": "[We said], “This is Our gift, so give freely or withhold, without account[^1].”",
+      "notes": [
+        "i.e., you will not be called to account thereby."
+      ]
+    },
+    {
+      "ar": "وَإِنَّ لَهُۥ عِندَنَا لَزُلْفَىٰ وَحُسْنَ مَـَٔابٍ",
+      "en": "And he certainly has a status of nearness to Us and a good place of return."
+    },
+    {
+      "ar": "وَٱذْكُرْ عَبْدَنَآ أَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلشَّيْطَٰنُ بِنُصْبٍ وَعَذَابٍ",
+      "en": "And remember Our slave Job, when he cried out to his Lord, “Indeed, Satan has afflicted me with hardship and pain.”"
+    },
+    {
+      "ar": "ٱرْكُضْ بِرِجْلِكَ ۖ هَٰذَا مُغْتَسَلٌۢ بَارِدٌ وَشَرَابٌ",
+      "en": "[Allah said], “Stamp [the ground] with your foot: here is a cool spring for bathing and drinking.”"
+    },
+    {
+      "ar": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَٰبِ",
+      "en": "And We restored his family to him and the like of them[^1] as a mercy from Us and as a reminder for people of understanding.",
+      "notes": [
+        "When Allah granted him health, the whole family returned to him and he was granted even more children."
+      ]
+    },
+    {
+      "ar": "وَخُذْ بِيَدِكَ ضِغْثًا فَٱضْرِب بِّهِۦ وَلَا تَحْنَثْ ۗ إِنَّا وَجَدْنَٰهُ صَابِرًا ۚ نِّعْمَ ٱلْعَبْدُ ۖ إِنَّهُۥٓ أَوَّابٌ",
+      "en": "[We said], “Take a bunch of grass in your hand, and strike [your wife] with it, and do not break your oath[^1].” We truly found him patient – an excellent slave he was. He constantly turned [to Us].",
+      "notes": [
+        "When Job was afflicted with illness, everyone abandoned him except his wife. Once he became angry with her and vowed to punish her with one hundred lashes if he recovered. According to Allah’s instruction, the oath was fulfilled by striking her once with one hundred blades of grass without harming his wife."
+      ]
+    },
+    {
+      "ar": "وَٱذْكُرْ عِبَٰدَنَآ إِبْرَٰهِيمَ وَإِسْحَٰقَ وَيَعْقُوبَ أُو۟لِى ٱلْأَيْدِى وَٱلْأَبْصَٰرِ",
+      "en": "Remember Our slaves: Abraham, Isaac, and Jacob – men of strength and insight."
+    },
+    {
+      "ar": "إِنَّآ أَخْلَصْنَٰهُم بِخَالِصَةٍ ذِكْرَى ٱلدَّارِ",
+      "en": "We chose them exclusively for the remembrance of the Final Home."
+    },
+    {
+      "ar": "وَإِنَّهُمْ عِندَنَا لَمِنَ ٱلْمُصْطَفَيْنَ ٱلْأَخْيَارِ",
+      "en": "Indeed, they are before Us among the chosen and best ones."
+    },
+    {
+      "ar": "وَٱذْكُرْ إِسْمَٰعِيلَ وَٱلْيَسَعَ وَذَا ٱلْكِفْلِ ۖ وَكُلٌّ مِّنَ ٱلْأَخْيَارِ",
+      "en": "Also remember Ishmael, Elisha, and Dhul-Kifl[^1] – all were among the best.",
+      "notes": [
+        "Scholars are of different opinions as to whether Dhul-Kifl was a prophet or only a righteous man."
+      ]
+    },
+    {
+      "ar": "هَٰذَا ذِكْرٌ ۚ وَإِنَّ لِلْمُتَّقِينَ لَحُسْنَ مَـَٔابٍ",
+      "en": "This is a reminder. And the righteous will surely have a good return:"
+    },
+    {
+      "ar": "جَنَّٰتِ عَدْنٍ مُّفَتَّحَةً لَّهُمُ ٱلْأَبْوَٰبُ",
+      "en": "Gardens of Eternity, with gates wide open for them."
+    },
+    {
+      "ar": "مُتَّكِـِٔينَ فِيهَا يَدْعُونَ فِيهَا بِفَٰكِهَةٍ كَثِيرَةٍ وَشَرَابٍ",
+      "en": "They will recline therein, calling for abundant fruit and drink."
+    },
+    {
+      "ar": "۞ وَعِندَهُمْ قَٰصِرَٰتُ ٱلطَّرْفِ أَتْرَابٌ",
+      "en": "And they will have maidens of modest gaze[^1] and equal age.",
+      "notes": [
+        "Their gaze will be restricted to their mates alone."
+      ]
+    },
+    {
+      "ar": "هَٰذَا مَا تُوعَدُونَ لِيَوْمِ ٱلْحِسَابِ",
+      "en": "This is what you are promised for the Day of Reckoning."
+    },
+    {
+      "ar": "إِنَّ هَٰذَا لَرِزْقُنَا مَا لَهُۥ مِن نَّفَادٍ",
+      "en": "Indeed, this is Our provision [for the righteous] that will never cease."
+    },
+    {
+      "ar": "هَٰذَا ۚ وَإِنَّ لِلطَّٰغِينَ لَشَرَّ مَـَٔابٍ",
+      "en": "This [is so]. But the transgressors will surely have the worst return:"
+    },
+    {
+      "ar": "جَهَنَّمَ يَصْلَوْنَهَا فَبِئْسَ ٱلْمِهَادُ",
+      "en": "Hell, where they will burn. What a terrible resting place!"
+    },
+    {
+      "ar": "هَٰذَا فَلْيَذُوقُوهُ حَمِيمٌ وَغَسَّاقٌ",
+      "en": "Let them taste this: scalding water and pus,"
+    },
+    {
+      "ar": "وَءَاخَرُ مِن شَكْلِهِۦٓ أَزْوَٰجٌ",
+      "en": "and other similar [torments] of various kinds."
+    },
+    {
+      "ar": "هَٰذَا فَوْجٌ مُّقْتَحِمٌ مَّعَكُمْ ۖ لَا مَرْحَبًۢا بِهِمْ ۚ إِنَّهُمْ صَالُوا۟ ٱلنَّارِ",
+      "en": "[The misleaders will say], “Here is a crowd of people being thrown in with you. They are not welcome! They will surely burn in the Fire.”"
+    },
+    {
+      "ar": "قَالُوا۟ بَلْ أَنتُمْ لَا مَرْحَبًۢا بِكُمْ ۖ أَنتُمْ قَدَّمْتُمُوهُ لَنَا ۖ فَبِئْسَ ٱلْقَرَارُ",
+      "en": "They will say, “No! You are not welcome! You brought this on us. What a terrible place to settle in!”"
+    },
+    {
+      "ar": "قَالُوا۟ رَبَّنَا مَن قَدَّمَ لَنَا هَٰذَا فَزِدْهُ عَذَابًا ضِعْفًا فِى ٱلنَّارِ",
+      "en": "They will say, “Our Lord, whoever brought this on us, give him double punishment in the Fire.”"
+    },
+    {
+      "ar": "وَقَالُوا۟ مَا لَنَا لَا نَرَىٰ رِجَالًا كُنَّا نَعُدُّهُم مِّنَ ٱلْأَشْرَارِ",
+      "en": "They will say, “Why do we not see those whom we considered to be among the wicked[^1]?",
+      "notes": [
+        "They are alluding to the believers."
+      ]
+    },
+    {
+      "ar": "أَتَّخَذْنَٰهُمْ سِخْرِيًّا أَمْ زَاغَتْ عَنْهُمُ ٱلْأَبْصَٰرُ",
+      "en": "Is it that we mistakenly made fun of them, or do our eyes fail to see them [in the Fire]?”"
+    },
+    {
+      "ar": "إِنَّ ذَٰلِكَ لَحَقٌّ تَخَاصُمُ أَهْلِ ٱلنَّارِ",
+      "en": "Indeed, this dispute among the people of the Fire is certainly true."
+    },
+    {
+      "ar": "قُلْ إِنَّمَآ أَنَا۠ مُنذِرٌ ۖ وَمَا مِنْ إِلَٰهٍ إِلَّا ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ",
+      "en": "Say [O Prophet], “I am only a warner, and none has the right to be worshiped except Allah, the One, the Subjugator,"
+    },
+    {
+      "ar": "رَبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ٱلْعَزِيزُ ٱلْغَفَّٰرُ",
+      "en": "Lord of the heavens and earth and all that is between them, the All-Mighty[^1], Most Forgiving[^2].”",
+      "notes": [
+        "Honored for absolute power, wisdom, and justice.",
+        "Who repeatedly conceals the sins of His slaves."
+      ]
+    },
+    {
+      "ar": "قُلْ هُوَ نَبَؤٌا۟ عَظِيمٌ",
+      "en": "Say, “This [Qur’an] is momentous news"
+    },
+    {
+      "ar": "أَنتُمْ عَنْهُ مُعْرِضُونَ",
+      "en": "from which you are turning away.”"
+    },
+    {
+      "ar": "مَا كَانَ لِىَ مِنْ عِلْمٍۭ بِٱلْمَلَإِ ٱلْأَعْلَىٰٓ إِذْ يَخْتَصِمُونَ",
+      "en": "[And say], “I had no knowledge of the highest assembly [of angels] when they were disputing [about Adam][^1].",
+      "notes": [
+        "When the angels obeyed Allah’s command to prostrate before Adam; whereas, Satan refused to comply, for he considered himself superior to Adam, neglecting the fact that this was a command from Allah Almighty."
+      ]
+    },
+    {
+      "ar": "إِن يُوحَىٰٓ إِلَىَّ إِلَّآ أَنَّمَآ أَنَا۠ نَذِيرٌ مُّبِينٌ",
+      "en": "I have only received revelation in order to give a clear warning.”"
+    },
+    {
+      "ar": "إِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى خَٰلِقٌۢ بَشَرًا مِّن طِينٍ",
+      "en": "[Remember] when your Lord said to the angels, “I am going to create a human being from clay."
+    },
+    {
+      "ar": "فَإِذَا سَوَّيْتُهُۥ وَنَفَخْتُ فِيهِ مِن رُّوحِى فَقَعُوا۟ لَهُۥ سَٰجِدِينَ",
+      "en": "When I have completed his creation and breathed into him of My spirit[^1], fall down in prostration to him.”",
+      "notes": [
+        "See footnote 15:29."
+      ]
+    },
+    {
+      "ar": "فَسَجَدَ ٱلْمَلَٰٓئِكَةُ كُلُّهُمْ أَجْمَعُونَ",
+      "en": "Then the angels fell down in prostration all together,"
+    },
+    {
+      "ar": "إِلَّآ إِبْلِيسَ ٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَٰفِرِينَ",
+      "en": "except Iblīs, who was arrogant and became one of the disbelievers[^1].",
+      "notes": [
+        "This command of Allah to bow down before Adam was a test of obedience. Satan refused to comply out of arrogance for he thought he was better than Adam."
+      ]
+    },
+    {
+      "ar": "قَالَ يَٰٓإِبْلِيسُ مَا مَنَعَكَ أَن تَسْجُدَ لِمَا خَلَقْتُ بِيَدَىَّ ۖ أَسْتَكْبَرْتَ أَمْ كُنتَ مِنَ ٱلْعَالِينَ",
+      "en": "[Allah] said, “O Iblīs, what prevented you from prostrating to the one whom I created with My two Hands? Did you just become proud or have you always been arrogant?”"
+    },
+    {
+      "ar": "قَالَ أَنَا۠ خَيْرٌ مِّنْهُ ۖ خَلَقْتَنِى مِن نَّارٍ وَخَلَقْتَهُۥ مِن طِينٍ",
+      "en": "He said, “I am better than him: You created me from fire and created him from clay.”"
+    },
+    {
+      "ar": "قَالَ فَٱخْرُجْ مِنْهَا فَإِنَّكَ رَجِيمٌ",
+      "en": "[Allah] said, “Then get out of here, for you are accursed,"
+    },
+    {
+      "ar": "وَإِنَّ عَلَيْكَ لَعْنَتِىٓ إِلَىٰ يَوْمِ ٱلدِّينِ",
+      "en": "and My curse will be upon you until the Day of Judgment.”"
+    },
+    {
+      "ar": "قَالَ رَبِّ فَأَنظِرْنِىٓ إِلَىٰ يَوْمِ يُبْعَثُونَ",
+      "en": "He said, “My Lord, then give me respite until the Day of their resurrection.”"
+    },
+    {
+      "ar": "قَالَ فَإِنَّكَ مِنَ ٱلْمُنظَرِينَ",
+      "en": "[Allah] said, “You are of those who are granted respite,"
+    },
+    {
+      "ar": "إِلَىٰ يَوْمِ ٱلْوَقْتِ ٱلْمَعْلُومِ",
+      "en": "until the Day of the appointed time.”"
+    },
+    {
+      "ar": "قَالَ فَبِعِزَّتِكَ لَأُغْوِيَنَّهُمْ أَجْمَعِينَ",
+      "en": "Iblīs said, “By Your Glory, I will surely mislead them all,"
+    },
+    {
+      "ar": "إِلَّا عِبَادَكَ مِنْهُمُ ٱلْمُخْلَصِينَ",
+      "en": "except for Your chosen slaves among them.”"
+    },
+    {
+      "ar": "قَالَ فَٱلْحَقُّ وَٱلْحَقَّ أَقُولُ",
+      "en": "[Allah] said, “Such is the truth – and I only say the truth –"
+    },
+    {
+      "ar": "لَأَمْلَأَنَّ جَهَنَّمَ مِنكَ وَمِمَّن تَبِعَكَ مِنْهُمْ أَجْمَعِينَ",
+      "en": "that I will certainly fill Hell with you and those of them who follow you all together.”"
+    },
+    {
+      "ar": "قُلْ مَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ وَمَآ أَنَا۠ مِنَ ٱلْمُتَكَلِّفِينَ",
+      "en": "Say [O Prophet], “I do not ask you for any reward for it, nor do I pretend to be what I am not."
+    },
+    {
+      "ar": "إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَٰلَمِينَ",
+      "en": "It is only a reminder for all people[^1].",
+      "notes": [
+        "Of jinn and men."
+      ]
+    },
+    {
+      "ar": "وَلَتَعْلَمُنَّ نَبَأَهُۥ بَعْدَ حِينٍۭ",
+      "en": "And you will surely know its truth after a while.”"
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 453
+    },
+    {
+      "from": 17,
+      "page": 454
+    },
+    {
+      "from": 27,
+      "page": 455
+    },
+    {
+      "from": 43,
+      "page": 456
+    },
+    {
+      "from": 62,
+      "page": 457
+    },
+    {
+      "from": 84,
+      "page": 458
+    }
+  ]
+}

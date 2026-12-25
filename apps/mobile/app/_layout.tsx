@@ -127,6 +127,10 @@ function HydrationGate() {
           options={{ animation: isRtl ? "slide_from_left" : "slide_from_right" }}
         />
         <Stack.Screen
+          name="quran/[surah]"
+          options={{ animation: isRtl ? "slide_from_left" : "slide_from_right" }}
+        />
+        <Stack.Screen
           name="adhkar/[chapter]"
           options={{ animation: isRtl ? "slide_from_left" : "slide_from_right" }}
         />

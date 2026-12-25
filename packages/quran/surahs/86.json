@@ -1,0 +1,96 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 86,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "وَٱلسَّمَآءِ وَٱلطَّارِقِ",
+      "en": "By the sky and the night comer –"
+    },
+    {
+      "ar": "وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ",
+      "en": "and how do you know what the night comer is?"
+    },
+    {
+      "ar": "ٱلنَّجْمُ ٱلثَّاقِبُ",
+      "en": "It is the star of piercing brightness[^1] –",
+      "notes": [
+        "Whose light pierces through the darkness or through the sky."
+      ]
+    },
+    {
+      "ar": "إِن كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌ",
+      "en": "there is no soul except that there is a watcher over it."
+    },
+    {
+      "ar": "فَلْيَنظُرِ ٱلْإِنسَٰنُ مِمَّ خُلِقَ",
+      "en": "Let man reflect on what he was created from."
+    },
+    {
+      "ar": "خُلِقَ مِن مَّآءٍ دَافِقٍ",
+      "en": "He was created from a spurting fluid,"
+    },
+    {
+      "ar": "يَخْرُجُ مِنۢ بَيْنِ ٱلصُّلْبِ وَٱلتَّرَآئِبِ",
+      "en": "emerging from between the backbone and the ribs[^1].",
+      "notes": [
+        "Both testes and ovaries are sustained by arteries originating between the backbone and the ribcage."
+      ]
+    },
+    {
+      "ar": "إِنَّهُۥ عَلَىٰ رَجْعِهِۦ لَقَادِرٌ",
+      "en": "Indeed, Allah is able to bring him back to life."
+    },
+    {
+      "ar": "يَوْمَ تُبْلَى ٱلسَّرَآئِرُ",
+      "en": "On the Day when all secrets will be examined[^1],",
+      "notes": [
+        "The secrets will be examined, disclosing the real intentions and beliefs people harbored, distinguishing between righteous and evil therefrom."
+      ]
+    },
+    {
+      "ar": "فَمَا لَهُۥ مِن قُوَّةٍ وَلَا نَاصِرٍ",
+      "en": "he will then have no power, nor any helper."
+    },
+    {
+      "ar": "وَٱلسَّمَآءِ ذَاتِ ٱلرَّجْعِ",
+      "en": "By the sky and its recurring rain[^1],",
+      "notes": [
+        "And sun, moon, stars, clouds, heat, etc."
+      ]
+    },
+    {
+      "ar": "وَٱلْأَرْضِ ذَاتِ ٱلصَّدْعِ",
+      "en": "and by the earth that cracks open [with the sprout of plants],"
+    },
+    {
+      "ar": "إِنَّهُۥ لَقَوْلٌ فَصْلٌ",
+      "en": "Indeed, this [Qur’an] is a decisive word,"
+    },
+    {
+      "ar": "وَمَا هُوَ بِٱلْهَزْلِ",
+      "en": "and it is not a jest."
+    },
+    {
+      "ar": "إِنَّهُمْ يَكِيدُونَ كَيْدًا",
+      "en": "Indeed, they are devising a plan."
+    },
+    {
+      "ar": "وَأَكِيدُ كَيْدًا",
+      "en": "And I too am devising a plan."
+    },
+    {
+      "ar": "فَمَهِّلِ ٱلْكَٰفِرِينَ أَمْهِلْهُمْ رُوَيْدًۢا",
+      "en": "So bear with the disbelievers and respite them for a while[^1].",
+      "notes": [
+        "i.e., Do not be in haste in seeking their punishment and destruction."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 591
+    }
+  ]
+}

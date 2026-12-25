@@ -1,0 +1,57 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 1,
+  "ayahs": [
+    {
+      "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "en": "In the name of Allah, the Most Compassionate, the Most Merciful."
+    },
+    {
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "en": "All praise is due to Allah[^1], the Lord[^2] of the worlds[^3],",
+      "notes": [
+        "Allah is God’s unique name; none other than Him bears this name.",
+        "The Arabic term \"rabb\" (translated as \"Lord\") includes all of the following meanings: \"owner, master, ruler, controller, sustainer, provider, guardian and caretaker.\"",
+        "\"The worlds\" means mankind, jinn, and all that exists."
+      ]
+    },
+    {
+      "ar": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "en": "the Most Compassionate, the Most Merciful[^1],",
+      "notes": [
+        "Ar-Rahmān and Ar-Raheem are two names of Allah: Rahmān is used only to describe Allah, while raheem might be used to describe a human as well. Rahmān carries a wider meaning - merciful to all creation. Justice is a part of this mercy. Raheem includes the concept of specialty - especially merciful to the believers. Forgiveness is a part of this mercy. In addition, Rahmān is adjectival, referring to an attribute of Allah and is part of His essence. Raheem is verbal, indicating what He does: i.e., bestowing and implementing mercy."
+      ]
+    },
+    {
+      "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "en": "Master[^1] of the Day of Judgment.",
+      "notes": [
+        "Other meanings for \"Mālik\": Sovereign, Owner, etc."
+      ]
+    },
+    {
+      "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "en": "You alone we worship, and You alone we ask for help."
+    },
+    {
+      "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "en": "Guide us to the straight path,"
+    },
+    {
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "en": "the path of those whom You have blessed[^1]; not of those who incurred Your wrath[^2], or of those who went astray[^3].",
+      "notes": [
+        "The way of the Prophets and those who follow them.",
+        "Those who know the Truth and do not follow it, like the Jews.",
+        "Those who are ignorant of the Truth and follow misguidance, like the Christians."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 1,
+      "juz": 1
+    }
+  ]
+}

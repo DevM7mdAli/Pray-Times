@@ -1,0 +1,634 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 21,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "ٱقْتَرَبَ لِلنَّاسِ حِسَابُهُمْ وَهُمْ فِى غَفْلَةٍ مُّعْرِضُونَ",
+      "en": "The reckoning of the people has drawn near, yet they are turning away heedlessly."
+    },
+    {
+      "ar": "مَا يَأْتِيهِم مِّن ذِكْرٍ مِّن رَّبِّهِم مُّحْدَثٍ إِلَّا ٱسْتَمَعُوهُ وَهُمْ يَلْعَبُونَ",
+      "en": "Whenever new revelation comes to them from their Lord, they listen to it in jest,"
+    },
+    {
+      "ar": "لَاهِيَةً قُلُوبُهُمْ ۗ وَأَسَرُّوا۟ ٱلنَّجْوَى ٱلَّذِينَ ظَلَمُوا۟ هَلْ هَٰذَآ إِلَّا بَشَرٌ مِّثْلُكُمْ ۖ أَفَتَأْتُونَ ٱلسِّحْرَ وَأَنتُمْ تُبْصِرُونَ",
+      "en": "with their hearts heedless. The wrongdoers whisper to one another in secret, “Is this but a human being just like yourselves? Will you then follow his magic, although you openly see?”"
+    },
+    {
+      "ar": "قَالَ رَبِّى يَعْلَمُ ٱلْقَوْلَ فِى ٱلسَّمَآءِ وَٱلْأَرْضِ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "en": "He said, “My Lord knows every word spoken in the heavens and earth, for He is the All-Hearing, the All-Knowing.”"
+    },
+    {
+      "ar": "بَلْ قَالُوٓا۟ أَضْغَٰثُ أَحْلَٰمٍۭ بَلِ ٱفْتَرَىٰهُ بَلْ هُوَ شَاعِرٌ فَلْيَأْتِنَا بِـَٔايَةٍ كَمَآ أُرْسِلَ ٱلْأَوَّلُونَ",
+      "en": "Yet they say, “This [Qur’an] is a set of jumbled dreams! Rather, he has fabricated it! Rather, he is a poet! So let him bring us a sign just as the earlier messengers were sent with[^1].”",
+      "notes": [
+        "Such as the staff of Moses (عليه السلام), the camel of Sālih (عليه السلام) and the like."
+      ]
+    },
+    {
+      "ar": "مَآ ءَامَنَتْ قَبْلَهُم مِّن قَرْيَةٍ أَهْلَكْنَٰهَآ ۖ أَفَهُمْ يُؤْمِنُونَ",
+      "en": "Not a single town We destroyed before them had believed[^1]. Will they then believe?",
+      "notes": [
+        "Although they witnessed signs and miracles."
+      ]
+    },
+    {
+      "ar": "وَمَآ أَرْسَلْنَا قَبْلَكَ إِلَّا رِجَالًا نُّوحِىٓ إِلَيْهِمْ ۖ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+      "en": "We did not send before you [O Prophet] except men to whom We gave a revelation, so [O people] ask the people of knowledge if you do not know."
+    },
+    {
+      "ar": "وَمَا جَعَلْنَٰهُمْ جَسَدًا لَّا يَأْكُلُونَ ٱلطَّعَامَ وَمَا كَانُوا۟ خَٰلِدِينَ",
+      "en": "We did not give them bodies that needed no food[^1], nor were they immortal.",
+      "notes": [
+        "Such as the angels."
+      ]
+    },
+    {
+      "ar": "ثُمَّ صَدَقْنَٰهُمُ ٱلْوَعْدَ فَأَنجَيْنَٰهُمْ وَمَن نَّشَآءُ وَأَهْلَكْنَا ٱلْمُسْرِفِينَ",
+      "en": "Then We fulfilled Our promise to them: We saved them[^1] and those whom We willed, and destroyed those who transgressed all bounds.",
+      "notes": [
+        "After they conveyed the message."
+      ]
+    },
+    {
+      "ar": "لَقَدْ أَنزَلْنَآ إِلَيْكُمْ كِتَٰبًا فِيهِ ذِكْرُكُمْ ۖ أَفَلَا تَعْقِلُونَ",
+      "en": "We have sent down to you [O people] a Book in which there is honor for you[^1]. Do you not then understand?",
+      "notes": [
+        "As you have been mentioned and addressed in the Qur’an, or there is a reminder for you in it."
+      ]
+    },
+    {
+      "ar": "وَكَمْ قَصَمْنَا مِن قَرْيَةٍ كَانَتْ ظَالِمَةً وَأَنشَأْنَا بَعْدَهَا قَوْمًا ءَاخَرِينَ",
+      "en": "[Imagine] how many towns of wrongdoers We have destroyed[^1], and raised after them another people!",
+      "notes": [
+        "i.e., who were persisting in wrongdoing."
+      ]
+    },
+    {
+      "ar": "فَلَمَّآ أَحَسُّوا۟ بَأْسَنَآ إِذَا هُم مِّنْهَا يَرْكُضُونَ",
+      "en": "When they sensed Our punishment, they started running away from it."
+    },
+    {
+      "ar": "لَا تَرْكُضُوا۟ وَٱرْجِعُوٓا۟ إِلَىٰ مَآ أُتْرِفْتُمْ فِيهِ وَمَسَٰكِنِكُمْ لَعَلَّكُمْ تُسْـَٔلُونَ",
+      "en": "“Do not run away, but return to your luxuries and dwellings[^1], so that you may be questioned.”",
+      "notes": [
+        "This is said to them in sarcasm and ridicule."
+      ]
+    },
+    {
+      "ar": "قَالُوا۟ يَٰوَيْلَنَآ إِنَّا كُنَّا ظَٰلِمِينَ",
+      "en": "They said, “Woe to us! We were indeed wrongdoers.”"
+    },
+    {
+      "ar": "فَمَا زَالَت تِّلْكَ دَعْوَىٰهُمْ حَتَّىٰ جَعَلْنَٰهُمْ حَصِيدًا خَٰمِدِينَ",
+      "en": "They kept crying this out loud until We mowed them down, lifeless[^1].",
+      "notes": [
+        "i.e., extinguished like ashes."
+      ]
+    },
+    {
+      "ar": "وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا لَٰعِبِينَ",
+      "en": "We did not create the heavens and earth and all that is between them for fun."
+    },
+    {
+      "ar": "لَوْ أَرَدْنَآ أَن نَّتَّخِذَ لَهْوًا لَّٱتَّخَذْنَٰهُ مِن لَّدُنَّآ إِن كُنَّا فَٰعِلِينَ",
+      "en": "If We had wished for a pastime[^1], We could have taken it from Ourselves, if We were to do so.",
+      "notes": [
+        "Such as a wife or a child."
+      ]
+    },
+    {
+      "ar": "بَلْ نَقْذِفُ بِٱلْحَقِّ عَلَى ٱلْبَٰطِلِ فَيَدْمَغُهُۥ فَإِذَا هُوَ زَاهِقٌ ۚ وَلَكُمُ ٱلْوَيْلُ مِمَّا تَصِفُونَ",
+      "en": "Rather, We hurl the truth at falsehood, and it crushes it[^1], so it vanishes. Woe to you for what you falsely ascribe [to Allah][^2]!",
+      "notes": [
+        "Lit., \"strikes its brain,\" disabling or killing it.",
+        "Claiming that He has a son, a wife, or a partner."
+      ]
+    },
+    {
+      "ar": "وَلَهُۥ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ وَمَنْ عِندَهُۥ لَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِۦ وَلَا يَسْتَحْسِرُونَ",
+      "en": "To Him belong all those who are in the heavens and earth. Those [angels] who are with Him are not too proud to worship Him, nor do they ever grow weary."
+    },
+    {
+      "ar": "يُسَبِّحُونَ ٱلَّيْلَ وَٱلنَّهَارَ لَا يَفْتُرُونَ",
+      "en": "They glorify Him day and night tirelessly."
+    },
+    {
+      "ar": "أَمِ ٱتَّخَذُوٓا۟ ءَالِهَةً مِّنَ ٱلْأَرْضِ هُمْ يُنشِرُونَ",
+      "en": "Or have they taken gods from the earth who [cannot even] resurrect the dead?"
+    },
+    {
+      "ar": "لَوْ كَانَ فِيهِمَآ ءَالِهَةٌ إِلَّا ٱللَّهُ لَفَسَدَتَا ۚ فَسُبْحَٰنَ ٱللَّهِ رَبِّ ٱلْعَرْشِ عَمَّا يَصِفُونَ",
+      "en": "If there had been gods besides Allah in the heavens and earth, both realms would have fallen into disorder. Glory be to Allah – Lord of the Throne – far above what they ascribe [to Him]."
+    },
+    {
+      "ar": "لَا يُسْـَٔلُ عَمَّا يَفْعَلُ وَهُمْ يُسْـَٔلُونَ",
+      "en": "He cannot be questioned about what He does, but they will be questioned."
+    },
+    {
+      "ar": "أَمِ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ ءَالِهَةً ۖ قُلْ هَاتُوا۟ بُرْهَٰنَكُمْ ۖ هَٰذَا ذِكْرُ مَن مَّعِىَ وَذِكْرُ مَن قَبْلِى ۗ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ ٱلْحَقَّ ۖ فَهُم مُّعْرِضُونَ",
+      "en": "Or have they taken other gods besides Him? Say, “Bring your proof. Here is the Book of those who are with me, and the Book of those who came before me[^1].” Yet most of them do not know the truth, so they turn away.",
+      "notes": [
+        "The Prophet (ﷺ) is addressed to challenge the pagans to produce their proof for the existence of other gods; whereas, the Qur’an, the Torah, and the Gospel are in agreement that there is no god but Allah alone."
+      ]
+    },
+    {
+      "ar": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ مِن رَّسُولٍ إِلَّا نُوحِىٓ إِلَيْهِ أَنَّهُۥ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعْبُدُونِ",
+      "en": "We never sent before you [O Prophet] any messenger without revealing to him that none has the right to be worshiped except Me, so worship Me."
+    },
+    {
+      "ar": "وَقَالُوا۟ ٱتَّخَذَ ٱلرَّحْمَٰنُ وَلَدًا ۗ سُبْحَٰنَهُۥ ۚ بَلْ عِبَادٌ مُّكْرَمُونَ",
+      "en": "They say, “The Most Compassionate has begotten offspring!”[^1] Glory be to Him! In fact, those [angels] are His honored slaves.",
+      "notes": [
+        "The pagans claimed that angels are the daughters of Allah."
+      ]
+    },
+    {
+      "ar": "لَا يَسْبِقُونَهُۥ بِٱلْقَوْلِ وَهُم بِأَمْرِهِۦ يَعْمَلُونَ",
+      "en": "They do not speak before He speaks, and they only do as He commands."
+    },
+    {
+      "ar": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يَشْفَعُونَ إِلَّا لِمَنِ ٱرْتَضَىٰ وَهُم مِّنْ خَشْيَتِهِۦ مُشْفِقُونَ",
+      "en": "He knows what is ahead of them and what is behind them[^1]. They cannot intercede except for those whom He approves, and they are fearful in awe of Him.",
+      "notes": [
+        "See footnote 4 of 2:255."
+      ]
+    },
+    {
+      "ar": "۞ وَمَن يَقُلْ مِنْهُمْ إِنِّىٓ إِلَٰهٌ مِّن دُونِهِۦ فَذَٰلِكَ نَجْزِيهِ جَهَنَّمَ ۚ كَذَٰلِكَ نَجْزِى ٱلظَّٰلِمِينَ",
+      "en": "If anyone of them were to say, “I am a god besides Him,” We would punish him with Hell. This is how We punish the wrongdoers."
+    },
+    {
+      "ar": "أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَٰهُمَا ۖ وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ ۖ أَفَلَا يُؤْمِنُونَ",
+      "en": "Are the disbelievers not aware that the heavens and earth were joined together and then We split them apart? We created from water every living thing. Will they not then believe?"
+    },
+    {
+      "ar": "وَجَعَلْنَا فِى ٱلْأَرْضِ رَوَٰسِىَ أَن تَمِيدَ بِهِمْ وَجَعَلْنَا فِيهَا فِجَاجًا سُبُلًا لَّعَلَّهُمْ يَهْتَدُونَ",
+      "en": "We have set on the earth firm mountains so it does not shake with them, and We have made therein broad pathways so that they may find their way."
+    },
+    {
+      "ar": "وَجَعَلْنَا ٱلسَّمَآءَ سَقْفًا مَّحْفُوظًا ۖ وَهُمْ عَنْ ءَايَٰتِهَا مُعْرِضُونَ",
+      "en": "And We have made the sky a well-protected canopy, yet they turn away from its signs[^1].",
+      "notes": [
+        "Such as the sun and the moon."
+      ]
+    },
+    {
+      "ar": "وَهُوَ ٱلَّذِى خَلَقَ ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّ فِى فَلَكٍ يَسْبَحُونَ",
+      "en": "It is He Who created the night and the day, the sun and the moon – each floating in its orbit."
+    },
+    {
+      "ar": "وَمَا جَعَلْنَا لِبَشَرٍ مِّن قَبْلِكَ ٱلْخُلْدَ ۖ أَفَإِي۟ن مِّتَّ فَهُمُ ٱلْخَٰلِدُونَ",
+      "en": "We did not grant immortality to any human being before you [O Prophet]. So if you die, will they live forever?"
+    },
+    {
+      "ar": "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَنَبْلُوكُم بِٱلشَّرِّ وَٱلْخَيْرِ فِتْنَةً ۖ وَإِلَيْنَا تُرْجَعُونَ",
+      "en": "Every soul will taste death; We test you with bad and good as a trial, then to Us you will all be returned."
+    },
+    {
+      "ar": "وَإِذَا رَءَاكَ ٱلَّذِينَ كَفَرُوٓا۟ إِن يَتَّخِذُونَكَ إِلَّا هُزُوًا أَهَٰذَا ٱلَّذِى يَذْكُرُ ءَالِهَتَكُمْ وَهُم بِذِكْرِ ٱلرَّحْمَٰنِ هُمْ كَٰفِرُونَ",
+      "en": "When the disbelievers see you, they only take you as an object of ridicule, [saying], “Is this the one who speaks ill of your gods?” while they reject even the mention of the Most Compassionate."
+    },
+    {
+      "ar": "خُلِقَ ٱلْإِنسَٰنُ مِنْ عَجَلٍ ۚ سَأُو۟رِيكُمْ ءَايَٰتِى فَلَا تَسْتَعْجِلُونِ",
+      "en": "Man is created of haste. I will show you My signs, so do not ask Me to hasten them."
+    },
+    {
+      "ar": "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلْوَعْدُ إِن كُنتُمْ صَٰدِقِينَ",
+      "en": "They say, “When will this promise come to pass, if you are truthful?”"
+    },
+    {
+      "ar": "لَوْ يَعْلَمُ ٱلَّذِينَ كَفَرُوا۟ حِينَ لَا يَكُفُّونَ عَن وُجُوهِهِمُ ٱلنَّارَ وَلَا عَن ظُهُورِهِمْ وَلَا هُمْ يُنصَرُونَ",
+      "en": "If only the disbelievers knew the moment when they would be unable to ward the Fire off their faces or their backs, nor would they be helped[^1].",
+      "notes": [
+        "The completion of the sentence is \"...they would not be asking for the punishment.\""
+      ]
+    },
+    {
+      "ar": "بَلْ تَأْتِيهِم بَغْتَةً فَتَبْهَتُهُمْ فَلَا يَسْتَطِيعُونَ رَدَّهَا وَلَا هُمْ يُنظَرُونَ",
+      "en": "Rather, it will come upon them suddenly and stun them; they will not be able to avert it, nor will they be given respite."
+    },
+    {
+      "ar": "وَلَقَدِ ٱسْتُهْزِئَ بِرُسُلٍ مِّن قَبْلِكَ فَحَاقَ بِٱلَّذِينَ سَخِرُوا۟ مِنْهُم مَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
+      "en": "Indeed, there were messengers before you who were ridiculed, but those who mocked them were encompassed by what they used to ridicule."
+    },
+    {
+      "ar": "قُلْ مَن يَكْلَؤُكُم بِٱلَّيْلِ وَٱلنَّهَارِ مِنَ ٱلرَّحْمَٰنِ ۗ بَلْ هُمْ عَن ذِكْرِ رَبِّهِم مُّعْرِضُونَ",
+      "en": "Say, “Who can protect you by night and by day against the Most Compassionate?” Yet they turn away from the admonition of their Lord."
+    },
+    {
+      "ar": "أَمْ لَهُمْ ءَالِهَةٌ تَمْنَعُهُم مِّن دُونِنَا ۚ لَا يَسْتَطِيعُونَ نَصْرَ أَنفُسِهِمْ وَلَا هُم مِّنَّا يُصْحَبُونَ",
+      "en": "Do they have gods who can defend them against Us? They cannot even help themselves, nor will they be protected from Us."
+    },
+    {
+      "ar": "بَلْ مَتَّعْنَا هَٰٓؤُلَآءِ وَءَابَآءَهُمْ حَتَّىٰ طَالَ عَلَيْهِمُ ٱلْعُمُرُ ۗ أَفَلَا يَرَوْنَ أَنَّا نَأْتِى ٱلْأَرْضَ نَنقُصُهَا مِنْ أَطْرَافِهَآ ۚ أَفَهُمُ ٱلْغَٰلِبُونَ",
+      "en": "Nevertheless, We have provided for them and their forefathers luxuries which they enjoyed for a long time. Do they not see that We gradually reduce the land from its outlying sides[^1]? Is it they who will then prevail?",
+      "notes": [
+        "See footnote 13:41."
+      ]
+    },
+    {
+      "ar": "قُلْ إِنَّمَآ أُنذِرُكُم بِٱلْوَحْىِ ۚ وَلَا يَسْمَعُ ٱلصُّمُّ ٱلدُّعَآءَ إِذَا مَا يُنذَرُونَ",
+      "en": "Say, “I only warn you by divine revelation.” But the deaf cannot hear the call when they are warned."
+    },
+    {
+      "ar": "وَلَئِن مَّسَّتْهُمْ نَفْحَةٌ مِّنْ عَذَابِ رَبِّكَ لَيَقُولُنَّ يَٰوَيْلَنَآ إِنَّا كُنَّا ظَٰلِمِينَ",
+      "en": "If a mere breath of your Lord’s torment were to touch them, they would surely say, “Woe to us! We were indeed wrongdoers.”"
+    },
+    {
+      "ar": "وَنَضَعُ ٱلْمَوَٰزِينَ ٱلْقِسْطَ لِيَوْمِ ٱلْقِيَٰمَةِ فَلَا تُظْلَمُ نَفْسٌ شَيْـًٔا ۖ وَإِن كَانَ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ أَتَيْنَا بِهَا ۗ وَكَفَىٰ بِنَا حَٰسِبِينَ",
+      "en": "We will place the scales of justice on the Day of Resurrection, and no soul will be wronged in the least. Even if a deed is the weight of a mustard seed[^1], We will bring it forth. Sufficient are We as Reckoners.",
+      "notes": [
+        "i.e., as small or insignificant as a mustard seed."
+      ]
+    },
+    {
+      "ar": "وَلَقَدْ ءَاتَيْنَا مُوسَىٰ وَهَٰرُونَ ٱلْفُرْقَانَ وَضِيَآءً وَذِكْرًا لِّلْمُتَّقِينَ",
+      "en": "We certainly gave Moses and Aaron the Criterion, shining light and admonition[^1] for the righteous,",
+      "notes": [
+        "These are Torah’s three qualities."
+      ]
+    },
+    {
+      "ar": "ٱلَّذِينَ يَخْشَوْنَ رَبَّهُم بِٱلْغَيْبِ وَهُم مِّنَ ٱلسَّاعَةِ مُشْفِقُونَ",
+      "en": "those who fear their Lord without seeing Him[^1], and are apprehensive of the Hour.",
+      "notes": [
+        "Or when they are in private and not seen by others."
+      ]
+    },
+    {
+      "ar": "وَهَٰذَا ذِكْرٌ مُّبَارَكٌ أَنزَلْنَٰهُ ۚ أَفَأَنتُمْ لَهُۥ مُنكِرُونَ",
+      "en": "And this [Qur’an] is a blessed reminder which We have sent down. Are you still denying it[^1]?",
+      "notes": [
+        "i.e., pretending ignorance or refusing to acknowledge it?"
+      ]
+    },
+    {
+      "ar": "۞ وَلَقَدْ ءَاتَيْنَآ إِبْرَٰهِيمَ رُشْدَهُۥ مِن قَبْلُ وَكُنَّا بِهِۦ عَٰلِمِينَ",
+      "en": "Indeed, We had given Abraham sound judgment before[^1], for We know him well.",
+      "notes": [
+        "i.e., before Moses, or in his early youth."
+      ]
+    },
+    {
+      "ar": "إِذْ قَالَ لِأَبِيهِ وَقَوْمِهِۦ مَا هَٰذِهِ ٱلتَّمَاثِيلُ ٱلَّتِىٓ أَنتُمْ لَهَا عَٰكِفُونَ",
+      "en": "When he said to his father and his people, “What are these statues to which you are so devoted?”"
+    },
+    {
+      "ar": "قَالُوا۟ وَجَدْنَآ ءَابَآءَنَا لَهَا عَٰبِدِينَ",
+      "en": "They said, “We found our forefathers worshiping them.”"
+    },
+    {
+      "ar": "قَالَ لَقَدْ كُنتُمْ أَنتُمْ وَءَابَآؤُكُمْ فِى ضَلَٰلٍ مُّبِينٍ",
+      "en": "He said, “Indeed, you and your forefathers were clearly misguided.”"
+    },
+    {
+      "ar": "قَالُوٓا۟ أَجِئْتَنَا بِٱلْحَقِّ أَمْ أَنتَ مِنَ ٱللَّٰعِبِينَ",
+      "en": "They said, “Have you come to us with the truth, or are you joking?”"
+    },
+    {
+      "ar": "قَالَ بَل رَّبُّكُمْ رَبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ٱلَّذِى فَطَرَهُنَّ وَأَنَا۠ عَلَىٰ ذَٰلِكُم مِّنَ ٱلشَّٰهِدِينَ",
+      "en": "He said, “Nay, your Lord is the Lord of the heavens and earth, Who created them, and I am one of those who bear witness to it."
+    },
+    {
+      "ar": "وَتَٱللَّهِ لَأَكِيدَنَّ أَصْنَٰمَكُم بَعْدَ أَن تُوَلُّوا۟ مُدْبِرِينَ",
+      "en": "By Allah, I will surely plot against your idols after you have turned and gone away.”"
+    },
+    {
+      "ar": "فَجَعَلَهُمْ جُذَٰذًا إِلَّا كَبِيرًا لَّهُمْ لَعَلَّهُمْ إِلَيْهِ يَرْجِعُونَ",
+      "en": "So he broke them into pieces, except the biggest of them, so that they might come back to it."
+    },
+    {
+      "ar": "قَالُوا۟ مَن فَعَلَ هَٰذَا بِـَٔالِهَتِنَآ إِنَّهُۥ لَمِنَ ٱلظَّٰلِمِينَ",
+      "en": "They said, “Who has done this to our gods? He is indeed one of the wrongdoers.”"
+    },
+    {
+      "ar": "قَالُوا۟ سَمِعْنَا فَتًى يَذْكُرُهُمْ يُقَالُ لَهُۥٓ إِبْرَٰهِيمُ",
+      "en": "They said, “We heard a young man called Abraham speaking ill of them.”"
+    },
+    {
+      "ar": "قَالُوا۟ فَأْتُوا۟ بِهِۦ عَلَىٰٓ أَعْيُنِ ٱلنَّاسِ لَعَلَّهُمْ يَشْهَدُونَ",
+      "en": "They said, “Bring him then before the eyes of the people, so that they may witness [his trial][^1].”",
+      "notes": [
+        "Or his confession about what he did."
+      ]
+    },
+    {
+      "ar": "قَالُوٓا۟ ءَأَنتَ فَعَلْتَ هَٰذَا بِـَٔالِهَتِنَا يَٰٓإِبْرَٰهِيمُ",
+      "en": "They said, “Are you the one who did this to our gods, O Abraham?”"
+    },
+    {
+      "ar": "قَالَ بَلْ فَعَلَهُۥ كَبِيرُهُمْ هَٰذَا فَسْـَٔلُوهُمْ إِن كَانُوا۟ يَنطِقُونَ",
+      "en": "He said, “Rather, it was this biggest one who did it. So ask them, if they can speak!”"
+    },
+    {
+      "ar": "فَرَجَعُوٓا۟ إِلَىٰٓ أَنفُسِهِمْ فَقَالُوٓا۟ إِنَّكُمْ أَنتُمُ ٱلظَّٰلِمُونَ",
+      "en": "So they turned back to one another, and said, “Indeed, it is you who are the wrongdoers.”"
+    },
+    {
+      "ar": "ثُمَّ نُكِسُوا۟ عَلَىٰ رُءُوسِهِمْ لَقَدْ عَلِمْتَ مَا هَٰٓؤُلَآءِ يَنطِقُونَ",
+      "en": "Then they turned to their obstinacy[^1], [saying], “You already know that they cannot speak.”",
+      "notes": [
+        "After first admitting their error."
+      ]
+    },
+    {
+      "ar": "قَالَ أَفَتَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَنفَعُكُمْ شَيْـًٔا وَلَا يَضُرُّكُمْ",
+      "en": "Abraham said, “Do you then worship besides Allah that which can neither benefit nor harm you in the least?"
+    },
+    {
+      "ar": "أُفٍّ لَّكُمْ وَلِمَا تَعْبُدُونَ مِن دُونِ ٱللَّهِ ۖ أَفَلَا تَعْقِلُونَ",
+      "en": "Fie upon you[^1] and upon all that you worship besides Allah! Do you not have any sense?”",
+      "notes": [
+        "An expression of anger and displeasure."
+      ]
+    },
+    {
+      "ar": "قَالُوا۟ حَرِّقُوهُ وَٱنصُرُوٓا۟ ءَالِهَتَكُمْ إِن كُنتُمْ فَٰعِلِينَ",
+      "en": "They said, “Burn him and avenge your gods if you must do something.”"
+    },
+    {
+      "ar": "قُلْنَا يَٰنَارُ كُونِى بَرْدًا وَسَلَٰمًا عَلَىٰٓ إِبْرَٰهِيمَ",
+      "en": "We said, “O fire, be cool and safe for Abraham.”[^1]",
+      "notes": [
+        "It is reported in an authentic Hadīth that Abraham said, while being thrown into the fire, “Allah is sufficient for us and He is the best Protector.”"
+      ]
+    },
+    {
+      "ar": "وَأَرَادُوا۟ بِهِۦ كَيْدًا فَجَعَلْنَٰهُمُ ٱلْأَخْسَرِينَ",
+      "en": "They plotted to harm him, but We made them the worst losers."
+    },
+    {
+      "ar": "وَنَجَّيْنَٰهُ وَلُوطًا إِلَى ٱلْأَرْضِ ٱلَّتِى بَٰرَكْنَا فِيهَا لِلْعَٰلَمِينَ",
+      "en": "And We saved him and Lot [and brought them] to the land[^1] that We have blessed for all people.",
+      "notes": [
+        "i.e., the Levant. Abraham and his nephew, Lot, were saved from their enemy Nimrod and his people, as they migrated from Babylon in Iraq to the Levant."
+      ]
+    },
+    {
+      "ar": "وَوَهَبْنَا لَهُۥٓ إِسْحَٰقَ وَيَعْقُوبَ نَافِلَةً ۖ وَكُلًّا جَعَلْنَا صَٰلِحِينَ",
+      "en": "And We gave him Isaac, and then Jacob, a grandson, and We made all of them righteous."
+    },
+    {
+      "ar": "وَجَعَلْنَٰهُمْ أَئِمَّةً يَهْدُونَ بِأَمْرِنَا وَأَوْحَيْنَآ إِلَيْهِمْ فِعْلَ ٱلْخَيْرَٰتِ وَإِقَامَ ٱلصَّلَوٰةِ وَإِيتَآءَ ٱلزَّكَوٰةِ ۖ وَكَانُوا۟ لَنَا عَٰبِدِينَ",
+      "en": "And We made them leaders, guiding people by Our command, and We inspired them to do righteous deeds, establish prayer and give zakah[^1]; and they were Our true worshipers.",
+      "notes": [
+        "The term \"zakah\" denotes purification and growth."
+      ]
+    },
+    {
+      "ar": "وَلُوطًا ءَاتَيْنَٰهُ حُكْمًا وَعِلْمًا وَنَجَّيْنَٰهُ مِنَ ٱلْقَرْيَةِ ٱلَّتِى كَانَت تَّعْمَلُ ٱلْخَبَٰٓئِثَ ۗ إِنَّهُمْ كَانُوا۟ قَوْمَ سَوْءٍ فَٰسِقِينَ",
+      "en": "To Lot We gave sound judgment and knowledge, and We saved him from the town that was engrossed in shameful practices. They were indeed an evil and rebellious people."
+    },
+    {
+      "ar": "وَأَدْخَلْنَٰهُ فِى رَحْمَتِنَآ ۖ إِنَّهُۥ مِنَ ٱلصَّٰلِحِينَ",
+      "en": "And We admitted him to Our mercy, for he was one of the righteous."
+    },
+    {
+      "ar": "وَنُوحًا إِذْ نَادَىٰ مِن قَبْلُ فَٱسْتَجَبْنَا لَهُۥ فَنَجَّيْنَٰهُ وَأَهْلَهُۥ مِنَ ٱلْكَرْبِ ٱلْعَظِيمِ",
+      "en": "And [remember] Noah, when he called out[^1] to Us before, so We responded to him and saved him and his household[^2] from the great distress.",
+      "notes": [
+        "i.e., supplicated against his people who had persisted in denial.",
+        "i.e., the believers of his household."
+      ]
+    },
+    {
+      "ar": "وَنَصَرْنَٰهُ مِنَ ٱلْقَوْمِ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِنَآ ۚ إِنَّهُمْ كَانُوا۟ قَوْمَ سَوْءٍ فَأَغْرَقْنَٰهُمْ أَجْمَعِينَ",
+      "en": "And We helped him against the people who rejected Our signs. They were indeed evil people, so We drowned them all."
+    },
+    {
+      "ar": "وَدَاوُۥدَ وَسُلَيْمَٰنَ إِذْ يَحْكُمَانِ فِى ٱلْحَرْثِ إِذْ نَفَشَتْ فِيهِ غَنَمُ ٱلْقَوْمِ وَكُنَّا لِحُكْمِهِمْ شَٰهِدِينَ",
+      "en": "And [remember] David and Solomon, when they passed judgment about the tillage into which some people’s sheep had strayed at night[^1], and We were witnesses to their judgment.",
+      "notes": [
+        "Destroying the crops and eating therefrom."
+      ]
+    },
+    {
+      "ar": "فَفَهَّمْنَٰهَا سُلَيْمَٰنَ ۚ وَكُلًّا ءَاتَيْنَا حُكْمًا وَعِلْمًا ۚ وَسَخَّرْنَا مَعَ دَاوُۥدَ ٱلْجِبَالَ يُسَبِّحْنَ وَٱلطَّيْرَ ۚ وَكُنَّا فَٰعِلِينَ",
+      "en": "We made Solomon understand it[^1], although We gave each of them sound judgment and knowledge. We subjected the mountains and birds to glorify Allah along with David. It was We Who did all this.",
+      "notes": [
+        "A man’s flock of sheep strayed into another man’s tillage. When the two men came to David for judgment, he ruled that the shepherd must give his sheep in compensation for the damage. Nonetheless, Solomon suggested that the sheep be kept with the owner of the tillage, so he may benefit from their milk and wool, while the shepherd should work on the land to restore it to its former state. Thus, the farmer would take back his tillage in perfect condition, and the sheep would be returned to its owner. David was impressed by his son’s insightful and fair judgment and approved it."
+      ]
+    },
+    {
+      "ar": "وَعَلَّمْنَٰهُ صَنْعَةَ لَبُوسٍ لَّكُمْ لِتُحْصِنَكُم مِّنۢ بَأْسِكُمْ ۖ فَهَلْ أَنتُمْ شَٰكِرُونَ",
+      "en": "And We taught him[^1] the art of making coats of mail for you to protect yourselves in your battle. Will you then be grateful?",
+      "notes": [
+        "i.e., David apart from Solomon."
+      ]
+    },
+    {
+      "ar": "وَلِسُلَيْمَٰنَ ٱلرِّيحَ عَاصِفَةً تَجْرِى بِأَمْرِهِۦٓ إِلَى ٱلْأَرْضِ ٱلَّتِى بَٰرَكْنَا فِيهَا ۚ وَكُنَّا بِكُلِّ شَىْءٍ عَٰلِمِينَ",
+      "en": "And to Solomon [We subjected] the raging wind, to blow by his command to the land We had blessed. It is We Who have full knowledge of everything."
+    },
+    {
+      "ar": "وَمِنَ ٱلشَّيَٰطِينِ مَن يَغُوصُونَ لَهُۥ وَيَعْمَلُونَ عَمَلًا دُونَ ذَٰلِكَ ۖ وَكُنَّا لَهُمْ حَٰفِظِينَ",
+      "en": "And among the devils [We subjected] those who dived for him[^1] and performed other duties. It was We Who were watching over them[^2].",
+      "notes": [
+        "Bringing him pearls.",
+        "Preventing them from disobeying Solomon's instructions and protecting him from being harmed by them."
+      ]
+    },
+    {
+      "ar": "۞ وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+      "en": "And [remember] Job, when he cried out to his Lord, “I have been struck by adversity[^1], and You are the Most Merciful of those who show mercy.”",
+      "notes": [
+        "i.e., loss of health, wealth, and children."
+      ]
+    },
+    {
+      "ar": "فَٱسْتَجَبْنَا لَهُۥ فَكَشَفْنَا مَا بِهِۦ مِن ضُرٍّ ۖ وَءَاتَيْنَٰهُ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنْ عِندِنَا وَذِكْرَىٰ لِلْعَٰبِدِينَ",
+      "en": "So We responded to him and relieved his adversity, and We restored to him his family, twice as many, as a mercy from Us and as a reminder for Our worshipers."
+    },
+    {
+      "ar": "وَإِسْمَٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّ مِّنَ ٱلصَّٰبِرِينَ",
+      "en": "And [remember] Ishmael, Idrīs and Dhul-Kifl[^1]; they were all steadfast.",
+      "notes": [
+        "Idrīs (Enoch); Dhul-Kifl (Ezekiel, or Isaiah)."
+      ]
+    },
+    {
+      "ar": "وَأَدْخَلْنَٰهُمْ فِى رَحْمَتِنَآ ۖ إِنَّهُم مِّنَ ٱلصَّٰلِحِينَ",
+      "en": "And We admitted them to Our mercy, for they were truly righteous."
+    },
+    {
+      "ar": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+      "en": "And [remember] the Man of the Whale [i.e., Jonah] when he departed in anger[^1], thinking that We would not take him to task. Then he cried out in the depths of darkness[^2], “None has the right to be worshiped except You. Glory be to You! I have certainly done wrong.”",
+      "notes": [
+        "Due to the disbelief of his people.",
+        "The darkness of the night, the sea, and the whale's belly."
+      ]
+    },
+    {
+      "ar": "فَٱسْتَجَبْنَا لَهُۥ وَنَجَّيْنَٰهُ مِنَ ٱلْغَمِّ ۚ وَكَذَٰلِكَ نُـۨجِى ٱلْمُؤْمِنِينَ",
+      "en": "So We answered his prayer and rescued him from distress. This is how We rescue the believers."
+    },
+    {
+      "ar": "وَزَكَرِيَّآ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
+      "en": "And [remember] Zachariah, when he cried out to his Lord, “My Lord, do not leave me childless, for You are the Best of Inheritors.”"
+    },
+    {
+      "ar": "فَٱسْتَجَبْنَا لَهُۥ وَوَهَبْنَا لَهُۥ يَحْيَىٰ وَأَصْلَحْنَا لَهُۥ زَوْجَهُۥٓ ۚ إِنَّهُمْ كَانُوا۟ يُسَٰرِعُونَ فِى ٱلْخَيْرَٰتِ وَيَدْعُونَنَا رَغَبًا وَرَهَبًا ۖ وَكَانُوا۟ لَنَا خَٰشِعِينَ",
+      "en": "So We answered his prayer and gave him John, and made his wife fertile. They used to hasten in doing good deeds and used to call upon Us with hope and fear, and they were humble before Us."
+    },
+    {
+      "ar": "وَٱلَّتِىٓ أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهَا مِن رُّوحِنَا وَجَعَلْنَٰهَا وَٱبْنَهَآ ءَايَةً لِّلْعَٰلَمِينَ",
+      "en": "And [remember Mary] who guarded her chastity; We breathed into her [garment] through Our Spirit [Gabriel] and made her and her son a sign for all people."
+    },
+    {
+      "ar": "إِنَّ هَٰذِهِۦٓ أُمَّتُكُمْ أُمَّةً وَٰحِدَةً وَأَنَا۠ رَبُّكُمْ فَٱعْبُدُونِ",
+      "en": "Indeed, this religion of yours is one religion, and I am your Lord, so worship Me alone."
+    },
+    {
+      "ar": "وَتَقَطَّعُوٓا۟ أَمْرَهُم بَيْنَهُمْ ۖ كُلٌّ إِلَيْنَا رَٰجِعُونَ",
+      "en": "But people have divided themselves into sects, yet they will all return to Us."
+    },
+    {
+      "ar": "فَمَن يَعْمَلْ مِنَ ٱلصَّٰلِحَٰتِ وَهُوَ مُؤْمِنٌ فَلَا كُفْرَانَ لِسَعْيِهِۦ وَإِنَّا لَهُۥ كَٰتِبُونَ",
+      "en": "Whoever does righteous deeds while he is a believer, his efforts will not be denied[^1], for We are recording them all.",
+      "notes": [
+        "i.e., He will not be deprived of his due reward."
+      ]
+    },
+    {
+      "ar": "وَحَرَٰمٌ عَلَىٰ قَرْيَةٍ أَهْلَكْنَٰهَآ أَنَّهُمْ لَا يَرْجِعُونَ",
+      "en": "It is not possible for any town that We have destroyed to ever come back [to this world][^1],",
+      "notes": [
+        "To repent to Allah."
+      ]
+    },
+    {
+      "ar": "حَتَّىٰٓ إِذَا فُتِحَتْ يَأْجُوجُ وَمَأْجُوجُ وَهُم مِّن كُلِّ حَدَبٍ يَنسِلُونَ",
+      "en": "until when Gog and Magog are let loose, swarming swiftly from every mound,"
+    },
+    {
+      "ar": "وَٱقْتَرَبَ ٱلْوَعْدُ ٱلْحَقُّ فَإِذَا هِىَ شَٰخِصَةٌ أَبْصَٰرُ ٱلَّذِينَ كَفَرُوا۟ يَٰوَيْلَنَا قَدْ كُنَّا فِى غَفْلَةٍ مِّنْ هَٰذَا بَلْ كُنَّا ظَٰلِمِينَ",
+      "en": "when the True Promise[^1] draws near, the eyes of those who disbelieved will stare in horror, [saying], “Woe to us! We were indeed heedless of this; nay, we were wrongdoers.”",
+      "notes": [
+        "i.e., the Hereafter."
+      ]
+    },
+    {
+      "ar": "إِنَّكُمْ وَمَا تَعْبُدُونَ مِن دُونِ ٱللَّهِ حَصَبُ جَهَنَّمَ أَنتُمْ لَهَا وَٰرِدُونَ",
+      "en": "Indeed, you and all that you worship besides Allah will be the fuel for Hell; you will surely enter it."
+    },
+    {
+      "ar": "لَوْ كَانَ هَٰٓؤُلَآءِ ءَالِهَةً مَّا وَرَدُوهَا ۖ وَكُلٌّ فِيهَا خَٰلِدُونَ",
+      "en": "If these [idols] had truly been gods, they would not have entered it. But they will all abide therein forever."
+    },
+    {
+      "ar": "لَهُمْ فِيهَا زَفِيرٌ وَهُمْ فِيهَا لَا يَسْمَعُونَ",
+      "en": "They will groan therein with anguish, and they will not be able to hear anything."
+    },
+    {
+      "ar": "إِنَّ ٱلَّذِينَ سَبَقَتْ لَهُم مِّنَّا ٱلْحُسْنَىٰٓ أُو۟لَٰٓئِكَ عَنْهَا مُبْعَدُونَ",
+      "en": "But those for whom We have decreed the finest reward will be kept far away from it."
+    },
+    {
+      "ar": "لَا يَسْمَعُونَ حَسِيسَهَا ۖ وَهُمْ فِى مَا ٱشْتَهَتْ أَنفُسُهُمْ خَٰلِدُونَ",
+      "en": "They will not hear its slightest hissing, and they will abide forever in whatever their souls desire."
+    },
+    {
+      "ar": "لَا يَحْزُنُهُمُ ٱلْفَزَعُ ٱلْأَكْبَرُ وَتَتَلَقَّىٰهُمُ ٱلْمَلَٰٓئِكَةُ هَٰذَا يَوْمُكُمُ ٱلَّذِى كُنتُمْ تُوعَدُونَ",
+      "en": "They will not be grieved by the Greatest Terror[^1], and the angels will receive them [saying], “This is your Day that you were promised.”",
+      "notes": [
+        "i.e., the events of the Day of Resurrection."
+      ]
+    },
+    {
+      "ar": "يَوْمَ نَطْوِى ٱلسَّمَآءَ كَطَىِّ ٱلسِّجِلِّ لِلْكُتُبِ ۚ كَمَا بَدَأْنَآ أَوَّلَ خَلْقٍ نُّعِيدُهُۥ ۚ وَعْدًا عَلَيْنَآ ۚ إِنَّا كُنَّا فَٰعِلِينَ",
+      "en": "[Remember] the Day when We will roll up the heavens like the rolling up of a scroll over its writings. Just as We originated the first creation, so We will bring it back. That is Our binding promise, which We will surely do."
+    },
+    {
+      "ar": "وَلَقَدْ كَتَبْنَا فِى ٱلزَّبُورِ مِنۢ بَعْدِ ٱلذِّكْرِ أَنَّ ٱلْأَرْضَ يَرِثُهَا عِبَادِىَ ٱلصَّٰلِحُونَ",
+      "en": "We have written in the Psalms[^1] after the Preserved Record[^2] that the land will be inherited by My righteous slaves.",
+      "notes": [
+        "Or the revealed Scriptures in general.",
+        "i.e., after inscribing it in al-Lawh al-Mahfūzh."
+      ]
+    },
+    {
+      "ar": "إِنَّ فِى هَٰذَا لَبَلَٰغًا لِّقَوْمٍ عَٰبِدِينَ",
+      "en": "Indeed, there is a message in this [Qur’an] for devoted worshipers."
+    },
+    {
+      "ar": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةً لِّلْعَٰلَمِينَ",
+      "en": "We have not sent you [O Prophet] except as a mercy to the worlds."
+    },
+    {
+      "ar": "قُلْ إِنَّمَا يُوحَىٰٓ إِلَىَّ أَنَّمَآ إِلَٰهُكُمْ إِلَٰهٌ وَٰحِدٌ ۖ فَهَلْ أَنتُم مُّسْلِمُونَ",
+      "en": "Say, “It is only revealed to me that your God is only One God; will you then submit to Him?”"
+    },
+    {
+      "ar": "فَإِن تَوَلَّوْا۟ فَقُلْ ءَاذَنتُكُمْ عَلَىٰ سَوَآءٍ ۖ وَإِنْ أَدْرِىٓ أَقَرِيبٌ أَم بَعِيدٌ مَّا تُوعَدُونَ",
+      "en": "But if they turn away, say, “I have proclaimed the message to you all alike[^1], and I do not know whether what you are warned of[^2] is near or far.",
+      "notes": [
+        "i.e., We and you know that there is no peace between us.",
+        "i.e., the punishment."
+      ]
+    },
+    {
+      "ar": "إِنَّهُۥ يَعْلَمُ ٱلْجَهْرَ مِنَ ٱلْقَوْلِ وَيَعْلَمُ مَا تَكْتُمُونَ",
+      "en": "Indeed, He knows what is said openly and knows what you conceal."
+    },
+    {
+      "ar": "وَإِنْ أَدْرِى لَعَلَّهُۥ فِتْنَةٌ لَّكُمْ وَمَتَٰعٌ إِلَىٰ حِينٍ",
+      "en": "I do not know; perhaps this [delay][^1] is a test for you[^2] and an enjoyment for a while.”",
+      "notes": [
+        "i.e., this postponement of punishment.",
+        "To increase sin."
+      ]
+    },
+    {
+      "ar": "قَٰلَ رَبِّ ٱحْكُم بِٱلْحَقِّ ۗ وَرَبُّنَا ٱلرَّحْمَٰنُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+      "en": "[The Prophet] said, “My Lord, judge [between us] in truth. Our Lord is the Most Compassionate Whose help is to be sought against what you falsely claim[^1].”",
+      "notes": [
+        "i.e., of lies and disbelief."
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 322,
+      "juz": 17
+    },
+    {
+      "from": 11,
+      "page": 323
+    },
+    {
+      "from": 25,
+      "page": 324
+    },
+    {
+      "from": 36,
+      "page": 325
+    },
+    {
+      "from": 45,
+      "page": 326
+    },
+    {
+      "from": 58,
+      "page": 327
+    },
+    {
+      "from": 73,
+      "page": 328
+    },
+    {
+      "from": 82,
+      "page": 329
+    },
+    {
+      "from": 91,
+      "page": 330
+    },
+    {
+      "from": 102,
+      "page": 331
+    }
+  ]
+}

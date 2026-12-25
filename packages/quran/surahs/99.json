@@ -1,0 +1,57 @@
+{
+  "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\nEnglish: Rowwad Translation Center, published by QuranEnc.com, version 1.0.22.\nIt may be republished without changes, naming the publisher, QuranEnc.com and the version.\nBuilt by packages/quran/src/build.ts.",
+  "number": 99,
+  "basmala": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ayahs": [
+    {
+      "ar": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+      "en": "When the earth is shaken with a mighty quake,"
+    },
+    {
+      "ar": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا",
+      "en": "and the earth throws out its burdens[^1],",
+      "notes": [
+        "i.e., its dead bodies and treasures."
+      ]
+    },
+    {
+      "ar": "وَقَالَ ٱلْإِنسَٰنُ مَا لَهَا",
+      "en": "and man says[^1], “What is the matter with it?”",
+      "notes": [
+        "In terror and astonishment."
+      ]
+    },
+    {
+      "ar": "يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا",
+      "en": "On that Day it will recount all its news,"
+    },
+    {
+      "ar": "بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا",
+      "en": "because your Lord has inspired it [to do so]."
+    },
+    {
+      "ar": "يَوْمَئِذٍ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+      "en": "On that Day all people will come forward in separate groups to be shown their deeds[^1].",
+      "notes": [
+        "From the place of Judgment to see the consequences of their deeds, whether to Paradise or to Hell."
+      ]
+    },
+    {
+      "ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ",
+      "en": "So whoever does an atom’s weight[^1] of good will see it,",
+      "notes": [
+        "Or a small ant’s weight."
+      ]
+    },
+    {
+      "ar": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ",
+      "en": "and whoever does an atom’s weight of evil will see it."
+    }
+  ],
+  "blocks": [
+    {
+      "from": 1,
+      "page": 599
+    }
+  ]
+}
