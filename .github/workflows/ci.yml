@@ -33,12 +33,18 @@ jobs:
       - name: Lint pull request commits
         if: github.event_name == 'pull_request'
         run: pnpm exec commitlint --from "${{ github.event.pull_request.base.sha }}" --to "${{ github.event.pull_request.head.sha }}" --verbose
+      # A branch is checked from where it left main, not from the commit before the
+      # push: a new branch has none, and a force push leaves it behind.
       - name: Lint pushed commits
-        if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
-        run: pnpm exec commitlint --from "${{ github.event.before }}" --to "${{ github.sha }}" --verbose
-      - name: Lint an initial push
-        if: github.event_name == 'push' && github.event.before == '0000000000000000000000000000000000000000'
-        run: pnpm exec commitlint --from "$(git rev-list --max-parents=0 HEAD)" --to "${{ github.sha }}" --verbose
+        if: github.event_name == 'push'
+        env:
+          FROM: ${{ github.ref == 'refs/heads/main' && github.event.before || 'origin/main' }}
+        run: |
+          if [ "$(git rev-list --count "$FROM..$GITHUB_SHA")" = 0 ]; then
+            echo "No new commits to lint"
+            exit 0
+          fi
+          pnpm exec commitlint --from "$FROM" --to "$GITHUB_SHA" --verbose
 
   verify:
     runs-on: ubuntu-latest
