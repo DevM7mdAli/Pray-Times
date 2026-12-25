@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { CITIES, cityFromCoordinates, cityName, type PlaceSuggestion } from "@pray-times/core";
 import { useDebouncedValue } from "../../../hooks/useDebouncedValue";
 import { useLocale } from "../../../i18n/useLocale";
+import { withPlaceName } from "../../../lib/place-names";
 import { MIN_SEARCH_LENGTH, placesQuery } from "../../../queries/places";
 import { usePreferences } from "../../../stores/preferences";
 
@@ -63,19 +64,16 @@ export function LocationPicker({
     }
     setDetectState("detecting");
     navigator.geolocation.getCurrentPosition(
-      (position) => {
+      async (position) => {
         try {
-          const place = cityFromCoordinates({
+          const detected = cityFromCoordinates({
             latitude: position.coords.latitude,
             longitude: position.coords.longitude,
             // The device's own zone is the anchor; the provider must agree with
             // it or the response is rejected like any other.
             timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
-            // A saved place carries both names, so it stays readable after the
-            // reader switches language.
-            nameAr: t("detectedName", { lng: "ar" }),
-            nameEn: t("detectedName", { lng: "en" }),
           });
+          const place = await withPlaceName(detected);
           onSave(place);
           onSelect(place.id);
           setDetectState("idle");

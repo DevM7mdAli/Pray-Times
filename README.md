@@ -48,6 +48,7 @@ This is a pnpm workspace orchestrated by [Nx](https://nx.dev). Each project keep
 | `@pray-times/mobile`          | `apps/mobile`              | `type:app`     |
 | `@pray-times/web-push-worker` | `apps/web-push-worker`     | `type:app`     |
 | `@pray-times/core`            | `packages/core`            | `type:lib`     |
+| `@pray-times/places`          | `packages/places`          | `type:lib`     |
 | `@pray-times/tailwind-preset` | `packages/tailwind-preset` | `type:config`  |
 | `@pray-times/tooling`         | `tooling`                  | `type:tooling` |
 
@@ -151,11 +152,13 @@ serving them for the wrong city.
 
 ## Sunrise, Ramadan, and the qibla
 
-Four things are derived rather than displayed verbatim, and all of them live in `@pray-times/core` so the extension and the dashboard cannot disagree.
+Five things are derived rather than displayed verbatim, and all of them live in `@pray-times/core` so the extension and the dashboard cannot disagree.
 
 **Sunrise** closes the Fajr window. The provider already returns it, and `dayTimeline` places it by its own clock time rather than assuming it follows Fajr. It is deliberately not a `PrayerKey`, so it never becomes notifiable or enters a notification schedule. Sunrise and imsak are both parsed leniently: a provider that omits or mangles them loses only that row, never the verified prayer times.
 
 **Ramadan mode** is decided by the Hijri month _number_, never the month name, so it does not depend on the provider's transliteration. `fastingStatusFor` reports suhoor until imsak, fasting until Maghrib, and completed after that. Once the fast is complete no countdown to tomorrow's suhoor is shown, because that time is not in the day the app has verified. When the provider omits imsak, Fajr closes suhoor instead.
+
+**A detected place** is named by `nameDetectedPlace` from `packages/places/places.json`, so the position is never sent anywhere to be looked up. Where towns overlap, the one whose centre is closest for its size wins; up to 30 km outside a town it reads "Jeddah area", and beyond that it stays "Current location". Rebuild the list with `node --import tsx packages/places/src/build.ts <work directory>`, and put wrong or missing names in `packages/places/src/corrections.ts` rather than in the generated file.
 
 **The Ramadan timetable** is laid out by `ramadanTimetable` from verified months, and gives nothing rather than a month with gaps. It always has thirty rows, because the length of the month is only known on the 29th evening. The provider applies Umm Al-Qura's later Ramadan Isha only on the days its own calendar counts, so core extends it to a 30th day or a shifted start. The chosen first day affects the timetable only: the suhoor and iftar countdown, alerts, and widgets still follow the calculated calendar.
 
@@ -278,7 +281,10 @@ first, and:
   request shape used for any other place.
 - The rounded coordinates and your device's time zone are stored on your device
   so the place can be reopened. They are not sent to the project.
-- Nothing is reverse-geocoded, so no provider is asked to name where you are.
+- The name of your town comes from a list of places that ships with the website,
+  extension and app. The comparison happens on your device, so no provider is
+  asked to name where you are. The list is built from GeoNames (CC BY 4.0) and
+  Wikidata (CC0).
 
 Prayer times change by seconds over a kilometre, so the rounding costs nothing
 in accuracy.

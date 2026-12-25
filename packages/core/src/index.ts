@@ -4,6 +4,7 @@ export * from "./cities.js";
 export * from "./detect.js";
 export * from "./geocoding.js";
 export * from "./methods.js";
+export * from "./places.js";
 export * from "./qibla.js";
 export * from "./ramadan.js";
 export * from "./geomagnetism.js";

@@ -9,6 +9,7 @@ import {
   cityById,
   cityName,
   formatGregorianDate,
+  isUnnamedPlace,
   parseRamadanTimetableParams,
   prayerMethodForCity,
   prayerMethodName,
@@ -88,7 +89,7 @@ export function RamadanPage() {
               <span
                 className={clsx(
                   "block text-raml print:text-black",
-                  city.source === "detected" && "print:hidden"
+                  isUnnamedPlace(city) && "print:hidden"
                 )}
               >
                 {name}

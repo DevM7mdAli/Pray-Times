@@ -5,6 +5,7 @@ import "./index.css";
 import "./i18n";
 import { AppRouter } from "./app/AppRouter";
 import { queryClient } from "./app/queryClient";
+import { nameSavedPlace } from "./lib/place-names";
 
 const root = document.getElementById("root");
 if (!root) throw new Error("Missing application root");
@@ -19,3 +20,5 @@ createRoot(root).render(
     </QueryClientProvider>
   </StrictMode>
 );
+
+void nameSavedPlace();

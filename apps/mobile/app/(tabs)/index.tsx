@@ -180,7 +180,7 @@ export default function TodayScreen() {
           <Card className="gap-4">
             <View className="flex-row items-end justify-between gap-4">
               <View className="gap-1">
-                <Text className="text-13 text-muted">{cityName(day.city, preferences.locale)}</Text>
+                <Text className="text-13 text-muted">{cityName(city, preferences.locale)}</Text>
                 <Text className="text-22 text-nur font-bold">{t("schedule")}</Text>
               </View>
               <Text className="text-11 text-muted">

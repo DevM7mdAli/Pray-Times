@@ -20,6 +20,12 @@ export const DETECTED_COORDINATE_PRECISION = 2;
  */
 export const DETECTED_CITY_ID = "gps:current";
 
+/** What a detected place is called until, or unless, a town can be named. */
+export const CURRENT_LOCATION_NAMES = {
+  nameAr: "موقعي الحالي",
+  nameEn: "Current location",
+} as const satisfies Pick<City, "nameAr" | "nameEn">;
+
 export function roundDetectedCoordinate(value: number): number {
   return Number(value.toFixed(DETECTED_COORDINATE_PRECISION));
 }
@@ -27,8 +33,8 @@ export function roundDetectedCoordinate(value: number): number {
 /**
  * The country a zone belongs to, used only to pick a starting authority.
  *
- * Device coordinates carry no country, and reverse geocoding would mean sending
- * a precise position to another provider. A zone is already on the device and
+ * Device coordinates carry no country, and asking a geocoder for it would mean
+ * sending the position to another provider. A zone is already on the device and
  * is a good enough hint: where it is wrong, the reader sees a named default and
  * can choose a different authority.
  *
@@ -139,8 +145,8 @@ export function cityFromCoordinates(input: {
   latitude: number;
   longitude: number;
   timeZone: string;
-  nameAr: string;
-  nameEn: string;
+  nameAr?: string;
+  nameEn?: string;
   countryCode?: string;
 }): City {
   if (!isSupportedTimeZone(input.timeZone)) {
@@ -149,8 +155,8 @@ export function cityFromCoordinates(input: {
   const countryCode = input.countryCode ?? countryForTimeZone(input.timeZone);
   const city: City = {
     id: DETECTED_CITY_ID,
-    nameAr: input.nameAr,
-    nameEn: input.nameEn,
+    nameAr: input.nameAr ?? CURRENT_LOCATION_NAMES.nameAr,
+    nameEn: input.nameEn ?? CURRENT_LOCATION_NAMES.nameEn,
     latitude: roundDetectedCoordinate(input.latitude),
     longitude: roundDetectedCoordinate(input.longitude),
     timeZone: input.timeZone,

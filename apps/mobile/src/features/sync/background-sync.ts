@@ -2,6 +2,7 @@ import * as BackgroundTask from "expo-background-task";
 import * as TaskManager from "expo-task-manager";
 import { localeDirection } from "@pray-times/core";
 import { reconcilePrayerNotifications } from "@/features/notifications/service";
+import { withPlaceName } from "@/features/places/place-names";
 import { ensureUpcomingPrayerDays } from "@/features/prayer-times/repository";
 import { readPersistedPreferences, selectedCityForPreferences } from "@/store/preferences-store";
 import { buildWidgetPayload, type WidgetPayload } from "@/widgets/payload";
@@ -23,7 +24,7 @@ export async function syncPrayerScheduleInBackground(
 ): Promise<WidgetPayload | undefined> {
   const now = options.now ?? new Date();
   const preferences = await readPersistedPreferences();
-  const city = selectedCityForPreferences(preferences);
+  const city = await withPlaceName(selectedCityForPreferences(preferences));
   const { days } = await ensureUpcomingPrayerDays(city, {
     now,
     forceRefresh: options.forceRefresh,

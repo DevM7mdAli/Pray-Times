@@ -6,6 +6,7 @@ import { useTranslation } from "react-i18next";
 import { CITIES, cityFromCoordinates, cityName, type City } from "@pray-times/core";
 import { Card, DirectionalStack, OutlineButton, Screen } from "@/components/ui";
 import { Pressable, Text, TextInput, View } from "@/components/primitives";
+import { withPlaceName } from "@/features/places/place-names";
 import { usePlaceSearch } from "@/features/prayer-times/queries";
 import { usePreferencesStore } from "@/store/preferences-store";
 
@@ -52,13 +53,13 @@ export default function PlacesScreen() {
         accuracy: Location.Accuracy.Balanced,
       });
       const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-      const city = cityFromCoordinates({
-        latitude: position.coords.latitude,
-        longitude: position.coords.longitude,
-        timeZone,
-        nameAr: "موقعي الحالي",
-        nameEn: "Current location",
-      });
+      const city = await withPlaceName(
+        cityFromCoordinates({
+          latitude: position.coords.latitude,
+          longitude: position.coords.longitude,
+          timeZone,
+        })
+      );
       saveCity(city);
       selectCity(city.id);
       router.back();

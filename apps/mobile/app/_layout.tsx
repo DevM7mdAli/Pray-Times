@@ -6,11 +6,13 @@ import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useTranslation } from "react-i18next";
 import { useShallow } from "zustand/react/shallow";
+import { isUnnamedPlace } from "@pray-times/core";
 import { AppQueryProvider } from "@/lib/query-provider";
 import { useCurrentTime } from "@/lib/clock";
 import { useAppDirection } from "@/lib/direction";
 import { reconcilePrayerNotifications } from "@/features/notifications/service";
 import { usePrayerDays } from "@/features/prayer-times/queries";
+import { withPlaceName } from "@/features/places/place-names";
 import { registerPrayerBackgroundSync } from "@/features/sync/background-sync";
 import { selectedCityForPreferences, usePreferencesStore } from "@/store/preferences-store";
 import { useSyncWidgets } from "@/widgets/sync";
@@ -41,6 +43,17 @@ function PrayerSyncBridge() {
   useEffect(() => {
     void registerPrayerBackgroundSync();
   }, []);
+
+  // Names a place that was detected before places had names.
+  const unnamedPlace = preferences.savedCities.find(isUnnamedPlace);
+  useEffect(() => {
+    if (!unnamedPlace) return;
+    void withPlaceName(unnamedPlace).then((named) => {
+      const { savedCities, saveCity } = usePreferencesStore.getState();
+      // The reader may have detected a new position in the meantime.
+      if (named !== unnamedPlace && savedCities.includes(unnamedPlace)) saveCity(named);
+    });
+  }, [unnamedPlace]);
 
   useEffect(() => {
     if (!preferences.notificationsEnabled || upcomingDays.length === 0) return;
