@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Platform } from "react-native";
 import {
   clearAllPreloadedSources,
   preload,
@@ -61,8 +62,9 @@ export function RecitationPlayer({
     setHasFailed(false);
     player.replace(recitationUrl(by, surahs, info.number, next));
     onAyahChange(next);
-    // Fetched ahead, so that one ayah follows another without a wait.
-    if (next < info.ayahCount) {
+    // Fetched ahead, so that one ayah follows another without a wait. Not on iOS, where
+    // expo-audio crashes the app when it plays what it fetched ahead.
+    if (Platform.OS !== "ios" && next < info.ayahCount) {
       void preload(recitationUrl(by, surahs, info.number, next + 1)).catch(() => undefined);
     }
   };
