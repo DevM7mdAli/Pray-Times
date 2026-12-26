@@ -1,0 +1,646 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "ziyarat-ashura",
+  "lines": [
+    {
+      "ar": "السَّلام عَلَيْكَ يَا أبَا عَبْدِ اللهِ،",
+      "en": "Peace be upon you, O Aba Abdillah!"
+    },
+    {
+      "ar": "السَّلام عَلَيْكَ يَا ابْنَ رَسُولِ اللهِ،",
+      "en": "Peace be upon you, O son of the Apostle of God!"
+    },
+    {
+      "ar": "السَّلام عَلَيْكَ يَا ابْنَ أمِيرِ المُؤْمِنينَ،",
+      "en": "Peace be upon you, O son of the commander of the faithful,"
+    },
+    {
+      "ar": "وَابْنَ سَيِّدِ الوَصِيِّينَ،",
+      "en": "the forefather of the successors!"
+    },
+    {
+      "ar": "السَّلام عَلَيْكَ يَا ابْنَ فاطِمَةَ الزّهراءِ سَيِّدَةِ نِساءِ العالَمِينَ،",
+      "en": "Peace be upon you, O son of Fatimah, the most precious among the women of all worlds!"
+    },
+    {
+      "ar": "السَّلام عَلَيْكَ يَا ثَارَ اللهِ وابْنَ ثارِهِ وَالْوِتْرَ المَوْتُورَ،",
+      "en": "Peace be upon you, O vengeance of Allah, son of His vengeance, and the unavenged so far."
+    },
+    {
+      "ar": "السَّلام عَلَيْكَ وَعَلَى الأرواحِ الّتي حَلّتْ بِفِنائِكَ،",
+      "en": "Peace be upon you and your supporters who knelt before you in allegiance and remained loyally by your side."
+    },
+    {
+      "ar": "عَلَيْكُمْ مِنّي جَميعاً سَلامُ اللهِ أبَداً ما بَقِيتُ وَبَقِيَ الليْلُ وَالنَّهارُ.",
+      "en": "I pray and invoke God to keep all of you tranquil and restful, forever; so long as I am alive, this is my prayer, and as long as there are day and night."
+    },
+    {
+      "ar": "يَا أبَا عَبْدِ اللهِ،",
+      "en": "O Aba Abdillah (Father of the servant of God)!"
+    },
+    {
+      "ar": "لَقَدْ عَظُمَتِ الرَّزِيَّةُ ، وجَلّتْ وعَظُمَتْ المُصِيبَةُ",
+      "en": "Unbearable is the sorrow, nerve-racking is the agony you put up with,"
+    },
+    {
+      "ar": "بِكَ عَلَيْنا وَعَلَى جَمِيعِ أهْلِ الإسلام،",
+      "en": "for us and for all (true) Muslims,"
+    },
+    {
+      "ar": "وَجَلَّتْ وَعَظُمَتْ مُصِيبَتُكَ فِي السَّمَوَاتِ عَلَى جَمِيعِ أهْلِ السَّمَوَاتِ،",
+      "en": "the crimes committed against you also shocked and unnerved the dwellers of the heavens, one and all."
+    },
+    {
+      "ar": "فَلَعَنَ اللهُ اُمَّةً أسَّسَتْ أساسَ الظُّلْمِ وَالجَوْرِ عَلَيْكُمْ أهْلَ البَيْتِ،",
+      "en": "May God condemn and damn the people who laid the foundation and set up the groundwork for wandering astray and turn aside from you and your family, and even taking liberties and bearing hard upon you;"
+    },
+    {
+      "ar": "وَلَعَنَ اللهُ اُمَّةً دَفَعَتْكُمْ عَنْ مَقامِكُمْ",
+      "en": "May God condemn and damn the people who tried to obscure and deny your official role and special position,"
+    },
+    {
+      "ar": "وَأزالَتْكُمْ عَنْ مَراتِبِكُمُ الّتِي رَتَّبَكُمُ اللهُ فِيها،",
+      "en": "willfully neglecting your rank and class that God had made known in clear terms."
+    },
+    {
+      "ar": "وَلَعَنَ اللهُ اُمَّةً قَتَلَتْكُمْ،",
+      "en": "May God condemn and damn the people who killed you."
+    },
+    {
+      "ar": "وَلَعَنَ اللهُ الْمُمَهِّدِينَ لَهُمْ بِالتَّمْكِينِ مِنْ قِتالِكُمْ،",
+      "en": "May God condemn and damn the abettors who instigated and had a part in your murder."
+    },
+    {
+      "ar": "بَرِئْتُ إلى اللهِ وَإلَيْكُمْ مِنْهُمْ",
+      "en": "I turn to you and God, away from them,"
+    },
+    {
+      "ar": "وَمِنْ أشْياعِهِمْ وَأتْباعِهِمْ وَأوْلِيائِهِمْ.",
+      "en": "their henchmen, their followers and their friends."
+    },
+    {
+      "ar": "يَا أبَا عَبْدِ اللهِ،",
+      "en": "O Aba Abdillah (Father of the servant of God)!"
+    },
+    {
+      "ar": "إنِّي سِلْمٌ لِمَنْ سالَمَكُمْ،",
+      "en": "I make peace with those who make their peace with you,"
+    },
+    {
+      "ar": "وَحَرْبٌ لِمَنْ حارَبَكُمْ",
+      "en": "I make war on those who go to war against you."
+    },
+    {
+      "ar": "وَوليٌ لِمَنْ والاكُم",
+      "en": "I am his friend who is a friend of yours,"
+    },
+    {
+      "ar": "وعدوٌّ لِمَنْ عَاداكُمْ إلى يَوْمِ القِيامَةِ،",
+      "en": "And I am his enemy who shows enmity towards you, until the Day of Judgement."
+    },
+    {
+      "ar": "وَلَعَنَ اللهُ آل زِيَاد وَآلَ مَرْوانَ،",
+      "en": "May God condemn and damn the family of Ziyaad and the family of Marwaan;"
+    },
+    {
+      "ar": "وَلَعَنَ اللهُ بَنِي اُمَيَّةَ قاطِبَةً،",
+      "en": "may God condemn and damn the group and the tribe of Umayyah, one and all, altogether;"
+    },
+    {
+      "ar": "وَلَعَنَ اللهُ ابْنَ مَرْجانَةَ،",
+      "en": "may God condemn and damn the son of Marjaanah;"
+    },
+    {
+      "ar": "وَلَعَنَ اللهُ عُمَرَ بْنَ سَعْد،",
+      "en": "may God condemn and damn Umar son of Saad;"
+    },
+    {
+      "ar": "وَلَعَنَ اللهُ شِمْراً،",
+      "en": "may God condemn and damn Shimr;"
+    },
+    {
+      "ar": "وَلَعَنَ اللهُ اُمَّةً أسْرَجَتْ وَألْجَمَتْ وَتَهيّأتْ وَتَنَقَّبَتْ لِقِتالِكَ،",
+      "en": "may God condemn and damn the people who bridled the horses and set up the saddles for your martyrdom."
+    },
+    {
+      "ar": "بِأبِي أنْتَ وَاُمِّي لَقَدْ عَظُمَ مُصابِي بِكَ،",
+      "en": "I, my father and my mother are at your disposal. Profound is my sorrow for you."
+    },
+    {
+      "ar": "فَأسْالُ اللهَ الّذِي أكْرَمَ مَقامَكَ ، وَأكْرَمَنِي بِكَ،",
+      "en": "I beg God, who honored you above (all) others, to be generous towards me on account of you,"
+    },
+    {
+      "ar": "أنْ يَرْزُقَني طَلَبَ ثارِكَ مَعَ إمام مَنْصُور",
+      "en": "and give me the opportunity to be with the victorious Imam, at the time of the final and decisive war against God's enemies;"
+    },
+    {
+      "ar": "مِنْ أهْلِ بَيْتِ مُحَمَّد صَلّى الله عَلَيْهِ وَآلِهِ.",
+      "en": "the descendent of Muhammad (blessings and peace from God be on him and on his children)."
+    },
+    {
+      "ar": "اللهمّ اجْعَلْني عِنْدَكَ وَجِيهاً بِالحُسَيْنِ عَلَيهِ السَّلام",
+      "en": "O, my God, make me attend to Your cause, sincerely; in every way following in Husayn's footsteps,"
+    },
+    {
+      "ar": "في الدُّنْيا وَالآخِرَةِ.",
+      "en": "in this world and in the Hereafter."
+    },
+    {
+      "ar": "يَا أبَا عَبْدِ اللهِ،",
+      "en": "O Aba Abdillah (Father of the servant of God)!"
+    },
+    {
+      "ar": "إنِّي أتَقَرَّبُ إلى اللهِ تعالى ، وَإلَى رَسُولِهِ،",
+      "en": "I pray and invoke God to send blessings on you. I come nearer and seek greater intimacy with God, with His Apostle,"
+    },
+    {
+      "ar": "وَإلى أمِيرِ المُؤْمِنينَ ، وَإلَى فاطِمَةَ،",
+      "en": "with the Commander of the Faithful, with Fatimah,"
+    },
+    {
+      "ar": "وإلى الحَسَنِ وَإلَيْكَ بِمُوالاتِكَ،",
+      "en": "with Hasan and with you, with the help of your love and patronage,"
+    },
+    {
+      "ar": "وَبِالبراءِةِ مِمَّنْ أسَّسَ أساسَ ذلِكَ،",
+      "en": "free from the guilt of associating with those who laid the foundation for (your suffering),"
+    },
+    {
+      "ar": "وَبَنى عَلَيْهِ بُنْيانَهُ،",
+      "en": "devised and carried out their corrupt plan of action,"
+    },
+    {
+      "ar": "وَجَرَى في ظُلْمِهِ وَجَوْرِهِ عَلَيْكُمْ وَعَلَى أشْياعِكُمْ،",
+      "en": "boldly established a reign of terror and cruelty to oppress you and your friends and followers."
+    },
+    {
+      "ar": "بَرِئْتُ إلى اللهِ وَإلَيْكُمْ مِنْهُمْ،",
+      "en": "I detach myself from them and present myself to God and to you,"
+    },
+    {
+      "ar": "وَأتَقَرَّبُّ إلى اللهِ وَإلى رَسولِهِ",
+      "en": "I (first) seek greater intimacy with God and then with you to win your love and patronage,"
+    },
+    {
+      "ar": "ثُمَّ إلَيْكُمْ بِمُوالاتِكُم وَمُوالاةِ وَلِيِّكُمْ،",
+      "en": "and to make friends with your friends."
+    },
+    {
+      "ar": "وَبِالْبَرَاءَةِ مِنْ أعْدائِكُمْ ،وَالنَّاصِبِينَ لَكُم الحَرْبَ،",
+      "en": "I cut off all links with your enemies, and with those who planted the seeds of hostility against you,"
+    },
+    {
+      "ar": "وَبِالبَرَاءَةِ مِنْ أشْياعِهِمْ وَأتْباعِهِمْ،",
+      "en": "and reject and discard their associates, their followers and their friends."
+    },
+    {
+      "ar": "إنِّي سِلْمٌ لِمَنْ سالَمَكُمْ،",
+      "en": "I make peace with those who made their peace with you,"
+    },
+    {
+      "ar": "وَحَرْبٌ لِمَنْ حارَبَكُمْ،",
+      "en": "I search out and confront those who waged war against you,"
+    },
+    {
+      "ar": "وَوَلِيٌّ لِمَنْ والاكُمْ،",
+      "en": "I make friends with those who stood by you,"
+    },
+    {
+      "ar": "وَعَدُوٌّ لِمَنْ عاداكُمْ،",
+      "en": "I strive against those who came in conflict with you; therefore,"
+    },
+    {
+      "ar": "فَأسْألُ اللهَ الّذِي أكْرَمَني بِمَعْرِفَتِكُمْ ، وَمَعْرِفَةِ أوْلِيائِكُمْ،",
+      "en": "I make a request to God to endow (me) with the awareness that perceives you and your friends,"
+    },
+    {
+      "ar": "وَرَزَقَني البَراءَةَ مِنْ أعْدائِكُمْ،",
+      "en": "to set me free from the corrupting influence of your enemies,"
+    },
+    {
+      "ar": "أنْ يَجْعَلَني مَعَكُمْ في الدُّنْيا وَالآخِرَةِ،",
+      "en": "to make me keep company with you in this world and in the Hereafter,"
+    },
+    {
+      "ar": "وَأنْ يُثَبِّتَ لي عِنْدَكُمْ قَدَمَ صِدْق في الدُّنْيا وَالآخِرَةِ،",
+      "en": "to stand firm beside you and follow your footsteps closely in this world and in the next world."
+    },
+    {
+      "ar": "وَأسْألُهُ أنْ يُبَلِّغَنِي الْمقامَ الْمَحْمُودَ لَكُمْ عِنْدَ اللهِ،",
+      "en": "I beg Him that he helps me to reach your highly praised status, given to you by God; (to meet you);"
+    },
+    {
+      "ar": "وَأنْ يَرْزُقَنِي طَلَبَ ثَارِي مَعَ إمَام هُديً ظَاهِرٍ نَاطِقٍ بالحقِّ مِنْكُمْ،",
+      "en": "that He provide me the opportunity to fight for justice and righteousness, along with and under the leadership of the Rightly Guided Guide (from your descendants) who surely will come and speak the truth;"
+    },
+    {
+      "ar": "وَأسْألُ اللهَ بِحَقِّكُمْ وَبِالشَّأنِ الَّذِي لَكُمْ عِنْدَهُ",
+      "en": "I beg God in the name of your right and the purpose He assigned to you,"
+    },
+    {
+      "ar": "أنْ يُعْطِيَنِي بِمُصابِي بِكُمْ أفْضَلَ ما يُعْطِي مصاباً بِمُصِيبَتِهِ،",
+      "en": "that He overwhelm me with grief in the memory of your sorrows, more than the personal grief that torments anyone who is in great agony,"
+    },
+    {
+      "ar": "مُصِيبَةً مَا أعْظَمَها وَأعْظَمَ رَزِيَّتهَا فِي الإسلام",
+      "en": "sorrows which have no parallel and overshadow all calamities that took place in the history of Islam;"
+    },
+    {
+      "ar": "وَفِي جَمِيعِ السَّموَاتِ وَالارْضِ.",
+      "en": "or for that matter, throughout the whole universe."
+    },
+    {
+      "ar": "اللهُمَّ اجْعَلْني في مَقامِي هذا مِمَّن تَنالُهُ مِنْكَ",
+      "en": "O, my God, in my immediate situation, treat me like him or her who obtains from You"
+    },
+    {
+      "ar": "صَلَواتٌ وَرَحْمَةٌ وَمَغْفِرَةٌ.",
+      "en": "(Your) blessings, mercy and forgiveness."
+    },
+    {
+      "ar": "اللهُمَّ اجْعَلْ مَحْيايَ مَحْيا مُحَمَّدٍ وَآلِ مُحَمَّدٍ،",
+      "en": "O, my God, bring me to life again, after death, to the place Muhammad and his Children are living;"
+    },
+    {
+      "ar": "وَمَماتي مَماتَ مُحَمَّدٍ وَآل مُحَمَّدٍ.",
+      "en": "make me depart from this world like the way Muhammad and his Children had left it,"
+    },
+    {
+      "ar": "اللهُمَّ إنَّ هَذا يَوْمٌ تَبَرَّكَتْ بِهِ بَنُو اُمَيَّةَ وَابْنُ آكِلَةِ الاكْبادِ،",
+      "en": "O, my God, this day is a day of rejoicing for the \"Sons of Umayyah\", that herd of hardened criminals,"
+    },
+    {
+      "ar": "اللعِينُ بْنُ اللعِينِ عَلَى لِسانِكَ وَلِسانِ نَبِيِّكَ صَلّى الله عَلَيْهِ وَآلِهِ",
+      "en": "the eternally damned and accursed group, a fact that had been made public by You and by Your Prophet (blessings of God be on him and on his children)."
+    },
+    {
+      "ar": "في كُلِّ مَوْطِن وَمَوْقِف وَقَفَ فِيهِ نَبيُّكَ - صَلّى الله عَلَيْهِ وَآلِهِ.",
+      "en": "who, in every place and at all occasions, drew attention of people to this truism."
+    },
+    {
+      "ar": "اللهُمَّ الْعَنْ أبَا سُفْيانَ وَمُعَاوِيَةَ",
+      "en": "O, my God condemn and damn Abu Sufyan, and Muawiyah,"
+    },
+    {
+      "ar": "وَيَزيدَ بْنَ مُعَاوِيَةَ",
+      "en": "and Yazid son of Muawiyah,"
+    },
+    {
+      "ar": "عَلَيْهِمْ مِنْكَ اللَّعْنَةُ أَبَدَ الْآبِدِينَ،",
+      "en": "and let it be an everlasting curse upon them from You."
+    },
+    {
+      "ar": "وَهذا يَوْمٌ فَرِحَتْ بِهِ آلُ زِيَاد وَآلُ مَرْوانَ",
+      "en": "Today the descendants of Ziyaad and Marwan celebrate and party,"
+    },
+    {
+      "ar": "بِقَتْلِهِمُ الحُسَيْنَ صَلَوَاتُ ٱللَّهِ عَلَيْهِ،",
+      "en": "because they had killed al-Husayn, Allah’s blessings be upon him"
+    },
+    {
+      "ar": "اللهُمَّ فَضاعِفْ عَلَيْهِمُ اللعْنَ مِنکَ وَالعَذابَ الأليم.",
+      "en": "Therefore, O, my God, double the curse You bring upon them and also the punishment You decree for them."
+    },
+    {
+      "ar": "اللهُمَّ إنِّي أتَقَرَّبُّ إلَيْكَ في هذَا اليَوْمِ،",
+      "en": "O, my God, I seek nearness to You today in this frame of mind,"
+    },
+    {
+      "ar": "وَفِي مَوْقِفِي هَذا ، وَأيَّامِ حَيَاتِي بِالبَرَاءَةِ مِنْهُمْ، وَاللعْنَةِ عَلَيْهِمْ،",
+      "en": "cutting off all links with them for the rest of my life, denouncing them"
+    },
+    {
+      "ar": "وَبِالْمُوالاةِ لِنَبِيِّكَ وَآلِ نَبِيِّكَ عَلَيِه وعَلَيْهِمُ السَّلام.",
+      "en": "because of my love for Your Prophet and his Children, peace be on him and on them."
+    },
+    {
+      "ar": "اللهُمَّ الْعَنْ أوّلَ ظالِم ظَلَمَ حَقَّ مُحَمَّد وَآلِ مُحَمَّد،",
+      "en": "O, my God, condemn and damn the first tyrant who unjustly and wrongfully usurped that which rightly belonged to Muhammad and the Children of Muhammad,"
+    },
+    {
+      "ar": "وَآخِرَ تَابِع لَهُ عَلَى ذلِكَ،",
+      "en": "and bring curse upon those who, after him, followed in his footsteps."
+    },
+    {
+      "ar": "اللهُمَّ الْعَنِ العِصابَةَ الَّتِي جاهَدَتِ الْحُسَيْنَ",
+      "en": "O, my God condemn and damn those conspirators who vexed and harassed Husayn,"
+    },
+    {
+      "ar": "وَشايَعَتْ وَبايَعَتْ وَتابَعَتْ عَلَى قَتْلِهِ.",
+      "en": "who with eagerness, came to a mutual agreement and joined hands to kill him."
+    },
+    {
+      "ar": "اللهُمَّ الْعَنْهم جَميعاً",
+      "en": "O, my God, bring a curse upon all of them."
+    },
+    {
+      "ar": "السَّلام عَلَيْكَ يَا أبا عَبْدِ اللهِ",
+      "en": "Peace be upon you, O Aba Abdillah (Father of the servant of God),"
+    },
+    {
+      "ar": "وَعلَى الأرواحِ الّتي حَلّتْ بِفِنائِكَ،",
+      "en": "and on those souls who came to your camp to put themselves at your disposal."
+    },
+    {
+      "ar": "عَلَيْكَ مِنِّي سَلامُ اللهِ",
+      "en": "Peace of Allah be upon you from me"
+    },
+    {
+      "ar": "(أبَداً) مَا بَقِيتُ وَبَقِيَ الليْلُ وَالنَّهارُ،",
+      "en": "(forever) as long as I am existent and as long as there are day and night"
+    },
+    {
+      "ar": "وَلا جَعَلَهُ اللهُ آخِرَ العَهْدِ مِنِّي لِزِيَارَتِكُمْ،",
+      "en": "physically as well as spiritually, until everything is fulfilled."
+    },
+    {
+      "ar": "السَّلام عَلَى الحُسَيْن،",
+      "en": "Peace be upon Husayn,"
+    },
+    {
+      "ar": "وَعَلَى عَليِّ بْنِ الحُسَيْنِ ، وَعَلَى أوْلادِ الحُسَيْنِ،",
+      "en": "and on Ali son of Husayn, and on the children of Husayn,"
+    },
+    {
+      "ar": "وَعَلَى أصْحابِ الحُسَينِ",
+      "en": "and on the friends of Husayn."
+    },
+    {
+      "ar": "اللهمَّ خُصَّ أنْتَ أوّلَ ظالم بِاللّعْنِ مِنِّي،",
+      "en": "O, my God, let the curse I call down on the head of the first tyrant stick like a leech"
+    },
+    {
+      "ar": "وَابْدَأْ بِهِ أوّلاً ، ثُمَّ الثَّانِي،",
+      "en": "and stay put for ever on the first, then on the second,"
+    },
+    {
+      "ar": "وَالثَّالِثَ وَالرَّابِع ، اللهُمَّ الْعَنْ يزِيَدَ خامِساً،",
+      "en": "the third and the fourth. O, my God, damn and call down evil on the fifth, Yazid son of Mua'awyah,"
+    },
+    {
+      "ar": "وَالْعَنْ عُبَيْدَ اللهِ بْنَ زِيَاد وَابْنَ مَرْجانَةَ",
+      "en": "and bring a curse upon Ubaydullah son of Ziyaad, ibna Marjanah,"
+    },
+    {
+      "ar": "وَعُمَرَ بْنَ سَعْد وَشِمْراً",
+      "en": "Umar son of Saad, and Shimr,"
+    },
+    {
+      "ar": "وَآلَ أبي سُفْيانَ وَآلَ زِيَاد وآلَ مَرْوانَ إلَى يَوْمِ القِيامَةِ.",
+      "en": "on the descendants of Abu Sufyaan, on the descendants of Ziyaad, on the descendants of Marwaan, until the Day of Judgement."
+    },
+    {
+      "ar": "اللهمَّ لَكَ الحَمْدُ حَمْدَ الشَّاكِرينَ لَكَ عَلَى مُصابِهِمْ،",
+      "en": "O, my God! (All) praise is for You (alone);  praise of the \"Ever-thankful to You\", who glorify You whatever come to pass."
+    },
+    {
+      "ar": "الحَمْدُ للهِ عَلَى عَظِيمِ رَزِيّتي.",
+      "en": "(All) praise is for God for my deeply-felt intense grief."
+    },
+    {
+      "ar": "اللهُمَّ ارْزُقْني شَفاعَةَ الحُسَيْن يَوْمَ الوُرُودِ،",
+      "en": "O, my God, make available for me the recommendations of Husayn on the day I present myself before You,"
+    },
+    {
+      "ar": "وَثَبِّتْ لي قَدَمَ صِدْق عِنْدَكَ مَعَ الحُسَيْنِ",
+      "en": "let me stand firm in safety before You on account of my sincere attachment to Husayn,"
+    },
+    {
+      "ar": "وَأصْحابِ الحُسَيْن الّذِينَ بَذَلُوا مُهَجَهُمْ",
+      "en": "along with him and his companions, who sacrificed everything they had (heart, mind, soul and life)"
+    },
+    {
+      "ar": "دُونَ الْحُسَيْن عَلَيْهِ السَّلام.",
+      "en": "for Husayn, upon him be peace."
+    }
+  ],
+  "recitations": [
+    {
+      "id": "db27884a-652b-4cc0-921e-b6568c8083ea",
+      "reciter": {
+        "ar": "أبو ذر الحلواجي",
+        "en": "Abu Thar Al-Halawaji"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/ziyarat-ashura_Abu-Thar-Al-Halawaji_64.mp3",
+      "starts": [
+        0,
+        11270,
+        20019,
+        30517,
+        35767,
+        47267,
+        61770,
+        71314,
+        88314,
+        92064,
+        103814,
+        113566,
+        124314,
+        141064,
+        151104,
+        160355,
+        169604,
+        178633,
+        185633,
+        193383,
+        197883,
+        204419,
+        210419,
+        210420,
+        213919,
+        221169,
+        227170,
+        232421,
+        239171,
+        245920,
+        260170,
+        271669,
+        280224,
+        287223,
+        296723,
+        307515,
+        311516,
+        315265,
+        322015,
+        329265,
+        336265,
+        345517,
+        353516,
+        358765,
+        364766,
+        367828,
+        378875,
+        385125,
+        390128,
+        397375,
+        407377,
+        414429,
+        414730,
+        423180,
+        428678,
+        435679,
+        443178,
+        454428,
+        459681,
+        470178,
+        480429,
+        494428,
+        506428,
+        513931,
+        525429,
+        533179,
+        538428,
+        548929,
+        553681,
+        564679,
+        572178,
+        585997,
+        593552,
+        604803,
+        611301,
+        615801,
+        622551,
+        629800,
+        636551,
+        646303,
+        653801,
+        668801,
+        677301,
+        691054,
+        697302,
+        709302,
+        715051,
+        720051,
+        730302,
+        737552,
+        742301,
+        752552,
+        759629,
+        768129,
+        782956,
+        790207,
+        798955,
+        803455,
+        811955,
+        818023,
+        824774,
+        834022,
+        842523
+      ]
+    },
+    {
+      "id": "a1528fbd-df68-4fee-a455-96f39f5abf57",
+      "reciter": {
+        "ar": "علي فاني",
+        "en": "Ali Fani"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/ziyarat-ashura_Ali-Fani_64.mp3",
+      "starts": [
+        0,
+        14513,
+        19763,
+        31272,
+        36021,
+        43511,
+        52768,
+        60547,
+        71047,
+        74541,
+        80305,
+        85554,
+        94551,
+        103557,
+        109306,
+        116806,
+        121558,
+        128053,
+        132804,
+        139063,
+        142310,
+        146304,
+        149329,
+        149579,
+        152080,
+        157578,
+        162094,
+        165602,
+        169098,
+        171847,
+        183095,
+        190346,
+        197103,
+        202849,
+        210600,
+        217372,
+        220630,
+        224376,
+        229626,
+        234626,
+        238872,
+        245376,
+        252131,
+        257119,
+        260627,
+        263873,
+        271377,
+        276661,
+        279447,
+        285994,
+        293497,
+        298791,
+        299290,
+        303284,
+        306792,
+        310536,
+        314544,
+        322790,
+        327292,
+        332542,
+        339286,
+        346787,
+        356291,
+        363531,
+        372042,
+        379791,
+        384033,
+        393539,
+        397533,
+        405284,
+        410782,
+        422288,
+        432787,
+        442791,
+        448339,
+        451599,
+        456101,
+        462596,
+        468839,
+        475844,
+        481591,
+        492342,
+        501885,
+        514139,
+        519390,
+        525684,
+        532428,
+        538438,
+        548191,
+        555941,
+        559505,
+        566250,
+        578304,
+        585808,
+        597617,
+        603612,
+        610864,
+        615864,
+        622618,
+        628864,
+        632359,
+        642611,
+        651869
+      ]
+    }
+  ]
+}

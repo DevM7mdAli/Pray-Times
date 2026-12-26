@@ -1,0 +1,843 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-tawassul",
+  "lines": [
+    {
+      "ar": "بِسْمِ اللهِ الرَّحْمنِ الرَّحِيمِِ",
+      "en": "In the Name of God, the Compassionate, the Most Merciful."
+    },
+    {
+      "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَآلِ مُحَمَّد",
+      "en": "O God, bless Muhammad and the family of Muhammad!"
+    },
+    {
+      "ar": "اللَّهُمَّ إِنِّى أَسْألُكَ، وَأَتَوَجَّهُ إِلَيْكَ",
+      "en": "O God, I beseech you, and turn towards you,"
+    },
+    {
+      "ar": "بِنَبِيِّكَ نَبِيِّ الرَّحْمَةِ",
+      "en": "Through Your Prophet, the Prophet of Mercy --"
+    },
+    {
+      "ar": "مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ",
+      "en": "Muhammad, may God Bless him and his Descendants, and grant them peace."
+    },
+    {
+      "ar": "يَآ أَبَا الْقَاسِمِ يَا رَسُولَ اللَّهِ",
+      "en": "O father of Qasim (Abul Qasim), O Messenger of God;"
+    },
+    {
+      "ar": "يَآ إِمَامَ الرَّحْمَةِ، يَا شَفِيعَ الأُمَّةِ",
+      "en": "O guide of mercy (imam al-rahma), O intercessor for the community (shafiyal ummati);"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master;"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا الْحَسَنِ، يَآ أَمِيرَ الْمُؤْمِنِينَ",
+      "en": "O father of Hasan, O Commander of the Faithful (amir al-mumineen);"
+    },
+    {
+      "ar": "يَا عَلِيَّ بْنَ أَبِى طَاِلبٍِِ",
+      "en": "O 'Ali, son of Abu Talib;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master;"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَا فَاطِمَةُ الزَّهْرَآءُ، يَا بِنتَ مُحَمَّدٍ",
+      "en": "O Fatima the Radiant (az-Zahraa), O daughter of Muhammad;"
+    },
+    {
+      "ar": "يَا قُرَّةَ عَيْنِ الرَّسُولِ",
+      "en": "O Joy of the Prophet's Eye;"
+    },
+    {
+      "ar": "يَا سَيِّدَتَنَا وَمَوْلاتَنَا",
+      "en": "O our chief, O our mistress;"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكِ إِلَىٰ ٱللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكِ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهَةً عِنْدَ ٱللَّهِ إِشْفَعي لَنَا عِنْدَ ٱللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا مُحَمَّدٍ، يَا حَسَنَ بْنَ عَلِيٍَّ",
+      "en": "O father of Muhammad, O Hasan, son of 'Ali;"
+    },
+    {
+      "ar": "أَيُّهَاُّ الْمُجْتَبَى يَا ابْنَ رَسُولِ اللَّهَِ",
+      "en": "O elected one, O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا عَبْدِ اللَّهِ يَا حُسَيْنَ بْنَ عَلِيٍَّ",
+      "en": "O father of 'Abdallah, O Husayn, son of 'Ali;"
+    },
+    {
+      "ar": "أَيُّهَا الشَّهِيدُ يَا ابْنَ رَسُولِ اللَّهِ",
+      "en": "O Martyr (shaheed), O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا الْحَسَنِ، يَا عَلِيَّ بْنَ الْحُسَيْنًِِ",
+      "en": "O father of Hasan, O 'Ali, son of al-Husayn;"
+    },
+    {
+      "ar": "يَا زَيْنَ الْعَابِدِينَ يَا ابْنَ رَسُولِ اللَّهًِ",
+      "en": "O you who are the best of the worshippers (Zayn al-Abideen), O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God over humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا جَعْفَرٍ، يَّا مُحَمَّدَ بْنَ عَلِيٍَّ",
+      "en": "O father of Ja'far, O Muhammad, son of 'Ali;"
+    },
+    {
+      "ar": "أَيُّهَا الْبَاقِرُ، يَا ابْنَ رَسُولِ اللَّهِ",
+      "en": "O you who are the most knowledgable (al-Baqir), O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا عَبْدِ اللَّهِ، يَا جَعْفَرَ بْنَ مُحَمَّدٍ",
+      "en": "O father of 'Abdallah, O Ja'far, son of Muhammad;"
+    },
+    {
+      "ar": "أَيُّهَا الصَّادِقُ، يَا ابْنَ رَسُولِ اللَّهِ",
+      "en": "O truthful one (as-Sadiq), O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا إِبْرَاهِيمَ، يَا مُوسَى بْنَ جَعْفَرٍ",
+      "en": "O father of Ibrahim, O Musa, son of Ja'far;"
+    },
+    {
+      "ar": "أَيُّها الْكَاظِمُ، يَا ابْنَ رَسُولِ اللَّهِ",
+      "en": "O tranquil one (al-Kaazim), O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا الْحَسَنِ، يَا عَلِيَّ بْنَ مُوسَيُ",
+      "en": "O father of Hasan, O 'Ali, son of Musa;"
+    },
+    {
+      "ar": "أَيُّهَا الرِّضَاِ، يَا ابْنَ رَسُولِ اللَّهِ",
+      "en": "O devoted one (ar-Ridhaa), O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا جَعْفَرٍ، يَا مُحَمَّدَ بْنَ عَلِيٍّ",
+      "en": "O father of Ja'far, O Muhammad, son of 'Ali;"
+    },
+    {
+      "ar": "أَيُّهَا التَّقِيُّ الْجَوَادُ، يَا ابْنَ رَسُولِ اللَّهِ",
+      "en": "O generous (taqi) and pious one (jawaad), O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا الْحَسَنِ، يَا عَلِيَّ بْنَ مُحَمَّدٍ",
+      "en": "O father of Hasan, O Ali, son of Muhammad;"
+    },
+    {
+      "ar": "أَيُّهَا الْهَادِى النَّقِيُّ، يَا ابْنَ رَسُولِ اللَّهِ",
+      "en": "O guide (al-hadi) and pure one (naqi), O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَآ أَبَا مُحَمَّدٍ، يَا حَسَنَ بْنَ عَلِيٍّ",
+      "en": "O father of Muhammad, O Hasan, son of 'Ali;"
+    },
+    {
+      "ar": "أَيُّهَا الزَّكِيُّ الْعَسْكَرِي،ُّ يَا ابْنَ رَسُولِ اللَّهِ",
+      "en": "O wise one (az-Zaki) and warrior (al-Askari), O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَا وَصِيَّ الْحَسَنِ وَالْخَلَفَ الْحُجَّةَ",
+      "en": "O inheritor of al-Hasan, O successor, O upright one, O Proof (al-hujah);"
+    },
+    {
+      "ar": "أَيُّهَا الْقَآئِمُ الْمُنتَظَرُ الْمَهْدِيُّ",
+      "en": "O awaited upriser (al-Qaaim ul-Muntazir), O Mahdi!"
+    },
+    {
+      "ar": "يَا ابْنَ رَسُولِ اللَّهِ",
+      "en": "O descendant of the Messenger of God;"
+    },
+    {
+      "ar": "يَا حُجَّةَ اللَّهِ عَلى خَلْقِهِ",
+      "en": "O decisive argument of God to humanity;"
+    },
+    {
+      "ar": "يَا سَيِّدَنَا وَمَوْلانَا",
+      "en": "O our chief, O our master,"
+    },
+    {
+      "ar": "إِنَّا تَوَجَّهْنَا وَاسْتَشْفَعْنَا وَتَوَسَّلْنَا بِكَ إِلىَ اللَّهِ",
+      "en": "We turn towards you, and seek your intercession and advocacy before God;"
+    },
+    {
+      "ar": "وَقَدَّمْنَاكَ بَيْنَ يَدَيْ حَاجَاتِنَا",
+      "en": "We present to you our clear need;"
+    },
+    {
+      "ar": "يَا وَجِيهًا عِندَ اللَّهِ اشْفَعْ لَنَا عِندَ اللَّهِ",
+      "en": "O intimate friend of God, stand by us when God sits in judgement over us!"
+    },
+    {
+      "ar": "يَا سَادَتِى وَمَوَاِليَّ، إِنِّى تَوَجَّهْتُ بِكُمْ",
+      "en": "O my chiefs, O my masters, I turn to God through you!"
+    },
+    {
+      "ar": "أَئِمَّتِى وَعُدَّتِي، لِيَوْمِ فَقْرِى وَحَاجَتِى إِلىَ اللَّهِ",
+      "en": "O my Imams, my supporters on the days of my destitution."
+    },
+    {
+      "ar": "وَتَوَسَّلْتُ بِكُمْ إِلىَ اللَّهِ",
+      "en": "I seek your advocacy before God;"
+    },
+    {
+      "ar": "وَاسْتَشْفَعْتُ بِكُمْ إِلىَ اللَّهِ",
+      "en": "I request you to speak in my favor before God;"
+    },
+    {
+      "ar": "فَاشْفَعُوا لِى عِندَ اللَّهِ",
+      "en": "obtain pardon for me from God;"
+    },
+    {
+      "ar": "وَاسْتَنقِذُونِى مِن ذُنُوبِى عِندَ اللَّهِ",
+      "en": "and deliver me from my sins;"
+    },
+    {
+      "ar": "فَإِنَّكُمْ وَسِيلَتِى إِلىَ اللَّهِ",
+      "en": "For surely you are my means to God."
+    },
+    {
+      "ar": "وَبِحُبِّكِمْ وَبِقُرْبِكُمْ أَرْجُو نَجَاةً مِّنَ اللَّهِ",
+      "en": "Through my love for you and nearness to you,"
+    },
+    {
+      "ar": "فَكُونُوا عِندَ اللَّهِ رَجَآئِىَ",
+      "en": "obtain deliverance [for me] from God;"
+    },
+    {
+      "ar": "يَا سَادَاتِى يَآ أَوْلِيَآءَ اللَّهِ",
+      "en": "O my chiefs, O close friends of God!"
+    },
+    {
+      "ar": "صَلَّى اللَّهُ عَلَيْهِمْ أَجْمَعِينَِ",
+      "en": "May God bless all of them,"
+    },
+    {
+      "ar": "وَلَعَنَ اللَّهُ أَعْدَآءَ اللَّهِ ظَالِمِيهِم مِّنَ الأَوَّلِينَ وَالآخِرِينَ",
+      "en": "and curse the enemies of God who have oppressed them and will oppress them--"
+    },
+    {
+      "ar": "آمِينَ رَبَّ الْعَالَمِينََ",
+      "en": "So be it, truly, O Lord of all the worlds!"
+    }
+  ],
+  "recitations": [
+    {
+      "id": "f8b7d879-d141-4a74-ae18-8e71e12948ba",
+      "reciter": {
+        "ar": "حسين غريب",
+        "en": "Hussein Ghareeb"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-tawassul_Hussein-Ghareeb_64.mp3",
+      "starts": [
+        0,
+        6450,
+        14440,
+        22691,
+        27190,
+        32690,
+        38440,
+        40906,
+        45906,
+        56405,
+        62405,
+        76906,
+        85155,
+        88906,
+        93405,
+        98407,
+        108906,
+        115156,
+        129379,
+        138129,
+        143128,
+        148628,
+        158628,
+        165628,
+        179629,
+        186628,
+        192879,
+        197629,
+        202877,
+        215377,
+        223127,
+        237130,
+        248877,
+        256879,
+        263379,
+        268880,
+        281628,
+        290129,
+        304127,
+        311877,
+        318879,
+        323879,
+        328879,
+        339378,
+        346628,
+        361378,
+        369628,
+        375628,
+        380878,
+        386378,
+        396378,
+        403378,
+        416127,
+        424380,
+        430379,
+        435127,
+        440364,
+        450863,
+        458115,
+        471363,
+        478614,
+        485114,
+        489863,
+        495364,
+        506365,
+        513613,
+        527113,
+        534863,
+        541363,
+        545837,
+        550587,
+        560086,
+        566586,
+        580836,
+        589086,
+        595586,
+        600586,
+        605085,
+        615337,
+        621837,
+        636087,
+        643837,
+        650585,
+        655587,
+        660336,
+        669839,
+        677087,
+        690587,
+        698087,
+        707586,
+        712836,
+        717336,
+        726836,
+        733336,
+        747337,
+        754836,
+        762087,
+        765086,
+        770836,
+        779335,
+        789586,
+        797586,
+        813087,
+        825837,
+        837335,
+        844086,
+        850086,
+        856587,
+        862837,
+        870837,
+        880086,
+        888337,
+        895836,
+        900586,
+        910835
+      ]
+    },
+    {
+      "id": "a1540b5b-9a81-458d-850d-3bd8d317b889",
+      "reciter": {
+        "ar": "محسن فرهمند آزاد",
+        "en": "Mohsen Farahmand Azad"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-tawassul_Mohsen-Farahmand-Azad_64.mp3",
+      "starts": [
+        0,
+        18751,
+        19254,
+        30750,
+        36254,
+        44750,
+        52750,
+        58253,
+        65753,
+        76760,
+        85757,
+        100998,
+        109510,
+        115001,
+        121004,
+        126506,
+        138499,
+        146751,
+        160502,
+        171006,
+        176000,
+        182259,
+        194006,
+        201253,
+        215256,
+        223507,
+        229756,
+        235753,
+        241004,
+        252510,
+        259498,
+        272758,
+        281257,
+        288258,
+        293749,
+        299253,
+        310001,
+        316749,
+        326999,
+        336253,
+        342755,
+        347759,
+        353504,
+        363999,
+        371000,
+        381507,
+        389009,
+        396010,
+        401499,
+        406258,
+        416500,
+        423260,
+        435252,
+        444003,
+        450006,
+        455000,
+        460256,
+        470756,
+        477500,
+        487252,
+        494507,
+        500498,
+        505503,
+        509507,
+        520003,
+        527003,
+        539012,
+        546258,
+        551759,
+        558501,
+        563751,
+        573501,
+        580249,
+        592009,
+        598754,
+        605499,
+        610003,
+        614257,
+        624250,
+        630752,
+        640257,
+        646505,
+        654259,
+        658498,
+        663002,
+        672759,
+        679501,
+        688998,
+        694503,
+        701248,
+        706008,
+        710756,
+        719750,
+        726497,
+        738250,
+        747500,
+        753502,
+        757009,
+        761755,
+        767258,
+        776004,
+        782251,
+        795008,
+        804007,
+        813004,
+        817510,
+        822001,
+        826253,
+        832510,
+        837754,
+        846258,
+        852502,
+        857751,
+        862255,
+        871751
+      ]
+    },
+    {
+      "id": "e488434f-d644-4738-8999-38bf2a2fc835",
+      "reciter": {
+        "ar": "ملا علي بوحمد",
+        "en": "Mula Ali Boumad"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-tawassul_Mula-Ali-Boumad_64.mp3",
+      "starts": [
+        0,
+        7944,
+        14443,
+        19444,
+        22943,
+        26943,
+        31443,
+        33376,
+        36126,
+        42625,
+        49875,
+        63376,
+        67124,
+        70125,
+        73375,
+        77875,
+        85875,
+        92625,
+        105315,
+        109566,
+        112815,
+        117068,
+        124567,
+        131066,
+        144565,
+        148065,
+        152316,
+        155817,
+        159316,
+        166817,
+        173317,
+        186816,
+        190565,
+        195565,
+        198816,
+        202815,
+        210316,
+        216566,
+        230503,
+        230503,
+        235004,
+        238755,
+        243005,
+        251004,
+        257254,
+        270753,
+        274503,
+        278254,
+        281756,
+        286505,
+        294506,
+        300754,
+        314253,
+        318253,
+        322003,
+        325254,
+        329756,
+        337256,
+        343504,
+        356753,
+        359439,
+        363689,
+        367690,
+        371690,
+        379939,
+        386441,
+        399441,
+        402689,
+        407191,
+        410690,
+        414939,
+        423439,
+        429189,
+        442690,
+        446690,
+        451939,
+        455939,
+        459689,
+        466939,
+        473124,
+        487125,
+        490124,
+        495374,
+        498625,
+        501874,
+        509873,
+        516124,
+        529874,
+        533124,
+        537874,
+        541374,
+        546123,
+        553874,
+        561059,
+        574246,
+        574246,
+        577746,
+        580248,
+        584496,
+        588498,
+        596497,
+        602746,
+        616497,
+        622248,
+        628248,
+        631497,
+        634496,
+        637248,
+        642996,
+        646497,
+        652746,
+        655996,
+        659996,
+        663498,
+        670498
+      ]
+    }
+  ]
+}

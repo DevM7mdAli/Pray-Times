@@ -20,6 +20,18 @@
   "previous": "Previous",
   "next": "Next",
   "notes": "Notes for this verse",
+  "recite": "Listen from here",
+  "resume": "Resume",
+  "pause": "Pause",
+  "stopReciting": "Stop",
+  "previousAyah": "Previous verse",
+  "nextAyah": "Next verse",
+  "reciter": "Reciter",
+  "player": "Recitation",
+  "basmala": "Basmala",
+  "recitedAyah": "Verse {{value}}",
+  "reciteError": "The recitation could not be played. Check your connection and try again.",
+  "recitationSource": "Recitations: <site>Al Quran Cloud</site>. Each remains the property of its reciter.",
   "textSource": "Qur’an text: <site>Tanzil Project</site>, Uthmani version {{version}}.",
   "translationSource": "Translation of the meanings: Rowwad Translation Center, <site>QuranEnc.com</site>, version {{version}}."
 }

@@ -38,3 +38,36 @@ export function CheckIcon({ className = "" }: { className?: string }) {
     </svg>
   );
 }
+
+export function PlayIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className={clsx("fill-current", className)}>
+      <path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5Z" />
+    </svg>
+  );
+}
+
+export function PauseIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className={clsx("fill-current", className)}>
+      <path d="M6 4h4v16H6zM14 4h4v16h-4z" />
+    </svg>
+  );
+}
+
+/** Points to the right. The caller turns it for the direction it means. */
+export function SkipIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className={clsx("fill-current", className)}>
+      <path d="M5 5v14l11-7zM17 5h2.5v14H17z" />
+    </svg>
+  );
+}
+
+export function CloseIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className={clsx(ICON_BASE, className)}>
+      <path d="m6 6 12 12M18 6 6 18" />
+    </svg>
+  );
+}

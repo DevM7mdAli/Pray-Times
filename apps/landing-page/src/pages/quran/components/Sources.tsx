@@ -1,15 +1,9 @@
 import { Trans, useTranslation } from "react-i18next";
+import { RECITATION_SOURCE_URL } from "@pray-times/core";
+import { SourceLink } from "../../../components/SourceLink";
 import { useLocale } from "../../../i18n/useLocale";
 
-function SourceLink({ href, children }: { href: string; children?: React.ReactNode }) {
-  return (
-    <a className="underline underline-offset-4 hover:text-nur" href={href}>
-      {children}
-    </a>
-  );
-}
-
-/** Both sources require to be named and linked, and QuranEnc.com to have its version given. */
+/** The text and translation must be named and linked, and QuranEnc.com have its version given. */
 export function Sources({
   textVersion,
   translationVersion,
@@ -41,6 +35,13 @@ export function Sources({
           />
         </p>
       ) : null}
+      <p className="m-0">
+        <Trans
+          t={t}
+          i18nKey="recitationSource"
+          components={{ site: <SourceLink href={RECITATION_SOURCE_URL} /> }}
+        />
+      </p>
     </div>
   );
 }

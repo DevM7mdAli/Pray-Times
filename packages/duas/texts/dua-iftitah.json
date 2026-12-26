@@ -1,0 +1,1417 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-iftitah",
+  "lines": [
+    {
+      "ar": "بِسْمِ للهِ الرَّحمْنِ الرَّحِيمِ",
+      "en": "In the name of Allāh the Beneficent, the Merciful."
+    },
+    {
+      "ar": "اَللّهُمَّ صَلِّ عَلى مُحَمَّد وَآلِ مُحَمَّد",
+      "en": "O Allāh, bless Muhammad and the family of Muhammad."
+    },
+    {
+      "ar": "اللَّهُمَّ إِنِىّ أَفْتَتِحُ الثَّنَاءَ بِحَمْدِكَ",
+      "en": "O Allāh, I begin glorifying You with Your Praise."
+    },
+    {
+      "ar": "وَ أَنْتَ مُسَدِّدٌ لِلصَّوَابِ بِمَنِّكَ",
+      "en": "You direct towards what is right through Your Grace."
+    },
+    {
+      "ar": "وَ أَيْقَنْتُ أَنَّكَ أَنْتَ أَرْحَمُ الرَّاحِمِينَ",
+      "en": "I am convinced that You are the most Merciful"
+    },
+    {
+      "ar": "فِي مَوْضِعِ الْعَفْوِ وَالرَّحْمَةِ،",
+      "en": "in matters of forgiveness and mercy,"
+    },
+    {
+      "ar": "وَ أَشَدُّ الْمُعَاقِبِينَ فِى مَوْضِعِ النَّكَالِ وَ النَّقِمَةِ",
+      "en": "but most severe in matters of warning and retribution,"
+    },
+    {
+      "ar": "وَأَعْظَمُ الْمُتَجَبِّرِينَ فِي مَوْضِعِ الْكِبْرِيَاءِ وَالْعَظَمَةِ.",
+      "en": "and the most mighty in matters of power and magnificence."
+    },
+    {
+      "ar": "اللَّهُمَّ أَذِنْتَ لِى فِى دُعَائِكَ وَ مَسْأَلَتِكَ",
+      "en": "O Allāh You have allowed me to supplicate to You and ask from You."
+    },
+    {
+      "ar": "فَاسْمَعْ يَا سَمِيعُ مِدْحَتِي،",
+      "en": "Then hear my praise, O One who hears all,"
+    },
+    {
+      "ar": "وَأَجِبْ يَا رَحِيمُ دَعْوَتِي،",
+      "en": "and answer my call, O Merciful,"
+    },
+    {
+      "ar": "وَأَقِلْ يَا غَفُورُ عَثْرَتِي،",
+      "en": "and decrease my mistakes, O most Forgiving."
+    },
+    {
+      "ar": "فَكَمْ يَا إلهِي مِنْ كُرْبَةٍ قَدْ فَرَّجْتَهَا،",
+      "en": "How often, O my God, You have relieved me of troubles"
+    },
+    {
+      "ar": "وَهُمُومٍ قَدْ كَشَفْتَهَا،",
+      "en": "how many grief's You have dispelled,"
+    },
+    {
+      "ar": "وَعَثْرَةٍ قَدْ أَقَلْتَهَا، وَرَحْمَةٍ قَدْ نَشَرْتَهَا،",
+      "en": "how many mistakes You have prevented, how many blessings You have spread,"
+    },
+    {
+      "ar": "وَحَلْقَةِ بَلاءٍ قَدْ فَكَكْتَهَا؟",
+      "en": "and how many series of afflictions You have separated."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الَّذِي لَمْ يَتَّخِذْ صَاحِبَةً وَلا وَلَداً",
+      "en": "All Praise is for Allāh who has not taken a wife nor a son,"
+    },
+    {
+      "ar": "وَلَمْ يَكُنْ لَهُ شَرِيكٌ فِي الْمُلْكِ",
+      "en": "who has no partner in His Kingdom,"
+    },
+    {
+      "ar": "وَلَمْ يَكُنْ لَهُ وَلِيٌّ مِنَ الذُّلِّ وَكَبِّرْهُ تَكْبِيراً.",
+      "en": "who has no friend to protect Him from humiliation, so magnify Him with a great Magnificence."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ بِجَمِيعِ مَحَامِدِهِ كُلِّهَا،",
+      "en": "All Praise is for Allāh for all His praiseworthy acts,"
+    },
+    {
+      "ar": "عَلَى جَمِيعِ نِعَمِهِ كُلِّهَا.",
+      "en": "for all His favors and blessings."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الَّذِي لا مُضَادَّ لَهُ فِي مُلْكِهِ،",
+      "en": "All Praise is for Allāh who has no opposition in His Kingdom,"
+    },
+    {
+      "ar": "وَلا مُنَازِعَ لَهُ فِي أَمْرِهِ.",
+      "en": "nor any challenge to His command."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الَّذِي لا شَرِيكَ لَهُ فِي خَلْقِهِ،",
+      "en": "All Praise is for Allāh who has no partner in creation,"
+    },
+    {
+      "ar": "وَلا شَبِيهَ لَهُ فِي عَظَمَتِهِ.",
+      "en": "nor anyone like Him in His Greatness."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الْفَاشِي فِي الْخَلْقِ أَمْرُهُ وَحَمْدُهُ،",
+      "en": "All Praise is for Allāh, His commands operate over His creation,"
+    },
+    {
+      "ar": "وَحَمْدُهُ، الظَّاهِرِ بِالْكَرَمِ مَجْدُهُ،",
+      "en": "and his Praise is evident through His Generosity,"
+    },
+    {
+      "ar": "الْبَاسِطِ بِالْجُودِ يَدَهُ،",
+      "en": "whose bestowal stretches out liberally."
+    },
+    {
+      "ar": "الَّذِي لا تَنْقُصُ خَزَائِنُهُ،",
+      "en": "His treasures never decrease,"
+    },
+    {
+      "ar": "وَلا تَزِيدُهُ كَثْرَةُ الْعَطَاءِ إلاَّ جُوداً وَكَرَماً",
+      "en": "(rather) the frequency of His Giving increases His Generosity and Kindness."
+    },
+    {
+      "ar": "إِنَّهُ هُوَ الْعَزِيزُ الْوَهَّابُ",
+      "en": "Surely He is the Mighty, the Bestower."
+    },
+    {
+      "ar": "اللَّهُمَّ إِنِىّ أَسْأَلُكَ قَلِيلا مِنْ كَثِيرٍ",
+      "en": "O Allāh I ask You a little from much,"
+    },
+    {
+      "ar": "مَعَ حَاجَةٍ بِى إِلَيْهِ عَظِيمَةٍ",
+      "en": "although I am in great need of it,"
+    },
+    {
+      "ar": "وَ غِنَاكَ عَنْهُ قَدِيم",
+      "en": "while You are eternally needless of it,"
+    },
+    {
+      "ar": "وَ هُوَ عِنْدِى كَثِيرٌ وَ هُوَ عَلَيْكَ سَهْلٌ يَسِير",
+      "en": "though it is a lot for me, while it is easy and simple for You."
+    },
+    {
+      "ar": "اللَّهُمَّ إِنَّ عَفْوَكَ عَنْ ذَنْبِى وَ تَجَاوُزَكَ عَنْ خَطِ يئَتِى",
+      "en": "O Allāh, indeed Your forgiveness of my sins and Your overlooking my faults,"
+    },
+    {
+      "ar": "وَصَفْحَكَ عَنْ ظُلْمِي، وَسِتْرَكَ عَلَى قَبِيحِ عَمَلِي،",
+      "en": "Your pardoning my oppression, Your hiding my ugly deeds,"
+    },
+    {
+      "ar": "وَحِلْمَكَ عَنْ كَثِيرِ جُرْمِي",
+      "en": "and Your forbearing my many wrongs,"
+    },
+    {
+      "ar": "عِنْدَ مَا كَانَ مِنْ خَطَإي وَعَمْدِي",
+      "en": "done intentionally or unintentionally,"
+    },
+    {
+      "ar": "أَطْمَعَنِي فِي أَنْ أَسْأَلَكَ مَا لا أَسْتَوْجِبُهُ مِنْكَ",
+      "en": "tempted me to ask from You what I did not deserve from You,"
+    },
+    {
+      "ar": "الَّذِي رَزَقْتَنِي مِنْ رَحْمَتِكَ،",
+      "en": "which You (still) gave me out of Your Mercy,"
+    },
+    {
+      "ar": "وَأَرَيْتَنِي مِنْ قُدْرَتِكَ، وَعَرَّفْتَنِي مِنْ إجَابَتِكَ،",
+      "en": "provided me by Your Power, and made known to me from Your answers."
+    },
+    {
+      "ar": "فَصِرْتُ أَدْعُوكَ آمِناً، وَأَسْأَلُكَ مُسْتَأْنِساً",
+      "en": "So I became habituated to call You trustingly and ask You familiarly,"
+    },
+    {
+      "ar": "لا خَائِفاً وَلا وَجِلاً،",
+      "en": "neither fearing nor scared,"
+    },
+    {
+      "ar": "مُدِلاً عَلَيْكَ فِيمَا قَصَدْتُ فِيهِ إلَيْكَ،",
+      "en": "but with confidence in You for what I intended."
+    },
+    {
+      "ar": "فَإنْ أَبْطَأ عَنِّي عَتَبْتُ بِجَهْلِي عَلَيْكَ،",
+      "en": "Then if there was a delay (in Your answer), I would blame You, due to my ignorance,"
+    },
+    {
+      "ar": "وَلَعَلَّ الَّذِي أَبْطَأَ عَنِّي هُوَ خَيْرٌ لِي لِعِلْمِكَ بِعَاقِبَةِ الأُمُورِ،",
+      "en": "and perhaps the delay was best for me, for You know the outcome of all affairs."
+    },
+    {
+      "ar": "فَلَمْ أَرَ مَوْلَىً كَرِيماً",
+      "en": "have not seen a more generous master"
+    },
+    {
+      "ar": "أَصْبَرَ عَلَى عَبْدٍ لَئِيمٍ مِنْكَ عَلَيَّ،",
+      "en": "patient with a wretched slave, than You are with me."
+    },
+    {
+      "ar": "يَارَبِّ، إنَّكَ تَدْعُونِي فَأُوَلِّي عَنْكَ،",
+      "en": "My Lord, You call me and I turn away from You,"
+    },
+    {
+      "ar": "وَتَتَحَبَّبُ إلَيَّ فأَتَبَغَّضُ إلَيْكَ،",
+      "en": "You show affection to me and I show hatred towards You,"
+    },
+    {
+      "ar": "وَ تَتَوَدَّدُ إِلَىَّ فَلا أَقْبَلُ مِنْكَ كَأَنَّ لِىَ التَّطَوُّلَ عَلَيْكَ",
+      "en": "You display Your love for me and I do not respond, as though I am above You."
+    },
+    {
+      "ar": "فَلَمْ يَمْنَعْكَ ذلِكَ مِنَ الرَّحْمَةِ لِي",
+      "en": "But this does not prevent You from having mercy on me,"
+    },
+    {
+      "ar": "وَ الْإِحْسَانِ إِلَىَّ",
+      "en": "being good to me,"
+    },
+    {
+      "ar": "وَالتَّفَضُّلِ عَلَيَّ بِجُودِكَ وَكَرَمِكَ،",
+      "en": "and favoring me, through Your Generosity and Nobility."
+    },
+    {
+      "ar": "فَارْحَمْ عَبْدَكَ الْجَاهِلَ",
+      "en": "So please (continue to) have mercy on your ignorant slave,"
+    },
+    {
+      "ar": "وَجُدْ عَلَيْهِ بِفَضْلِ إحْسَانِكَ",
+      "en": "and be kind to him through the excellence of Your Grace."
+    },
+    {
+      "ar": "إنَّكَ جَوَادٌ كَرِيمٌ.",
+      "en": "Surely You are the Bountiful, the Generous."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ مَالِكِ الْمُلْكِ، مُجْرِي الْفُلْكِ،",
+      "en": "All Praise is for Allāh, the Owner of the Kingdom, who makes the ships sail,"
+    },
+    {
+      "ar": "مُسَخِّرِ الرِّيَاحِ، فَالِقِ الإصْبَاحِ،",
+      "en": "controls the wind, causes the dawn to break,"
+    },
+    {
+      "ar": "دَيَّانِ الدِّينِ، رَبِّ الْعَالَمِينَ.",
+      "en": "is the authority on the Day of Judgment, (and) is the Lord of the worlds."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ عَلَى حِلْمِهِ بَعْدَ عِلْمِهِ،",
+      "en": "All Praise is for Allāh for His patience despite His knowledge."
+    },
+    {
+      "ar": "وَالْحَمْدُ لِلّهِ عَلَى عَفْوِهِ بَعْدَ قُدْرَتِهِ،",
+      "en": "All Praise is for Allāh for His forgiveness despite His power."
+    },
+    {
+      "ar": "وَالْحَمْدُ لِلّهِ عَلَى طُولِ أَنَاتِهِ فِي غَضَبِهِ",
+      "en": "All Praise is for Allāh for the lengthy respite He gives despite His anger,"
+    },
+    {
+      "ar": "وَهُوَ قَادِرٌ عَلَى مَا يُرِيدُ.",
+      "en": "though He has the power to do as He wills."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ خَالِقِ الْخَلْقِ،",
+      "en": "All Praise is for Allāh the creator of all creation,"
+    },
+    {
+      "ar": "بَاسِطِ الرِّزْقِ، فَالِقِ الإصْبَاحِ،",
+      "en": "the provider of plentiful sustenance, the cleaver of the dawn,"
+    },
+    {
+      "ar": "ذِي الْجَلالِ وَالإكْرَامِ وَالْفَضْلِ وَالإنْعَامِ",
+      "en": "possessor of Glory and Honor, and Excellence and Blessings,"
+    },
+    {
+      "ar": "الَّذِي بَعُدَ فَلا يُرَى، وَقَرُبَ فَشَهِدَ النَّجْوَى،",
+      "en": "who is far and thus cannot be seen, but is close and thus witnesses secret conversations."
+    },
+    {
+      "ar": "تَبَارَكَ وَتَعَالَى.",
+      "en": "Blessed and Exalted be His name."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الَّذِي لَيْسَ لَهُ مُنَازِعٌ يُعَادِلُهُ،",
+      "en": "All Praise is for Allāh who has no equal who argues with Him,"
+    },
+    {
+      "ar": "وَلا شَبِيهٌ يُشَاكِلُهُ،",
+      "en": "nor anyone similar to Him,"
+    },
+    {
+      "ar": "وَلا ظَهِيرٌ يُعَاضِدُهُ،",
+      "en": "nor any Helper to support Him."
+    },
+    {
+      "ar": "قَهَرَ بِعِزَّتِهِ الأَعِزَّاءَ،",
+      "en": "He overpowers the mighty by His strength,"
+    },
+    {
+      "ar": "وَتَوَاضَعَ لِعَظَمَتِهِ الْعُظَمَاءُ،",
+      "en": "and the great humble themselves before His greatness."
+    },
+    {
+      "ar": "فَبَلَغَ بِقُدْرَتِهِ مَا يَشَاءُ.",
+      "en": "He accomplishes what He wishes through His power."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الَّذِي يُجِيبُنِي حِينَ أُنَادِيهِ،",
+      "en": "All Praise is for Allāh who answers me when I call Him,"
+    },
+    {
+      "ar": "وَيَسْتُرُ عَلَيَّ كُلَّ عَوْرَةٍ وَأَنَا أَعْصِيهِ،",
+      "en": "covers all my faults yet I disobey Him,"
+    },
+    {
+      "ar": "وَيُعَظِّمُ النِّعْمَةَ عَلَيَّ فَلا أُجَازِيهِ،",
+      "en": "increases His bounties on me but I do not acknowledge them."
+    },
+    {
+      "ar": "فَكَمْ مِنْ مَوْهِبَةٍ هَنِيئَةٍ قَدْ أَعْطَانِي،",
+      "en": "How many pleasant gifts He has given me,"
+    },
+    {
+      "ar": "وَعَظِيمَةٍ مَخُوفَةٍ قَدْ كَفَانِي،",
+      "en": "how many great fears He has removed,"
+    },
+    {
+      "ar": "وَبَهْجَةٍ مُونِقَةٍ قَدْ أَرَانِي؟",
+      "en": "And how many delightful joys He has shown me."
+    },
+    {
+      "ar": "فَأُثْنِي عَلَيْهِ حَامِداً، وَأَذْكُرُهُ مُسَبِّحاً.",
+      "en": "Thus I glorify Him, thanking Him and I remember Him with praise."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الَّذِي لا يُهْتَكُ حِجَابُهُ،",
+      "en": "All praise is for Allāh, whose curtains cannot be opened,"
+    },
+    {
+      "ar": "وَلا يُغْلَقُ بَابُهُ،",
+      "en": "whose doors cannot be locked,"
+    },
+    {
+      "ar": "وَلا يُرَدُّ سَائِلُهُ،",
+      "en": "who does not reject the one who asks Him,"
+    },
+    {
+      "ar": "وَلا يُخَيَّبُ آمِلُهُ.",
+      "en": "and who does not disappoint the one who places hope in Him."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الَّذِي يُؤْمِنُ الْخَائِفِينَ،",
+      "en": "All Praise is for Allāh, who provides safety for the frightened,"
+    },
+    {
+      "ar": "وَيُنَجِّي الصَّالِحِينَ، وَيَرْفَعُ الْمُسْتَضْعَفِينَ،",
+      "en": "rescues the virtuous, raises the oppressed,"
+    },
+    {
+      "ar": "وَيَضَعُ الْمُسْتَكْبِرِينَ، وَيُهْلِكُ مُلُوكاً",
+      "en": "humiliates the proud, destroys kings,"
+    },
+    {
+      "ar": "وَيَسْتَخْلِفُ آخَرِينَ؛",
+      "en": "and replaces them with others."
+    },
+    {
+      "ar": "وَالْحَمْدُ لِلّهِ قَاصِمِ الْجَبَّارِينَ،",
+      "en": "All Praise is for Allāh, who crushes the tyrants,"
+    },
+    {
+      "ar": "مُبِيرِ الظَّالِمِينَ، مُدْرِكِ الْهَارِبِينَ،",
+      "en": "annihilates the oppressors, watches over the runaways,"
+    },
+    {
+      "ar": "نَكَالِ الظَّالِمِينَ، صَرِيخِ الْمُسْتَصْرِخِينَ،",
+      "en": "punishes the oppressors, assists those who cry for help,"
+    },
+    {
+      "ar": "مَوْضِعِ حَاجَاتِ الطَّالِبِينَ مُعْتَمَدِ الْمُؤْمِنِينَ",
+      "en": "grants the requests of the beseechers, and is the confidence of the believers."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الَّذِي مِنْ خَشْيَتِهِ تَرْعُدُ السَّمَاءُ وَسُكَّانُهَا،",
+      "en": "All praise is for Allāh in whose awe the skies and its inhabitants shake,"
+    },
+    {
+      "ar": "وَتَرْجُفُ الأَرْضُ وَعُمَّارُهَا،",
+      "en": "the earth and its inhabitants tremble,"
+    },
+    {
+      "ar": "وَتَمُوجُ الْبِحَارُ وَمَنْ يَسْبَحُ فِي غَمَرَاتِهَا،",
+      "en": "the sea and all that swims in it billow."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الَّذِي هَدَانَا لِهذَا",
+      "en": "All praise is for Allāh who guided us to this"
+    },
+    {
+      "ar": "وَمَا كُنَّا لِنَهْتَدِيَ لَوْلا أَنْ هَدَانَا اللّهُ.",
+      "en": "and we would not have been guided had Allāh not guided us to this."
+    },
+    {
+      "ar": "الْحَمْدُ لِلّهِ الَّذِي يَخْلُقُ وَلَمْ يُخْلَقْ،",
+      "en": "All Praise is for Allāh who creates but is not created,"
+    },
+    {
+      "ar": "وَيَرْزُقُ وَلا يُرْزَقُ، وَيُطْعِمُ وَلا يُطْعَمُ،",
+      "en": "gives sustenance but is not given sustenance, feeds but is not fed"
+    },
+    {
+      "ar": "وَيُمِيتُ الأَحْيَاءَ، وَيُحْيِي الْمَوْتَى،",
+      "en": "causes the living to die, and gives life to the dead."
+    },
+    {
+      "ar": "وَهُوَ حَيٌّ لا يَمُوتُ، بِيَدِهِ الْخَيْرُ،",
+      "en": "He is Ever‐Living and does not die, (and) in His control is all good,"
+    },
+    {
+      "ar": "وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+      "en": "and He has power over all things."
+    },
+    {
+      "ar": "اللّهُمَّ صَلِّ عَلَى مُحَمَّدٍ عَبْدِكَ وَرَسُولِكَ",
+      "en": "O Allāh send Your Blessings on Muhammad, Your servant, Your Messenger,"
+    },
+    {
+      "ar": "وَأَمِينِكَ وَصَفِيِّكَ وَحَبِيبِكَ",
+      "en": "Your trustee, Your chosen One, Your beloved,"
+    },
+    {
+      "ar": "وَخِيَرَتِكَ مِنْ خَلْقِكَ،",
+      "en": "the best of Your creation,"
+    },
+    {
+      "ar": "وَحَافِظِ سِرِّكَ، وَمُبَلِّغِ رِسَالاتِكَ",
+      "en": "the preserver of Your secrets, and the preacher of Your messages,"
+    },
+    {
+      "ar": "أَفْضَلَ وَأَحْسَنَ وَأَجْمَلَ",
+      "en": "the most superior, elegant, handsome,"
+    },
+    {
+      "ar": "وَأَكْمَلَ وَأَزْكَى",
+      "en": "perfect, upright,"
+    },
+    {
+      "ar": "وَأَنْمَى وَأَطْيَبَ وَأَطْهَرَ وَأَسْنَى",
+      "en": "prosperous, pleasant, holy and sublime,"
+    },
+    {
+      "ar": "وَأَكْثَرَ مَا صَلَّيْتَ وَبَارَكْتَ وَتَرَحَّمْتَ",
+      "en": "more than what You have blessed, given, had mercy,"
+    },
+    {
+      "ar": "وَ تَحَنَّنْتَ وَ سَلَّمْتَ",
+      "en": "sympathized and greeted,"
+    },
+    {
+      "ar": "عَلَى أَحَدٍ مِنْ عِبَادِكَ وَأَنْبِيَائِكَ",
+      "en": "anyone from Your servants, Your Prophets,"
+    },
+    {
+      "ar": "وَ رُسُلِكَ وَ صِفْوَتِكَ",
+      "en": "Your Messengers, Your chosen ones"
+    },
+    {
+      "ar": "وَ أَهْلِ الْكَرَامَةِ عَلَيْكَ مِنْ خَلْقِكَ.",
+      "en": "and the honorable ones from Your creation."
+    },
+    {
+      "ar": "اللَّهُمَّ وَ صَلِّ عَلَى عَلِىٍّ أَمِيرِ الْمُؤْمِنِينَ",
+      "en": "O Allāh, and send Your blessings on Alī, the commander of the faithful,"
+    },
+    {
+      "ar": "وَ وَصِىِّ رَسُولِ رَبِّ الْعَالَمِينَ،",
+      "en": "and the successor of the Messenger of the Lord of the worlds."
+    },
+    {
+      "ar": "عَبْدِكَ وَ وَلِيِّكَ",
+      "en": "Your servant, Your friend,"
+    },
+    {
+      "ar": "وَ أَخِى رَسُولِكَ وَ حُجَّتِكَ عَلَى خَلْقِكَ",
+      "en": "the brother of Your Messenger, Your proof over creation,"
+    },
+    {
+      "ar": "وَ آيَتِكَ الْكُبْرَى وَ النَّبَإِ الْعَظِيمِ",
+      "en": "Your great sign, and the mighty awaited news."
+    },
+    {
+      "ar": "وَ صَلِّ عَلَى الصِّدِّيقَةِ الطَّاهِرَةِ",
+      "en": "And send blessings on the truthful, pure (lady)"
+    },
+    {
+      "ar": "فَاطِمَةَ الزَّهْرَاءِ سَيِّدَةِ نِسَاءِ الْعَالَمِينَ",
+      "en": "Fātima al‐Zahrā, the leader of the women of the worlds."
+    },
+    {
+      "ar": "وَصَلِّ عَلَى سِبْطَيِ الرَّحْمَةِ،",
+      "en": "And send Your blessings on the two grandsons of mercy (unto the world),"
+    },
+    {
+      "ar": "وَإمَامَيِ الْهُدَى",
+      "en": "the leaders of guidance,"
+    },
+    {
+      "ar": "الْحَسَنِ وَالْحُسَيْنِ",
+      "en": "al‐Hasan and al‐Husayn,"
+    },
+    {
+      "ar": "سَيِّدَيْ شَبَابِ أَهْلِ الْجَنَّةِ،",
+      "en": "the leaders of the youths of Paradise."
+    },
+    {
+      "ar": "وَصَلِّ عَلَى أَئِمَّةِ الْمُسْلِمِينَ:",
+      "en": "And send blessings on the leaders of Muslims,"
+    },
+    {
+      "ar": "عَلِيِّ بْنِ الْحُسَيْنِ",
+      "en": "Alī son of Husayn,"
+    },
+    {
+      "ar": "وَ مُحَمَّدِ بْنِ عَلِىٍّ",
+      "en": "Muhammad son of Alī,"
+    },
+    {
+      "ar": "وَ جَعْفَرِ بْنِ مُحَمَّدٍ",
+      "en": "Jafar son of Muhammad,"
+    },
+    {
+      "ar": "وَ مُوسَى بْنِ جَعْفَرٍ",
+      "en": "Mūsā son of Jafar,"
+    },
+    {
+      "ar": "وَ عَلِىِّ بْنِ مُوسَى",
+      "en": "Alī son of Mūsa,"
+    },
+    {
+      "ar": "وَ مُحَمَّدِ بْنِ عَلِىٍّ",
+      "en": "Muhammad son of Alī"
+    },
+    {
+      "ar": "وَ عَلِىِّ بْنِ مُحَمَّدٍ",
+      "en": "Alī son of Muhammad,"
+    },
+    {
+      "ar": "وَالْحَسَنِ بْنِ عَلِيٍّ،",
+      "en": "Hasan son of Alī,"
+    },
+    {
+      "ar": "وَالْخَلَفِ الْهَادِي الْمَهْدِيِّ،",
+      "en": "and the successor, the guide, and the rightly guided."
+    },
+    {
+      "ar": "حُجَجِكَ عَلَى عِبَادِكَ وَ أُمَنَائِكَ فِى بِلادِكَ",
+      "en": "(These are) Your proofs over Your servants, Your trustees on Your land."
+    },
+    {
+      "ar": "صَلاةً كَثِيرَةً دَائِمَةً.",
+      "en": "Bless (them with) numerous and continuous blessings."
+    },
+    {
+      "ar": "اللّهُمَّ وَصَلِّ عَلَى وَليِّ أَمْرِكَ الْقَائِمِ الْمُؤَمَّلِ،",
+      "en": "O Allāh send blessings on the guardian of Your orders, the one who will rise,"
+    },
+    {
+      "ar": "وَ الْعَدْلِ الْمُنْتَظَرِ",
+      "en": "the one hoped for, the awaited justice."
+    },
+    {
+      "ar": "وَ حُفَّهُ بِمَلائِكَتِكَ الْمُقَرَّبِينَ",
+      "en": "Surround him with Your favorite angels"
+    },
+    {
+      "ar": "وَأَيِّدْهُ بِرُوحِ الْقُدُسِ يَارَبَّ الْعَالَمِينَ.",
+      "en": "and assist him with the holy spirit, O Lord of the worlds."
+    },
+    {
+      "ar": "اللَّهُمَّ اجْعَلْهُ الدَّاعِىَ إِلَى كِتَابِكَ",
+      "en": "O Allāh, appoint him to invite towards Your book"
+    },
+    {
+      "ar": "وَ الْقَائِمَ بِدِينِكَ",
+      "en": "to establish Your religion."
+    },
+    {
+      "ar": "اسْتَخْلِفْهُ فِى الْأَرْضِ",
+      "en": "Make him the successor on the earth"
+    },
+    {
+      "ar": "كَمَا اسْتَخْلَفْتَ الَّذِينَ مِنْ قَبْلِهِ",
+      "en": "as You caused others to succeed before him."
+    },
+    {
+      "ar": "مَكِّنْ لَهُ دِينَهُ الَّذِ ى ارْتَضَيْتَهُ لَه",
+      "en": "Establish for him his religion which You have approved for him."
+    },
+    {
+      "ar": "أَبْدِلْهُ مِنْ بَعْدِ خَوْفِهِ أَمْناً",
+      "en": "Give him security after fear"
+    },
+    {
+      "ar": "يَعْبُدُكَ لا يُشْرِكُ بِكَ شَيْئاً.",
+      "en": "(so) he worships You and does not associate any with You."
+    },
+    {
+      "ar": "اللَّهُمَّ أَعِزَّهُ وَ أَعْزِزْ بِهِ",
+      "en": "O Allāh, give him power and through him strengthen (others),"
+    },
+    {
+      "ar": "وَ انْصُرْهُ وَ انْتَصِرْ بِهِ",
+      "en": "help him and help (others) through him."
+    },
+    {
+      "ar": "وَ انْصُرْهُ نَصْرا عَزِيزا",
+      "en": "Help him with a mighty help,"
+    },
+    {
+      "ar": "وَ افْتَحْ لَهُ فَتْحا يَسِيرا",
+      "en": "and give him an easy victory,"
+    },
+    {
+      "ar": "وَاجْعَلْ لَهُ مِنْ لَدُنْكَ سُلْطَاناً نَصِيراً.",
+      "en": "and grant him an assisting authority from You."
+    },
+    {
+      "ar": "اللَّهُمَّ أَظْهِرْ بِهِ دِينَكَ",
+      "en": "O Allāh, make manifest through him Your religion"
+    },
+    {
+      "ar": "وَ سُنَّةَ نَبِيِّكَ",
+      "en": "and the way of Your Prophet,"
+    },
+    {
+      "ar": "حَتَّى لا يَسْتَخْفِيَ بِشَيْءٍ مِنَ الْحَقِّ",
+      "en": "until nothing from the truth"
+    },
+    {
+      "ar": "مَخَافَةَ أَحَدٍ مِنَ الْخَلْقِ.",
+      "en": "remains hidden from any human being."
+    },
+    {
+      "ar": "اللّهُمَّ إنَّا نَرْغَبُ إلَيْكَ فِي دَوْلَةٍ كَرِيمَةٍ",
+      "en": "O Allāh, we earnestly desire from You an honored state,"
+    },
+    {
+      "ar": "تُعِزُّ بِهَا الإسْلامَ وَأَهْلَهُ،",
+      "en": "through which You strengthen Islam and its people"
+    },
+    {
+      "ar": "وَتُذِلُّ بِهَا النِّفَاقَ وَأَهْلَهُ،",
+      "en": "and degrade hypocrisy and its followers."
+    },
+    {
+      "ar": "وَ تَجْعَلُنَا فِيهَا مِنَ الدُّعَاةِ إِلَى طَاعَتِكَ",
+      "en": "And make us in it amongst the inviters towards Your obedience,"
+    },
+    {
+      "ar": "وَ الْقَادَةِ إِلَى سَبِيلِكَ",
+      "en": "and the leaders to Your path."
+    },
+    {
+      "ar": "وَتَرْزُقُنَا بِهَا كَرَامَةَ الدُّنْيَا وَالآخِرَةِ.",
+      "en": "Give us through it honor of the world and the Hereafter."
+    },
+    {
+      "ar": "اللّهُمَّ مَا عَرَّفْتَنَا مِنَ الْحَقِّ فَحَمِّلْنَاهُ،",
+      "en": "O Allāh, what You have made known to us of the truth, help us bear it,"
+    },
+    {
+      "ar": "وَمَا قَصُرْنَا عَنْهُ فَبَلِّغْنَاهُ.",
+      "en": "and what we fall short, make us reach it."
+    },
+    {
+      "ar": "اللّهُمَّ الْمُمْ بِه شَعَثَنَا،",
+      "en": "O Allāh, through him put order in our affairs,"
+    },
+    {
+      "ar": "وَاشْعَبْ بِهِ صَدْعَنَا،",
+      "en": "gather and unite our flocks,"
+    },
+    {
+      "ar": "وَ ارْتُقْ بِهِ فَتْقَنَا وَ كَثِّرْ بِهِ قِلَّتَنَا",
+      "en": "join together our separations, increase our minority,"
+    },
+    {
+      "ar": "وَ أَعْزِزْ بِهِ ذِلَّتَنَا وَ أَغْنِ بِهِ عَائِلَنَا",
+      "en": "lift us from degradation, relieve our miseries,"
+    },
+    {
+      "ar": "وَاقْضِ بِهِ عَنْ مُغْرَمِنَا، وَاجْبُرْ بِهِ فَقْرَنَا،",
+      "en": "pull us out of our debts, remove our poverty,"
+    },
+    {
+      "ar": "وَسُدَّ بِهِ خَلَّتَنَا، وَيَسِّرْ بِهِ عُسْرَنَا،",
+      "en": "fill the gaps in our confusion, ease our difficulties,"
+    },
+    {
+      "ar": "وَبَيِّضْ بِهِ وُجُوهَنَا، وَفُكَّ بِهِ أَسْرَنَا،",
+      "en": "brighten our faces, free our prisoners,"
+    },
+    {
+      "ar": "وَأَنْجِحْ بِهِ طَلِبَتَنَا، وَأَنْجِزْ بِهِ مَوَاعِيدَنَا،",
+      "en": "grant our requests, fulfill our promises,"
+    },
+    {
+      "ar": "وَ اسْتَجِبْ بِهِ دَعْوَتَنَا وَ أَعْطِنَا بِهِ سُؤْلَنَا",
+      "en": "answer our calls, grant us our requests,"
+    },
+    {
+      "ar": "وَبَلِّغْنَا بِهِ مِنَ الدُّنْيَا وَالآخِرَةِ آمَالَنَا،",
+      "en": "cause us to obtain what we hope for, from this world and the hereafter,"
+    },
+    {
+      "ar": "وَ أَعْطِنَا بِهِ فَوْقَ رَغْبَتِنَا",
+      "en": "and give us more than our expectations."
+    },
+    {
+      "ar": "يَا خَيْرَ الْمَسْؤُولِينَ، وَأَوْسَعَ الْمُعْطِينَ،",
+      "en": "O the best of all who are asked and the most generous of bestowers,"
+    },
+    {
+      "ar": "اشْفِ بِهِ صُدُورَنَا، وَأَذْهِبْ بِهِ غَيْظَ قُلُوبِنَا،",
+      "en": "through him, cleanse our chests, remove the stains of anger and hatred from our hearts,"
+    },
+    {
+      "ar": "وَاهْدِنَا بِهِ لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإذْنِكَ،",
+      "en": "and guide us to the truth on disputed matters, by Your permission."
+    },
+    {
+      "ar": "إنَّكَ تَهْدِي مَنْ تَشَاءُ إلَى صِرَاطٍ مُسْتَقِيمٍ،",
+      "en": "Surely You guide whom You wish to the right path."
+    },
+    {
+      "ar": "وَانْصُرْنَا بِهِ عَلَى عَدُوِّكَ وَعَدُوِّنَا",
+      "en": "Through him help us to overcome Your enemy and our enemy."
+    },
+    {
+      "ar": "إلهَ الْحَقِّ آمِينَ.",
+      "en": "O God of truth, Amen."
+    },
+    {
+      "ar": "اللّهُمَّ إنَّا نَشْكُو إلَيْكَ فَقْدَ نَبِيِّنَا",
+      "en": "O Allāh, we complain to You of the absence of our Prophet,"
+    },
+    {
+      "ar": "صَلَوَاتُكَ عَلَيْهِ وَ آلِهِ",
+      "en": "Your blessings be on him and his family,"
+    },
+    {
+      "ar": "وَغَيْبَةَ وَلِيِّنَا، وَكَثْرَةَ عَدُوِّنَا،",
+      "en": "the concealment of our leader, the abundance of our enemies,"
+    },
+    {
+      "ar": "وَقِلَّةَ عَدَدِنَا، وَشِدَّةَ الْفِتَنِ بِنَا،",
+      "en": "the scarcity of our numbers, the severity of our trials,"
+    },
+    {
+      "ar": "وَتَظَاهُرَ الزَّمَانِ عَلَيْنَا،",
+      "en": "and the victory of the era against us."
+    },
+    {
+      "ar": "فَصَلِّ عَلَى مُحَمَّدٍ وَآلِهِ،",
+      "en": "So bless Muhammad and his family"
+    },
+    {
+      "ar": "وَأَعِنَّا عَلَى ذلِكَ بِفَتْحٍ مِنْكَ تُعَجِّلُهُ،",
+      "en": "and help us overcome that by granting us an immediate victory,"
+    },
+    {
+      "ar": "وَبِضُرٍّ تَكْشِفُهُ، وَنَصْرٍ تُعِزُّهُ،",
+      "en": "dispersing miseries, giving us a help that strengthens,"
+    },
+    {
+      "ar": "وَسُلْطَانِ حَقٍّ تُظْهِرُهُ،",
+      "en": "providing an authority of truth which You manifest,"
+    },
+    {
+      "ar": "وَرَحْمَةٍ مِنْكَ تُجَلِّلُنَاهَا",
+      "en": "a mercy from You which is clear to us,"
+    },
+    {
+      "ar": "وَعَافِيَةٍ مِنْكَ تُلْبِسُنَاهَا،",
+      "en": "and a wellbeing from You which clothes us"
+    },
+    {
+      "ar": "بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "en": "by Your mercy, O most Merciful."
+    }
+  ],
+  "recitations": [
+    {
+      "id": "9c220ba5-4e48-418e-a0a0-a35d3056d634",
+      "reciter": {
+        "ar": "أبو ذر الحلواجي",
+        "en": "Abu Thar Al-Halawaji"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-iftitah_Abu-Thar-Al-Halawaji_64.mp3",
+      "starts": [
+        0,
+        7214,
+        18702,
+        27278,
+        34566,
+        41945,
+        47587,
+        57416,
+        66884,
+        77000,
+        83306,
+        89909,
+        97061,
+        106752,
+        113078,
+        121749,
+        127590,
+        136666,
+        143025,
+        156076,
+        163623,
+        168962,
+        177346,
+        182502,
+        191080,
+        197275,
+        203079,
+        211281,
+        216488,
+        222424,
+        232462,
+        239022,
+        248340,
+        254393,
+        258451,
+        267401,
+        278777,
+        288623,
+        294277,
+        300549,
+        311173,
+        316452,
+        326251,
+        338464,
+        344598,
+        352150,
+        361440,
+        376822,
+        380343,
+        385498,
+        396476,
+        403637,
+        416266,
+        421208,
+        425620,
+        434334,
+        441625,
+        447562,
+        453994,
+        461599,
+        468207,
+        476336,
+        483146,
+        491083,
+        499435,
+        504878,
+        510299,
+        516918,
+        526602,
+        536891,
+        542028,
+        550817,
+        556412,
+        561276,
+        566464,
+        572567,
+        579415,
+        587949,
+        596588,
+        604724,
+        614157,
+        623129,
+        628733,
+        640435,
+        649043,
+        653833,
+        658606,
+        663560,
+        670420,
+        678137,
+        686760,
+        691540,
+        697637,
+        705322,
+        713675,
+        723317,
+        734491,
+        740688,
+        748758,
+        756305,
+        765852,
+        772908,
+        782231,
+        788370,
+        795927,
+        806402,
+        814082,
+        820275,
+        824918,
+        832862,
+        836714,
+        841303,
+        848494,
+        855609,
+        858431,
+        864793,
+        869683,
+        875821,
+        885417,
+        891769,
+        894611,
+        902671,
+        910078,
+        915220,
+        922153,
+        926274,
+        929907,
+        934254,
+        940564,
+        946148,
+        949739,
+        953092,
+        956490,
+        960692,
+        964610,
+        968133,
+        972313,
+        975648,
+        980991,
+        991109,
+        999447,
+        1008834,
+        1012429,
+        1018813,
+        1027036,
+        1034397,
+        1038486,
+        1040567,
+        1045475,
+        1052040,
+        1058227,
+        1064100,
+        1069625,
+        1073416,
+        1078595,
+        1083774,
+        1091108,
+        1094941,
+        1098286,
+        1104558,
+        1109906,
+        1121993,
+        1127146,
+        1133418,
+        1141866,
+        1147178,
+        1155269,
+        1162448,
+        1168229,
+        1172891,
+        1176553,
+        1184405,
+        1193858,
+        1201438,
+        1209586,
+        1218887,
+        1227507,
+        1236392,
+        1245704,
+        1250546,
+        1261027,
+        1270163,
+        1278121,
+        1286191,
+        1295663,
+        1302937,
+        1315322,
+        1323413,
+        1335792,
+        1346516,
+        1351101,
+        1356937,
+        1366261,
+        1375430,
+        1380268,
+        1385969,
+        1392156
+      ]
+    },
+    {
+      "id": "e5956df5-fb53-4e00-b82a-95a6a27df7ac",
+      "reciter": {
+        "ar": "علي فاني",
+        "en": "Ali Fani"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-iftitah_Ali-Fani_64.mp3",
+      "starts": [
+        0,
+        5972,
+        5972,
+        12490,
+        18257,
+        27152,
+        31428,
+        40466,
+        53773,
+        61308,
+        66336,
+        70855,
+        74617,
+        82398,
+        86410,
+        95698,
+        100468,
+        110249,
+        114775,
+        123520,
+        132806,
+        138076,
+        147101,
+        151874,
+        160408,
+        164919,
+        171951,
+        177974,
+        182748,
+        187767,
+        197050,
+        204575,
+        214127,
+        219142,
+        222666,
+        229945,
+        239477,
+        247008,
+        250990,
+        255513,
+        264297,
+        269307,
+        277096,
+        285634,
+        289396,
+        295695,
+        302718,
+        314515,
+        320038,
+        327563,
+        341628,
+        349650,
+        362706,
+        370245,
+        374258,
+        382292,
+        388062,
+        396803,
+        401822,
+        411103,
+        416877,
+        423654,
+        431443,
+        438972,
+        447013,
+        453281,
+        457804,
+        462833,
+        469101,
+        477126,
+        480903,
+        489935,
+        493199,
+        496967,
+        500988,
+        504998,
+        510514,
+        518052,
+        524330,
+        532614,
+        539892,
+        546178,
+        551409,
+        559698,
+        567485,
+        571248,
+        575270,
+        579531,
+        586559,
+        594082,
+        600368,
+        604882,
+        611404,
+        617431,
+        623716,
+        631234,
+        642786,
+        647306,
+        654329,
+        660868,
+        667635,
+        673907,
+        680937,
+        686461,
+        692735,
+        698737,
+        710024,
+        717548,
+        721570,
+        727838,
+        732611,
+        736622,
+        742895,
+        749422,
+        752896,
+        758128,
+        760391,
+        765416,
+        773943,
+        778713,
+        782226,
+        788998,
+        794770,
+        799045,
+        806829,
+        810792,
+        813562,
+        816322,
+        820335,
+        824856,
+        827867,
+        831128,
+        834143,
+        837159,
+        839921,
+        843190,
+        846456,
+        848712,
+        852733,
+        859520,
+        866801,
+        877331,
+        880093,
+        884858,
+        896401,
+        903425,
+        909458,
+        912717,
+        916979,
+        923207,
+        927479,
+        933010,
+        938285,
+        941552,
+        945573,
+        950346,
+        956366,
+        961642,
+        964903,
+        970174,
+        973932,
+        980970,
+        986001,
+        989759,
+        996533,
+        1000306,
+        1007078,
+        1014110,
+        1019119,
+        1024152,
+        1027163,
+        1034185,
+        1041723,
+        1049258,
+        1056284,
+        1063068,
+        1070835,
+        1078372,
+        1087915,
+        1092189,
+        1097964,
+        1104984,
+        1111005,
+        1117279,
+        1123310,
+        1131798,
+        1145098,
+        1150124,
+        1164432,
+        1174212,
+        1182748,
+        1190780,
+        1200083,
+        1208113,
+        1213881,
+        1219408,
+        1225945
+      ]
+    },
+    {
+      "id": "1258ebd6-8908-4d41-8306-eea06876e2c4",
+      "reciter": {
+        "ar": "عبد الحي قمبر",
+        "en": "AbdulHai Qambar"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-iftitah_AbdulHai-Qambar_64.mp3",
+      "starts": [
+        0,
+        1694,
+        1943,
+        9447,
+        18196,
+        25897,
+        31148,
+        40897,
+        52148,
+        60647,
+        65149,
+        70648,
+        75647,
+        83398,
+        87897,
+        97898,
+        105150,
+        114399,
+        118898,
+        127897,
+        134649,
+        139398,
+        146897,
+        151397,
+        159899,
+        164898,
+        174398,
+        178898,
+        183897,
+        188649,
+        196898,
+        202397,
+        208898,
+        214149,
+        217898,
+        225902,
+        235398,
+        244149,
+        248398,
+        254149,
+        262647,
+        267398,
+        276648,
+        285898,
+        290648,
+        297148,
+        303648,
+        314898,
+        319399,
+        325398,
+        330648,
+        335649,
+        345898,
+        350148,
+        353398,
+        359901,
+        363901,
+        368899,
+        373649,
+        379899,
+        386148,
+        392399,
+        398648,
+        404899,
+        411899,
+        415899,
+        420900,
+        427149,
+        435148,
+        443898,
+        447854,
+        455607,
+        460606,
+        465856,
+        469355,
+        473354,
+        477355,
+        484604,
+        493354,
+        500604,
+        506856,
+        513355,
+        518354,
+        525354,
+        531354,
+        534354,
+        537604,
+        540854,
+        546604,
+        553354,
+        560105,
+        563604,
+        569108,
+        576108,
+        582357,
+        589607,
+        598855,
+        603605,
+        611105,
+        616604,
+        622604,
+        629355,
+        637354,
+        644104,
+        649104,
+        652856,
+        659604,
+        664356,
+        668604,
+        674354,
+        678106,
+        680354,
+        686106,
+        692606,
+        696855,
+        701855,
+        704858,
+        709856,
+        716607,
+        721354,
+        724606,
+        730855,
+        737105,
+        741355,
+        746604,
+        750105,
+        753105,
+        756354,
+        760604,
+        764605,
+        767606,
+        771355,
+        774604,
+        777604,
+        780855,
+        784104,
+        787105,
+        789605,
+        792855,
+        800354,
+        805058,
+        813027,
+        815777,
+        821277,
+        827279,
+        833029,
+        836027,
+        839030,
+        843528,
+        848778,
+        853459,
+        859460,
+        863709,
+        866459,
+        870958,
+        876208,
+        883209,
+        887459,
+        890209,
+        896208,
+        899708,
+        907708,
+        912208,
+        916710,
+        922959,
+        927463,
+        933458,
+        940210,
+        945709,
+        949959,
+        953209,
+        960958,
+        967958,
+        974458,
+        980709,
+        988209,
+        996709,
+        1005710,
+        1013209,
+        1017709,
+        1026208,
+        1034958,
+        1040710,
+        1047959,
+        1053959,
+        1057463,
+        1065211,
+        1069961,
+        1080459,
+        1088710,
+        1092458,
+        1096959,
+        1103209,
+        1109709,
+        1113959,
+        1119921,
+        1124424
+      ]
+    }
+  ]
+}

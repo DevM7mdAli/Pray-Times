@@ -1,0 +1,226 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-tuesday",
+  "lines": [
+    {
+      "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمٰنِ ٱلرَّحِيمِ",
+      "en": "In the Name of Allah, the All-beneficent, the All-merciful."
+    },
+    {
+      "ar": "الْحَمْدُ لِلَّهِ",
+      "en": "All praise be to Allah;"
+    },
+    {
+      "ar": "وَٱلْحَمْدُ حَقُّهُ كَمَا يَسْتَحِقُّهُ",
+      "en": "and praise is His right, since He deserves it,"
+    },
+    {
+      "ar": "حَمْداً كَثيراً",
+      "en": "abundant praise!"
+    },
+    {
+      "ar": "وَ اعُوذُ بِهِ مِنْ شَرِّ نَفْسِي:",
+      "en": "I seek refuge in Him from the evil of my soul,"
+    },
+    {
+      "ar": "﴿إِنَّ ٱلنَّفْسَ ﻷَمَّارَةٌ بِٱلسُّوءِ",
+      "en": "“For surely, the soul commands to evil"
+    },
+    {
+      "ar": "إِلاَّ مَا رَحِمَ رَبِّي﴾",
+      "en": "except as my Lord has mercy.”"
+    },
+    {
+      "ar": "وَ اعُوذُ بِهِ مِنْ شَرِّ ٱلشَّيْطَانِ",
+      "en": "I seek refuge in Him from the evil of Satan"
+    },
+    {
+      "ar": "ٱلَّذِي يَزِيدُنِي ذَنْباً إِلَىٰ ذَنْبِي",
+      "en": "who adds sins to my sin."
+    },
+    {
+      "ar": "وَ احْتَرِزُ بِهِ مِنْ كُلِّ جَبَّارٍ فَاجِرٍ",
+      "en": "I seek protection with Him from every wicked tyrant,"
+    },
+    {
+      "ar": "وَسُلْطَانٍ جَائِرٍ",
+      "en": "unjust sovereign,"
+    },
+    {
+      "ar": "وَعَدُوٍّ قَاهِرٍ",
+      "en": "and conquering enemy."
+    },
+    {
+      "ar": "اَللَّهُمَّ ٱجْعَلْنِي مِنْ جُنْدِكَ",
+      "en": "O Allah, place me among Your troops,"
+    },
+    {
+      "ar": "فَإِنَّ جُنْدَكَ هُمُ ٱلْغَالِبُونَ",
+      "en": "for Your troops—they are the victors,"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي مِنْ حِزْبِكَ",
+      "en": "and place me in Your party,"
+    },
+    {
+      "ar": "فَإِنَّ حِزْبَكَ هُمُ ٱلْمُفْلِحونَ",
+      "en": "for Your party—they are the ones who prosper,"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي مِنْ اوْلِيَائِكَ",
+      "en": "and place me among Your friends,"
+    },
+    {
+      "ar": "فَإِنَّ اوْلِيَائَكَ لاَ خَوْفٌ عَلَيْهِمْ وَلاَ هُمْ يَحْزَنُونَ",
+      "en": "for Your friends—no fear shall be upon them, nor shall they experience sorrow."
+    },
+    {
+      "ar": "اَللَّهُمَّ اصْلِحْ لِي دِينِي",
+      "en": "O Allah, set right for me my religion,"
+    },
+    {
+      "ar": "فَإِنَّهُ عِصْمَةُ امْرِي",
+      "en": "for it is the preserving tie of my affair;"
+    },
+    {
+      "ar": "وَ اصْلِحْ لِي آخِرَتِي",
+      "en": "set right for me my hereafter,"
+    },
+    {
+      "ar": "فَإِنَّهَا دَارُ مَقَرِّي",
+      "en": "for it is the abode of my permanent lodging"
+    },
+    {
+      "ar": "وَإِلَيْهَا مِنْ مُجاوَرَةِ ٱللِّئَامِ مَفَرِّي",
+      "en": "and to it I flee from the neighborhood of the vile!"
+    },
+    {
+      "ar": "وَٱجْعَلِ ٱلْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ",
+      "en": "Make life an increase for me in every good"
+    },
+    {
+      "ar": "وَٱلْوَفَاةَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ",
+      "en": "and death an ease for me from every evil!"
+    },
+    {
+      "ar": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ",
+      "en": "O Allah, send blessings to Muhammad,"
+    },
+    {
+      "ar": "خَاتَمِ ٱلنَّبِيِّينَ",
+      "en": "the Seal of the Prophets"
+    },
+    {
+      "ar": "وَتَمَامِ عِدَّةِ ٱلْمُرْسَلِينَ",
+      "en": "and the completion of the number of the envoys,"
+    },
+    {
+      "ar": "وَعَلَىٰ آلِهِ ٱلطَّيِّبِينَ ٱلطَّاهِرِينَ",
+      "en": "and upon his Household, the good, the pure,"
+    },
+    {
+      "ar": "وَ اصْحَابِهِ ٱلْمُنْتَجَبِينَ",
+      "en": "and upon his Companions, the distinguished,"
+    },
+    {
+      "ar": "وَهَبْ لِي فِي ٱلثُّلاثَاءِ ثَلاثاً",
+      "en": "and give me on Tuesday three things:"
+    },
+    {
+      "ar": "لاَ تَدَعْ لِي ذَنْباً إِلاَّ غَفَرْتَهُ",
+      "en": "Leave no sin for me unless You forgive it,"
+    },
+    {
+      "ar": "وَلاَ غَمّاً إِلاَّ اذْهَبْتَهُ",
+      "en": "no grief unless You take it away,"
+    },
+    {
+      "ar": "وَلاَ عَدُوّاً إِلاَّ دَفَعْتَهُ",
+      "en": "and no enemy unless You repel him!"
+    },
+    {
+      "ar": "بِبِسْمِ ٱللَّهِ خَيْرِ ٱلاسْمَاءِ",
+      "en": "In the name of “In the name of Allah,” the best of the Names,"
+    },
+    {
+      "ar": "بِسْمِ ٱللَّهِ رَبِّ ٱلارْضِ وَٱلسَّمَاءِ",
+      "en": "In the name of Allah, the Lord of the earth and the heaven,"
+    },
+    {
+      "ar": "اسْتَدْفِعُ كُلَّ مَكْرُوهٍ اوَّلُهُ سَخَطُهُ",
+      "en": "I seek to repulse every hateful thing, the first of which is His anger,"
+    },
+    {
+      "ar": "وَ اسْتَجْلِبُ كُلَّ مَحْبُوبٍ اوَّلُهُ رِضَاهُ",
+      "en": "and I seek to attract every lovable thing, the first of which is His good pleasure!"
+    },
+    {
+      "ar": "فَٱخْتِمْ لِي مِنْكَ بِٱلْغُفْرَانِ",
+      "en": "So, seal me with forgiveness from You,"
+    },
+    {
+      "ar": "يَا وَلِيَّ ٱلإِحْسَانِ",
+      "en": "O Patron of beneficence!"
+    },
+    {
+      "ar": "فَاسْالُك يَا مَنْ يَمْلِكُ ٱلْحَاجَاتِ",
+      "en": "I ask You, O He who owns all objects of need,"
+    },
+    {
+      "ar": "وَهِيَ مُسْتَجِيبَةٌ بِمَشِيَّتِهِ",
+      "en": "which are granted by His will"
+    },
+    {
+      "ar": "وَمُسْرِعَةٌ إِلَىٰ إِرَادَتِهِ",
+      "en": "and hasten to His desire"
+    },
+    {
+      "ar": "انْ تُصَلِّيَ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "that You bless Muhammad and the Household of Muhammad,"
+    },
+    {
+      "ar": "وَانْ تُرْضِيَهُ عَنِّي بِمَا شِئْتَ",
+      "en": "and make [the one I have wronged] satisfied with me in the manner that You will,"
+    },
+    {
+      "ar": "وَتَهَبَ لِي مِنْ عِنْدِكَ رَحْمَةً",
+      "en": "and gift me mercy from You,"
+    },
+    {
+      "ar": "إِنَّهُ لاَ تَنْقُصُكَ ٱلْمَغْفِرَةُ",
+      "en": "because, indeed, forgiveness does not disadvantage You"
+    },
+    {
+      "ar": "وَلاَ تَضُرُّكَ ٱلْمَوْهِبَةُ",
+      "en": "and giving does not have any loss for You."
+    },
+    {
+      "ar": "يَا ارْحَمَ ٱلرَّاحِمِينَ",
+      "en": "O Most Merciful of all those who show mercy!"
+    },
+    {
+      "ar": "اَللَّهُمَّ اوْلِنِي فِي كُلِّ يَومِ ٱثْنَيْنِ",
+      "en": "O Allah, bestow upon me on every Monday"
+    },
+    {
+      "ar": "نِعْمَتَيْنِ مِنْكَ ثِنْتَيْنِ",
+      "en": "two favors from You:"
+    },
+    {
+      "ar": "سَعَادَةً فِي اوَّلِهِ بِطَاعَتِكَ",
+      "en": "the felicity to obey You at its beginning"
+    },
+    {
+      "ar": "وَنِعْمَةً فِي آخِرِهِ بِمَغْفِرَتِكَ",
+      "en": "and the favor of Your forgiveness at its end!"
+    },
+    {
+      "ar": "يَا مَنْ هُوَ ٱلإِلٰهُ",
+      "en": "O He who is the God"
+    },
+    {
+      "ar": "وَلاَ يَغْفِرُ ٱلذُّنُوبَ سِوَاهُ",
+      "en": "and none other than Whom grants forgiveness for sins!"
+    }
+  ]
+}

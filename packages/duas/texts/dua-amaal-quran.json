@@ -1,0 +1,160 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-amaal-quran",
+  "lines": [
+    {
+      "ar": "افتح القرآن الكريم وامسكه أمام وجهك. ثم اقرأ ما يلي:",
+      "en": "Open the Holy Qur'an and hold it in front of your face. Then recite the following:",
+      "isInstruction": true
+    },
+    {
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِكِتَابِكَ الْمُنْزَلِ وَ مَا فِيهِ",
+      "en": "O Allah I beseech You in the name of Your revealed Book and by that which is in it,"
+    },
+    {
+      "ar": "وَ فِيهِ اسْمُكَ الْأَكْبَرُ وَ أَسْمَاؤُكَ الْحُسْنَى",
+      "en": "and by Your great name and by Your (other) beautiful names in it,"
+    },
+    {
+      "ar": "وَ مَا يُخَافُ وَ يُرْجَى أَنْ تَجْعَلَنِي مِنْ عُتَقَائِكَ مِنَ النَّارِ",
+      "en": "and in it there are that which warns and gives hope to include me among those who have been set free from the Hellfire."
+    },
+    {
+      "ar": "ادعُ الله سبحانه وتعالى بحاجتك، ثم ضع القرآن الكريم على رأسك وقل التالي:",
+      "en": "Pray to Allah (swt) for any of your needs, then place the Holy Qur'an on your head and recite the following:",
+      "isInstruction": true
+    },
+    {
+      "ar": "اللّهُمّ بِحَقّ هذَا القُرْآنِ",
+      "en": "O Allah: for the sake of this (Holy) Qur'an,"
+    },
+    {
+      "ar": "وَبِحَقّ مَنْ أَرْسَلْتَهُ بِهِ",
+      "en": "and for the sake of that person through whom You sent it,"
+    },
+    {
+      "ar": "وَبِحَقّ كُلّ مُؤْمِنٍ مَدَحْتَهُ فِيهِ",
+      "en": "and for the sake of those believers who have been praised therein,"
+    },
+    {
+      "ar": "وَبِحَقّكَ عَلَيْهِمْ",
+      "en": "and in the name of Your obligation to them,"
+    },
+    {
+      "ar": "فَلا أَحَدَ أَعْرَفُ بِحَقّكَ مِنْكَ",
+      "en": "no one is aware of Your obligation more than You"
+    },
+    {
+      "ar": "بِكَ يَا اللّهُ،",
+      "en": "For Your sake, O Allah,",
+      "repeat": 10
+    },
+    {
+      "ar": "بِمُحَمّدٍ،",
+      "en": "for the sake of Muhammad (s),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِعَلِيّ،",
+      "en": "for the sake of `Ali (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِفَاطِمَةَ،",
+      "en": "for the sake of Fatimah (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِالحَسَنِ،",
+      "en": "for the sake of Hasan (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِالحُسَيْنِ،",
+      "en": "for the sake of Husayn (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِعَلِيّ بْنِ الحُسَيْنِ،",
+      "en": "for the sake of `Ali son of Husayn (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِمُحَمّدِ بْنِ عَلِيّ،",
+      "en": "for the sake of Muhammad son of `Ali (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِجَعْفَرِ بْنِ مُحَمّدٍ،",
+      "en": "for the sake of Ja`far son of Muhammad (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِمُوسَى بْنِ جَعْفَرٍ،",
+      "en": "for the sake of Musa son of Jafar (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِعَلِيّ بْنِ مُوسَى،",
+      "en": "for the sake of `Ali son of Musa (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِمُحَمّدِ بْنِ عَلِيّ،",
+      "en": "for the sake of Muhammad son of `Ali (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِعَلِيّ بْنِ مُحَمّدٍ،",
+      "en": "for the sake of `Ali son of Muhammad (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِالحَسَنِ بْنِ عَلِيّ،",
+      "en": "for the sake of Hasan son of `Ali (a),",
+      "repeat": 10
+    },
+    {
+      "ar": "بِالحُجّةِ،",
+      "en": "for the sake of al-Hujjah (aj).",
+      "repeat": 10
+    }
+  ],
+  "recitations": [
+    {
+      "id": "1426e338-4f5d-41d0-ad78-415a26d8441d",
+      "reciter": {
+        "ar": "أبو ذر الحلواجي",
+        "en": "Abu Thar Al-Halawaji"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-amaal-quran_Abu-Thar-Al-Halawaji_64.mp3",
+      "starts": [
+        0,
+        25707,
+        33414,
+        40329,
+        54682,
+        64987,
+        71895,
+        76421,
+        81734,
+        86243,
+        92618,
+        129535,
+        157692,
+        188504,
+        217986,
+        243778,
+        278054,
+        316574,
+        352933,
+        389313,
+        426277,
+        465872,
+        503875,
+        541337,
+        576173
+      ]
+    }
+  ]
+}

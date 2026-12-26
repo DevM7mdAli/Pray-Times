@@ -1,15 +1,23 @@
 import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { useSearchParams } from "react-router";
+import { followsIthnaAshariMethod } from "@pray-times/core";
 import { SiteFooter } from "../../components/SiteFooter";
 import { useDocumentLocale, useLocale } from "../../i18n/useLocale";
 import { adhkarQuery } from "../../queries/adhkar";
+import { useSelectedCity } from "../../stores/preferences";
+import { DuasPage } from "../duas/DuasPage";
 import { TodayHeader } from "../today/components/TodayHeader";
 import { chapterFrom } from "./adhkarParams";
 import { BookContents } from "./components/BookContents";
 import { ChapterReader } from "./components/ChapterReader";
 
+/** The book, or the duas in its place where the method is one that reads them. */
 export function AdhkarPage() {
+  return followsIthnaAshariMethod(useSelectedCity()) ? <DuasPage /> : <HisnAlMuslim />;
+}
+
+function HisnAlMuslim() {
   const { t } = useTranslation(["adhkar", "today"]);
   const locale = useLocale();
   const [searchParams] = useSearchParams();

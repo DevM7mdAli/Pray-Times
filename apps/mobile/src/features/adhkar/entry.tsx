@@ -1,8 +1,7 @@
-import { useState } from "react";
-import { useTranslation } from "react-i18next";
 import { localizedNumber, type AdhkarEntry, type SupportedLocale } from "@pray-times/core";
 import { Footnotes, footnoted } from "@/components/footnotes";
-import { Pressable, Text, View } from "@/components/primitives";
+import { Text, View } from "@/components/primitives";
+import { Counter } from "@/features/adhkar/counter";
 
 /** A paragraph of the book: its Arabic, the translation for English readers, and its footnotes. */
 export function Entry({ entry, locale }: { entry: AdhkarEntry; locale: SupportedLocale }) {
@@ -31,30 +30,5 @@ export function Entry({ entry, locale }: { entry: AdhkarEntry; locale: Supported
       {entry.repeat ? <Counter locale={locale} total={entry.repeat} /> : null}
       <Footnotes locale={locale} notes={entry.notes.map((note) => note[locale])} />
     </View>
-  );
-}
-
-/** Counts taps up to the book's number. Kept only while the chapter is open. */
-function Counter({ locale, total }: { locale: SupportedLocale; total: number }) {
-  const { t } = useTranslation();
-  const [count, setCount] = useState(0);
-  const isDone = count === total;
-  const colour = isDone ? "text-success" : "text-raml";
-
-  return (
-    <Pressable
-      accessibilityLabel={t(isDone ? "adhkarCountAgain" : "adhkarCountLabel", {
-        value: localizedNumber(count, locale),
-        total: localizedNumber(total, locale),
-      })}
-      accessibilityRole="button"
-      className={`rounded-13 min-h-12 min-w-36 flex-row items-center justify-between gap-4 self-start border px-4 ${isDone ? "border-success" : "border-raml/40"}`}
-      onPress={() => setCount(isDone ? 0 : count + 1)}
-    >
-      <Text className={`font-bold ${colour}`}>{t(isDone ? "adhkarCounted" : "adhkarCount")}</Text>
-      <Text className={`font-bold ${colour}`}>
-        {localizedNumber(count, locale)} / {localizedNumber(total, locale)}
-      </Text>
-    </Pressable>
   );
 }

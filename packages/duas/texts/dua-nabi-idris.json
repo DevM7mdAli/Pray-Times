@@ -1,0 +1,414 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-nabi-idris",
+  "lines": [
+    {
+      "ar": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+      "en": "In the Name of God, the All-Merciful, the Most Compassionate."
+    },
+    {
+      "ar": "سُبْحانَكَ لا إلَهَ إلاّ أنتَ",
+      "en": "Glory be to You. There is no god save You."
+    },
+    {
+      "ar": "يا رَبَّ كُلِّ شَيْءٍ وَوارِثَهُ",
+      "en": "O the Lord and the Inheritor of all things."
+    },
+    {
+      "ar": "يا إلَهَ الآلِهَةِ الرَّفيعُ جَلالُهُ،",
+      "en": "O the God of gods; whose majesty is elevated."
+    },
+    {
+      "ar": "يا اَللهُ المَحْمودُ في كُلِّ فِعالِهِ،",
+      "en": "O Allah, the Praised for all of His acts."
+    },
+    {
+      "ar": "يا رَحْمنَ كُلِّ شَيْءٍ وَراحِمَهُ،",
+      "en": "O the All-beneficent and the All-merciful of all things."
+    },
+    {
+      "ar": "يا حَيُّ حينَ لا حَيُّ في دَيْمومَةِ مُلكِهِ وَبَقائِهِ،",
+      "en": "O the Ever-living, when there was nothing existent, in the perpetuity of His kingdom and eternity."
+    },
+    {
+      "ar": "يا قَيُّومُ فَلا يَفوتُ شَيْءٌ مِنْ عِلْمِهِ  وَلا يَؤودُهُ،",
+      "en": "O the Self-Subsisting; nothing can be missed by Your knowledge and nothing can ever tire Him."
+    },
+    {
+      "ar": "يا واحِدُ البَاقِي أوَّلَ كُلِّ شَيْءٍ وَآخِرَهُ.",
+      "en": "O the One, the Everlasting, the First and the Last of all things."
+    },
+    {
+      "ar": "يا دائِمُ بِغَيْرِ فَناءٍ وَلا زَوالَ لِمُلْكِهِ،",
+      "en": "O the Perpetual without extinction, and His kingdom is never exposed to extermination."
+    },
+    {
+      "ar": "يا صَمَدُ في غَيْرِ شَبيهٍ وَلا شَيْءَ كَمِثْلِهِ،",
+      "en": "O the Besought of all; without being any match to Him and there is nothing like Him."
+    },
+    {
+      "ar": "يا بارُّ فَلا شَيْءَ كُفْوُهُ وَلا مُدانِيَ لِوَصْفِهِ،",
+      "en": "O the Upright; nothing can be His equal and nothing can even approach Him in attributes."
+    },
+    {
+      "ar": "يا كَبيرُ أنْتَ الَّذي لا تَهْتَدي القُلوبُ لِعَظَمَتِهِ،",
+      "en": "O the All-big; it is You Whose greatness cannot be hit by hearts."
+    },
+    {
+      "ar": "يا بارِئُ  الْمُنْشَيْءَ بِلا مِثالٍ خَلا مِنْ غَيْرِهِ،",
+      "en": "O the Originator, the Maker, without having any equivalent."
+    },
+    {
+      "ar": "يا زاكي الطّاهِرُ مِنْ كُلِّ آفَةٍ بِقُدْسِهِ،",
+      "en": "O the Pure, the Safe from any defect due to His Holiness."
+    },
+    {
+      "ar": "يا كافي الْمُوسِعُ لِما خَلَقَ مِنْ عَطايا فَضْلِهِ.",
+      "en": "O the Self-Sufficient, the Bestower upon His creatures with the gifts of His favors."
+    },
+    {
+      "ar": "يا نَقِيُّ مِنْ كُلِّ جَوْرٍ لَمْ يَرْضَهُ وَلَمْ يُخالِطْهُ فِعالَهُ،",
+      "en": "O the Pufiried against any injustice that He does not accept and that is not found in His deeds."
+    },
+    {
+      "ar": "يا حَنّانُ أنْتَ الَّذي  وَسِعَتْ كُلَّ شَيْءٍ رَحْمَتُهُ،",
+      "en": "O the All-tender; it is You Whose mercy covers all things."
+    },
+    {
+      "ar": "يا مَنّانُ ذا الإحْسانِ قَدْ عَمَّ الخَلائِقَ مِنْهُ،",
+      "en": "O the All-favorer, the Lord of benevolence that He spreads over all the created beings."
+    },
+    {
+      "ar": "يا دَيّانَ العِبادِ فَكُلٌّ يَقومُ خاضِعاً لِرَهْبَتِهِ.",
+      "en": "O the Master of the servants; everything stands in submission to the fear of Him."
+    },
+    {
+      "ar": "يا خالِقَ مَنْ في السَّمواتِ وَالأرَضينَ فَكُلٌّ إلَيْهِ مَعادُهُ،",
+      "en": "O the Creator of all those in the heavens and the layers of the earth; everything shall be returned to Him."
+    },
+    {
+      "ar": "يا رَحْمانُ وَراحِمَ كُلِّ صَريخٍ وَمَكْروبٍ وَغِياثَهُ وَمَعاذَهُ،",
+      "en": "O the All-beneficent and the All-merciful to and the Aide and the Shelter of all seekers of aid and all aggrieved ones."
+    },
+    {
+      "ar": "يا بارُّ فَلا تَصِفُ الألْسُنُ كُنْهَ جَلالِ مُلْكِهِ وَعِزِّهِ،",
+      "en": "O the Upright; no language can ever describe the reality of the majesty of His kingdom and might."
+    },
+    {
+      "ar": "وَيا مُبْدِئَ البَرايا لَمْ يَبْغِ في إنْشائِها أعْواناً مِنْ خَلقِهِ،",
+      "en": "O the Originator of all the creation; in Your creation, You did not need assistants from among Your creatures."
+    },
+    {
+      "ar": "يا عَلاَّمَ الغُيوبِ فلا يَؤوُدُهُ مِنْ شَيْءٍ حِفْظُهُ.",
+      "en": "O the Knower of all the unseen; the preservation of all things does not tire You."
+    },
+    {
+      "ar": "يا مُعيداً ما أفْناهُ إذا بَرَزَ الخَلائِقُ لِدَعْوَتِهِ مِنْ مَخافَتِهِ،",
+      "en": "O He Who shall restore to life all that which He terminates when the creatures will be resurrected on account of His call out of fear of Him."
+    },
+    {
+      "ar": "يا حَليمُ ذا الأناةِ فَلا شَيْءَ يَعْدِلُهُ مِنْ خَلْقِهِ،",
+      "en": "O the Forbearing, the Lord of leniency; nothing of Your creatures can ever match You."
+    },
+    {
+      "ar": "يا مَحْمودَ الفِعالِ ذا الْمَنِّ عَلى جَميعِ خَلْقِهِ بِلُطْفِهِ،",
+      "en": "O He Whose deeds are praiseworthy, the Lord of favoring on all Your creatures out of Your kindness."
+    },
+    {
+      "ar": "يا عَزيزُ الْمَنِيعُ الْغالِبُ عَلى أمْرِهِ فَلا شَيْءَ يَعْدِلُهُ،",
+      "en": "O the Almighty, the Invulnerable, the Dominant over all affairs; nothing can ever be equivalent to You."
+    },
+    {
+      "ar": "يا قاهِرُ ذا الْبَطْشِ الشَّديدِ أنْتَ الَّذي لا يُطاقُ انْتِقامُهُ.",
+      "en": "O the Overcomer, the owner of strong grip; it is You Whose punishment is intolerable."
+    },
+    {
+      "ar": "يا مُتَعالي القَريبُ في عُلُوِّ ارْتِفاعِ دُنُوِّهِ،",
+      "en": "O the All-exalted, the Nigh in the elevation of Your nearness;"
+    },
+    {
+      "ar": "يا جَبّارُ الْمُذَلِّلَ كُلِّ شَيْءٍ بِقَهْرِ عَزيزِ سُلْطانِهِ،",
+      "en": "O the All-powerful, the humiliating all things by the prevalence of His almighty authority;"
+    },
+    {
+      "ar": "يا نورَ كُلِّ شَيْءٍ أنْتَ الَّذي فَلَقَ الظُّلُماتِ نورُهُ،",
+      "en": "O the Light of all things; it is You Whose light split the darkness."
+    },
+    {
+      "ar": "يا قُدّوسُ الطّاهِرُ مِنْ كُلِّ شَيْءٍ وَلا شَيْءَ يَعْدِلُهُ،",
+      "en": "O the Holy, the Wholesome against all things and nothing can ever be His counterpart."
+    },
+    {
+      "ar": "يا قَريبُ الْمُجيبُ الْمُتَداني دونَ كُلِّ شَيْءٍ قُرْبَهُ،",
+      "en": "O the Nigh; the Responding; and the Approaching very close that He has becomes the nearest of all things."
+    },
+    {
+      "ar": "يا عالي الشّامِخُ في السَّماءِ فَوقَ كُلِّ شَيْءٍ عُلُوُّ ارْتِفاعِهِ،",
+      "en": "O the Elevated; the Exalted in the heavens; whose highness has overtopped all things."
+    },
+    {
+      "ar": "يا بَديعَ البَدائِعِ وَمُعيدَها بَعْدَ فَنائِها بِقُدْرَتِهِ.",
+      "en": "O the Wonderful Maker of all wonderful things; and the Restorer of them by His power after they vanish;"
+    },
+    {
+      "ar": "يا جَليلُ الْمُتَكَبِّرُ عَلى كُلِّ شَيْءٍ،",
+      "en": "O the Lofty; the All-great over all things."
+    },
+    {
+      "ar": "فَالْعَدْلُ أمْرُهُ وَالصِّدْقُ وَعْدُهُ،",
+      "en": "Just are Your affairs, and truthful are Your promises."
+    },
+    {
+      "ar": "يا مَجيدُ فَلا يَبْلُغُ الأوْهامُ كُلَّ ثَنائِهِ وَمَجْدِهِ،",
+      "en": "O the Glorious; even delusions cannot attain all Your praise and glory."
+    },
+    {
+      "ar": "يا كَريمَ الْعَفْوِ وَالْعَدْلِ،",
+      "en": "O the Noble in pardon and justice;"
+    },
+    {
+      "ar": "أنْتَ الَّذي مَلأَ كُلَّ شَيْءٍ عَدْلُهُ،",
+      "en": "It is You Whose justice has filled in everywhere."
+    },
+    {
+      "ar": "يا عَظِيمُ ذا الثَّناءِ الفاخِرِ وَالْعِزِّ وَالْكِبْرِياءِ فَلا يُذَلُّ عِزُّهُ،",
+      "en": "O the Great; the Lord of excellent praise, might, and magnitude; hence, Your might is never humbled."
+    },
+    {
+      "ar": "يا عَجِيبُ لا تَنْطِقُ الألْسُنُ بِكُلِّ آلائِهِ وَثَنائِهِ.",
+      "en": "O the All-excellent; languages cannot express all Your bounties and praise."
+    },
+    {
+      "ar": "أسْألُكَ يا مُعْتَمَدي عِنْدَ كُلِّ كُرْبَةٍ،",
+      "en": "I beseech You; O my Reliance at all griefs;"
+    },
+    {
+      "ar": "وَغِياثي عِنْدَ كُلِّ شِدَّةٍ،",
+      "en": "And my Aide at all hardships,"
+    },
+    {
+      "ar": "بِهذِهِ الأسْماءِ أماناً مِنْ عُقوباتِ الدُّنْيا وَالآخِرَةِ،",
+      "en": "(I beseech You) by these names to grant me security against the punishments in this worldly life as well as the Next Life."
+    },
+    {
+      "ar": "وَأسْألُكَ أنْ تَصْرِفَ عَنّي بِهِنَّ كُلَّ سوءٍ وَمَخوفٍ وَمَحْذورٍ،",
+      "en": "And I beseech You to rebuff from me by these Names all things that are evil, feared, and jeopardized,"
+    },
+    {
+      "ar": "وَتَصْرِفَ عَنّي أبْصارَ الظَّلَمَةِ الْمُريدينَ بِيَ السّوءَ الَّذي نَهَيْتَ عَنْهُ",
+      "en": "And to rebuff from me the sights of the wrongdoers who intend evil to me—evil against which You have warned;"
+    },
+    {
+      "ar": "وَأنْ تَصْرِفَ قُلوبَهُمْ مِنْ شَرِّ ما يُضْمِرونَ إلى خَيْرِ ما لا يَمْلِكونَ،",
+      "en": "And to rebuff from me their hearts and change the evil that they conceal in themselves into the good that they do not have,"
+    },
+    {
+      "ar": "وَلا يَمْلِكُهُ غَيْرُكَ يا كَريمُ.",
+      "en": "And none else has it save You, O the All-generous."
+    },
+    {
+      "ar": "اللّهُمَّ لا تَكِلْني إلى نَفْسي فَأعْجَزُ عَنْها،",
+      "en": "O Allah: (please) do not refer me to myself, because I will fail to manage it,"
+    },
+    {
+      "ar": "وَلا إلى النّاسِ فَيَرْفُضوني،",
+      "en": "Or to the people, because they will reject me."
+    },
+    {
+      "ar": "وَلا تُخَيِّبْني وَأنا أرْجوكَ",
+      "en": "And do not disappoint me while I am pleasing You,"
+    },
+    {
+      "ar": "وَلا تُعَذِّبْني وَأنا أدْعُوكَ،",
+      "en": "And do not torture me while I am praying You."
+    },
+    {
+      "ar": "اللّهُمَّ إنّي أدْعُوكَ كَما أمَرْتَني،",
+      "en": "O Allah: I am praying You as You ordered me to do,"
+    },
+    {
+      "ar": "فَأجِبْنِي كَما وَعَدْتَني،",
+      "en": "So, (please) answer me as You promised me to do."
+    },
+    {
+      "ar": "اللّهُمَّ اجْعَلْ خَيْرَ عُمْري ما وَلِيَ أجَلي.",
+      "en": "O Allah: (please) make the best of my lifetime be that which is near to my death."
+    },
+    {
+      "ar": "اللّهُمَّ لا تُغَيِّرْ جَسِدي،",
+      "en": "O Allah: (please) do not change my body,"
+    },
+    {
+      "ar": "وَلا تُرْسِلْ حَظّي،",
+      "en": "And do not stop adding to my shares (from Your favors)"
+    },
+    {
+      "ar": "وَلا تَسُؤ صَديقي،",
+      "en": "And do not cause harm to my friend."
+    },
+    {
+      "ar": "أعوذُ بِكَ مِنْ سَقَمٍ مُصْرِعٍ،",
+      "en": "I seek Your protection against deadly diseases,"
+    },
+    {
+      "ar": "وَفَقْرٍ مُقْرِعٍ،",
+      "en": "And against harsh poverty,"
+    },
+    {
+      "ar": "وَمِنَ الذُّلِّ وَبِئْسَ الْخِلِّ،",
+      "en": "And against humiliation and bad company."
+    },
+    {
+      "ar": "اللّهُمَّ سَلِّ قَلْبي عَنْ كُلِّ شَيْءٍ لا أتَزَوَّدُهُ إلَيْكَ،",
+      "en": "O Allah: (please) entertain my heart against all things that cannot act as my provision to You,"
+    },
+    {
+      "ar": "وَلا أنْتَفِعُ بِهِ يَوْمَ ألْقاكَ،",
+      "en": "And that cannot avail me on the day when I will meet You,"
+    },
+    {
+      "ar": "مِنْ حَلالٍ أوْ حَرامٍ،",
+      "en": "Be it legal or illegal,"
+    },
+    {
+      "ar": "ثُمَّ أعْطِني قُوَّةً عَلَيْهِ وَعِزّاً وَقَناعَةً وَمَقْتاً لَهُ وَرِضاكَ فِيهِ،",
+      "en": "And then (please) grant me power over it as well as mighty, contentment, revulsion of it, and Your satisfaction with it."
+    },
+    {
+      "ar": "يا أرْحَمَ الرّاحِمينَ.",
+      "en": "O the most Merciful of all those who show mercy;"
+    },
+    {
+      "ar": "اللّهُمَّ لكَ الْحَمْدُ عَلى عَطاياكَ الْجَزيلَةِ،",
+      "en": "O Allah: all praise be to You for Your abundant gifts."
+    },
+    {
+      "ar": "وَلَكَ الْحَمْدُ عَلى مِنَنِكَ الْمُتَواتِرَةِ",
+      "en": "And all praise be to you for Your uninterrupted favors,"
+    },
+    {
+      "ar": "الَّتي بِها دافَعْتَ عَنّي مَكارِهَ الأُمورِ،",
+      "en": "By which You have saved me from adverse matters,"
+    },
+    {
+      "ar": "وَبِها آتَيْتَني مَواهِبَ السُّرورِ،",
+      "en": "And through which You have bestowed upon me with the donations of pleasure,"
+    },
+    {
+      "ar": "مَعَ تَماديِّ في الغَفْلَةِ،",
+      "en": "Although I persisted in carelessness,"
+    },
+    {
+      "ar": "وَما بَقِيَ فِيَّ مِنَ الْقَسْوَةِ،",
+      "en": "And I kept some hardheartedness;"
+    },
+    {
+      "ar": "فَلَمْ يَمْنَعْكَ ذلِكَ مِنْ فِعْلي أنْ عَفَوْتَ عَنّي،",
+      "en": "Nevertheless, all such deeds of mine did not stop You from pardoning me,"
+    },
+    {
+      "ar": "وَسَتَرْتَ ذلِكَ عَلَيَّ",
+      "en": "And covering that,"
+    },
+    {
+      "ar": "وَسَوَّغْتَني ما في يَدي مِنْ نِعَمِكَ،",
+      "en": "And allowing me to dispose with Your bounties that are at my hand,"
+    },
+    {
+      "ar": "وَتابَعْتَ عَلَيَّ مِنْ إحْسانِكَ،",
+      "en": "And continuing in doing good to me,"
+    },
+    {
+      "ar": "وَصَفَحْتَ لي عَنْ قَبيحِ ما أفْضَيْتَ بِهِ إلَيْكَ،",
+      "en": "And overlooking the ill deeds of which I confessed to You,"
+    },
+    {
+      "ar": "وَانْتَهَكْتَهُ مِنْ مَعاصيكَ.",
+      "en": "And my violations of doing acts of disobedience to You."
+    },
+    {
+      "ar": "اللّهُمَّ إنّي أسْألُكَ بِكُلِّ اسْمٍ هُوَ لَكَ",
+      "en": "O Allah: I beseech You by every Name that is Yours,"
+    },
+    {
+      "ar": "يَحِقُّ عَلَيْكَ فيهِ إجابَةَ الدُّعاءِ إذا دُعيتَ بِهِ،",
+      "en": "And due to which it becomes incumbent upon You to respond to those who pray You by it,"
+    },
+    {
+      "ar": "وَأسْألُكَ بِكُلِّ ذي حَقٍّ عَلَيْكَ،",
+      "en": "And I beseech You in the name of all those who enjoy a right with You"
+    },
+    {
+      "ar": "وَبِحَقِّكَ عَلى جَمِيعِ مَنْ هُوَ دُونَكَ،",
+      "en": "And in the name of Your duties that are incumbent upon all those who are less than You are,"
+    },
+    {
+      "ar": "أنْ تُصَلِّيَ عَلى مُحَمَّدٍ عَبْدِكَ وَرَسُولِكَ وَعَلى آلِهِ،",
+      "en": "(I beseech You) to send blessings upon Muhammad, Your servant and Your Messenger, and upon his Household;"
+    },
+    {
+      "ar": "وَمَنْ أرادَني بِسوءٍ فَخُذْ بِسَمْعِهِ وَبَصَرِهِ",
+      "en": "And as for anyone who intends evil to me, (please) have control on his hearing and sight"
+    },
+    {
+      "ar": "وَمِنْ بَيْنَ يَدَيْهِ وَمِنْ خَلْفِِهِ",
+      "en": "And before him and behind him"
+    },
+    {
+      "ar": "وَعَنْ يَمينِهِ وَعَنْ شِمالِهِ",
+      "en": "And from his right side and from his left side,"
+    },
+    {
+      "ar": "وَامْنَعْهُ مِنّي بِحَوْلِكَ وَقُوَّتِكَ.",
+      "en": "And (please) prevent him from harming me through Your might and Your power."
+    },
+    {
+      "ar": "يا مَنْ لَيْسَ مَعَهُ رَبٌّ يُدْعى،",
+      "en": "O He with Whom there is no other lord to be prayed;"
+    },
+    {
+      "ar": "وَيا مَنْ لَيْسَ فَوْقَهُ خالِقٌ يُخْشى،",
+      "en": "O He above Whom there is no other creator to be feared;"
+    },
+    {
+      "ar": "وَيا مَنْ لَيْسَ دونَهُ إلَهٌ يُتَّقى",
+      "en": "O He other than Whom there is no god to be feared;"
+    },
+    {
+      "ar": "وَيا مَنْ لَيْسَ لَهُ وَزيرٌ يُؤْتى،",
+      "en": "O He Who has no assistant that may be seen first;"
+    },
+    {
+      "ar": "وَيا مَنْ لَيْسَ لَهُ حاجِبٌ يُرْشى،",
+      "en": "O He Who has no janitor that may be bribed;"
+    },
+    {
+      "ar": "وَيا مَنْ لَيْسَ لَهُ بَوّابٌ يُنادى،",
+      "en": "O He Who has no doorkeeper that may be called;"
+    },
+    {
+      "ar": "وَيا مَنْ لا يَزْدادُ عَلى كَثْرَةِ العَطاءِ إلاَّ كَرَماً وَجُوداً،",
+      "en": "O He Whose abundant gifting increases him nothing but more generosity and more magnanimity;"
+    },
+    {
+      "ar": "وَعَلى تَتابُعِ الذُّنوبِ إلاَّ مَغْفِرَةً وَعَفْواً،",
+      "en": "And the flow of sinning (of His servants) increases him nothing but forgiveness and pardon."
+    },
+    {
+      "ar": "صَلِّ عَلى مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "(please) send blessings upon Muhammad and the Household of Muhammad,"
+    },
+    {
+      "ar": "وَافْعَلْ بي ما أنْتَ أهْلُهُ،",
+      "en": "And do to me that which befits You,"
+    },
+    {
+      "ar": "وَلا تَفْعَلْ بي ما أنا أهْلُهُ،",
+      "en": "And do not do to me that which I deserve,"
+    },
+    {
+      "ar": "فَإنَّك أهْلُ التَّقْوى وَأهْلُ الْمَغْفِرَةِ.",
+      "en": "For You are the worthiest of being feared and the worthiest of forgiving."
+    }
+  ]
+}

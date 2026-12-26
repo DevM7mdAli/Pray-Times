@@ -1,0 +1,2040 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-kumayl",
+  "lines": [
+    {
+      "ar": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+      "en": "In the Name of God, the All-Merciful, the Most Compassionate."
+    },
+    {
+      "ar": "اللَّهُمَّ إِنِّي أَسْألُكَ بِرَحْمَتِكَ الَّتِي وَسِعَتْ كُلَّ شَيٍْء",
+      "en": "O God, I ask You by Your mercy, which “embraces all things” (7:156),"
+    },
+    {
+      "ar": "وَبِقُوَّتِكَ الَّتِي قَهَرْتَ بِهَا كُلَّ شَيٍْء",
+      "en": "and by Your strength, through which You dominate all things,"
+    },
+    {
+      "ar": "وَخَضَعَ لَهَا كُلُّ شَيٍْء",
+      "en": "and toward which all things are humble,"
+    },
+    {
+      "ar": "وَذَلَّ لَهَا كُلُّ شَيٍْء",
+      "en": "and before which all things are lowly;"
+    },
+    {
+      "ar": "وَبِجَبرُوتِكَ الَّتِي غَلَبْتَ بِهَا كُلَّ شَيٍْء",
+      "en": "and by Your invincibility through which You overwhelm all things,"
+    },
+    {
+      "ar": "وَبِعِزَّتِكَ الَّتِي لا يَقُومُ لَهَا شَيْءٌ",
+      "en": "and by Your might, which nothing can resist;"
+    },
+    {
+      "ar": "وَبِعَظَمَتِكَ الَّتِي مَلَأَتْ كُلَّ شَيٍْء",
+      "en": "and by Your tremendousness, which has filled all things;"
+    },
+    {
+      "ar": "وَبِسُلْطَانِكَ الَّذِي عَلاَ كُلَّ شَيٍْء",
+      "en": "by Your force, which towers over all things;"
+    },
+    {
+      "ar": "وَبِوَجْهِكَ الْبَاقِي بَعْدَ فَنَاءِ كُلِّ شَيٍْء",
+      "en": "and by Your face, which subsists after the annihilation of all things,"
+    },
+    {
+      "ar": "وَبِأَسْمَائِكَ الَّتِي مَلَأَتْ أَرْكَانَ كُلِّ شَيٍْء",
+      "en": "and by Your Names, which have filled the foundations of all things;"
+    },
+    {
+      "ar": "وَبِعِلْمِكَ الَّذِي أَحَاطَ بِكُلِّ شَيٍْء",
+      "en": "and by Your knowledge, which encompasses all things;"
+    },
+    {
+      "ar": "وَبِنُورِ وَجْهِكَ الَّذِي أَضَاءَ لَهُ كُلُّ شَيٍْء",
+      "en": "and by the light of Your face, through which all things are illumined!"
+    },
+    {
+      "ar": "يَّا نُورُ يَا قُدُّوسُ",
+      "en": "O Light! O All-holy!"
+    },
+    {
+      "ar": "يَا أَوَّلَ الأَوَّلِينَ",
+      "en": "O First of those who are first,"
+    },
+    {
+      "ar": "وَيَا آخِرَ الآخِرِينَ",
+      "en": "and O Last of those who are last!"
+    },
+    {
+      "ar": "اَللَّهُمَ اغْفِرْ لِي الذُّنُوبَ الَّتِي تَهتِكُ الْعِصَمَ",
+      "en": "O God, forgive me those sins which tear apart safeguards!"
+    },
+    {
+      "ar": "اَللَّهُمَ اغْفِرْ لِيَ الذُّنُوبَ الَّتِي تُنْزِلُ النِّقَمَ",
+      "en": "O God, forgive me those sins which bring down calamaties!"
+    },
+    {
+      "ar": "اَللَّهُمَ اغْفِرْ لِيَ الذُّنُوبَ الَّتِي تُغيِّرُ النِّعَمَ",
+      "en": "O God, forgive me those sins which alter blessings!"
+    },
+    {
+      "ar": "اَللَّهُمَّ اغْفِرْ لِيَ الذُّنُوبَ الَّتِي تَحْبِسُ الدُّعَاءَ",
+      "en": "O God, forgive me those sins which hold back supplication!"
+    },
+    {
+      "ar": "اَللَّهُمَّ اغْفِرْ لِيَ الذُّنُوبَ الَّتِي تُنْزِلُ البَلآءَ",
+      "en": "O God, forgive me those sins which bring down misfortune!"
+    },
+    {
+      "ar": "اَللَّهُمَّ اغْفِرْ لِيْ كُلَّ ذَنْبٍ أَذْنَبْتُهُ وَكُلَّ خَطِيئَةٍ أَخْطَأْتُهَا",
+      "en": "O God, forgive me every sin I have committed and every mistake I have made!"
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي أَتَقَرَّبُ إِلَيْكَ بِذِكْرِكَ",
+      "en": "O God, in truth I seek nearness to You through remembrance of You,"
+    },
+    {
+      "ar": "وَأَسْتَشْفِعُ بِكَ إِلَى نَفْسِكَ",
+      "en": "and I seek intercession from You with Yourself,"
+    },
+    {
+      "ar": "وَأَسْألُكَ بِجُودِكَ أَن تُدْنِيَنِي مِن قُرْبِكَ",
+      "en": "and I ask You through Your munificence to bring me near to Your closeness,"
+    },
+    {
+      "ar": "وَأَن تُوزِعَنِي شُكْرَكَ",
+      "en": "and to provide me with gratitude toward You,"
+    },
+    {
+      "ar": "وَأَن تُلْهِمَنِي ذِكْرَكَ",
+      "en": "and to inspire me with Your remembrance."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي أَسْألُكَ سُؤَالَ خَاضِعٍ مُّتَذَلِّلٍ خَاشِعٍ أَن تُسَامِحَنِي وَتَرْحَمَنِي",
+      "en": "O God, in truth I ask You with the asking of a submissive, abased and lowly human being to show me forbearance, to have mercy on me,"
+    },
+    {
+      "ar": "وَتَجْعَلَنِي بِقِسْمِكَ رَاضِيًا قَانِعًا، وَفِي جَمِيعِ الأَحْوَاِل مُتَوَاضِعًا",
+      "en": "And to make me satisfied and content with Your apportionment and humble in every state."
+    },
+    {
+      "ar": "اَللَّهُمَّ وَأَسْألُكَ سُؤَالَ مَنِ اشْتَدَّتْ فَاقَتُهُ",
+      "en": "O God, I ask You with the asking of one whose poverty is extreme,"
+    },
+    {
+      "ar": "وَأَنْزَلَ بِكَ عِنْدَ الشَّدَائِدِ حَاجَتَهُ",
+      "en": "who  in difficulties has declared to You his need,"
+    },
+    {
+      "ar": "وَعَظُمَ فِيمَا عِنْدَكَ رَغْبَتُهُ",
+      "en": "and whose desire for what is with You has become great."
+    },
+    {
+      "ar": "اَللَّهُمَّ عَظُمَ سُلْطَانُكَ وَعَلاَ مَكَانُكَ",
+      "en": "O God, Your force is tremendous, Your place is lofty,"
+    },
+    {
+      "ar": "وَخَفِيَ مَكْرُكَ وَظَهَرَ أَمْرُكَ",
+      "en": "and Your deception is hidden, Your command is manifest,"
+    },
+    {
+      "ar": "وَغَلَبَ قَهْرُكَ وَجَرَتْ قُدْرَتُكَ",
+      "en": "and Your domination is overwhelming, Your power is unhindered,"
+    },
+    {
+      "ar": "وَلا يُمْكِنُ الْفِرَارُ مِنْ حُكُومَتِكَ",
+      "en": "and escape from Your governance is impossible."
+    },
+    {
+      "ar": "اَللَّهُمَّ لا أَجِدُ لِذُنُوبِي غَافِرًا",
+      "en": "O God, I find no forgiver of my sins,"
+    },
+    {
+      "ar": "وَلا لِقَبَائِحِي سَاتِرًا",
+      "en": "no concealer of my ugly acts,"
+    },
+    {
+      "ar": "وَلا لِشَيٍْء مِّنْ عَمَلِيَ الْقَبِيحِ بِالْحَسَنِ مُبَدِّلاً غَيْرَكَ",
+      "en": "and no transformer of any of my ugly acts into good acts but You."
+    },
+    {
+      "ar": "لا إِلَهَ إِلا أَنْتَ",
+      "en": "There is no god but You!"
+    },
+    {
+      "ar": "سُبْحَانَكَ وَبِحَمْدِكَ",
+      "en": "Glory be to You, and Yours is the praise!"
+    },
+    {
+      "ar": "ظَلَمْتُ نَفْسِي",
+      "en": "I have wronged myself,"
+    },
+    {
+      "ar": "وَتَجَرَّأْتُ بِجَهْلِي",
+      "en": "and I have been vainly rash in my ignorance,"
+    },
+    {
+      "ar": "وَسَكَنْتُ إِلَى قَدِيمِ ذِكْرِكَ لِي وَمَنِّكَ عَلَيَّ",
+      "en": "and I have depended upon Your enduring remembrance of me and Your favour toward me."
+    },
+    {
+      "ar": "اللَّهُمَّ مَوْلايَ",
+      "en": "O God! O my Protector!"
+    },
+    {
+      "ar": "كَمْ مِّنْ قَبِيحٍ سَتَرْتَهُ",
+      "en": "How many ugly things You have concealed!"
+    },
+    {
+      "ar": "وَكَمْ مِّن فَاِدحٍ مِّنَ البَلاءِ أَقَلْتَهُ",
+      "en": "How many burdensome tribulations You have alleviated!"
+    },
+    {
+      "ar": "وَكَمْ مِّنْ عِثَارٍ وَّقَيْتَهُ",
+      "en": "And how many stumbles You have prevented!"
+    },
+    {
+      "ar": "وَكَمْ مِّن مَّكْرُوهٍ دَفَعْتَهُ",
+      "en": "And how many ordeals You have repelled!"
+    },
+    {
+      "ar": "وَكَمْ مِّنْ ثَنَاءٍ جَمِيلٍ لَّسْتُ أَهْلاً لَّهُ نَشَرْتَهُ",
+      "en": "And how much beautiful praise, for which I was unworthy, You have spread afar!"
+    },
+    {
+      "ar": "اَللَّهُمَّ عَظُمَ بَلائِي",
+      "en": "O God, my tribulation is tremendous,"
+    },
+    {
+      "ar": "وَأَفْرَطَ بِي سُوءُ حَاِلي",
+      "en": "and my bad state is excessive,"
+    },
+    {
+      "ar": "وَقَصُرَتْ بِي أَعْمَاِلي",
+      "en": "my good deeds are inadequate,"
+    },
+    {
+      "ar": "وَقَعَدَتْ بِي أَغْلاَلِي",
+      "en": "and my shackles have tied me down,"
+    },
+    {
+      "ar": "وَحَبَسَنِي عَن نَّفْعِي بُعْدُ آمَاِلي",
+      "en": "and my far-fetched hopes have held me back from my gain,"
+    },
+    {
+      "ar": "وَخَدَعَتْنِي الدُّنْيَا بِغُرُورِهَا وَنَفْسِي بِجِنایَتِهَا وَمِطَاِلي",
+      "en": "and this world with its delusions, my own soul with its offences and my procrastination have all deceived me."
+    },
+    {
+      "ar": "يَا سَيِّدِي فَأَسْأَلُكَ بِعِزَّتِكَ أَن لا يَحْجُبَ عَنْكَ دُعَآئِي سُوءُ عَمَلِي وَفِعَاِلي",
+      "en": "O my Master! I ask You by Your might not to let my evil works veil my supplication from You,"
+    },
+    {
+      "ar": "وَلا تَفْضَحْنِي بِخَفِيِّ مَا اطَّلَعْتَ عَلَيْهِ مِنْ سِرِّي",
+      "en": "and not to disgrace me through the hidden things You know of my secrets,"
+    },
+    {
+      "ar": "وَلا تُعَاجِلْنِي بِالْعُقُوبَةِ عَلَى مَا عَمِلْتُهُ فِي خَلَوَاتِي",
+      "en": "and not to speed me to punishment for what I have done in private;"
+    },
+    {
+      "ar": "مِنْ سُوءِ فِعْلِي وَإِسَاءَتِي،",
+      "en": "my evil acts in secrecy and my misdeeds,"
+    },
+    {
+      "ar": "وَدَوَامِ تَفْرِيطِي وَجَهَالَتِي",
+      "en": "and my continuous negligence and my ignorance,"
+    },
+    {
+      "ar": "وَكَثْرَةِ شَهَوَاتِي وَغَفْلَتِي",
+      "en": "my manifold passions and my heedlessness."
+    },
+    {
+      "ar": "وَكُنِ اللَّهُمَّ بِعِزَّتِكَ لِي فِي كُلِّ الأَحْوَاِل رَؤُوفًا",
+      "en": "And by Your might, O God, be kind to me in all conditions,"
+    },
+    {
+      "ar": "وَّعَلَيَّ فِي جَمِيعِ الأُمُورِ عَطُوفًا",
+      "en": "and be gracious to me in all affairs!"
+    },
+    {
+      "ar": "إِلَهِي وَرَبِّي مَن لِّي غَيْرُكَ أَسْأَلُهُ كَشْفَ ضُرِّي وَالْنَّظَرَ فِي أَمْرِي!",
+      "en": "My God and my Lord! Have I any but You from whom to ask removal of my affliction and concern for my affairs!"
+    },
+    {
+      "ar": "إِلَهِي وَمَوْلايَ أَجْرَيْتَ عَلَيَّ حُكْمًا اتَّبَعْتُ فِيهِ هَوَى نَفْسِي،",
+      "en": "My God and my Protector! You decreed a law for me and yet I obeyed the whims of my own soul,"
+    },
+    {
+      "ar": "وَلَمْ أَحْتَرِسْ فِيهِ مِن تَزْيِيْنِ عَدُوِّي،",
+      "en": "and did not guard myself against the allurements of my enemy."
+    },
+    {
+      "ar": "فَغَرَّنِي بِمَا أَهْوَى وَأَسْعَدَهُ عَلَى ذَلِكَ القَضَاءُ",
+      "en": "So, he deceived me with vain hopes and in doing so, destiny favored him."
+    },
+    {
+      "ar": "فَتَجَاوَزْتُ بِمَا جَرَى عَلَيَّ مِنْ ذَلِكَ بَعْضَ حُدُودِكَ",
+      "en": "Therefore, I transgressed the limits set for me by You,"
+    },
+    {
+      "ar": "وَخَالَفْتُ بَعْضَ أَوَامِرِكَ",
+      "en": "and disobeyed some of Your commands."
+    },
+    {
+      "ar": "فَلَكَ الْحُجَّةُ عَلَيَّ فِي جَمِيعِ ذَلِكَ",
+      "en": "So Yours is the case against me in all of that."
+    },
+    {
+      "ar": "وَلا حُجَّةَ لِي فِيمَا جَرَى عَلَيَّ فِيهِ قَضَاؤُكَ،",
+      "en": "I have no argument in what Your destiny put into effect through me,"
+    },
+    {
+      "ar": "وَأَلْزَمَنِي حُكْمُكَ وَبَلاؤُكَ",
+      "en": "nor in what Your decree and Your tribulation imposed upon me."
+    },
+    {
+      "ar": "وَقَدْ أَتَيْتُكَ يَا إِلَهِي بَعْدَ تَقْصِيرِي وَإِسْرَافِي عَلَى نَفْسِي",
+      "en": "Now I have come to You, My God, after my shortcomings and my lack of control over myself,"
+    },
+    {
+      "ar": "مُعْتَذِرًا نَّادِمًا،",
+      "en": "offering my excuse, regretful,"
+    },
+    {
+      "ar": "مُّنْكَسِرًا مُّسْتَقِيلاً",
+      "en": "broken, repentful,"
+    },
+    {
+      "ar": "مُّسْتَغْفِرًا مُّنِيبًا،",
+      "en": "asking forgiveness, repenting,"
+    },
+    {
+      "ar": "مُّقِرًّا مُّذْعِنًا مُّعْتَرِفًا",
+      "en": "acknowledging, submissive, confessing."
+    },
+    {
+      "ar": "لا أَجِدُ مَفَرًّا مِّمَّا كَانَ مِنِّي",
+      "en": "I cannot flee from that which was done by me,"
+    },
+    {
+      "ar": "وَلا مَفْزَعًا أَتَوَجَّهُ إِلَيْهِ في أَمْرِي",
+      "en": "nor any place of escape to which I may turn in my affairs,"
+    },
+    {
+      "ar": "غَيْرَ قَبُولِكَ عُذْرِي، وَإِدخَالِكَ إِيَّايَ فِي سَعَةٍ مِّن رَّحْمَتِكَ",
+      "en": "other than Your acceptance of my excuse and Your entering me into the breadth of Your mercy."
+    },
+    {
+      "ar": "اَللَّهُمَّ فَاقْبَل عُذْرِي",
+      "en": "O God, so accept my excuse,"
+    },
+    {
+      "ar": "وَارْحَمْ شِدَّةَ ضُرِّي",
+      "en": "have mercy upon the severity of my affliction,"
+    },
+    {
+      "ar": "وَفُكَّنِي مِنْ شَدِّ وَثَاقِي",
+      "en": "and release me from the tightness of my bonds."
+    },
+    {
+      "ar": "يَا رَبِّ ارْحَمْ ضَعْفَ بَدَنِي وَرِقَّةَ جِلْدِي وَدِقَّةَ عَظْمِي",
+      "en": "My Lord, have mercy on the weakness of my body, the thinness of my skin and the frailty of my bones."
+    },
+    {
+      "ar": "يَا مَنْ بَدَأَ خَلْقِي وَذِكْرِي وَتَرْبِيَتِي وَبِرِّي وَتَغْذِيَتِي",
+      "en": "O You who gave rise to my creation, to the remembrance of me, to the nurturing of me, to goodness toward me and to nourishing me;"
+    },
+    {
+      "ar": "هَبْنِي لابْتِدَآءِ كَرَمِكَ وَسَاِلفِ بِرِّكَ بِي",
+      "en": "give to me, for the sake of Your having created me with generosity and Your previous goodness to me!"
+    },
+    {
+      "ar": "يَا إِلَهِي وَسَيِّدِي وَرَبِّي",
+      "en": "O God, my Master and my Lord!"
+    },
+    {
+      "ar": "أَتُرَاكَ مُعَذِّبِي بِنَارِكَ بَعْدَ تَوْحِيدِكَ",
+      "en": "Can You see Yourself tormenting me with Your fire after I have professed Your Unity,"
+    },
+    {
+      "ar": "وَبَعْدَ مَا انْطَوَى عَلَيْهِ قَلْبِي مِن مَّعْرِفَتِكَ",
+      "en": "and after my heart has embraced  the knowledge of You,"
+    },
+    {
+      "ar": "وَلَهِجَ بِهِ لِسَانِي مِنْ ذِكْرِكَ",
+      "en": "and my tongue has constantly mentioned the memory of You,"
+    },
+    {
+      "ar": "وَاعْتَقَدَهُ ضَمِيرِي مِنْ حُبِّكَ",
+      "en": "and after my concience has acknowledged Your love,"
+    },
+    {
+      "ar": "وَبَعْدَ صِدْقِ اعْتِرَافِي وَدُعَائِي خَاضِعًا لِّرُبُوبِيَّتِكَ",
+      "en": "and after the sincerity of my confession and my prayer, humble before Your Lordship?"
+    },
+    {
+      "ar": "هَيْهَاتَ أَنْتَ أَكْرَمُ مِنْ أَنْ تُضَيِّعَ مَن رَّبَّيْتَهُ",
+      "en": "Far be it from You! You are too generous to let a person go to waste whom You have nurtured,"
+    },
+    {
+      "ar": "أَوْ تُبْعِدَ مَنْ أَدْنَيْتَهُ",
+      "en": "or banish a person whom You have brought close,"
+    },
+    {
+      "ar": "أَوْ تُشَرِّدَ مَنْ آوَيْتَهُ",
+      "en": "or drive away a person to whom You have given a haven,"
+    },
+    {
+      "ar": "أَوْ تُسَلِّمَ إِلىَ الْبلآءِ مَن كَفَيْتَهُ وَرَحِمْتَهُ",
+      "en": "or submit a person to tribulation whom You have spared and shown mercy."
+    },
+    {
+      "ar": "وَلَيْتَ شِعْرِي يَا سَيِّدِي وَإِلَهِي وَمَوْلايَ",
+      "en": "I wish I had known, my Master, My God, and my Protector!"
+    },
+    {
+      "ar": "أَتُسَلِّطُ النَّارَ عَلَى وُجُوهٍ خَرَّتْ لِعَظَمَتِكَ سَاجِدَةً",
+      "en": "Will You give the Fire dominion over faces fallen down prostrate before Your Tremendousness,"
+    },
+    {
+      "ar": "وَعَلَى أَلْسُنٍ نَّطَقَتْ بِتَوْحِيدِكَ صَادِقَةً وَّبِشُكْرِكَ مَادِحَةً",
+      "en": "and over tongues voicing sincerely the proclamation of Your Unity and giving thanks to You in praise,"
+    },
+    {
+      "ar": "وَعَلَى قُلُوبٍ اعْتَرَفَتْ بِإِلَهِيَّتِكَ مُحَقِّقَةً",
+      "en": "and over hearts acknowledging Your Divinity through verification,"
+    },
+    {
+      "ar": "وَعَلَى ضَمَائِرَ حَوَتْ مِنَ الْعِلْمِ بِكَ حَتَّى صَارَتْ خَاشِعَةً",
+      "en": "and over minds encompassing knowledge of You until they have become humble,"
+    },
+    {
+      "ar": "وَعَلَى جَوَارِحَ  سَعَتْ إِلَى أَوْطَانِ تَعَبُّدِكَ طَائِعَةً وَّأَشَارَتْ بِاسْتِغْفَارِكَ مُذْعِنَةً",
+      "en": "and over the parts of the body hurrying to the places of Your worship in obedience, and beckoning for Your forgiveness in submission?"
+    },
+    {
+      "ar": "مَّا هَكَذَا الظَّنُّ بِكَ وَلا أُخْبِرْنَا بِفَضْلِكَ عَنْكَ",
+      "en": "No such opinion is held of You! Nor has such been reported - thanks to Your bounty — concerning You,"
+    },
+    {
+      "ar": "يَا كَرِيمُ، يَا رَبِّ",
+      "en": "O All-generous! My Lord,"
+    },
+    {
+      "ar": "وَأَنْتَ تَعْلَمُ ضَعْفِي عَنْ قَلِيلٍ مِّن بَلآءِ الدُّنْيَا وَعُقُوبَاتِهَا،",
+      "en": "You know my weakness when experiencing a little bit of this world's troubles and punishments,"
+    },
+    {
+      "ar": "وَمَا يَجْرِي فِيهَا مِنَ الْمَكَارِهِ عَلَى أَهْلِهَا",
+      "en": "and in the face of those ordeals which happen to its inhabitants,"
+    },
+    {
+      "ar": "عَلَى أَنَّ ذَلِكَ بَلآءٌ وَّمَكْرُوهٌ قَلِيلٌ مَّكْثُهُ، يَسِيرٌ بَقَآؤُهُ، قَصِيرٌ مُّدَّتُهُ",
+      "en": "even though these tribulations and ordeals last for only a short time."
+    },
+    {
+      "ar": "فَكَيْفَ احْتِمَاِلي لِبَلآءِ الآخِرَةِ وَجَلِيلِ وُقُوعِ الْمَكَارِهِ فِيهَا!",
+      "en": "So how can I endure the tribulations of the next world and the great ordeals that occur within it?"
+    },
+    {
+      "ar": "وَهُوَ بَلآءٌ تَطُولُ مُدَّتُهُ، وَيَدُومُ مَقَامُهُ، وَلا يُخَفَّفُ عَنْ أَهْلِهِ",
+      "en": "For it is a tribulation whose period is long, whose condition endures and whose sufferers are given no rest,"
+    },
+    {
+      "ar": "لِأَنَّهُ لا يَكُونُ إِلا عَنْ غَضَبِكَ وَانْتِقَامِكَ وَسَخَطِكَ",
+      "en": "since it only occurs as a result of Your wrath, Your vengeance and Your anger,"
+    },
+    {
+      "ar": "وَهَذَا مَا لا تَقُومُ لَهُ السَّمَاوَاتُ وَالأَرْضُ",
+      "en": "and these cannot be withstood by the heavens and the earth."
+    },
+    {
+      "ar": "يَا سَيِّدِي فَكَيْفَ بِي",
+      "en": "O Master, so what about me?!"
+    },
+    {
+      "ar": "وَأَنَا عَبْدُكَ الضَّعِيفُ الذَّلِيلُ الْحَقِيرُ الْمِسْكِينُ الْمُسْتَكِينُ",
+      "en": "For I am Your weak, lowly, humble, wretched and miserable servant."
+    },
+    {
+      "ar": "يَا إِلَهِي وَرَبِّي وَسَيِّدِي وَمَوْلايَ",
+      "en": "My God! My Lord! My Master! My Protector!"
+    },
+    {
+      "ar": "لِأَيِّ الأُمُورِ إِلَيْكَ أَشْكُو",
+      "en": "For which things would I complain to You?"
+    },
+    {
+      "ar": "وَلِمَا مِنْهَا أَضِجُّ وَأَبْكِي",
+      "en": "And for which of them would I lament and weep?"
+    },
+    {
+      "ar": "لِأَلِيمِ الْعَذَابِ وَشِدَّتِهِ!",
+      "en": "For the pain and severity of chastisement?"
+    },
+    {
+      "ar": "أَمْ لِطُولِ الْبَلآءِ وَمُدَّتِهِ!",
+      "en": "Or for the length and period of tribulation?"
+    },
+    {
+      "ar": "فَلَئِن صَيَّرْتَنِي لِلْعُقُوبَاتِ مَعَ أَعْدَآئِكَ",
+      "en": "So if You take me to the punishments with Your enemies,"
+    },
+    {
+      "ar": "وَجَمَعْتَ بَيْنِي وَبَيْنَ أَهْلِ بَلآئِكَ",
+      "en": "and gather me with the people of Your tribulation,"
+    },
+    {
+      "ar": "وَفَرَّقْتَ بَيْنِي وَبَيْنَ أَحِبَّائِكَ وَأَوْلِيَائِكَ",
+      "en": "and separate me from Your friends and saints;"
+    },
+    {
+      "ar": "فَهَبْنِي يَا إِلَهِي وَسَيِّدِي وَمَوْلايَ وَرَبِّي صَبَرْتُ عَلَى عَذَابِكَ،",
+      "en": "Even supposing, my God, my Master, my Protector and my Lord that I am able to endure Your chastisement,"
+    },
+    {
+      "ar": "فَكَيْفَ أَصْبِرُ عَلَى فِرَاقِكَ",
+      "en": "how can I endure separation from You?"
+    },
+    {
+      "ar": "وَهَبْنِي صَبَرْتُ عَلَى حَرِّ نَارِكَ،",
+      "en": "And suppose that I am able to endure the heat of Your fire,"
+    },
+    {
+      "ar": "فَكَيْفَ أَصْبِرُ عَنِ النَّظَرِ إِلَى كَرَامَتِكَ",
+      "en": "how can I endure not gazing upon Your generosity?"
+    },
+    {
+      "ar": "أَمْ كَيْفَ أَسْكُنُ فِي النَّارِ وَرَجَائِي عَفْوُكَ",
+      "en": "Or how can I dwell in the Fire while my hope is Your pardon?"
+    },
+    {
+      "ar": "فَبِعِزَّتِكَ يَا سَيِّدِي وَمَوْلايَ أُقْسِمُ صَادِقًا، لَئِنْ تَرَكْتَنِي نَاطِقًا",
+      "en": "So by Your might, my Master and my Protector, I swear sincerely, if You leave me with speech,"
+    },
+    {
+      "ar": "لَأَضِجَّنَّ إِلَيْكَ بَيْنَ أَهْلِهَا ضَجِيجَ الآمِلِينَ",
+      "en": "I will lament to You from among the Fire's inhabitants with the lamentations of the hopeful;"
+    },
+    {
+      "ar": "وَلأَصْرُخَنَّ إِلَيكَ صُرَاخَ المُسْتَصْرِخِينَ",
+      "en": "I will cry to You with the cry of those crying for help;"
+    },
+    {
+      "ar": "وَلَأَبْكِيَنَّ عَلَيْكَ بُكَاءَ الفَاقِدِينَ",
+      "en": "I will weep to You with the weeping of the bereft;"
+    },
+    {
+      "ar": "وَلَأُنَادِيَنَّكَ أَيْنَ كُنْتَ يَا وَلِيَّ الْمُؤْمِنِينَ",
+      "en": "And I will call to You, \"Where are You, O Sponsor of the believers,"
+    },
+    {
+      "ar": "يَا غَايَةَ آمَاِل العَارِفِينَ",
+      "en": "O Goal of the hopes of Your knowers,"
+    },
+    {
+      "ar": "يَا غِيَاثَ المُسْتَغِيْثِينَ",
+      "en": "O Aid of those who seek assistance,"
+    },
+    {
+      "ar": "يَا حَبِيبَ قُلُوبِ الصَّادِقِينَ",
+      "en": "O Friend of the hearts of the sincere,"
+    },
+    {
+      "ar": "وَيَا إِلَهَ العَالَمِينَ",
+      "en": "And, God of all the world's inhabitants!\""
+    },
+    {
+      "ar": "أَفَتُرَاكَ، سُبْحَانَكَ يَا إِلَهِي وَبِحَمْدِكَ، تَسْمَعُ فِيهَا صَوْتَ عَبْدٍ مُّسْلِمٍ",
+      "en": "Can You see Yourself — Glory be to You My God, and Yours is the praise — hearing within the Fire the voice of a servant who has submitted to You,"
+    },
+    {
+      "ar": "سُجِنَ فِيهَا بِمُخَالَفَتِهِ",
+      "en": "imprisoned there because of his violations,"
+    },
+    {
+      "ar": "وَذَاقَ طَعْمَ عَذَابِهَا بِمَعْصِيَتِهِ",
+      "en": "tasting the flavor of its torment because of his disobedience,"
+    },
+    {
+      "ar": "وَحُبِسَ بَيْنَ أَطْبَاقِهَا بِجُرْمِهِ وَجَرِيرَتِهِ",
+      "en": "and confined within its levels because of his sin and crime,"
+    },
+    {
+      "ar": "وَهُوَ يَضِجُّ إلَيْكَ ضَجِيجَ مُؤَمِّلٍ لِّرَحْمَتِكَ",
+      "en": "while he laments to You with the lament of one hopeful for Your mercy,"
+    },
+    {
+      "ar": "وَيُنَادِيكَ بِلِسَانِ أَهْلِ تَوْحِيدِكَ",
+      "en": "and calls to You with the tongue of those who profess Your Unity,"
+    },
+    {
+      "ar": "وَيَتَوَسَّلُ إلَيْكَ بِرُبُوبِيَّتِكَ",
+      "en": "and pleads with You by Your Lordship!"
+    },
+    {
+      "ar": "يَا مَوْلايَ فَكَيْفَ يَبْقَى فِي الْعَذَابِ وَهُوَ يَرْجُو مَا سَلَفَ مِنْ حِلْمِكَ",
+      "en": "So, my Protector, how should he remain in punishment, while he has hope for Your previous forbearance and compassion?"
+    },
+    {
+      "ar": "أَمْ كَيْفَ تُؤْلِمُهُ النَّارُ وَهُوَ يَأْمَلُ فَضْلَكَ وَرَحْمَتَكَ",
+      "en": "Or how should the Fire cause him pain while he expects Your bounty and mercy?"
+    },
+    {
+      "ar": "أَمْ كَيْفَ يُحْرِقُهُ لَهِيبُهَا وَأَنتَ تَسْمَعُ صَوْتَهُ وَتَرَى مَكَانَهُ",
+      "en": "Or how should its flames burn him, while You hear his voice and see his place?"
+    },
+    {
+      "ar": "أَمْ كَيْفَ يَشْتَمِلُ عَلَيْهِ زَفِيرُهَا وَأَنْتَ تَعْلَمُ ضَعْفَهُ",
+      "en": "Or how should its roaring flames spread over him, while You know his weakness?"
+    },
+    {
+      "ar": "أَمْ كَيْفَ يَتَقَلْقَلُ بَيْنَ أَطْبَاقِهَا وَأَنْتَ تَعْلَمُ صِدْقَهُ",
+      "en": "Or how should he be convulsed amongst its levels, while You know his sincerity?"
+    },
+    {
+      "ar": "أَمْ كَيْفَ تَزْجُرُهُ زَبَانِيَتُهَا وَهُوَ يُنَادِيكَ يَا رَبَّهُ",
+      "en": "Or how should its keepers torture him while he calls out to You, “O Lord”?"
+    },
+    {
+      "ar": "أَمْ كَيْفَ يَرْجُو فَضْلَكَ فِي عِتْقِهِ مِنْهَا فَتَتْرُكُهُ فِيهَا",
+      "en": "Or how should he have hope of Your bounty in freeing him from it, while You abandon him within it?"
+    },
+    {
+      "ar": "هَيهَاتَ مَا ذَلِكَ الظَّنُّ بِكَ",
+      "en": "Far be it from You! That is not what is expected of You,"
+    },
+    {
+      "ar": "وَلا الْمَعْرُوفُ مِنْ فَضْلِكَ",
+      "en": "nor what is well-known of Your bounty,"
+    },
+    {
+      "ar": "وَلا مُشْبِهٌ لِمَا عَامَلْتَ بِهِ الْمُوَحِّدِينَ مِنْ بِرِّكَ وَإِحْسَانِكَ",
+      "en": "nor does it resemble the goodness and kindness You have shown to those who profess Your Unity."
+    },
+    {
+      "ar": "فَبِالْيَقِينِ أَقْطَعُ لَوْلا مَا حَكَمْتَ بِهِ مِن تَعْذِيبِ جَاحِدِيكَ",
+      "en": "So I declare with certainty, that were it not for what You have ordained concerning the punishment of Your deniers"
+    },
+    {
+      "ar": "وَقَضَيْتَ بِهِ مِنْ إِخْلاَدِ مُعَانِدِيكَ",
+      "en": "and what You have ordained from long ago about the everlasting home of those who stubbornly resist,"
+    },
+    {
+      "ar": "لَجَعَلْتَ النَّارَ كُلَّهَا بَرْدًا وَّسَلاَمًا،",
+      "en": "you would make the Fire -all of it- cold and peaceful,"
+    },
+    {
+      "ar": "وَمَا كَانَ لأَحَدٍ فِيهَا مَقَرًّا وَّلا مُقَامًا",
+      "en": "and no one would have an abode or place within it."
+    },
+    {
+      "ar": "لَّكِنَّكَ تَقَدَّسَتْ أَسْمَاؤُكَ أَقْسَمْتَ أَنْ تَمْلَأَهَا مِنَ الْكَافِرِينَ،",
+      "en": "But You —holy are Your Names—have sworn that You will fill it with the unbelievers,"
+    },
+    {
+      "ar": "مِنَ الْجِنَّةِ وَالنَّاسِ أَجْمَعِينَ",
+      "en": "both spirits (Jinn) and men together,"
+    },
+    {
+      "ar": "وَأَنْ تُخَلِّدَ فِيهَا الْمُعَانِدِينَ",
+      "en": "and that You will place those who stubbornly resist in that place forever."
+    },
+    {
+      "ar": "وَأَنْتَ جَلَّ ثَنَاؤُكَ قُلْتَ مُبْتَدِئًا، وَّتَطَوَّلْتَ بِالإِنْعَامِ مُتَكَرِّمًا:",
+      "en": "And You — majestic is Your praise— said at the beginning and were gracious and kind as a favor,"
+    },
+    {
+      "ar": "أَفَمَنْ كَانَ مُؤْمِنًا كَمَنْ كَانَ فَاسِقًا لَّا يَسْتَوُونَ",
+      "en": "“What? Is he who has been a believer like him who has been ungodly? They are not equal.” (32:18)"
+    },
+    {
+      "ar": "إِلَهِي وَسَيِّدِي فَأَسْألُكَ بِالْقُدْرَةِ الَّتِي قَدَّرْتَهَا",
+      "en": "My God and my Master! So I ask You by the power You have determined,"
+    },
+    {
+      "ar": "وَبِالْقَضِيَّةِ الَّتِي حَتَمْتَهَا وَحَكَمْتَهَا وَغَلَبْتَ مَنْ عَلَيْهِ أَجْرَيْتَهَا",
+      "en": "and by the decision which You have determined and imposed, and through which You have overcome him toward whom it has been put into effect,"
+    },
+    {
+      "ar": "أَن تَهَبَ لِي، فِي هذِهِ اللَّيْلَةِ، وَفِي هَذِهِ السَّاعَةِ",
+      "en": "that You forgive me in this night and at this hour:"
+    },
+    {
+      "ar": "كُلَّ جُرْمٍ أَجْرَمْتُهُ",
+      "en": "Every offence I have committed,"
+    },
+    {
+      "ar": "وَكُلَّ ذَنْبٍ أَذْنَبْتُهُ",
+      "en": "And every sin I have performed,"
+    },
+    {
+      "ar": "وَكُلَّ قَبِيحٍ أَسْرَرْتُهُ",
+      "en": "And every ugly thing I have concealed"
+    },
+    {
+      "ar": "وَكُلَّ جَهْلٍ عَمِلْتُهُ،",
+      "en": "And every foolish deed I have done;"
+    },
+    {
+      "ar": "كَتَمْتُهُ أَوْ أَعْلَنتُهُ،",
+      "en": "whether I have hidden or announced it,"
+    },
+    {
+      "ar": "أَخفَيْتُهُ أَوْ أَظْهَرْتُهُ",
+      "en": "or I have concealed it or showed it,"
+    },
+    {
+      "ar": "وَكُلَّ سَيِّئَةٍ أَمَرْتَ بِإِثْبَاتِهَا الْكِرَامَ الكَاتِبِينَ",
+      "en": "and every evil act which You have commanded the Noble Writers (Scribe Angels) to record;"
+    },
+    {
+      "ar": "الَّذِينَ وَكَّلْتَهُم بِحِفْظِ مَا يَكُونُ مِنِّي،",
+      "en": "those whom You have appointed to watch over what I do,"
+    },
+    {
+      "ar": "وَجَعَلْتَهُمْ شُهُودًا عَلَيَّ مَعَ جَوَارِحِي،",
+      "en": "and whom You have made, along with my bodily parts, witnesses against me."
+    },
+    {
+      "ar": "وَكُنتَ أَنْتَ الرَّقِيبَ عَلَيَّ مِن وَّرَائِهِمْ،",
+      "en": "And “You were Yourself the Watcher” (5:117) over me from behind them,"
+    },
+    {
+      "ar": "وَالشَّاهِدَ لِمَا خَفِيَ عَنْهُمْ،",
+      "en": "and the Witness of what is hidden from them."
+    },
+    {
+      "ar": "وَبِرَحْمَتِكَ أَخْفَيْتَهُ،",
+      "en": "But through Your mercy You concealed it,"
+    },
+    {
+      "ar": "وَبِفَضْلِكَ سَتَرْتَهُ",
+      "en": "and through Your bounty You veiled it."
+    },
+    {
+      "ar": "وَأَنْ تُوَفِّرَ حَظِّي مِن كُلِّ خَيْرٍ أَنْزَلْتَهُ",
+      "en": "[And I ask You] that You give me an abundant share of every good You send down,"
+    },
+    {
+      "ar": "أَوْ إِحْسَانٍ فَضَّلْتَه",
+      "en": "or kindness You confer,"
+    },
+    {
+      "ar": "أَوْ بِرٍّ نَشَرْتَهُ،",
+      "en": "or goodness You unfold,"
+    },
+    {
+      "ar": "أَوْ رِزْقٍ بَسَطْتَهُ",
+      "en": "or provision You spread out,"
+    },
+    {
+      "ar": "أَوْ ذَنْبٍ تَغْفِرُهُ",
+      "en": "or sin You forgive,"
+    },
+    {
+      "ar": "أَوْ خَطَأٍ تَسْتُرُهُ",
+      "en": "or error You cover."
+    },
+    {
+      "ar": "يَا رَبِّ يَا رَبِّ يَا رَبِّ",
+      "en": "My Lord! My Lord! My Lord!"
+    },
+    {
+      "ar": "يَا إِلَهِي وَسَيِّدِي وَمَوْلايَ وَمَاِلكَ رِقِّي",
+      "en": "My God! My Master! My Protector! Owner of my bondage!"
+    },
+    {
+      "ar": "يَا مَنْ بِيَدِهِ نَاصِيَتِي",
+      "en": "O He who grips me by the hair on my forehead!"
+    },
+    {
+      "ar": "يَا عَلِيمًا بِضُرِّي وَمَسْكَنَتِي",
+      "en": "O He who knows my affliction and my misery!"
+    },
+    {
+      "ar": "يَا خَبِيرًا بِفَقْرِي وَفَاقَتِي",
+      "en": "O He who is aware of my poverty and destitution!"
+    },
+    {
+      "ar": "يَا رَبِّ يَا رَبِّ يَا رَبِّ",
+      "en": "My Lord! My Lord! My Lord!"
+    },
+    {
+      "ar": "أَسْأَلُكَ بِحَقِّكَ وَقُدْسِكَ",
+      "en": "I ask You by Your Truth and Your Holiness,"
+    },
+    {
+      "ar": "وَأَعْظَمِ صِفَاتِكَ وَأَسْمَائِكَ",
+      "en": "and the greatest of Your Attributes and Names,"
+    },
+    {
+      "ar": "أنْ تَجْعَلَ أَوْقَاتِي فِى اللَّيلِ وَالنَّهَارِ بِذِكْرِكَ مَعْمُورَةً،",
+      "en": "that You make my times in the night and the day filled with Your remembrance,"
+    },
+    {
+      "ar": "وَبِخِدْمَتِكَ مَوْصُولَةً،",
+      "en": "and joined to Your service,"
+    },
+    {
+      "ar": "وَّأَعْمَاِلي عِنْدَكَ مَقْبُولَةً،",
+      "en": "and my deeds acceptable to You,"
+    },
+    {
+      "ar": "حَتَّى تَكُونَ أَعْمَاِلي وَأَوْرَادِي كُلُّهَا وِرْدًا وَّاحِدًا،",
+      "en": "so that my deeds and my litanies may all be a single litany"
+    },
+    {
+      "ar": "وَّحَاِلي فِي خِدْمَتِكَ سَرْمَدًا",
+      "en": "and my occupation with Your service everlasting."
+    },
+    {
+      "ar": "يَا سَيِّدِي، يَا مَنْ عَلَيْهِ مُعَوَّلِي",
+      "en": "My Master! O He upon whom I depend!"
+    },
+    {
+      "ar": "يَا مَنْ إلَيْهِ شَكَوْتُ أَحْوَاِلي",
+      "en": "O He to whom I complain about my conditions!"
+    },
+    {
+      "ar": "يَا رَبِّ يَا رَبِّ يَا رَبِّ",
+      "en": "My Lord! My Lord! My Lord!"
+    },
+    {
+      "ar": "قَوِّ عَلَى خِدْمَتِكَ جَوَارِحِي",
+      "en": "Strengthen my limbs in Your service,"
+    },
+    {
+      "ar": "وَاشْدُدْ عَلىَ الْعَزِيمَةِ جَوَانِحِي",
+      "en": "and fortify my ribs in determination,"
+    },
+    {
+      "ar": "وَهَبْ لِيَ الْجِدَّ فِي خَشْيَتِكَ",
+      "en": "and give me earnestness in my fear of You,"
+    },
+    {
+      "ar": "وَالدَّوَامَ فِي الإِتِّصَاِل بِخِدْمَتِكَ",
+      "en": "and continuity in my being joined to Your service,"
+    },
+    {
+      "ar": "حَتَّى أَسْرَحَ إِلَيكَ فِي مَيَادِينِ السَّابِقِينَ",
+      "en": "so that I may move easily toward You in the battlefields ,"
+    },
+    {
+      "ar": "وَأُسْرِعَ إِلَيْكَ فِى البَارِزِينَ",
+      "en": "and hasten to You among the prominent ones,"
+    },
+    {
+      "ar": "وَأَشْتَاقَ إلىَ قُرْبِكَ فِي الْمُشْتَاقِينَ",
+      "en": "and desire fervently Your closeness among the fervently desirous,"
+    },
+    {
+      "ar": "وَأَدْنُوَ مِنْكَ دُنُوَّ الْمُخْلِصِينَ",
+      "en": "and move nearer to You with the nearness of the sincere,"
+    },
+    {
+      "ar": "وَأَخَافَكَ مَخَافَةَ الْمُوقِنِينَ",
+      "en": "and fear You with the fear of those who have certitude,"
+    },
+    {
+      "ar": "وَأَجْتَمِعَ فِي جِوَارِكَ مَعَ الْمُؤْمنِينَ",
+      "en": "and gather with the believers in Your vicinity."
+    },
+    {
+      "ar": "اَللَّهُمَّ وَمَنْ أَرَادَنِي بِسُوٍء فَأَرِدْهُ",
+      "en": "O God, whoever desires evil for me, desire [it] for him!"
+    },
+    {
+      "ar": "وَمَنْ كَادَنِي فَكِدْهُ",
+      "en": "Whoever deceives me, deceive him!"
+    },
+    {
+      "ar": "وَاجْعَلْنِي مِنْ أَحْسَنِ عَبِيدِكَ نَصِيبًا عِنْدَكَ",
+      "en": "And make me one of the most excellent of Your servants in (receiving his) portion from You,"
+    },
+    {
+      "ar": "وَأَقْرَبِهِم مَّنْزِلَةً مِّنْكَ",
+      "en": "and the nearest of them in condition to You,"
+    },
+    {
+      "ar": "وَأَخَصِّهِمْ زُلْفَةً لَّدَيْكَ",
+      "en": "and the most elect of them in closeness to You;"
+    },
+    {
+      "ar": "فَإِنَّهُ لا يُنَالُ ذَلِكَ إِلاّ بِفَضْلِكَ",
+      "en": "for no one can obtain that except through Your bounty."
+    },
+    {
+      "ar": "وَجُدْ لِي بِجُودِكَ",
+      "en": "Grant generously to me through Your charity,"
+    },
+    {
+      "ar": "وَاعْطِفْ عَلَيَّ بِمَجْدِكَ",
+      "en": "and incline toward me with Your splendor,"
+    },
+    {
+      "ar": "وَاحْفَظْنِي بِرَحْمَتِكَ",
+      "en": "and protect me with Your mercy!"
+    },
+    {
+      "ar": "وَاجْعَل لِّسَانِي بِذِكْرِكَ لَهِجًا",
+      "en": "And make my tongue remember You without ceasing,"
+    },
+    {
+      "ar": "وَقَلْبِي بِحُبِّكَ مُتَيَّمًا",
+      "en": "And my heart enthralled by Your love!"
+    },
+    {
+      "ar": "وَّمُنَّ عَلَيَّ بِحُسْنِ إِجَابَتِكَ",
+      "en": "And be gracious to me by answering me favorably,"
+    },
+    {
+      "ar": "وَأَقِلْنِي عَثْرَتِي",
+      "en": "and nullify my slips,"
+    },
+    {
+      "ar": "وَاغْفِرْ زَلَّتِي",
+      "en": "and forgive my lapses!"
+    },
+    {
+      "ar": "فَإِنَّكَ قَضَيْتَ عَلَى عِبَادِكَ بِعِبَادَتِكَ",
+      "en": "For You have decreed Your worship for Your servants,"
+    },
+    {
+      "ar": "وَأَمَرْتَهُم بِدُعَائِكَ",
+      "en": "and commanded them to supplicate You,"
+    },
+    {
+      "ar": "وَضَمِنْتَ لَهُمُ الإِجَابَةَ",
+      "en": "and assured them that they would be answered."
+    },
+    {
+      "ar": "فَإِلَيْكَ يَا رَبِّ نَصَبْتُ وَجْهِي",
+      "en": "So toward You, my Lord, I have turned my face;"
+    },
+    {
+      "ar": "وَإلَيْكَ يَا رَبِّ مَدَدْتُ يَدِي",
+      "en": "and toward You, my Lord, I have extended my hand."
+    },
+    {
+      "ar": "فَبِعِزَّتِكَ اسْتَجِبْ لِي دُعَائِي",
+      "en": "So by Your might, answer my prayer,"
+    },
+    {
+      "ar": "وَبَلِّغْنِي مُنَايَ",
+      "en": "and let me attain my wishes!"
+    },
+    {
+      "ar": "وَلا تَقْطَعْ مِن فَضْلِكَ رَجَائِي",
+      "en": "Do not cut off my hopes of Your favor,"
+    },
+    {
+      "ar": "وَاكْفِنِي شَرَّ الْجِنِّ وَالإِنْسِ مِنْ أَعْدَائِي",
+      "en": "and spare me the evil of my enemies from among the spirits (jinn) and men!"
+    },
+    {
+      "ar": "يَا سَرِيعَ الرِّضَا",
+      "en": "O He, whose pleasure is quickly achieved!"
+    },
+    {
+      "ar": "اِغْفِرْ لِمَن لا يَمْلِكُ إِلا الدُّعَاءَ",
+      "en": "Forgive he who owns nothing but supplication,"
+    },
+    {
+      "ar": "فَإِنَّكَ فَعَّالٌ لِّمَا تَشَاءُ",
+      "en": "for You do what You will."
+    },
+    {
+      "ar": "يَا مَنْ اسْمُهُ دَوَاءٌ",
+      "en": "O He whose Name is a remedy,"
+    },
+    {
+      "ar": "وَذِكْرُهُ شِفَاءٌ",
+      "en": "and whose remembrance is a cure,"
+    },
+    {
+      "ar": "وَطَاعَتُهُ غِنًى",
+      "en": "and whose obedience is wealth!"
+    },
+    {
+      "ar": "ارْحَم مَّن رَّأْسُ مَاِلهِ الرَّجَاءُ",
+      "en": "Have mercy upon him whose only asset is hope,"
+    },
+    {
+      "ar": "وَسِلاَحُهُ الْبُكَاءُ",
+      "en": "and whose weapon is tears!"
+    },
+    {
+      "ar": "يَا سَابِغَ النِّعَمِ",
+      "en": "O One rich in blessings!"
+    },
+    {
+      "ar": "يَا دَافِعَ النِّقَمِ",
+      "en": "O Repeller of adversities!"
+    },
+    {
+      "ar": "يَا نُورَ الْمُسْتَوْحِشِينَ فِي الظُّلَمِ",
+      "en": "O Light of those who are alone in the darkness!"
+    },
+    {
+      "ar": "يَا عَالِمًا لا يُعَلَّمُ",
+      "en": "O Knower who was never taught!"
+    },
+    {
+      "ar": "صَلِّ عَلَى مُحَمَّدٍ وَّآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and Muhammad's household!"
+    },
+    {
+      "ar": "وافْعَلْ بِي مَا أَنتَ أَهْلُهُ",
+      "en": "And do with me what is befitting of You!"
+    },
+    {
+      "ar": "وَصَلَّى اللَّهُ عَلَى رَسُولِهِ وَالأَئِمَّةِ الْمَيَامِينَ مِنْ آلِهِ",
+      "en": "And God bless His messenger and the holy Imams of his household,"
+    },
+    {
+      "ar": "وَسَلَّمَ تَسْلِيمًا كَثِيرًا",
+      "en": "And give them abundant peace!"
+    }
+  ],
+  "recitations": [
+    {
+      "id": "617bae8a-0868-491d-bdae-ab00c0ff91cc",
+      "reciter": {
+        "ar": "علي فاني",
+        "en": "Ali Fani"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-kumayl_Ali-Fani_64.mp3",
+      "starts": [
+        0,
+        5514,
+        17983,
+        26109,
+        30129,
+        34919,
+        43458,
+        51028,
+        57560,
+        64086,
+        71686,
+        79477,
+        85009,
+        93801,
+        101393,
+        105662,
+        112694,
+        121767,
+        130073,
+        137863,
+        145846,
+        153433,
+        165081,
+        172118,
+        176389,
+        182710,
+        186986,
+        191259,
+        204711,
+        217071,
+        223884,
+        229413,
+        235188,
+        242737,
+        248514,
+        254576,
+        260860,
+        267426,
+        272194,
+        281297,
+        286068,
+        290101,
+        293619,
+        297585,
+        306128,
+        309902,
+        313669,
+        319194,
+        322963,
+        327522,
+        335819,
+        342896,
+        346686,
+        350706,
+        353720,
+        359246,
+        370044,
+        384719,
+        392015,
+        400312,
+        405368,
+        410645,
+        416167,
+        425213,
+        430499,
+        444616,
+        455163,
+        460747,
+        469033,
+        476578,
+        481357,
+        486890,
+        493925,
+        499703,
+        509258,
+        513024,
+        517546,
+        521314,
+        526626,
+        531614,
+        538154,
+        548455,
+        552769,
+        556543,
+        560812,
+        573877,
+        587437,
+        595978,
+        602546,
+        610103,
+        617431,
+        622954,
+        628482,
+        638029,
+        647078,
+        650843,
+        655169,
+        663263,
+        673069,
+        682654,
+        693458,
+        702286,
+        713558,
+        729145,
+        738702,
+        750529,
+        761838,
+        768133,
+        784035,
+        795600,
+        808664,
+        818232,
+        828779,
+        836065,
+        850147,
+        857682,
+        863706,
+        869486,
+        874801,
+        881829,
+        887616,
+        892638,
+        899677,
+        911991,
+        916768,
+        923084,
+        929418,
+        939223,
+        951038,
+        959082,
+        964616,
+        971150,
+        979696,
+        984467,
+        989788,
+        994564,
+        1002352,
+        1015484,
+        1021032,
+        1026570,
+        1033375,
+        1039907,
+        1045196,
+        1051473,
+        1062820,
+        1071879,
+        1082244,
+        1090787,
+        1099872,
+        1110201,
+        1119494,
+        1125815,
+        1129588,
+        1139680,
+        1149724,
+        1155509,
+        1161791,
+        1169363,
+        1179919,
+        1184696,
+        1189973,
+        1201529,
+        1213396,
+        1223954,
+        1236521,
+        1245563,
+        1250361,
+        1256385,
+        1261157,
+        1266179,
+        1272213,
+        1277740,
+        1286041,
+        1293326,
+        1299857,
+        1306400,
+        1311480,
+        1315757,
+        1319787,
+        1326611,
+        1330888,
+        1335410,
+        1340193,
+        1345472,
+        1350061,
+        1361643,
+        1372189,
+        1377507,
+        1383835,
+        1391645,
+        1401697,
+        1406978,
+        1413284,
+        1423564,
+        1427895,
+        1434692,
+        1445487,
+        1450768,
+        1460563,
+        1468381,
+        1477708,
+        1485748,
+        1491023,
+        1496049,
+        1501614,
+        1507686,
+        1511984,
+        1517268,
+        1521787,
+        1526810,
+        1533343,
+        1541133,
+        1545909,
+        1552215,
+        1556516,
+        1560785,
+        1567829,
+        1572114,
+        1576638,
+        1581468,
+        1586501,
+        1591529,
+        1597311,
+        1600073,
+        1604357,
+        1610637,
+        1614672,
+        1618692,
+        1626490,
+        1634530,
+        1643579,
+        1649859,
+        1654884,
+        1668698,
+        1671209,
+        1676504,
+        1681043,
+        1685255,
+        1688772,
+        1692796,
+        1697313,
+        1700326,
+        1703988,
+        1707513,
+        1713037,
+        1717555,
+        1723836,
+        1728607,
+        1739413
+      ]
+    },
+    {
+      "id": "b750f70e-4f8c-4c0c-b7a3-de6aad41ab3e",
+      "reciter": {
+        "ar": "أسامة العطار",
+        "en": "Usama Al Attar"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-kumayl_Usama-Al-Attar_64.mp3",
+      "starts": [
+        0,
+        27746,
+        37494,
+        43995,
+        48495,
+        52995,
+        59245,
+        65994,
+        72016,
+        78767,
+        86016,
+        93517,
+        99768,
+        109517,
+        118016,
+        121766,
+        127516,
+        135516,
+        142268,
+        149770,
+        158465,
+        166715,
+        176964,
+        183715,
+        188464,
+        195215,
+        198214,
+        203465,
+        225215,
+        236715,
+        244215,
+        250469,
+        255464,
+        267965,
+        272966,
+        277715,
+        283714,
+        291466,
+        297964,
+        305214,
+        312714,
+        318965,
+        326216,
+        330464,
+        338714,
+        343214,
+        348216,
+        354214,
+        358965,
+        363215,
+        371715,
+        378716,
+        386465,
+        392217,
+        397715,
+        403466,
+        415466,
+        437465,
+        443716,
+        451215,
+        459466,
+        464215,
+        468965,
+        479716,
+        487465,
+        509965,
+        522717,
+        527967,
+        538965,
+        545966,
+        549964,
+        555715,
+        562215,
+        567215,
+        581464,
+        588965,
+        595715,
+        602965,
+        610965,
+        618468,
+        626466,
+        638964,
+        647465,
+        653716,
+        661965,
+        678215,
+        688714,
+        696715,
+        704465,
+        710964,
+        717465,
+        722465,
+        727965,
+        738716,
+        750217,
+        753965,
+        758965,
+        766717,
+        775967,
+        787215,
+        796716,
+        802965,
+        811466,
+        822715,
+        831216,
+        839965,
+        851715,
+        858715,
+        877715,
+        890965,
+        901466,
+        908965,
+        917466,
+        925715,
+        940465,
+        948715,
+        954215,
+        958965,
+        967716,
+        973214,
+        979715,
+        984716,
+        991715,
+        1004718,
+        1009718,
+        1014468,
+        1019680,
+        1029179,
+        1044930,
+        1052680,
+        1059429,
+        1068179,
+        1075930,
+        1083430,
+        1091429,
+        1098930,
+        1104430,
+        1115180,
+        1119679,
+        1124180,
+        1129930,
+        1135180,
+        1140681,
+        1147679,
+        1160929,
+        1170679,
+        1181430,
+        1189679,
+        1196930,
+        1206931,
+        1215431,
+        1223680,
+        1228180,
+        1236179,
+        1243929,
+        1249180,
+        1255679,
+        1261679,
+        1271179,
+        1275932,
+        1280181,
+        1289680,
+        1297679,
+        1310682,
+        1322929,
+        1334179,
+        1340930,
+        1346930,
+        1352431,
+        1356931,
+        1360431,
+        1365181,
+        1371930,
+        1378430,
+        1383930,
+        1388680,
+        1393433,
+        1398930,
+        1402682,
+        1408681,
+        1412680,
+        1415430,
+        1418180,
+        1420430,
+        1425680,
+        1437430,
+        1446680,
+        1451930,
+        1457679,
+        1464180,
+        1475430,
+        1480931,
+        1486430,
+        1495430,
+        1499681,
+        1504430,
+        1511180,
+        1515932,
+        1527430,
+        1536432,
+        1546932,
+        1552179,
+        1556181,
+        1559181,
+        1562929,
+        1568180,
+        1572181,
+        1576680,
+        1580680,
+        1584180,
+        1588931,
+        1596930,
+        1601430,
+        1607930,
+        1611431,
+        1614681,
+        1619180,
+        1621430,
+        1624930,
+        1627431,
+        1633430,
+        1638930,
+        1643680,
+        1648180,
+        1653180,
+        1660182,
+        1664680,
+        1670181,
+        1678180,
+        1685182,
+        1693930,
+        1700180,
+        1706430,
+        1716179,
+        1722680,
+        1731431,
+        1739431,
+        1746680,
+        1752181,
+        1757430,
+        1765181,
+        1771680,
+        1778680,
+        1784180,
+        1792683,
+        1798434,
+        1805681,
+        1809931,
+        1818430
+      ]
+    },
+    {
+      "id": "01189339-1c2a-40be-8189-773a51de66df",
+      "reciter": {
+        "ar": "حسين غريب",
+        "en": "Hussein Ghareeb"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-kumayl_Hussein-Ghareeb_64.mp3",
+      "starts": [
+        0,
+        18019,
+        25020,
+        31019,
+        35020,
+        38021,
+        44769,
+        51019,
+        56271,
+        62020,
+        68769,
+        76021,
+        81770,
+        89020,
+        93521,
+        96769,
+        101269,
+        108770,
+        116520,
+        124269,
+        132468,
+        140719,
+        152469,
+        158969,
+        163918,
+        164918,
+        176417,
+        179920,
+        195668,
+        207417,
+        215167,
+        220667,
+        225418,
+        233169,
+        238418,
+        243917,
+        250167,
+        257418,
+        262917,
+        271668,
+        275168,
+        279169,
+        282919,
+        286167,
+        293669,
+        296917,
+        300667,
+        306417,
+        310418,
+        314668,
+        321667,
+        326417,
+        330418,
+        334417,
+        337418,
+        343126,
+        354624,
+        368374,
+        375626,
+        384376,
+        388375,
+        392625,
+        397126,
+        405125,
+        410877,
+        422875,
+        432875,
+        438125,
+        446126,
+        453375,
+        457624,
+        462625,
+        470127,
+        475124,
+        484875,
+        489125,
+        492375,
+        496375,
+        501626,
+        507625,
+        513375,
+        523125,
+        527625,
+        531376,
+        536375,
+        545876,
+        554875,
+        562625,
+        567625,
+        574625,
+        580625,
+        585625,
+        590625,
+        598626,
+        606374,
+        610375,
+        614376,
+        620625,
+        627625,
+        636375,
+        645874,
+        652875,
+        660625,
+        673627,
+        681876,
+        685374,
+        694376,
+        701125,
+        714375,
+        725125,
+        735839,
+        744339,
+        750589,
+        755088,
+        764588,
+        771338,
+        776089,
+        780589,
+        785089,
+        789588,
+        796338,
+        801089,
+        807339,
+        818838,
+        822589,
+        828090,
+        832838,
+        839338,
+        851090,
+        857338,
+        863089,
+        868339,
+        875589,
+        880338,
+        883838,
+        888590,
+        892588,
+        903589,
+        907285,
+        912285,
+        918534,
+        924283,
+        929784,
+        935034,
+        946033,
+        953284,
+        962783,
+        969784,
+        978033,
+        986784,
+        995534,
+        1000784,
+        1004035,
+        1012284,
+        1020785,
+        1026534,
+        1032534,
+        1039533,
+        1049535,
+        1053783,
+        1058534,
+        1068285,
+        1076285,
+        1086788,
+        1097534,
+        1105534,
+        1109034,
+        1113034,
+        1116784,
+        1120285,
+        1124034,
+        1127783,
+        1135283,
+        1141535,
+        1147034,
+        1153035,
+        1157533,
+        1162284,
+        1165784,
+        1172034,
+        1175784,
+        1178783,
+        1181784,
+        1184285,
+        1187283,
+        1191784,
+        1200034,
+        1204785,
+        1209784,
+        1215034,
+        1220035,
+        1224535,
+        1228784,
+        1236534,
+        1240535,
+        1245533,
+        1254534,
+        1260034,
+        1267534,
+        1273035,
+        1278036,
+        1282533,
+        1287535,
+        1292034,
+        1297284,
+        1304034,
+        1309285,
+        1315283,
+        1320785,
+        1326035,
+        1332035,
+        1339784,
+        1343783,
+        1350784,
+        1356034,
+        1360534,
+        1367033,
+        1371035,
+        1375783,
+        1379284,
+        1385784,
+        1392061,
+        1397810,
+        1403059,
+        1407559,
+        1414809,
+        1419810,
+        1424810,
+        1432309,
+        1439309,
+        1444060,
+        1447560,
+        1452059,
+        1458561,
+        1462311,
+        1468059,
+        1472809,
+        1476309,
+        1479310,
+        1482060,
+        1487059,
+        1490559,
+        1494060,
+        1497310,
+        1502560,
+        1506809,
+        1512310,
+        1516310,
+        1524061
+      ]
+    },
+    {
+      "id": "23d97d5c-68e9-4e50-8fa0-49552c65215e",
+      "reciter": {
+        "ar": "عبد الرسول الحسيني",
+        "en": "Abdul Rasul Al-Hussaini"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-kumayl_Abdul-Rasul-Al-Hussaini_64.mp3",
+      "starts": [
+        0,
+        23686,
+        36686,
+        45468,
+        51306,
+        57413,
+        67763,
+        76996,
+        85775,
+        94825,
+        104926,
+        116342,
+        123784,
+        133350,
+        140254,
+        145839,
+        151413,
+        160974,
+        170802,
+        181434,
+        190731,
+        200562,
+        216534,
+        225302,
+        231142,
+        239970,
+        244755,
+        249537,
+        268658,
+        283282,
+        293915,
+        300545,
+        306396,
+        315428,
+        322353,
+        329249,
+        337482,
+        345730,
+        351825,
+        362448,
+        367480,
+        372536,
+        378105,
+        384479,
+        394302,
+        398559,
+        403869,
+        411808,
+        416591,
+        423242,
+        431474,
+        435985,
+        441030,
+        445016,
+        449808,
+        455113,
+        469181,
+        486457,
+        496817,
+        506405,
+        514360,
+        520977,
+        528162,
+        537194,
+        543552,
+        559502,
+        572775,
+        579675,
+        588990,
+        599086,
+        604121,
+        611264,
+        620267,
+        626662,
+        639432,
+        644746,
+        650594,
+        655648,
+        661440,
+        668352,
+        678705,
+        691974,
+        700746,
+        705793,
+        712686,
+        727309,
+        738745,
+        746433,
+        755945,
+        763125,
+        770323,
+        776709,
+        782562,
+        793199,
+        804313,
+        808841,
+        814427,
+        821830,
+        834320,
+        846000,
+        856886,
+        866756,
+        874714,
+        886933,
+        897253,
+        902038,
+        911333,
+        918510,
+        933865,
+        945214,
+        960359,
+        969928,
+        978431,
+        985341,
+        994880,
+        1001795,
+        1006580,
+        1011086,
+        1016135,
+        1021456,
+        1028626,
+        1035262,
+        1043773,
+        1058156,
+        1062928,
+        1068777,
+        1074104,
+        1084202,
+        1095616,
+        1107291,
+        1113403,
+        1120050,
+        1127743,
+        1133073,
+        1139975,
+        1145032,
+        1148475,
+        1159632,
+        1163351,
+        1168405,
+        1174778,
+        1180625,
+        1185937,
+        1190977,
+        1203242,
+        1212539,
+        1222894,
+        1232192,
+        1240961,
+        1251055,
+        1259290,
+        1265631,
+        1271762,
+        1282920,
+        1293518,
+        1298568,
+        1306509,
+        1314494,
+        1324582,
+        1329893,
+        1335487,
+        1346364,
+        1355387,
+        1366017,
+        1376390,
+        1383574,
+        1388344,
+        1393662,
+        1399231,
+        1404553,
+        1408821,
+        1413059,
+        1421573,
+        1428210,
+        1435383,
+        1440697,
+        1445217,
+        1449461,
+        1452646,
+        1461408,
+        1465918,
+        1469917,
+        1474429,
+        1478678,
+        1482932,
+        1490362,
+        1500988,
+        1506034,
+        1511883,
+        1517730,
+        1525158,
+        1529683,
+        1534193,
+        1544034,
+        1548283,
+        1554400,
+        1564494,
+        1569271,
+        1576176,
+        1582545,
+        1590256,
+        1594506,
+        1599560,
+        1603542,
+        1608057,
+        1614701,
+        1618959,
+        1624503,
+        1631142,
+        1636987,
+        1641770,
+        1648423,
+        1652127,
+        1658780,
+        1662766,
+        1666215,
+        1672316,
+        1674969,
+        1679228,
+        1682417,
+        1688025,
+        1694136,
+        1698122,
+        1701312,
+        1705826,
+        1712724,
+        1716711,
+        1720174,
+        1727867,
+        1735588,
+        1741166,
+        1743782,
+        1748303,
+        1754721,
+        1760808,
+        1766122,
+        1769804,
+        1773227,
+        1776418,
+        1779072,
+        1784383,
+        1787037,
+        1789699,
+        1792354,
+        1796866,
+        1800068,
+        1804041,
+        1807778,
+        1814954
+      ]
+    }
+  ]
+}

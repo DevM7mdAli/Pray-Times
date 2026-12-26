@@ -1,0 +1,29 @@
+{
+  "navTitle": "Duas",
+  "todayLink": "Duas and ziyarat",
+  "title": "Duas and ziyarat",
+  "subtitle": "Duas and ziyarat for the week, Ramadan and Eid, with al-Sahifa al-Sajjadiyya",
+  "todayTitle": "For today",
+  "groups": {
+    "duas": "Well-known duas",
+    "ziyarat": "Ziyarat",
+    "week": "Days of the week",
+    "eid": "Eid",
+    "ramadan": "Ramadan",
+    "sahifa": "Al-Sahifa al-Sajjadiyya"
+  },
+  "searchLabel": "Search the titles",
+  "noResults": "No title has “{{query}}”. Try a single word, such as Kumayl or Friday.",
+  "source": "Texts, translation and recordings: <site>duas.pro</site>, used with permission.",
+  "loading": "Opening the dua…",
+  "errorTitle": "The dua could not be opened",
+  "errorBody": "Check your connection and try again.",
+  "all": "All duas",
+  "nav": "Previous and next dua",
+  "previous": "Previous",
+  "next": "Next",
+  "recited": "Has a recording",
+  "previousLine": "Previous line",
+  "nextLine": "Next line",
+  "recitedLine": "Line {{value}} of {{total}}"
+}

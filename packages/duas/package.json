@@ -1,0 +1,17 @@
+{
+  "name": "@pray-times/duas",
+  "private": true,
+  "version": "0.1.0",
+  "description": "The duas and ziyarat of duas.pro in Arabic and English, one file per dua, and the script that builds them.",
+  "type": "module",
+  "exports": {
+    "./dua-list.json": "./dua-list.json",
+    "./texts": {
+      "types": "./texts/index.d.ts",
+      "default": "./texts/index.js"
+    }
+  },
+  "dependencies": {
+    "@pray-times/core": "workspace:*"
+  }
+}

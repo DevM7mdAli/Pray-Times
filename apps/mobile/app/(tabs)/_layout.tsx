@@ -1,18 +1,20 @@
 import { Tabs } from "expo-router";
 import { useTranslation } from "react-i18next";
 import { TabBarIcon } from "@/components/tab-bar-icon";
+import { useReadsDuas } from "@/features/duas/duas";
 import { useAppDirection } from "@/lib/direction";
 
 export default function TabsLayout() {
   const { t } = useTranslation();
   const { isRtl } = useAppDirection();
+  const readsDuas = useReadsDuas();
   const screens = isRtl
     ? (["settings", "qibla", "adhkar", "quran", "index"] as const)
     : (["index", "quran", "adhkar", "qibla", "settings"] as const);
   const screenDetails = {
     index: { icon: "today", title: t("today") },
     quran: { icon: "quran", title: t("quran") },
-    adhkar: { icon: "adhkar", title: t("adhkar") },
+    adhkar: { icon: "adhkar", title: t(readsDuas ? "duas" : "adhkar") },
     qibla: { icon: "qibla", title: t("qibla") },
     settings: { icon: "settings", title: t("settings") },
   } as const;

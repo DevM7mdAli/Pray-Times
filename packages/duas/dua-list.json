@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "duas",
+    "duas": [
+      {
+        "id": "dua-aahad",
+        "title": {
+          "ar": "دعاء العهد",
+          "en": "Dua al-Ahd"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-hujjat",
+        "title": {
+          "ar": "دعاء الفرج (اللهم كن لوليك)",
+          "en": "Dua al-Faraj (Allahumma kun li-waliyyik)"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-kumayl",
+        "title": {
+          "ar": "دعاء كميل",
+          "en": "Dua Kumayl"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-tawassul",
+        "title": {
+          "ar": "دعاء التوسل",
+          "en": "Dua Tawassul"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-nudbah",
+        "title": {
+          "ar": "دعاء الندبة",
+          "en": "Dua Nudbah"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-hadithkisa",
+        "title": {
+          "ar": "حديث الكساء",
+          "en": "Hadith al-Kisa"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-jawshan-kabir",
+        "title": {
+          "ar": "دعاء الجوشن الكبير",
+          "en": "Dua Jawshan Kabir"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-jawshan-sagheer",
+        "title": {
+          "ar": "دعاء الجوشن الصغير",
+          "en": "Dua Jawshan Saghir"
+        }
+      },
+      {
+        "id": "dua-mashlool",
+        "title": {
+          "ar": "دعاء المشلول",
+          "en": "Dua Mashlul"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-mujeer",
+        "title": {
+          "ar": "دعاء المجير",
+          "en": "Dua Mujir"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-noor",
+        "title": {
+          "ar": "دعاء النور",
+          "en": "Dua Nur"
+        }
+      },
+      {
+        "id": "dua-wahda",
+        "title": {
+          "ar": "دعاء الوحدة",
+          "en": "Dua Wahda"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-makaramakhlaq",
+        "title": {
+          "ar": "دعاء مكارم الأخلاق",
+          "en": "Dua Makarim al-Akhlaq"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-tawba",
+        "title": {
+          "ar": "دعاء التوبة",
+          "en": "Dua of Repentance (Tawba)"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-munajat-taibeen",
+        "title": {
+          "ar": "مناجاة التائبين",
+          "en": "Munajat of the Repenters"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-munajat-ali-kufa",
+        "title": {
+          "ar": "مناجاة الإمام علي في مسجد الكوفة",
+          "en": "Munajat of Imam Ali in the mosque of Kufa"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-arafat",
+        "title": {
+          "ar": "دعاء الإمام الحسين يوم عرفة",
+          "en": "Dua Arafah of Imam Husayn"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ziyarat",
+    "duas": [
+      {
+        "id": "ziyarat-ashura",
+        "title": {
+          "ar": "زيارة عاشوراء",
+          "en": "Ziyarat Ashura"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "ziyarat-warith",
+        "title": {
+          "ar": "زيارة وارث",
+          "en": "Ziyarat Warith"
+        }
+      },
+      {
+        "id": "ziyarat-aminallah-imam-ali",
+        "title": {
+          "ar": "زيارة أمين الله",
+          "en": "Ziyarat Aminullah"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "ziyarat-aal-yaseen",
+        "title": {
+          "ar": "زيارة آل ياسين",
+          "en": "Ziyarat Al Yasin"
+        }
+      },
+      {
+        "id": "ziyarat-fatima-zahra",
+        "title": {
+          "ar": "زيارة السيدة فاطمة الزهراء",
+          "en": "Ziyarah of Lady Fatimah al-Zahra"
+        }
+      },
+      {
+        "id": "ziyarat-ladykhadija",
+        "title": {
+          "ar": "زيارة السيدة خديجة",
+          "en": "Ziyarah of Lady Khadijah"
+        }
+      }
+    ]
+  },
+  {
+    "id": "week",
+    "duas": [
+      {
+        "id": "dua-saturday",
+        "title": {
+          "ar": "دعاء يوم السبت",
+          "en": "Dua for Saturday"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "ziyarat-saturday",
+        "title": {
+          "ar": "زيارة يوم السبت",
+          "en": "Ziyarah for Saturday"
+        }
+      },
+      {
+        "id": "dua-sunday",
+        "title": {
+          "ar": "دعاء يوم الأحد",
+          "en": "Dua for Sunday"
+        }
+      },
+      {
+        "id": "ziyarat-sunday",
+        "title": {
+          "ar": "زيارة يوم الأحد",
+          "en": "Ziyarah for Sunday"
+        }
+      },
+      {
+        "id": "dua-monday",
+        "title": {
+          "ar": "دعاء يوم الاثنين",
+          "en": "Dua for Monday"
+        }
+      },
+      {
+        "id": "ziyarat-monday",
+        "title": {
+          "ar": "زيارة يوم الاثنين",
+          "en": "Ziyarah for Monday"
+        }
+      },
+      {
+        "id": "dua-tuesday",
+        "title": {
+          "ar": "دعاء يوم الثلاثاء",
+          "en": "Dua for Tuesday"
+        }
+      },
+      {
+        "id": "ziyarat-tuesday",
+        "title": {
+          "ar": "زيارة يوم الثلاثاء",
+          "en": "Ziyarah for Tuesday"
+        }
+      },
+      {
+        "id": "dua-wednesday",
+        "title": {
+          "ar": "دعاء يوم الأربعاء",
+          "en": "Dua for Wednesday"
+        }
+      },
+      {
+        "id": "ziyarat-wednesday",
+        "title": {
+          "ar": "زيارة يوم الأربعاء",
+          "en": "Ziyarah for Wednesday"
+        }
+      },
+      {
+        "id": "dua-thursday",
+        "title": {
+          "ar": "دعاء يوم الخميس",
+          "en": "Dua for Thursday"
+        }
+      },
+      {
+        "id": "ziyarat-thursday",
+        "title": {
+          "ar": "زيارة يوم الخميس",
+          "en": "Ziyarah for Thursday"
+        }
+      },
+      {
+        "id": "dua-friday",
+        "title": {
+          "ar": "دعاء يوم الجمعة",
+          "en": "Dua for Friday"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "ziyarat-friday",
+        "title": {
+          "ar": "زيارة يوم الجمعة",
+          "en": "Ziyarah for Friday"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eid",
+    "duas": [
+      {
+        "id": "dua-eid-takbirat",
+        "title": {
+          "ar": "تكبيرات العيد",
+          "en": "Takbir of Eid"
+        }
+      },
+      {
+        "id": "dua-qunoot-eid",
+        "title": {
+          "ar": "قنوت صلاة العيد",
+          "en": "Qunut of the Eid prayer"
+        }
+      },
+      {
+        "id": "dua-eid-maghrib-isha",
+        "title": {
+          "ar": "دعاء ليلة العيد بعد المغرب والعشاء",
+          "en": "Dua on the night of Eid, after Maghrib and Isha"
+        }
+      },
+      {
+        "id": "ziyarat-imam-hussayn-eid",
+        "title": {
+          "ar": "زيارة الإمام الحسين في العيد",
+          "en": "Ziyarah of Imam Husayn on Eid"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ramadan",
+    "duas": [
+      {
+        "id": "dua-iftar",
+        "title": {
+          "ar": "دعاء الإفطار",
+          "en": "Dua for iftar"
+        }
+      },
+      {
+        "id": "dua-iftitah",
+        "title": {
+          "ar": "دعاء الافتتاح",
+          "en": "Dua Iftitah"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-abu-hamza-thumali",
+        "title": {
+          "ar": "دعاء أبي حمزة الثمالي",
+          "en": "Dua Abu Hamza al-Thumali"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-baha",
+        "title": {
+          "ar": "دعاء البهاء",
+          "en": "Dua al-Baha"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-ya-aliyu-ya-azeem",
+        "title": {
+          "ar": "دعاء يا علي يا عظيم",
+          "en": "Dua Ya Aliyyu Ya Azim"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-allahhuma-adhkil-ala",
+        "title": {
+          "ar": "دعاء اللهم أدخل على أهل القبور السرور",
+          "en": "Dua Allahumma adkhil ala ahl al-qubur"
+        }
+      },
+      {
+        "id": "dua-allahuma-arzukni",
+        "title": {
+          "ar": "دعاء اللهم ارزقني حج بيتك الحرام",
+          "en": "Dua Allahumma urzuqni hajja baytik al-haram"
+        }
+      },
+      {
+        "id": "dua-al-hajj",
+        "title": {
+          "ar": "دعاء الحج",
+          "en": "Dua al-Hajj"
+        }
+      },
+      {
+        "id": "dua-tasbih-suhoor",
+        "title": {
+          "ar": "تسبيح السحر",
+          "en": "Tasbih at suhur"
+        }
+      },
+      {
+        "id": "dua-ya-uddati",
+        "title": {
+          "ar": "دعاء يا عدتي",
+          "en": "Dua Ya Uddati"
+        }
+      },
+      {
+        "id": "dua-ya-mafzai",
+        "title": {
+          "ar": "دعاء يا مفزعي",
+          "en": "Dua Ya Mafza‘i"
+        }
+      },
+      {
+        "id": "dua-nabi-idris",
+        "title": {
+          "ar": "دعاء النبي إدريس",
+          "en": "Dua of the Prophet Idris"
+        }
+      },
+      {
+        "id": "dua-amaal-quran",
+        "title": {
+          "ar": "دعاء رفع المصاحف",
+          "en": "Dua on raising the Qur’an"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "ziyarat-laylatul-qadr",
+        "title": {
+          "ar": "زيارة الإمام الحسين ليلة القدر",
+          "en": "Ziyarah of Imam Husayn on Laylat al-Qadr"
+        }
+      },
+      {
+        "id": "dua-ramadan-1",
+        "title": {
+          "ar": "دعاء اليوم ١ من شهر رمضان",
+          "en": "Dua for day 1 of Ramadan"
+        },
+        "isRecited": true
+      },
+      {
+        "id": "dua-ramadan-2",
+        "title": {
+          "ar": "دعاء اليوم ٢ من شهر رمضان",
+          "en": "Dua for day 2 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-3",
+        "title": {
+          "ar": "دعاء اليوم ٣ من شهر رمضان",
+          "en": "Dua for day 3 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-4",
+        "title": {
+          "ar": "دعاء اليوم ٤ من شهر رمضان",
+          "en": "Dua for day 4 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-5",
+        "title": {
+          "ar": "دعاء اليوم ٥ من شهر رمضان",
+          "en": "Dua for day 5 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-6",
+        "title": {
+          "ar": "دعاء اليوم ٦ من شهر رمضان",
+          "en": "Dua for day 6 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-7",
+        "title": {
+          "ar": "دعاء اليوم ٧ من شهر رمضان",
+          "en": "Dua for day 7 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-8",
+        "title": {
+          "ar": "دعاء اليوم ٨ من شهر رمضان",
+          "en": "Dua for day 8 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-9",
+        "title": {
+          "ar": "دعاء اليوم ٩ من شهر رمضان",
+          "en": "Dua for day 9 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-10",
+        "title": {
+          "ar": "دعاء اليوم ١٠ من شهر رمضان",
+          "en": "Dua for day 10 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-11",
+        "title": {
+          "ar": "دعاء اليوم ١١ من شهر رمضان",
+          "en": "Dua for day 11 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-12",
+        "title": {
+          "ar": "دعاء اليوم ١٢ من شهر رمضان",
+          "en": "Dua for day 12 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-13",
+        "title": {
+          "ar": "دعاء اليوم ١٣ من شهر رمضان",
+          "en": "Dua for day 13 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-14",
+        "title": {
+          "ar": "دعاء اليوم ١٤ من شهر رمضان",
+          "en": "Dua for day 14 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-15",
+        "title": {
+          "ar": "دعاء اليوم ١٥ من شهر رمضان",
+          "en": "Dua for day 15 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-16",
+        "title": {
+          "ar": "دعاء اليوم ١٦ من شهر رمضان",
+          "en": "Dua for day 16 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-17",
+        "title": {
+          "ar": "دعاء اليوم ١٧ من شهر رمضان",
+          "en": "Dua for day 17 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-18",
+        "title": {
+          "ar": "دعاء اليوم ١٨ من شهر رمضان",
+          "en": "Dua for day 18 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-20",
+        "title": {
+          "ar": "دعاء اليوم ٢٠ من شهر رمضان",
+          "en": "Dua for day 20 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-22",
+        "title": {
+          "ar": "دعاء اليوم ٢٢ من شهر رمضان",
+          "en": "Dua for day 22 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-24",
+        "title": {
+          "ar": "دعاء اليوم ٢٤ من شهر رمضان",
+          "en": "Dua for day 24 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-25",
+        "title": {
+          "ar": "دعاء اليوم ٢٥ من شهر رمضان",
+          "en": "Dua for day 25 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-26",
+        "title": {
+          "ar": "دعاء اليوم ٢٦ من شهر رمضان",
+          "en": "Dua for day 26 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-27",
+        "title": {
+          "ar": "دعاء اليوم ٢٧ من شهر رمضان",
+          "en": "Dua for day 27 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-28",
+        "title": {
+          "ar": "دعاء اليوم ٢٨ من شهر رمضان",
+          "en": "Dua for day 28 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-29",
+        "title": {
+          "ar": "دعاء اليوم ٢٩ من شهر رمضان",
+          "en": "Dua for day 29 of Ramadan"
+        }
+      },
+      {
+        "id": "dua-ramadan-30",
+        "title": {
+          "ar": "دعاء اليوم ٣٠ من شهر رمضان",
+          "en": "Dua for day 30 of Ramadan"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sahifa",
+    "duas": [
+      {
+        "id": "sahifa-1",
+        "title": {
+          "ar": "١. التحميد لله عز وجل",
+          "en": "1. In praise of God"
+        }
+      },
+      {
+        "id": "sahifa-2",
+        "title": {
+          "ar": "٢. الصلاة على محمد وآله",
+          "en": "2. Blessings upon Muhammad and his family"
+        }
+      },
+      {
+        "id": "sahifa-3",
+        "title": {
+          "ar": "٣. الصلاة على حملة العرش",
+          "en": "3. Blessings upon the bearers of the Throne"
+        }
+      },
+      {
+        "id": "sahifa-4",
+        "title": {
+          "ar": "٤. الصلاة على أتباع الرسل ومصدقيهم",
+          "en": "4. Blessings upon the followers of the messengers"
+        }
+      },
+      {
+        "id": "sahifa-5",
+        "title": {
+          "ar": "٥. دعاؤه لنفسه وأهل ولايته",
+          "en": "5. For himself and those under his guardianship"
+        }
+      },
+      {
+        "id": "sahifa-6",
+        "title": {
+          "ar": "٦. دعاؤه عند الصباح والمساء",
+          "en": "6. In the morning and evening"
+        }
+      },
+      {
+        "id": "sahifa-7",
+        "title": {
+          "ar": "٧. دعاؤه في المهمات",
+          "en": "7. When faced with a worrisome task"
+        }
+      },
+      {
+        "id": "sahifa-8",
+        "title": {
+          "ar": "٨. دعاؤه في الاستعاذة",
+          "en": "8. Seeking refuge from hateful things"
+        }
+      },
+      {
+        "id": "sahifa-9",
+        "title": {
+          "ar": "٩. دعاؤه في الاشتياق إلى طلب المغفرة",
+          "en": "9. In yearning to ask forgiveness"
+        }
+      },
+      {
+        "id": "sahifa-10",
+        "title": {
+          "ar": "١٠. دعاؤه في اللجأ إلى الله تعالى",
+          "en": "10. In seeking asylum with God"
+        }
+      },
+      {
+        "id": "sahifa-11",
+        "title": {
+          "ar": "١١. دعاؤه بخواتم الخير",
+          "en": "11. For good outcomes"
+        }
+      },
+      {
+        "id": "sahifa-12",
+        "title": {
+          "ar": "١٢. دعاؤه في الاعتراف وطلب التوبة",
+          "en": "12. In confession and seeking repentance"
+        }
+      },
+      {
+        "id": "sahifa-13",
+        "title": {
+          "ar": "١٣. دعاؤه في طلب الحوائج",
+          "en": "13. In seeking needs"
+        }
+      },
+      {
+        "id": "sahifa-14",
+        "title": {
+          "ar": "١٤. دعاؤه في الظلامات",
+          "en": "14. When hostility was shown to him"
+        }
+      },
+      {
+        "id": "sahifa-15",
+        "title": {
+          "ar": "١٥. دعاؤه عند المرض",
+          "en": "15. When sick"
+        }
+      },
+      {
+        "id": "sahifa-16",
+        "title": {
+          "ar": "١٦. دعاؤه في الاستقالة من الذنوب",
+          "en": "16. In asking release from sins"
+        }
+      },
+      {
+        "id": "sahifa-17",
+        "title": {
+          "ar": "١٧. دعاؤه في الاستعاذة من الشيطان",
+          "en": "17. Seeking refuge from Satan"
+        }
+      },
+      {
+        "id": "sahifa-18",
+        "title": {
+          "ar": "١٨. دعاؤه في المحذورات",
+          "en": "18. When perils were repelled or requests granted"
+        }
+      },
+      {
+        "id": "sahifa-19",
+        "title": {
+          "ar": "١٩. دعاؤه في الاستسقاء",
+          "en": "19. Asking for rain in a drought"
+        }
+      },
+      {
+        "id": "sahifa-20",
+        "title": {
+          "ar": "٢٠. دعاؤه في مكارم الأخلاق",
+          "en": "20. For noble traits (Makarim al-Akhlaq)"
+        }
+      },
+      {
+        "id": "sahifa-21",
+        "title": {
+          "ar": "٢١. دعاؤه إذا حزنه أمر",
+          "en": "21. When something made him sorrowful"
+        }
+      },
+      {
+        "id": "sahifa-22",
+        "title": {
+          "ar": "٢٢. دعاؤه عند الشدة",
+          "en": "22. In hardship and difficult affairs"
+        }
+      },
+      {
+        "id": "sahifa-23",
+        "title": {
+          "ar": "٢٣. دعاؤه بالعافية",
+          "en": "23. For well-being"
+        }
+      },
+      {
+        "id": "sahifa-24",
+        "title": {
+          "ar": "٢٤. دعاؤه لأبويه",
+          "en": "24. For his parents"
+        }
+      },
+      {
+        "id": "sahifa-25",
+        "title": {
+          "ar": "٢٥. دعاؤه لولده",
+          "en": "25. For his children"
+        }
+      },
+      {
+        "id": "sahifa-26",
+        "title": {
+          "ar": "٢٦. دعاؤه لجيرانه وأوليائه",
+          "en": "26. For his neighbours and friends"
+        }
+      },
+      {
+        "id": "sahifa-27",
+        "title": {
+          "ar": "٢٧. دعاؤه لأهل الثغور",
+          "en": "27. For the people of the frontiers"
+        }
+      },
+      {
+        "id": "sahifa-28",
+        "title": {
+          "ar": "٢٨. دعاؤه في التفزع إلى الله",
+          "en": "28. In fleeing to God"
+        }
+      },
+      {
+        "id": "sahifa-29",
+        "title": {
+          "ar": "٢٩. دعاؤه إذا قتر عليه الرزق",
+          "en": "29. When his provision was stinted"
+        }
+      },
+      {
+        "id": "sahifa-30",
+        "title": {
+          "ar": "٣٠. دعاؤه في المعونة على قضاء الدين",
+          "en": "30. For help in repaying debts"
+        }
+      },
+      {
+        "id": "sahifa-31",
+        "title": {
+          "ar": "٣١. دعاؤه بالتوبة",
+          "en": "31. For repentance"
+        }
+      },
+      {
+        "id": "sahifa-32",
+        "title": {
+          "ar": "٣٢. دعاؤه في صلاة الليل",
+          "en": "32. In the night prayer"
+        }
+      },
+      {
+        "id": "sahifa-33",
+        "title": {
+          "ar": "٣٣. دعاؤه في الاستخارة",
+          "en": "33. In asking for the best (Istikhara)"
+        }
+      },
+      {
+        "id": "sahifa-34",
+        "title": {
+          "ar": "٣٤. دعاؤه إذا ابتلي أو رأى مبتلى بفضيحة بذنب",
+          "en": "34. On seeing someone disgraced by a sin"
+        }
+      },
+      {
+        "id": "sahifa-35",
+        "title": {
+          "ar": "٣٥. دعاؤه في الرضا بالقضاء",
+          "en": "35. In contentment with God’s decree"
+        }
+      },
+      {
+        "id": "sahifa-36",
+        "title": {
+          "ar": "٣٦. دعاؤه عند سماع الرعد",
+          "en": "36. On seeing lightning and hearing thunder"
+        }
+      },
+      {
+        "id": "sahifa-38",
+        "title": {
+          "ar": "٣٨. دعاؤه في الاعتذار",
+          "en": "38. In asking pardon"
+        }
+      },
+      {
+        "id": "sahifa-39",
+        "title": {
+          "ar": "٣٩. دعاؤه في طلب العفو والرحمة",
+          "en": "39. In seeking pardon and mercy"
+        }
+      },
+      {
+        "id": "sahifa-40",
+        "title": {
+          "ar": "٤٠. دعاؤه عند ذكر الموت",
+          "en": "40. On remembering death"
+        }
+      },
+      {
+        "id": "sahifa-41",
+        "title": {
+          "ar": "٤١. دعاؤه في طلب الستر والوقاية",
+          "en": "41. For covering and protection"
+        }
+      },
+      {
+        "id": "sahifa-42",
+        "title": {
+          "ar": "٤٢. دعاؤه عند ختم القرآن",
+          "en": "42. On completing the Qur’an"
+        }
+      },
+      {
+        "id": "sahifa-43",
+        "title": {
+          "ar": "٤٣. دعاؤه إذا نظر إلى الهلال",
+          "en": "43. On seeing the new crescent"
+        }
+      },
+      {
+        "id": "sahifa-44",
+        "title": {
+          "ar": "٤٤. دعاؤه لدخول شهر رمضان",
+          "en": "44. For the coming of Ramadan"
+        }
+      },
+      {
+        "id": "sahifa-46",
+        "title": {
+          "ar": "٤٦. دعاؤه في عيد الفطر والجمعة",
+          "en": "46. On Eid al-Fitr and Fridays"
+        }
+      },
+      {
+        "id": "sahifa-47",
+        "title": {
+          "ar": "٤٧. دعاؤه في يوم عرفة",
+          "en": "47. On the day of Arafah"
+        }
+      },
+      {
+        "id": "sahifa-48",
+        "title": {
+          "ar": "٤٨. دعاؤه في يوم الأضحى والجمعة",
+          "en": "48. On Eid al-Adha and Fridays"
+        }
+      },
+      {
+        "id": "sahifa-49",
+        "title": {
+          "ar": "٤٩. دعاؤه في دفع كيد الأعداء",
+          "en": "49. Repelling the plots of enemies"
+        }
+      },
+      {
+        "id": "sahifa-50",
+        "title": {
+          "ar": "٥٠. دعاؤه في الرهبة",
+          "en": "50. In fear of God"
+        }
+      },
+      {
+        "id": "sahifa-51",
+        "title": {
+          "ar": "٥١. دعاؤه في التضرع والاستكانة",
+          "en": "51. In pleading and abasement"
+        }
+      },
+      {
+        "id": "sahifa-52",
+        "title": {
+          "ar": "٥٢. دعاؤه في الإلحاح على الله",
+          "en": "52. In imploring God"
+        }
+      },
+      {
+        "id": "sahifa-53",
+        "title": {
+          "ar": "٥٣. دعاؤه في التذلل",
+          "en": "53. In abasing himself before God"
+        }
+      },
+      {
+        "id": "sahifa-54",
+        "title": {
+          "ar": "٥٤. دعاؤه في استكشاف الهموم",
+          "en": "54. For the removal of worries"
+        }
+      },
+      {
+        "id": "sahifa-tasbih",
+        "title": {
+          "ar": "من تسبيحه",
+          "en": "One of his glorifications"
+        }
+      }
+    ]
+  }
+]

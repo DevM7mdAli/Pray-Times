@@ -1,0 +1,82 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-hujjat",
+  "lines": [
+    {
+      "ar": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+      "en": "In the Name of God, the All-Merciful, the Most Compassionate."
+    },
+    {
+      "ar": "اللّهُمّ كُنْ لِوَلِيّكَ الحُجّةِ ابْنِ الحَسَنِ",
+      "en": "O Allāh: (please) be for Your representative, al-Hujjah (the Proof), son of al-Hasan—"
+    },
+    {
+      "ar": "صَلَوَاتُكَ عَلَيْهِ وَعَلَى آبَائِهِ",
+      "en": "Your blessings be on him and on his forefathers"
+    },
+    {
+      "ar": "فِي هذِهِ السَّاعَةِ وَفي كُلّ سَاعَةٍ",
+      "en": "now and at all times"
+    },
+    {
+      "ar": "وَلِيّاً وَحَافِظاً",
+      "en": "(please, be his) friend and guardian"
+    },
+    {
+      "ar": "وَقَائِداً وَنَاصِراً",
+      "en": "And leader and helper"
+    },
+    {
+      "ar": "وَدَلِيلاً وَعَيْناً",
+      "en": "And guide and watcher"
+    },
+    {
+      "ar": "حَتَّى تُسْكِنَهُ أَرْضَكَ طَوْعاً",
+      "en": "So that You shall allow him to prevail on Your lands willingly"
+    },
+    {
+      "ar": "وَتُمَتّعَهُ فِيهَا طَوِيلاً.",
+      "en": "And You shall make him enjoy it for a long time."
+    }
+  ],
+  "recitations": [
+    {
+      "id": "732d5610-efb2-40e6-9fd7-6b7867029a74",
+      "reciter": {
+        "ar": "أبو ذر الحلواجي",
+        "en": "Abu Thar Al-Halawaji"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-hujjat_Abu-Thar-Al-Halawaji_64.mp3",
+      "starts": [
+        0,
+        17441,
+        29382,
+        38830,
+        50830,
+        57330,
+        63830,
+        70080,
+        76581
+      ]
+    },
+    {
+      "id": "d4cb3504-b596-4e88-9997-5c29d9c86a14",
+      "reciter": {
+        "ar": "علي فاني",
+        "en": "Ali Fani"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-hujjat_Ali-Fani_64.mp3",
+      "starts": [
+        0,
+        5470,
+        28719,
+        45971,
+        65470,
+        76470,
+        88722,
+        96971,
+        107969
+      ]
+    }
+  ]
+}

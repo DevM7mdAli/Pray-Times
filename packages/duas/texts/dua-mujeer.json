@@ -1,0 +1,1393 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-mujeer",
+  "lines": [
+    {
+      "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمٰنِ ٱلرَّحِيمِ",
+      "en": "In the name of Allah, the Beneficent, the Merciful"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا اللَّهُ",
+      "en": "Glory be to You. O Allah!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا رَحْمٰنُ",
+      "en": "Exalted are You. O Beneficent!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا رَحِيمُ",
+      "en": "Glory be to You. O Merciful!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا كَرِيمُ",
+      "en": "Exalted are You. O Generous!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مَلِكُ",
+      "en": "Glory be to You. O Sovereign!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَالِكُ",
+      "en": "Exalted are You. O Master!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا قُدُّوسُ",
+      "en": "Glory be to You. O Holy!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا سَلاَمُ",
+      "en": "Exalted are You. O Peace!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُؤْمِنُ",
+      "en": "Glory be to You. O Source of security!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُهَيْمِنُ",
+      "en": "Exalted are You. O Loving Protector!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا عَزِيزُ",
+      "en": "Glory be to You. O Glorious!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا جَبَّارُ",
+      "en": "Exalted are You. O Omnipotent!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُتَكَبِّرُ",
+      "en": "Glory be to You. O Proud!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُتَجَبِّرُ",
+      "en": "Exalted are You. O Dominant Helper!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا خَالِقُ",
+      "en": "Glory be to You. O Creator!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا بَارِئُ",
+      "en": "Exalted are You. O Maker!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُصَوِّرُ",
+      "en": "Glory be to You. O Fashioner!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُقَدِّرُ",
+      "en": "Exalted are You. O Pre-ordainer!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا هَادِي",
+      "en": "Glory be to You. O Guide!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا بَاقِي",
+      "en": "Exalted are You. O Ever-Living!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا وَهَّابُ",
+      "en": "Glory be to You. O Liberal!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا تَوَّابُ",
+      "en": "Exalted are You. O to Whom return all repentant!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا فَتَّاحُ",
+      "en": "Glory be to You. O Liberator!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُرْتَاحُ",
+      "en": "Exalted are You. O Comforter!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا سَيِّدِي",
+      "en": "Glory be to You. O Chief!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَوْلاَيَ",
+      "en": "Exalted are You. O Liege-Lord!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا قَرِيبُ",
+      "en": "Glory be to You. O Near!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا رَقِيبُ",
+      "en": "Exalted are You. O Preserver!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُبْدِئُ",
+      "en": "Glory be to You. O Originator!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُعِيدُ",
+      "en": "Exalted are You. O Resurrector!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا حَمِيدُ",
+      "en": "Glory be to You. O Praiseworthy!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَجِيدُ",
+      "en": "Exalted are You. O Glorified!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا قَدِيمُ",
+      "en": "Glory be to You. O Eternal!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا عَظِيمُ",
+      "en": "Exalted are You. O Mighty!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا غَفُورُ",
+      "en": "Glory be to You. O Very Forgiving!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا شَكُورُ",
+      "en": "Exalted are You. O Appreciator!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا شَاهِدُ",
+      "en": "Glory be to You. O Ever-present!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا شَهِيدُ",
+      "en": "Exalted are You. O Witness!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا حَنَّانُ",
+      "en": "Glory be to You. O Compassionate!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَنَّانُ",
+      "en": "Exalted are You. O Kind!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا بَاعِثُ",
+      "en": "Glory be to You. O Causer!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا وَارِثُ",
+      "en": "Exalted are You. O Lord-possessor!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُحْيِي",
+      "en": "Glory be to You. O Vivifying!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُمِيتُ",
+      "en": "Exalted are You. O Annihilator!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا شَفِيقُ",
+      "en": "Glory be to You. O Loving!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا رَفِيقُ",
+      "en": "Exalted are You. O Helping Friend!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا انِيسُ",
+      "en": "Glory be to You. O Companion!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُؤْنِسُ",
+      "en": "Exalted are You. O Familiar!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا جَلِيلُ",
+      "en": "Glory be to You. O Magnificent!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا جَمِيلُ",
+      "en": "Exalted are You. O Elegant!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا خَبِيرُ",
+      "en": "Glory be to You. O All-knowing!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا بَصِيرُ",
+      "en": "Exalted are You. O All-seeing!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا حَفِيُّ",
+      "en": "Glory be to You. O Benevolent!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَلِيُّ",
+      "en": "Exalted are You. O Possessor of fortune!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مَعْبُودُ",
+      "en": "Glory be to You. O Adored!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَوْجُودُ",
+      "en": "Exalted are You. O Ever-Existing!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا غَفَّارُ",
+      "en": "Glory be to You. O Forgiver!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا قَهَّارُ",
+      "en": "Exalted are You. O Subduer!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مَذْكُورُ",
+      "en": "Glory be to You. O Rememberable!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَشْكُورُ",
+      "en": "Exalted are You. O Thankworthy!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا جَوَادُ",
+      "en": "Glory be to You. O Liberal Bestower!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَعَاذُ",
+      "en": "Exalted are You. O Whom everything returns to!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا جَمَالُ",
+      "en": "Glory be to You. O Pure Beauty!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا جَلاَلُ",
+      "en": "Exalted are You. O Majesty!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا سَابِقُ",
+      "en": "Glory be to You. O Ever-foremost!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا رَازِقُ",
+      "en": "Exalted are You. O Giver of Livelihood!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا صَادِقُ",
+      "en": "Glory be to You. O Truthful!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا فَالِقُ",
+      "en": "Exalted are You. O Splitter!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا سَمِيعُ",
+      "en": "Glory be to You. O Hearer!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا سَرِيعُ",
+      "en": "Exalted are You. O Quick!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا رَفِيعُ",
+      "en": "Glory be to You. O Sublime!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا بَدِيعُ",
+      "en": "Exalted are You. O Original Inventor!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا فَعَّالُ",
+      "en": "Glory be to You. O Perpetrator!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُتَعَالٍ",
+      "en": "Exalted are You. O Most High!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا قَاضِي",
+      "en": "Glory be to You. O Judge!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا رَاضِي",
+      "en": "Exalted are You. O Consenting!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا قَاهِرُ",
+      "en": "Glory be to You. O Conqueror!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا طَاهِرُ",
+      "en": "Exalted are You. O Pure!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا عَالِمُ",
+      "en": "Glory be to You. O All-Knowing!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا حَاكِمُ",
+      "en": "Exalted are You. O Ruler!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا دَائِمُ",
+      "en": "Glory be to You. O Ever-Lasting!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا قَائِمُ",
+      "en": "Exalted are You. O Ever-enduring!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا عَاصِمُ",
+      "en": "Glory be to You. O Defended!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا قَاسِمُ",
+      "en": "Exalted are You. O Distributer!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا غَنِيُّ",
+      "en": "Glory be to You. O Independent!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُغْنِي",
+      "en": "Exalted are You. O Enricher!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا وَفِيُّ",
+      "en": "Glory be to You. O True to His word!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا قَوِيُّ",
+      "en": "Exalted are You. O Strong!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا كَافِي",
+      "en": "Glory be to You. O Self-sufficient!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا شَافِي",
+      "en": "Exalted are You. O Effective Restorer of health!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُقَدِّمُ",
+      "en": "Glory be to You. O Leader!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُؤَخِّرُ",
+      "en": "Exalted are You. O Conclusion!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا اوَّلُ",
+      "en": "Glory be to You. O First!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا آخِرُ",
+      "en": "Exalted are You. O Eternal Last!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا ظَاهِرُ",
+      "en": "Glory be to You. O Evident!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا بَاطِنُ",
+      "en": "Exalted are You. O Hidden!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا رَجَاءُ",
+      "en": "Glory be to You. O Hope!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُرْتَجَىٰ",
+      "en": "Exalted are You. O Who is invoked!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا ذَا ٱلْمَنِّ",
+      "en": "Glory be to You. O Lord of Favors!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا ذَا ٱلطَّوْلِ",
+      "en": "Exalted are You. O Lord of Bounties!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا حَيُّ",
+      "en": "Glory be to You. O Ever-Alive!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا قَيُّومُ",
+      "en": "Exalted are You. O Ever-Durable!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا وَاحِدُ",
+      "en": "Glory be to You. O One!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا احَدُ",
+      "en": "Exalted are You. O Unique!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا سَيِّدُ",
+      "en": "Glory be to You. O Chief!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا صَمَدُ",
+      "en": "Exalted are You. O Self-Subsisting!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا قَدِيرُ",
+      "en": "Glory be to You. O Able to do (Everything)!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا كَبِيرُ",
+      "en": "Exalted are You. O Great!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا وَالِي",
+      "en": "Glory be to You. O Governor!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا عَالِي",
+      "en": "Exalted are You. O Exalted!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا عَلِيُّ",
+      "en": "Glory be to You. O Most High!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا اعْلَىٰ",
+      "en": "Exalted are You. O Supreme!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا وَلِيُّ",
+      "en": "Glory be to You. O Friend!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَوْلَىٰ",
+      "en": "Exalted are You. O Master!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا ذَارِئُ",
+      "en": "Glory be to You. O Resolute!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا بَارِئُ",
+      "en": "Exalted are You. O Foremost Creator!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا خَافِضُ",
+      "en": "Glory be to You. O Mortifying!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا رَافِعُ",
+      "en": "Exalted are You. O Deliverer!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُقْسِطُ",
+      "en": "Glory be to You. O Who throws down!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا جَامِعُ",
+      "en": "Exalted are You. O Gatherer!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُعِزُّ",
+      "en": "Glory be to You. O Who does Honor!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُذِلُّ",
+      "en": "Exalted are You. O Subduer!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا حَافِظُ",
+      "en": "Glory be to You. O Guardian!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا حَفِيظُ",
+      "en": "Exalted are You. O Defending Administrator!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا قَادِرُ",
+      "en": "Glory be to You. O Capable Power!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُقْتَدِرُ",
+      "en": "Exalted are You. O Impenetrable!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا عَلِيمُ",
+      "en": "Glory be to You. O Wise!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا حَلِيمُ",
+      "en": "Exalted are You. O Forbearing!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا حَكَمُ",
+      "en": "Glory be to You. O Authority!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا حَكِيمُ",
+      "en": "Exalted are You. O All-wise!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُعْطِي",
+      "en": "Glory be to You. O Liberal Giver!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَانِعُ",
+      "en": "Exalted are You. O Preventer!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا ضَارُّ",
+      "en": "Glory be to You. O Who brings about distress!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا نَافِعُ",
+      "en": "Exalted are You. O Who allows gains!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُجِيبُ",
+      "en": "Glory be to You. O Who comes to help!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا حَسِيبُ",
+      "en": "Exalted are You. O Reckoner!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا عَادِلُ",
+      "en": "Glory be to You. O Just!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا فَاصِلُ",
+      "en": "Exalted are You. O Distinguisher!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا لَطِيفُ",
+      "en": "Glory be to You. O Subtle!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا شَرِيفُ",
+      "en": "Exalted are You. O Noble!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا رَبُّ",
+      "en": "Glory be to You. O Lord!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا حَقُّ",
+      "en": "Exalted are You. O Truth!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مَاجِدُ",
+      "en": "Glory be to You. O Splendid!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا وَاجِِدُ",
+      "en": "Exalted are You. O Author!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا عَفُوُّ",
+      "en": "Glory be to You. O Granter of amnesty!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُنْتَقِمُ",
+      "en": "Exalted are You. O Avenger!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا وَاسِعُ",
+      "en": "Glory be to You. O Bountiful!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُوَسِّعُ",
+      "en": "Exalted are You. O Plentiful!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا رَءُوفُ",
+      "en": "Glory be to You. O Clement!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا عَطُوفُ",
+      "en": "Exalted are You. O Affectionate!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا فَرْدُ",
+      "en": "Glory be to You. O Alone!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا وِتْرُ",
+      "en": "Exalted are You. O Single!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُقِيتُ",
+      "en": "Glory be to You. O Over-Seer!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُحِيطُ",
+      "en": "Exalted are You. O Who surrounds everything!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا وَكِيلُ",
+      "en": "Glory be to You. O Protecting Advocate!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا عَدْلُ",
+      "en": "Exalted are You. O Justice!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُبِينُ",
+      "en": "Glory be to You. O Manifest!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مَتِينُ",
+      "en": "Exalted are You. O Persevering!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا بَرُّ",
+      "en": "Glory be to You. O Benign!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا وَدُودُ",
+      "en": "Exalted are You. O Beloved One!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا رَشِيدُ",
+      "en": "Glory be to You. O Who guides on the right path!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُرْشِدُ",
+      "en": "Exalted are You. O Who leads on to the true path!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا نُورُ",
+      "en": "Glory be to You. O Light!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُنَوِّرُ",
+      "en": "Exalted are You. O Illuminator!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا نَصِيرُ",
+      "en": "Glory be to You. O Ally!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا نَاصِرُ",
+      "en": "Exalted are You. O Helper!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا صَبُورُ",
+      "en": "Glory be to You. O Patient!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا صَابِرُ",
+      "en": "Exalted are You. O Enduring!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُحْصِي",
+      "en": "Glory be to You. O Who takes away!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا مُنْشِئُ",
+      "en": "Exalted are You. O Who brings about!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا سُبْحَانُ",
+      "en": "Glory be to You. O Glorious!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا دَيَانُ",
+      "en": "Exalted are You. O Requiter!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا مُغِيثُ",
+      "en": "Glory be to You. O Who gives help!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا غِيَاثُ",
+      "en": "Exalted are You. O Who is called for help!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا فَاطِرُ",
+      "en": "Glory be to You. O Splitter!"
+    },
+    {
+      "ar": "تَعَالَيْتَ يَا حَاضِرُ",
+      "en": "Exalted are You. O Ever-Present!"
+    },
+    {
+      "ar": "اجِرْنَا مِنَ ٱلنَّارِ يَا مُجِيرُ",
+      "en": "Keep us safe from the everlasting fire O Giver of Refuge!"
+    },
+    {
+      "ar": "سُبْحَانَكَ يَا ذَٱ الْعِزِّ وَٱلْجَمَالِ",
+      "en": "Glory be to You. O Lord of Honor and Grace, invoked for blessings."
+    },
+    {
+      "ar": "تَبَارَكْتَ يَا ذَا ٱلْجَبَرُوتِ وَٱلْجَلاَلِ",
+      "en": "O Lord of Might and Majesty, Glory be to You."
+    },
+    {
+      "ar": "سُبْحَانَكَ لاَ إِلٰهَ إِلاَّ انْتَ",
+      "en": "There is no god but You."
+    },
+    {
+      "ar": "سُبْحَانَكَ إِنِّي كُنْتُ مِنَ ٱلظَّالِمِينَ",
+      "en": "“Glory be to You. Verily, I have been a wrongdoer.”"
+    },
+    {
+      "ar": "فَٱسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ ٱلغَمِّ",
+      "en": "“So We heard his prayer and saved him from the anguish"
+    },
+    {
+      "ar": "وَكَذٰلِكَ  نُنْجِي ٱلْمُؤْمِنِينَ",
+      "en": "Thus We save believers.”"
+    },
+    {
+      "ar": "وَصَلَّىٰ ٱللَّهُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ وَآلِهِ اجْمَعِينَ",
+      "en": "Blessings of Allah be on our chief, Muhammad and his Household, one and all."
+    },
+    {
+      "ar": "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَالَمِينَ",
+      "en": "(All) praise be to Allah the Lord of the worlds."
+    },
+    {
+      "ar": "وَحَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ",
+      "en": "Sufficient for us is Allah. He is the Best Protector."
+    },
+    {
+      "ar": "وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِٱللَّهِ ٱلْعَلِيِّ ٱلْعَظِيمِ",
+      "en": "There is no power and no might except (with) Allah, the High, the Great."
+    }
+  ],
+  "recitations": [
+    {
+      "id": "d0e53aab-cecb-4110-bb61-8bd48a8d01e8",
+      "reciter": {
+        "ar": "حسين غريب",
+        "en": "Hussein Ghareeb"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-mujeer_Hussein-Ghareeb_64.mp3",
+      "starts": [
+        0,
+        30489,
+        34740,
+        37489,
+        41989,
+        45489,
+        48740,
+        52489,
+        56240,
+        59240,
+        63240,
+        66739,
+        69990,
+        73491,
+        77240,
+        79990,
+        84241,
+        87989,
+        91990,
+        95489,
+        99739,
+        103240,
+        107740,
+        111490,
+        114490,
+        118491,
+        121991,
+        124990,
+        128990,
+        133740,
+        136991,
+        140990,
+        145990,
+        149241,
+        153490,
+        157240,
+        160240,
+        164491,
+        168489,
+        172240,
+        176490,
+        180239,
+        183240,
+        187490,
+        190740,
+        193739,
+        197991,
+        201240,
+        204240,
+        208240,
+        211239,
+        213991,
+        218239,
+        221739,
+        224740,
+        229490,
+        232989,
+        235741,
+        239990,
+        244990,
+        248240,
+        252239,
+        255740,
+        258240,
+        262490,
+        265990,
+        269240,
+        273241,
+        276490,
+        279491,
+        284240,
+        287740,
+        290990,
+        294990,
+        298492,
+        301740,
+        306241,
+        310490,
+        313990,
+        317990,
+        321740,
+        324492,
+        328740,
+        332240,
+        335740,
+        339991,
+        344240,
+        347740,
+        351991,
+        355741,
+        359490,
+        363741,
+        367990,
+        370740,
+        374991,
+        378742,
+        381991,
+        386740,
+        390741,
+        393740,
+        398240,
+        401992,
+        405240,
+        409750,
+        412999,
+        416749,
+        421001,
+        424501,
+        427749,
+        432500,
+        436250,
+        439500,
+        443750,
+        447749,
+        451250,
+        455751,
+        459750,
+        463000,
+        467499,
+        471249,
+        474251,
+        478250,
+        481749,
+        485250,
+        490000,
+        493501,
+        496750,
+        501000,
+        504750,
+        508000,
+        513001,
+        517250,
+        520500,
+        525501,
+        529750,
+        533501,
+        538249,
+        542000,
+        545001,
+        549500,
+        553250,
+        556500,
+        560501,
+        564002,
+        567500,
+        571750,
+        576250,
+        579500,
+        583499,
+        587250,
+        590500,
+        594500,
+        598001,
+        601001,
+        605500,
+        609001,
+        611999,
+        616000,
+        619750,
+        623001,
+        627000,
+        630500,
+        634000,
+        638001,
+        642001,
+        645001,
+        649501,
+        653250,
+        656500,
+        661001,
+        664500,
+        667501,
+        671750,
+        675250,
+        678250,
+        682502,
+        686252,
+        689001,
+        693001,
+        696500,
+        700001,
+        704251,
+        707751,
+        710500,
+        715000,
+        718751,
+        722250,
+        727001,
+        730501,
+        733501,
+        738000,
+        741750,
+        745001,
+        749500,
+        752751,
+        755501,
+        760251,
+        764251,
+        767500,
+        771750,
+        775001,
+        778000,
+        782251,
+        785502,
+        789000,
+        793750,
+        796250,
+        799251,
+        803500,
+        807000,
+        810251,
+        814500,
+        818252,
+        820501,
+        825250,
+        828750,
+        831751,
+        836001,
+        839750,
+        842751,
+        847500,
+        851000,
+        854251,
+        858751,
+        862501,
+        865750,
+        870253,
+        873252,
+        876002,
+        879752,
+        883001,
+        885751,
+        889752,
+        893751,
+        896501,
+        900750,
+        904002,
+        906750,
+        911251,
+        914001,
+        917252,
+        921250,
+        924500,
+        927501,
+        931750,
+        935250,
+        938751,
+        942500,
+        946250,
+        948751,
+        953000,
+        956251,
+        960250,
+        964250,
+        967252,
+        970252,
+        974251,
+        978001,
+        981251,
+        985751,
+        989251,
+        992000,
+        996500,
+        1000002,
+        1003001,
+        1007252,
+        1012001,
+        1017501,
+        1023001,
+        1029251,
+        1034501,
+        1038251,
+        1045250,
+        1049501,
+        1055001
+      ]
+    }
+  ]
+}

@@ -28,6 +28,7 @@ export function QuranPage() {
         {place ? (
           <SurahReader
             key={place.surah.number}
+            surahs={surahs}
             info={place.surah}
             startAyah={place.ayah}
             previous={surahs[place.surah.number - 2]}

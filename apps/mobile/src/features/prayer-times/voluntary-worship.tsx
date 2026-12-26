@@ -1,39 +1,17 @@
 import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
 import {
-  addDaysToLocalDate,
   duhaWindow,
-  formatGregorianDate,
   formatPrayerTime,
-  localDateFor,
   nightTimesFor,
   voluntaryFastsFor,
   type PrayerDay,
   type SupportedLocale,
 } from "@pray-times/core";
+import { DetailRow } from "@/components/detail-row";
 import { Text, View } from "@/components/primitives";
 import { Card } from "@/components/ui";
-
-function Row({ label, note, values }: { label: string; note?: string; values: string[] }) {
-  return (
-    <View
-      accessible
-      className="border-nur/10 flex-row items-center justify-between gap-4 border-t py-4"
-    >
-      <View className="flex-1 gap-0.5">
-        <Text className="text-nur font-bold">{label}</Text>
-        {note ? <Text className="text-11 text-muted">{note}</Text> : null}
-      </View>
-      <View className="items-end">
-        {values.map((value) => (
-          <Text className="text-muted" key={value}>
-            {value}
-          </Text>
-        ))}
-      </View>
-    </View>
-  );
-}
+import { useNearDate } from "@/lib/near-date";
 
 /** Duha, the night, and the fasts ahead. Either card is left out when it has nothing to say. */
 export function VoluntaryWorship({
@@ -57,13 +35,8 @@ export function VoluntaryWorship({
   );
   const fasts = useMemo(() => voluntaryFastsFor(upcomingDays, now), [now, upcomingDays]);
 
-  const today = localDateFor(day.city.timeZone, now);
   const time = (value: string) => formatPrayerTime(value, locale);
-  const date = (value: string) => {
-    if (value === today) return t("fastToday");
-    if (value === addDaysToLocalDate(today, 1)) return t("fastTomorrow");
-    return formatGregorianDate(value, locale, "short");
-  };
+  const date = useNearDate(day.city.timeZone, now, locale);
 
   return (
     <>
@@ -72,7 +45,7 @@ export function VoluntaryWorship({
           <Text className="text-22 text-nur font-bold">{t("nightTitle")}</Text>
           <View>
             {duha ? (
-              <Row
+              <DetailRow
                 label={t("duha")}
                 note={t("duhaNote")}
                 values={[`${time(duha.start)} – ${time(duha.end)}`]}
@@ -80,12 +53,12 @@ export function VoluntaryWorship({
             ) : null}
             {night ? (
               <>
-                <Row
+                <DetailRow
                   label={t("nightMiddle")}
                   note={t("nightMiddleNote")}
                   values={[time(night.middle)]}
                 />
-                <Row
+                <DetailRow
                   label={t("lastThird")}
                   note={t("lastThirdNote")}
                   values={[time(night.lastThird)]}
@@ -100,9 +73,11 @@ export function VoluntaryWorship({
         <Card className="gap-4">
           <Text className="text-22 text-nur font-bold">{t("fastsTitle")}</Text>
           <View>
-            {fasts.weekly ? <Row label={t("fastWeekly")} values={[date(fasts.weekly)]} /> : null}
+            {fasts.weekly ? (
+              <DetailRow label={t("fastWeekly")} values={[date(fasts.weekly)]} />
+            ) : null}
             {fasts.occasions.map(({ kind, from, to }) => (
-              <Row
+              <DetailRow
                 key={kind}
                 label={t(`fast.${kind}`)}
                 note={t(`fastNote.${kind}`)}

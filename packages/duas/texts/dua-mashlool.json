@@ -1,0 +1,1018 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-mashlool",
+  "lines": [
+    {
+      "ar": "اَللّـهُمَّ اِنّى اَسْأَلُكَ بِاسْمِكَ",
+      "en": "O God, I appeal to You with Your Name;"
+    },
+    {
+      "ar": "بِسْمِ اللهِ الرَّحْمنِ الرَّحيمِ",
+      "en": "the Name of God, Merciful, the Most Compassionate."
+    },
+    {
+      "ar": "يا ذَا الْجَلالِ وَالاِْكرامِ يا حَىُّ يا قَيّوُمُ يا حَىُّ",
+      "en": "O Lord of Majesty and Generosity; O Living; O Self-Subsisting, O Ever-living,"
+    },
+    {
+      "ar": "لا اِلـهَ اِلاّ اَنْتَ، يا هُوَ يا مَنْ لا يَعْلَمُ ما هُوَ",
+      "en": "there is no God but You. O You that are \"He\" of whom no one knoweth what \"He\" is,"
+    },
+    {
+      "ar": "وَلا كَيْفَ هُوَ وَلا حَيْثُ هُوَ اِلاّ هُوَ",
+      "en": "nor how \"He\" is, nor where \"He\" is, except \"He.\""
+    },
+    {
+      "ar": "يا ذَا المُلْكِ وَالْمَلَكوُتِ يا ذَا الْعِزَّةِ وَالْجَبَروُتِ",
+      "en": "O Lord of the Great Kingdom and Supremacy. O Lord of Honor and Omnipotence:"
+    },
+    {
+      "ar": "يا مَلِكُ يا قُدُّوسُ، يا سَلامُ يا مُؤْمِنُ",
+      "en": "O Sovereign Lord, O Holy One! O Peace; O Keeper of Faith;"
+    },
+    {
+      "ar": "يا مُهَيْمِنُ يا عَزيزُ يا جَبّارُ يا مُتَكَبِّرُ",
+      "en": "O Guardian; O Revered One; O Compeller; O Superb;"
+    },
+    {
+      "ar": "يا خالِقُ يا بارِئُ يا مصوّر يا مُفيدُ",
+      "en": "O Creator; O Maker of all things from nothing; O Artist; O Kind;"
+    },
+    {
+      "ar": "يا مُدَبِّرُ يا شَديدُ يا مُبْدِئُ يا مُعيدُ",
+      "en": "O Administrator; O Severe (in wrath); O Inventor; O Restorer;"
+    },
+    {
+      "ar": "يا مُبيدُ يا وَدُودُ يا مَحْمُودُ يا مَعْبوُدُ",
+      "en": "O Originator; O Most Loving; O Praised; O Adored;"
+    },
+    {
+      "ar": "يا بَعيدُ يا قَريبُ يا مجيب يا رقيب",
+      "en": "O You that are distant yet near; O Answerer of prayer; O Observer; O Reckoner;"
+    },
+    {
+      "ar": "يا حَسيبُ يا بَديعُ يا رَفيعُ يا منيعٌ",
+      "en": "O Innovator; O Exalted; O Unassailable; O Hearer;"
+    },
+    {
+      "ar": "يا سَميعُ يا عَليمُ يا حَليمُ يا كَريمُ",
+      "en": "O Knower; O Wise; O Bountiful;"
+    },
+    {
+      "ar": "يا حَكيمُ يا قَديمُ يا عَلِىُّ يا عَظيمُ",
+      "en": "O Forbearing; O Eternal; O Lofty; O Great;"
+    },
+    {
+      "ar": "يا حَنّانُ يا مَنّانُ يا دَيّانُ يا مُسْتَعانُ",
+      "en": "O most Compassionate; O Giver of all good; O most perfect Requiter of good and evil;"
+    },
+    {
+      "ar": "يا جَليلُ يا جَميلُ يا وَكيلُ يا كفَيلُ",
+      "en": "O You whose help is sought for; O Guide; O Magnanimous;"
+    },
+    {
+      "ar": "يا مُقيلُ يا مُنيلُ يا نَبيلُ يا دَليلُ",
+      "en": "O Commencer; O Giver of guidance;"
+    },
+    {
+      "ar": "يا هادى يا بادى يا اَوَّلُ يا اخِرُ",
+      "en": "O Giver of guidance; O Incomparable One; O First; O Last;"
+    },
+    {
+      "ar": "يا ظاهِرُ يا باطِنُ يا قآئِمُ يا دآئِمُ",
+      "en": "O Evident; O Hidden; O Established; O Everlasting;"
+    },
+    {
+      "ar": "يا عالِمُ يا حاكِمُ يا قاضى يا عادِلُ",
+      "en": "O Knowing; O Ruler; O Dispenser of justice; O Equitable;"
+    },
+    {
+      "ar": "يا فاصِلُ يا واصِلُ يا طاهِرُ يا مُطَهِّرُ",
+      "en": "O You Who separates and unites; O Pure; O Purifier;"
+    },
+    {
+      "ar": "يا قادِرُ يا مُقْتَدِرُ يا كَبيرُ يا مُتَكَبِّرُ",
+      "en": "O Powerful; O Almighty; O Great; O Magnificent."
+    },
+    {
+      "ar": "يا واحِدُ يا اَحَدُ يا صَمَدُ",
+      "en": "O One; O Matchless; O Eternal;"
+    },
+    {
+      "ar": "يا مَنْ لَمْ يَلِدْ وَلَمْ يوُلَدْ",
+      "en": "O Absolute; O You Who gives birth to no one and is born from no one;"
+    },
+    {
+      "ar": "وَلَمْ يَكُنْ لَهُ كُفُواً اَحَدٌ",
+      "en": "nor is there anyone equal to You, nor have You any spouse;"
+    },
+    {
+      "ar": "وَلَمْ يَكُنْ لَهُ صاحِبَةٌ",
+      "en": "nor any bearer of Your burden;"
+    },
+    {
+      "ar": "وَلا كانَ مَعَهُ وَزيرٌ",
+      "en": "nor any consultant to give You advice;"
+    },
+    {
+      "ar": "وَلاَ اتَّخَذَ مَعَهُ مُشيراً",
+      "en": "not do You need any supporter;"
+    },
+    {
+      "ar": "وَلاَ احْتاجَ اِلى ظَهير",
+      "en": "nor is there with You any other god;"
+    },
+    {
+      "ar": "وَلا كانَ مَعَهُ مِنْ اِلـه غَيْرُهُ",
+      "en": "There is no God but You,"
+    },
+    {
+      "ar": "لا اِلـهَ اِلاّ اَنْتَ",
+      "en": "and You are far exalted with great excellence"
+    },
+    {
+      "ar": "فَتَعالَيْتَ عَمّا يَقُولُ الظّالِمُونَ عُلُوّاً كَبيراً",
+      "en": "above all that which unjust people say concerning You"
+    },
+    {
+      "ar": "يا عَلِىُّ يا شامِخُ يا باذِخُ يا فَتّاحُ",
+      "en": "O High and Lofty; O most Glorious; O Opener;"
+    },
+    {
+      "ar": "يا نَفّاحُ يا مُرْتاحُ يا مُفَرِّجُ يا ناصِرُ",
+      "en": "O Diffuser of fragrance; O Tolerant; O Helper;"
+    },
+    {
+      "ar": "يا مُنْتَصِرُ يا مُدْرِكُ يا مُهْلِكُ يا مُنْتَقِمُ",
+      "en": "O Victorious; O Overtaker; O Destroyer; O Avenger;"
+    },
+    {
+      "ar": "يا باعِثُ يا وارِثُ يا طالِبُ يا غالِبُ",
+      "en": "O Resurrector; O Inheritor; O Seeker; O Conquerer;"
+    },
+    {
+      "ar": "يا مَنْ لا يَفُوتُهُ هارِبٌ",
+      "en": "O You from Whom no fugitive can escape;"
+    },
+    {
+      "ar": "يا تَوّابُ يا اَوّابُ يا وَهّابُ يا مُسَبِّبَ الاَْسْبابِ",
+      "en": "O Acceptor of repentance; O Ever-forgiving; O Great Bestower; O Causer of all causes;"
+    },
+    {
+      "ar": "يا مُفَتِّحَ الاَْبْوابِ يا مَنْ حَيْثُ ما دُعِىَ اَجابَ",
+      "en": "O Opener of doors (of relief and salvation); O You Who answers whenever You are invoked;"
+    },
+    {
+      "ar": "يا طَهُورُ يا شَكُورُ يا عَفُوُّ يا غَفُورُ",
+      "en": "O Purifier; O Giver of manifold rewards; O Excuser; O Pardoner;"
+    },
+    {
+      "ar": "يا نُورَ النُّورِ يا مُدَبِّرَ الاُْموُرِ",
+      "en": "O Light of all lights; O Director of all affairs;"
+    },
+    {
+      "ar": "يا لَطيفُ يا خَبيرُ يا مُجيرُ يا مُنيرُ",
+      "en": "O Ever Blissful; O All-Aware; O Protector; O Luminous;"
+    },
+    {
+      "ar": "يا بَصيرُ يا كَبيرُ يا وِتْرُ يا فَرْدُ",
+      "en": "O Seer; O Supporter; O Great; O Alone One; O Unique;"
+    },
+    {
+      "ar": "يا اَبَدُ يا سَنَدُ يا صَمَدُ",
+      "en": "O Everlasting; O Upholder; O Eternal and Absolute;"
+    },
+    {
+      "ar": "يا كافى يا شافى يا وافى يا مُعافى",
+      "en": "O Sufficer; O Healer; O Fulfiller of promises; O Deliverer;"
+    },
+    {
+      "ar": "يا مُحْسِنُ يا مُجْمِلُ يا مُنْعِمُ يا مُفْضِلُ",
+      "en": "O Benefactor; O Beautifier; O Bestower of grace; O Grantor of favors;"
+    },
+    {
+      "ar": "يا مُتَكَرِّمُ يا مُتَفَرِّدُ، يا مَنْ عَلا فَقَهَرَ",
+      "en": "O Gracious; O One without an equal; O You Who, being Exalted, overwhelm (all);"
+    },
+    {
+      "ar": "يا مَنْ مَلَكَ فَقَدَرَ، يا مَنْ بَطَنَ فَخَبَرَ",
+      "en": "O You Who, being Master of all, have absolute power; O You, Who being hidden are well informed;"
+    },
+    {
+      "ar": "يا مَنْ عُبِدَ فَشَكَرَ، يا مَنْ عُصِىَ فَغَفَرَ",
+      "en": "O You Who, being disobeyed, forgives;"
+    },
+    {
+      "ar": "يا مَنْ لا يَحْويهِ الْفِكَرُ وَلا يُدْرِكُهُ بَصَرٌ",
+      "en": "O You Whom no thought can fully comprehend;"
+    },
+    {
+      "ar": "وَلا يَخْفى عَلَيْهِ اَثَرٌ، يا رازِقَ الْبَشَرِ يا مُقَدِّرَ كُلِّ قَدَر",
+      "en": "nor sight perceive, nor from Whom any impression is hidden, O Nourisher of Humanity; O Ordainer of every destiny;"
+    },
+    {
+      "ar": "يا عالِىَ الْمَكانِ يا شَديدَ الاَْرْكانِ",
+      "en": "O You of Exalted position; O You Formidable in Your foundations;"
+    },
+    {
+      "ar": "يا مُبَدِّلَ الزَّمانِ يا قابِلَ الْقُرْبانِ",
+      "en": "O Changer of times; O Acceptor of sacrifice;"
+    },
+    {
+      "ar": "يا ذَا الْمَنِّ وَالاِْحْسانِ يا ذَا الْعِزَّةِ وَالسُّلْطانِ",
+      "en": "O You, Who are full of favors and gifts; O Lord of honor and supremacy;"
+    },
+    {
+      "ar": "يا رَحيمُ يا مَنْ هُوَ كُلِّ يَوُم فى شَاْن",
+      "en": "O All Merciful; O Most Compassionate; O You that has each day a distinctive Glory,"
+    },
+    {
+      "ar": "يا مَنْ لا يَشْغَلُهُ شَاْنٌ عَنْ شَاْن",
+      "en": "while no aspect of Your Glory is erased by the prominence of another aspect;"
+    },
+    {
+      "ar": "يا عَظيمَ الشَّأنِ يا مَنْ هُوَ بِكُلِّ مَكان",
+      "en": "O You that are present in every place;"
+    },
+    {
+      "ar": "يا سامِعَ الاَْصْواتِ يا مُجيبَ الدَّعَواتِ",
+      "en": "O Hearer of all voices; O Answerer of (all) prayers;"
+    },
+    {
+      "ar": "يا مُنْجِحَ الطَّلِباتِ يا قاضِىَ الْحاجاتِ",
+      "en": "O Giver of success in all requirements; O Fulfiller of all needs;"
+    },
+    {
+      "ar": "يا مُنْزِلَ الْبَرَكاتِ يا راحِمَ الْعَبَراتِ",
+      "en": "O Bestower of blessings; O You Who takes pity on our tears;"
+    },
+    {
+      "ar": "يا مُقيلَ الْعَثَراتِ يا كاشِفَ الْكُرُباتِ",
+      "en": "O You Who raises (us) from pitfalls; O You Who relieves agonies;"
+    },
+    {
+      "ar": "يا وَلِىَّ الْحَسَناتِ يا رافِعَ الدَّرَجاتِ",
+      "en": "O You Who are the Cherisher of good deeds, O You that raises people in rank and status;"
+    },
+    {
+      "ar": "يا مُؤْتِىَ السُّؤْلاتِ يا مُحْيِىَ الاَْمْواتِ",
+      "en": "O You Who agrees to requests; O You Who brings the dead to life;"
+    },
+    {
+      "ar": "يا جامِعَ الشَّتاتِ يا مُطَّلِعاً عَلَى النِّيّاتِ",
+      "en": "O You Who gathereth together that which is scattered; O You Who are informed of all intentions;"
+    },
+    {
+      "ar": "يا رادَّ ما قَدْ فاتَ يا مَنْ لا تَشْتَبِهُ عَلَيْهِ الاَْصْواتُ",
+      "en": "Who restores that which has been lost; O You that are not confused by a multiplicity of voices;"
+    },
+    {
+      "ar": "يا مَنْ لا تُضْجِرُهُ الْمَسْأَلاتُ وَلا تَغْشاهُ الظُّلُماتُ",
+      "en": "O You Who are not harassed by a multitude of petitions; and Whom no darkness can hide or cover;"
+    },
+    {
+      "ar": "يا نُورَ الاَْرْضِ والسِّماواتِ",
+      "en": "O Light of heaven and earth;"
+    },
+    {
+      "ar": "يا سابِغَ النِّعَمِ يا دافِعَ النِّقَمِ",
+      "en": "O Perfector of blessings; O Averter of calamities;"
+    },
+    {
+      "ar": "يا بارِئَ النَّسَمِ يا جامِعَ الاُْمَمِ",
+      "en": "O Producer of zephyrs and gentle winds; O Gatherer of nations;"
+    },
+    {
+      "ar": "يا شافِىَ السَّقَمِ يا خالِقَ النُّورِ وَالظُّلَمِ",
+      "en": "O Healer of disease; O Creator of light and darkness;"
+    },
+    {
+      "ar": "يا ذَا الْجُودِ وَالْكَرَمِ يا مَنْ لا يَطَأُ عَرْشَهٌ قَدَمٌ",
+      "en": "O Lord of generosity and giving; O You (on) whose throne no one can set foot!"
+    },
+    {
+      "ar": "يا اَجْوَدَ الاَْجْوَدينَ يا اَكْرَمَ الاَْكْرَمينَ",
+      "en": "O You are more generous than the most generous; O You are more giving than the most giving;"
+    },
+    {
+      "ar": "يا اَسْمَعَ السّامِعينَ يا اَبْصَرَ النّاظِرينَ",
+      "en": "O You are more keen of hearing than the most keen of hearing; O You are more keen of vision than the most perceiving;"
+    },
+    {
+      "ar": "يا جارَ الْمُسْتَجيرينَ يا اَمانَ الْخائِفينَ",
+      "en": "O Protecting neighbor of those that seek Your closeness;"
+    },
+    {
+      "ar": "يا ظَهْرَ اللاّجينَ يا وَلِىَّ الْمُؤْمِنينَ",
+      "en": "O Refuge of the fearful; O Patron of the faithful;"
+    },
+    {
+      "ar": "يا غِياثَ الْمُسْتَغيثينَ يا غايَةَ الطّالِبينَ",
+      "en": "O Helper of those that seek Your help; O ultimate Goal of those that aspire;"
+    },
+    {
+      "ar": "يا صاحِبَ كُلِّ غَريب يا مُؤنِسَ كُلِ وَحيد",
+      "en": "O Companion of all strangers; O Friend of all the lonely ones;"
+    },
+    {
+      "ar": "يا مَلْجَاَ كُلِّ طَريد يا مَاْوى كُلِّ شَريد",
+      "en": "O Refuge of all outcasts; O Retreat of all persecuted ones;"
+    },
+    {
+      "ar": "يا حافِظَ كُلِّ ضآلَّة، يا راحِمَ الشَّيْخِ الْكَبيرِ",
+      "en": "O Guardian of all those who stray; O You Who takes pity on the aged and decrepit;"
+    },
+    {
+      "ar": "يا رازِقَ الّطِفْلِ الصَّغيرِ يا جابِرَ الْعَظْمِ الْكَسيرِ",
+      "en": "O You Who nourishes the little baby; O You Who joins together broken ones;"
+    },
+    {
+      "ar": "يا فاكَّ كُلِّ اَسير، يا مُغْنِىَ الْبآئِسِ الْفَقيرِ",
+      "en": "O Liberator of all prisoners; O Enricher of the miserable poor;"
+    },
+    {
+      "ar": "يا عِصْمَةَ الْخائِفِ الْمُسْتَجيرِ، يا مَنْ لَهُ التَّدْبيرُ وَالتَّقْديرُ",
+      "en": "O Protector of the frightened refugees; O You for Whom alone are both destiny and determination;"
+    },
+    {
+      "ar": "يا مِنَ الْعَسيرُ عَلَيْهِ سَهْلٌ يَسيرٌ، يا مَنْ لا يَحْتاجُ اِلى تَفْسير",
+      "en": "O You for Whom all difficult things are simple and easy; O You Who does not need any explanation;"
+    },
+    {
+      "ar": "يا مَنْ هُوَ عَلى كُلِّ شْيء قَديرُ",
+      "en": "O You Who are Mighty over all things;"
+    },
+    {
+      "ar": "يا مَنْ هُوَ بِكُلِّ شَْيء خَبيرٌ",
+      "en": "O You Who are Knower of all things;"
+    },
+    {
+      "ar": "يا مَنْ هُوَ بِكُلِّ شَْيء بَصيرٌ",
+      "en": "O You Who see all things."
+    },
+    {
+      "ar": "يا مُرْسِلَ الرِّياحِ يا فالِقَ الاِْصْباحِ",
+      "en": "O You Who makes breezes blow; O You Who breaks open the dawn;"
+    },
+    {
+      "ar": "يا باعِثَ الاَْرْواحِ يا ذَا الْجُودِ وَالسَّماحِ",
+      "en": "O Reviver of spirits; O Lord of Generosity and Mildness;"
+    },
+    {
+      "ar": "يا مَنْ بِيَدِهِ كُلُّ مِفْتاح",
+      "en": "O You in Whose hands are all keys;"
+    },
+    {
+      "ar": "يا سامِعَ كُلِّ صَوْت يا سابِقَ كُلِّ فَوْت",
+      "en": "O Hearer of all voices; O You Who are earlier in time than all that have passed away;"
+    },
+    {
+      "ar": "يا مُحْيِىَ كُلِّ نَفْس بَعْدَ المَوْتِ",
+      "en": "O Giver of life to every soul after death;"
+    },
+    {
+      "ar": "يا عُدَّتى فى شِدَّتى يا حافِظىِ فى غُرْبَتى",
+      "en": "O my Means of defense in confronting hardships; O my Guardian in strange lands;"
+    },
+    {
+      "ar": "يا مُؤنِسى فى وَحْدَتى يا وَلِيّى فى نِعْمَتى",
+      "en": "O my Friend in my loneliness; O my Master in my bliss;"
+    },
+    {
+      "ar": "يا كَهْفى حينَ تُعْيينِى الْمَذاهِبُ",
+      "en": "O my Refuge at the time when the journey tires me out;"
+    },
+    {
+      "ar": "وَتُسَلِّمُنىِ الاَْقارِبُ وَيَخْذُلُنى كُلُّ صاحِب",
+      "en": "and my relatives hand me over to my foes and all my comrades abandon me;"
+    },
+    {
+      "ar": "يا عِمادَ مَنْ لا عِمادَ لَهُ، يا سَنَدَ مَنْ لا سَنَدَ لَهُ",
+      "en": "O Supporter of those who have no support; O Guarantor of those who have no guarantee;"
+    },
+    {
+      "ar": "يا ذُخْرَ مَنْ لا ذُخْرَ لَهُ، يا حِرْزَ مَنْ لا حِرْزَ لَهُ",
+      "en": "O Wealth of those who have no wealth; O Means of those who have no strength;"
+    },
+    {
+      "ar": "يا كَهْفَ مَنْ لا كَهْفَ لَهُ، يا كَنْزَ مَنْ لا كَنْزَ لَهُ",
+      "en": "O Refuge of those who have no refuge; O Treasure of those who have no treasure;"
+    },
+    {
+      "ar": "يا رُكُنَ مَنْ لا رُكْنَ لَهُ، يا غِياثَ مَنْ لا غِياثَ لَهُ",
+      "en": "O Helper of those who have no helper;"
+    },
+    {
+      "ar": "يا جارَ مَنْ لا جارَ لَهُ، يا جارِىَ اللَّصيقَ",
+      "en": "O Neighbor of those who have no neighbor; O my Neighbor Who is nearby;"
+    },
+    {
+      "ar": "يا رُكْنِىَ الَْوثيقَ، يا اِلـهى بِالتَّحْقيقِ",
+      "en": "O my Support that is firm; O my God, Who is worshipped through definite knowledge;"
+    },
+    {
+      "ar": "يا رَبَّ الْبَيْتِ الْعَتيقِ، يا شَفيقُ يا رَفيقُ",
+      "en": "O lord of the Ancient House (the Ka'ba); O You Who are full of love and kindness; O nearest Friend;"
+    },
+    {
+      "ar": "فُكَّنى مِنْ حَلَقِ الْمَضيقِ",
+      "en": "Liberate me from the choking bonds;"
+    },
+    {
+      "ar": "وَاصْرِفْ عَنّى كُلَّ هَمٍّ وَغَمٍّ وَ ضيق",
+      "en": "Remove from me all sorrow, suffering and grief;"
+    },
+    {
+      "ar": "وَاكْفِنى شَرَّ ما لا اُطيقُ",
+      "en": "Protect me from the evil that I am unable to bear;"
+    },
+    {
+      "ar": "وَاَعِنّى عَلى ما اُطيقُ",
+      "en": "and help me in that which I am unable to do."
+    },
+    {
+      "ar": "يا رآدَّ يُوسُفَ عَلى يَعْقُوبَ",
+      "en": "O You Who did restore Joseph unto Jacob;"
+    },
+    {
+      "ar": "يا كاشِفَ ضُرِّ اَيُّوبَ، يا غافِرَ ذَنْبِ داوُدَ",
+      "en": "O You Who did cure Job of his malady; O You Who did forgive the fault of David;"
+    },
+    {
+      "ar": "يا رافِعَ عيسَى بْنِ مَرْيَمَ وَ مُنْجِيَهُ مِنْ اَيْدِى الْيَهوُدِ",
+      "en": "O You Who did lift up Jesus and save him from the clutches of his enemies;"
+    },
+    {
+      "ar": "يا مُجيبَ نِدآءِ يُونٌسَ فِى الظُّلُماتِ",
+      "en": "O You Who did answer the prayer of Jonah from the darkness;"
+    },
+    {
+      "ar": "يا مُصْطَفِىَ مُوسى بِالْكَلِماتِ",
+      "en": "O You Who chose Moses through Your inspired words;"
+    },
+    {
+      "ar": "يا مَنْ غَفَرَ لاِدَمَ خَطيـئَتَهُ وَرَفَعَ اِدْريسَ مَكاناً عَلِيّاً بِرَحْمَتِهِ",
+      "en": "O You Who forgave the omission of Adam and lifted up Enoch to an exalted position by Your mercy;"
+    },
+    {
+      "ar": "يا مَنْ نَجّى نُوحاً مِنَ الْغَرَقِ",
+      "en": "O You Who saved Noah from drowning;"
+    },
+    {
+      "ar": "يا مَنْ اَهْلَكَ عاداً الاْوُلى وَثَمُودَ فَما اَبْقى وَقَوْمَ نوُح",
+      "en": "O You Who destroyed the former tribe of Ad and then Thamud, so that none of their commerce remained, and destroyed the people of Noah in the past;"
+    },
+    {
+      "ar": "مِنْ قَبْلُ اِنَّهُمْ كانُوا هُمْ اَظْلَمَ وَاَطْغى",
+      "en": "for truly they were the most unjust and most rebellious;"
+    },
+    {
+      "ar": "وَالْمُؤْتَفِكَةَ اَهْوى",
+      "en": "overturned the ruined and deserted towns;"
+    },
+    {
+      "ar": "يا مَنْ دَمَّرَ عَلى قَوْمِ لوُط وَدَمْدَمَ عَلى قَوْمِ شُعَيْب",
+      "en": "O You Who destroyed the people of Lot; and annihilated the people of Sho'aib;"
+    },
+    {
+      "ar": "يا مَنِ اتَّخَذَ اِبْراهيمَ خَليلاً",
+      "en": "O You Who chose Abraham as a friend;"
+    },
+    {
+      "ar": "يا مَنِ اتَّخَذَ مُوسى كَليماً",
+      "en": "O You Who chose Moses as one spoken to;"
+    },
+    {
+      "ar": "وَاتَّخَذَ مُحَمَّداً صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَعَلَيْهِمْ اَجْمَعينَ حَبيباً",
+      "en": "and chose Muhammed (Your blessings be upon him and his Descendants) as Your Beloved;"
+    },
+    {
+      "ar": "يا مُؤْتِىَ لُقْمانَ الْحِكْمَةَ وَالْواهِبَ لِسُلَيْمانَ مُلْكاً لا يَنْبَغى لاَِحَد مِنْ بَعْدِهِ",
+      "en": "O You Who gave Luqman wisdom; and gave Sulaiman a kingdom the like of which shall not be merited by anyone after him;"
+    },
+    {
+      "ar": "يا مَنْ نَصَرَ ذَا الْقَرْنَيْنِ عَلَى الْمُلُوكِ الْجَبابِرَةِ",
+      "en": "O You Who gave help to the two-horned one against the mighty tyrants;"
+    },
+    {
+      "ar": "يا مَنْ اَعْطَى الْخِضْرَ الْحَيوةَ",
+      "en": "O You Who gave grant unto Khidr immortality;"
+    },
+    {
+      "ar": "وَرَدَّ لِيٌوشَعَ بْنِ نوُن الشَّمْسَ بَعْدَ",
+      "en": "and brought back for Joshua, the son of Nun, the sun after it had set;"
+    },
+    {
+      "ar": "يا مَنْ رَبَطَ عَلى قَلْبِ اُمِّ مُوسى",
+      "en": "O You Who comforted the heart of the mother of Moses;"
+    },
+    {
+      "ar": "وَاَحْصَنَ فَرْجَ مَرْيَمَ ابْنَتِ عِمْرانَ",
+      "en": "and protected the chastity of Mary, the daughter of 'Imran;"
+    },
+    {
+      "ar": "يا مَنْ حَصَّنَ يَحْيَى بْنَ زَكَرِيّا",
+      "en": "O You Who strengthened John, the Son of Zechariah, against sin;"
+    },
+    {
+      "ar": "مِنَ الذَّنْبِ وَسَكَّنَ عَنْ مُوسَى الْغَضَبَ",
+      "en": "and lessened anger for Moses;"
+    },
+    {
+      "ar": "يا مَنْ بَشَّرَ زَكَرِيّا بِيَحْيى",
+      "en": "O You Who gave glad tidings of (the Birth of) John to Zechariah;"
+    },
+    {
+      "ar": "يا مَنْ فَدا اِسْماعيلَ مِنَ الذَّبْحِ بِذِبْح عَظيم",
+      "en": "O You Who saved Ishmael from slaughter by substituting for him the Great Sacrifice;"
+    },
+    {
+      "ar": "يا مَنْ قَبِلَ قُرْبانَ هابيلَ وَجَعَلَ اللَّعْنَةَ عَلى قابيلَ",
+      "en": "O You Who accepted the offering of Abel and placed the curse on Cain."
+    },
+    {
+      "ar": "يا هازِمَ الاَْحْزابِ لُِمحَمَّد صَلَّى اللهُ عَلَيْهِ وَآلِهِ",
+      "en": "O Subduer of the alien hordes for Muhammad - the blessings of God be upon him and his Descendants -"
+    },
+    {
+      "ar": "صَلِّ عَلى مُحَمَّد وَآلِ مُحَمَّدِ",
+      "en": "give Your blessings to Muhammad and his Descendants,"
+    },
+    {
+      "ar": "وَ عَلى جَميعِ الْمُرْسَلينَ وَمَلائِكَتِكَ الْمُقَرَّبينَ",
+      "en": "and to all Your Messengers and to the Angels that are near You,"
+    },
+    {
+      "ar": "وَاَهْلِ طاعَتِكَ اَجْمَعينَ",
+      "en": "and to all of Your obedient servants."
+    },
+    {
+      "ar": "وَاَسْأَلُكَ بِكُلِّ مَسْأَلَة سَأَلَكَ بِها اَحَدٌ مِمَّنْ رَضيتَ عَنْهُ",
+      "en": "And I beg of You all the requests which anyone has begged of You, with whom You have been pleased,"
+    },
+    {
+      "ar": "فَحَتَمْتَ لَهُ عَلَى الاِْجابَةِ",
+      "en": "and unto whom You have assured the granting;"
+    },
+    {
+      "ar": "يا اَللهُ يا اَللهُ يا اَللهُ",
+      "en": "O God, O God, O God,"
+    },
+    {
+      "ar": "يا رَحْمنُ يا رَحمنُ يا رَحْمنُ",
+      "en": "O Most Merciful, O Most Merciful, O Most Merciful, O Most Merciful;"
+    },
+    {
+      "ar": "يا رَحيمُ يا رَحيمُ  يا رَحيمُ",
+      "en": "O Most Kind, O Most Kind, O Most Kind, O Most Kind;"
+    },
+    {
+      "ar": "يا ذَا الْجَلالِ وَالاِْكُرامِ يا ذَا الْجَلالِ وَ الاِْكْرامِ يا ذَا الْجَلالِ وَالاِْكْرامِ",
+      "en": "O Lord of Majesty and Grace, O Lord of Majesty and Grace, O Lord of Majesty and Grace;"
+    },
+    {
+      "ar": "بِهِ بِهِ بِهِ بِهِ بِهِ بِهِ  بِهِ اَسْأَلُكَ بِكُلِّ اسْم سَمَّيْتَ بِهِ نَفْسَكَ",
+      "en": "You, Through You, Through You, Through You, Through You, Through You, Through You I appeal to You with the help of all the Names whereby You have named Yourself,"
+    },
+    {
+      "ar": "اَوْ اَنْزَلْتَهُ فى شَْيء مِنْ كُتُبِكَ",
+      "en": "or which You have sent down in any of Your inspired Scriptures,"
+    },
+    {
+      "ar": "اَوِ اسْتَأثَرْتَ بِهِ فِى عِلْمِ الْغَيْبِ عِنْدَكَ",
+      "en": "or Which You have inscribed in Your knowledge of the unknown;"
+    },
+    {
+      "ar": "وَبِمَعاقِدِ الْعِزِّ مِنْ عَرْشِكَ",
+      "en": "and (I appeal to You) in the name of the honored and exalted positions of Your Throne,"
+    },
+    {
+      "ar": "وَبِمُنْتَهَى الرَّحْمَةِ مِنْ كِتابِكَ",
+      "en": "and in the name of the utmost extent of Your Mercy as expressed in Your Book (the Quran),"
+    },
+    {
+      "ar": "وَبِما لَوْ اَنَّ ما فِى الاَْرْضِ مِنْ شَجَرَة اَقْلامٌ وَالْبَحْرُ يَمُدُّهُ",
+      "en": "and in the name of that which \"If all the trees on earth were to become pens and all the seven seas ink,"
+    },
+    {
+      "ar": "مِنْ بَعْدِهِ سَبْعَةُ اَبْحُر ما نَفِدَتْ كَلِماتُ اللهِ",
+      "en": "the Words of God could not be fully written down.\""
+    },
+    {
+      "ar": "اِنَّ اللهَ عَزيزٌ حَكيمٌ",
+      "en": "Truly God is the Honored, the Wise;"
+    },
+    {
+      "ar": "وَ اَسْأَلُكَ بِاَسْمآئِكَ الْحُسْنَى",
+      "en": "And I appeal to You with the help of Your Beautiful Names"
+    },
+    {
+      "ar": "الَّتى نَعَتَّها فى كِتابِكَ فَقُلْتَ",
+      "en": "which You have praised in Your Book, saying:"
+    },
+    {
+      "ar": "وَللهِ الاَْسْمآءُ الْحُسْنى فَادْعوُهُ بِها",
+      "en": "To God belong the beautiful names -- so (all of) you, call Him by Them;"
+    },
+    {
+      "ar": "وَقُلْتَ اُدْعُونى اَسْتَجِبْ لَكُمْ",
+      "en": "And You have said \"Call to Me and I shall answer you;"
+    },
+    {
+      "ar": "وَقُلْتَ وَاِذا سَأَلَكَ عِبادى عَنّى",
+      "en": "and You have said, \"And when My servants ask something of Me,"
+    },
+    {
+      "ar": "فَانّى قَريبٌ اُجيبُ دَعْوَةَ الدّاعِ اِذا دَعانِ",
+      "en": "see, I am near, and I grant the prayer of the supplicant when he asks anything of Me, so pray to Me and believe in Me, that you may become perfect;\""
+    },
+    {
+      "ar": "وَقُلْتَ يا عِبادِىَ الّذَينَ اَسْرَفوُا عَلى اَنْفُسِهِمْ",
+      "en": "And You have said, \"O My servants who have wronged yourselves,"
+    },
+    {
+      "ar": "لا تَقْظَوُا مِنْ رَحْمَةِ اللهِ اِنَّ اللهَ يَغْفِرُ الذُّنُوبَ جَميعاً",
+      "en": "despair not of the Mercy of God; truly God forgives all sins;"
+    },
+    {
+      "ar": "اِنَّهُ هُوَ الْغَفُورُ الرَّحيمُ",
+      "en": "truly He is the Forgiving, the Merciful.\""
+    },
+    {
+      "ar": "وَاَنَا اَسْاَلُكَ يا اِلـهى وَاَدْعُوكَ يا رَبِّ وَاَرْجُوكَ",
+      "en": "Therefore, I pray to You, My God, and I ask You, My Cherisher and Sustainer,"
+    },
+    {
+      "ar": "يا سَيِّدى وَاَطْمَعُ فى اِجابَتى يا مَوْلاىَ كَما وَعَدْتَنى",
+      "en": "and I hope from You, my Chief, and I crave Your acceptance of my prayer, O my Protector, even as You have promised me,"
+    },
+    {
+      "ar": "وَقَدْ دَعَوْتُكَ كَما اَمَرْتَنى فَافْعَلْ بى ما",
+      "en": "and I call upon You even as You have commanded me --"
+    },
+    {
+      "ar": "اَنْتَ اَهْلُهُ يا كَريمُ",
+      "en": "So, do me what pleases You, O Generous One!"
+    },
+    {
+      "ar": "وَالْحَمْدُ للهِِ رَبِّ الْعالَمينَ",
+      "en": "And all Praise be to God, the Cherisher and Sustainer of the worlds,"
+    },
+    {
+      "ar": "وَصَلَّى اللهُ عَلى مُحَمَّد وَآلِهِ اَجْمَعينَ",
+      "en": "and the blessings of God be upon Muhammad and all His Holy Descendants."
+    }
+  ],
+  "recitations": [
+    {
+      "id": "96c6607c-a54d-455f-9a1d-ef95c0181e01",
+      "reciter": {
+        "ar": "أسامة العطار",
+        "en": "Usama Al Attar"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-Mashlool_Usama-Al-Attar_64.mp3",
+      "starts": [
+        0,
+        21421,
+        26826,
+        34638,
+        41984,
+        49768,
+        56605,
+        63697,
+        69752,
+        76727,
+        84417,
+        92780,
+        99661,
+        106223,
+        112510,
+        119047,
+        125894,
+        132993,
+        139835,
+        148126,
+        158200,
+        165907,
+        174482,
+        183299,
+        188856,
+        192552,
+        196753,
+        200613,
+        204134,
+        208230,
+        211806,
+        216602,
+        221943,
+        231603,
+        240168,
+        248413,
+        256552,
+        262995,
+        267624,
+        278541,
+        287907,
+        295512,
+        301944,
+        308765,
+        318114,
+        323704,
+        331526,
+        338194,
+        344361,
+        350262,
+        356146,
+        362962,
+        372801,
+        381118,
+        387932,
+        395399,
+        405186,
+        409985,
+        417443,
+        425041,
+        432339,
+        440168,
+        448744,
+        455346,
+        462298,
+        469181,
+        479490,
+        486536,
+        493916,
+        498775,
+        503956,
+        510707,
+        517603,
+        524280,
+        531048,
+        540839,
+        548252,
+        563222,
+        571091,
+        579278,
+        586876,
+        593813,
+        604168,
+        613693,
+        622402,
+        627454,
+        631098,
+        637933,
+        642525,
+        648120,
+        651736,
+        657576,
+        662455,
+        671320,
+        679288,
+        683382,
+        689693,
+        699634,
+        707312,
+        717139,
+        725459,
+        734352,
+        743296,
+        750843,
+        754747,
+        760561,
+        764674,
+        771257,
+        778358,
+        785894,
+        793559,
+        800405,
+        806471,
+        816785,
+        819697,
+        828790,
+        835377,
+        838942,
+        846251,
+        850309,
+        854326,
+        864798,
+        875222,
+        881175,
+        887585,
+        893287,
+        897956,
+        902983,
+        907439,
+        911989,
+        915616,
+        921020,
+        927821,
+        935241,
+        941052,
+        947868,
+        951797,
+        962689,
+        969371,
+        979297,
+        988859,
+        998060,
+        1012655,
+        1031042,
+        1036487,
+        1041868,
+        1046799,
+        1051468,
+        1060148,
+        1066823,
+        1070903,
+        1076183,
+        1080480,
+        1086689,
+        1090523,
+        1094557,
+        1100922,
+        1107841,
+        1118181,
+        1123617,
+        1138343,
+        1155319,
+        1161676,
+        1166284,
+        1171874
+      ]
+    },
+    {
+      "id": "5f28ff24-9401-47a1-9343-e766d5d33bba",
+      "reciter": {
+        "ar": "عبد الحي قمبر",
+        "en": "AbdulHai Qambar"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-Mashlool_AbdulHai-Qambar_64.mp3",
+      "starts": [
+        0,
+        14177,
+        18176,
+        26426,
+        32926,
+        40137,
+        48136,
+        55137,
+        62387,
+        70637,
+        79387,
+        85887,
+        92888,
+        99637,
+        106886,
+        112454,
+        119702,
+        127455,
+        134203,
+        142202,
+        148202,
+        153951,
+        161952,
+        170203,
+        174952,
+        178703,
+        182702,
+        186201,
+        189951,
+        193951,
+        197201,
+        202203,
+        205202,
+        211702,
+        218451,
+        224952,
+        231953,
+        239202,
+        242452,
+        250203,
+        257454,
+        263951,
+        269702,
+        275952,
+        282951,
+        287702,
+        292952,
+        298204,
+        306203,
+        312201,
+        318201,
+        324951,
+        334703,
+        339951,
+        345702,
+        352201,
+        360452,
+        365202,
+        370702,
+        376203,
+        382451,
+        387452,
+        392952,
+        398952,
+        403953,
+        410452,
+        418951,
+        426702,
+        430453,
+        434953,
+        439452,
+        444952,
+        452453,
+        457451,
+        462453,
+        467702,
+        472452,
+        478952,
+        485201,
+        491202,
+        497702,
+        503954,
+        511452,
+        518452,
+        526453,
+        530204,
+        533703,
+        537452,
+        543454,
+        549202,
+        552953,
+        560452,
+        565202,
+        571203,
+        577203,
+        581203,
+        586703,
+        594952,
+        601952,
+        608202,
+        615952,
+        621702,
+        627175,
+        632925,
+        636676,
+        641675,
+        645425,
+        648926,
+        653177,
+        659428,
+        666176,
+        671175,
+        675175,
+        684426,
+        688176,
+        696677,
+        702178,
+        705925,
+        713926,
+        718176,
+        722425,
+        732175,
+        742175,
+        747764,
+        752265,
+        756036,
+        762037,
+        766037,
+        769537,
+        773036,
+        777036,
+        782536,
+        790537,
+        798036,
+        803037,
+        810286,
+        814287,
+        822037,
+        825536,
+        830038,
+        834537,
+        838538,
+        849537,
+        862038,
+        865786,
+        870786,
+        874287,
+        878537,
+        885788,
+        892537,
+        895786,
+        899786,
+        904287,
+        909787,
+        914037,
+        918289,
+        924038,
+        929787,
+        938036,
+        941788,
+        948786,
+        957037,
+        962287,
+        968537,
+        972537
+      ]
+    }
+  ]
+}

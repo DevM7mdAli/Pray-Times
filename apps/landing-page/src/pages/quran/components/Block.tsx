@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import { useTranslation } from "react-i18next";
 import {
   arabicNumerals,
@@ -14,6 +15,8 @@ const ARABIC = "m-0 font-quran text-ayah";
 /** How far down the window a link to an ayah puts it. */
 const LANDING = "scroll-mt-[10vh]";
 
+const RECITED = "rounded-10 bg-raml/15";
+
 export function ayahElementId(ayah: number): string {
   return `ayah-${ayah}`;
 }
@@ -23,7 +26,15 @@ function AyahNumber({ number }: { number: number }) {
 }
 
 /** One page of the mushaf: running text in Arabic, or ayah by ayah beside its translation. */
-export function Block({ surah, index }: { surah: QuranSurah; index: number }) {
+export function Block({
+  surah,
+  index,
+  recitedAyah,
+}: {
+  surah: QuranSurah;
+  index: number;
+  recitedAyah: number | undefined;
+}) {
   const { t } = useTranslation("quran");
   const locale = useLocale();
   const block = surah.blocks[index]!;
@@ -48,23 +59,43 @@ export function Block({ surah, index }: { surah: QuranSurah; index: number }) {
       {locale === "ar" ? (
         <p className={ARABIC}>
           {ayahs.map(({ number, ayah }) => (
-            <span key={number} id={ayahElementId(number)} data-ayah={number} className={LANDING}>
+            <span
+              key={number}
+              id={ayahElementId(number)}
+              data-ayah={number}
+              className={clsx(LANDING, number === recitedAyah && RECITED)}
+            >
               {ayah.ar} <AyahNumber number={number} />{" "}
             </span>
           ))}
         </p>
       ) : (
-        ayahs.map(({ number, ayah }) => <TranslatedAyah key={number} number={number} ayah={ayah} />)
+        ayahs.map(({ number, ayah }) => (
+          <TranslatedAyah
+            key={number}
+            number={number}
+            ayah={ayah}
+            isRecited={number === recitedAyah}
+          />
+        ))
       )}
     </section>
   );
 }
 
-function TranslatedAyah({ number, ayah }: { number: number; ayah: QuranAyah }) {
+function TranslatedAyah({
+  number,
+  ayah,
+  isRecited,
+}: {
+  number: number;
+  ayah: QuranAyah;
+  isRecited: boolean;
+}) {
   const { t } = useTranslation("quran");
   const id = ayahElementId(number);
   return (
-    <div id={id} data-ayah={number} className={`${LANDING} py-4`}>
+    <div id={id} data-ayah={number} className={clsx(LANDING, "py-4", isRecited && RECITED)}>
       <p className={ARABIC} lang="ar" dir="rtl">
         {ayah.ar} <AyahNumber number={number} />
       </p>

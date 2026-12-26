@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { useTranslation } from "react-i18next";
 import {
   arabicNumerals,
@@ -37,16 +38,29 @@ export function quranRows(surah: QuranSurah, locale: SupportedLocale): QuranRow[
 /** Padded, because the pause marks of a first line would otherwise be cut off. */
 const ARABIC = "font-quran text-nur text-ayah pt-2";
 
-function ArabicText({ ayahs }: { ayahs: NumberedAyah[] }) {
+const RECITED = "bg-raml/15";
+
+function ArabicText({
+  ayahs,
+  recitedAyah,
+}: {
+  ayahs: NumberedAyah[];
+  recitedAyah: number | undefined;
+}) {
   return (
     <Text accessibilityLanguage="ar" align="right" className={ARABIC} contentDirection="rtl">
-      {ayahs.map(({ number, ayah }, index) => [
-        `${index > 0 ? " " : ""}${ayah.ar}`,
-        <Text className="text-raml" contentDirection="rtl" key={number}>
-          {/* Tied to the ayah it ends, so it never starts a line. */}
-          {`\u00a0﴿${arabicNumerals(number)}﴾`}
-        </Text>,
-      ])}
+      {ayahs.map(({ number, ayah }, index) => (
+        <Fragment key={number}>
+          {index > 0 ? " " : null}
+          <Text className={number === recitedAyah ? RECITED : ""} contentDirection="rtl">
+            {ayah.ar}
+            <Text className="text-raml" contentDirection="rtl">
+              {/* Tied to the ayah it ends, so it never starts a line. */}
+              {`\u00a0﴿${arabicNumerals(number)}﴾`}
+            </Text>
+          </Text>
+        </Fragment>
+      ))}
     </Text>
   );
 }
@@ -54,10 +68,12 @@ function ArabicText({ ayahs }: { ayahs: NumberedAyah[] }) {
 export function QuranRowView({
   basmala,
   locale,
+  recitedAyah,
   row,
 }: {
   basmala?: string;
   locale: SupportedLocale;
+  recitedAyah: number | undefined;
   row: QuranRow;
 }) {
   const { t } = useTranslation();
@@ -82,11 +98,11 @@ export function QuranRowView({
         </Text>
       ) : null}
       {locale === "ar" ? (
-        <ArabicText ayahs={ayahs} />
+        <ArabicText ayahs={ayahs} recitedAyah={recitedAyah} />
       ) : (
         ayahs.map(({ number, ayah }) => (
           <View className="gap-3 py-4" key={number}>
-            <ArabicText ayahs={[{ number, ayah }]} />
+            <ArabicText ayahs={[{ number, ayah }]} recitedAyah={recitedAyah} />
             <Text align="auto" className="text-15 text-nur">
               <Text className="text-15 text-muted">{number}. </Text>
               {footnoted(ayah.en, locale, "ltr")}

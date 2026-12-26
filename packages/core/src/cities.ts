@@ -339,6 +339,14 @@ export function prayerMethodForCity(city: City): PrayerMethod {
   return prayerMethodById(city.methodId) ?? defaultMethodForCountry(city.countryCode);
 }
 
+/** The Ithna-Ashari and Tehran methods. */
+const ITHNA_ASHARI_METHOD_IDS: readonly number[] = [0, 7];
+
+/** Whether a place uses one of them, which also decides its worship, occasions and duas. */
+export function followsIthnaAshariMethod(city: City): boolean {
+  return ITHNA_ASHARI_METHOD_IDS.includes(prayerMethodForCity(city).id);
+}
+
 /**
  * Which prayers a method shows.
  *

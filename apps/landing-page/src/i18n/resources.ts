@@ -5,6 +5,7 @@ import arLocation from "./locales/ar/location.json";
 import arQibla from "./locales/ar/qibla.json";
 import arRamadan from "./locales/ar/ramadan.json";
 import arAdhkar from "./locales/ar/adhkar.json";
+import arDuas from "./locales/ar/duas.json";
 import arQuran from "./locales/ar/quran.json";
 import enCommon from "./locales/en/common.json";
 import enLanding from "./locales/en/landing.json";
@@ -13,6 +14,7 @@ import enLocation from "./locales/en/location.json";
 import enQibla from "./locales/en/qibla.json";
 import enRamadan from "./locales/en/ramadan.json";
 import enAdhkar from "./locales/en/adhkar.json";
+import enDuas from "./locales/en/duas.json";
 import enQuran from "./locales/en/quran.json";
 
 /** Where the language preference has been stored since before i18next. */
@@ -26,6 +28,7 @@ export const NAMESPACES = [
   "qibla",
   "ramadan",
   "adhkar",
+  "duas",
   "quran",
 ] as const;
 
@@ -40,6 +43,7 @@ export const resources = {
     qibla: arQibla,
     ramadan: arRamadan,
     adhkar: arAdhkar,
+    duas: arDuas,
     quran: arQuran,
   },
   en: {
@@ -50,6 +54,7 @@ export const resources = {
     qibla: enQibla,
     ramadan: enRamadan,
     adhkar: enAdhkar,
+    duas: enDuas,
     quran: enQuran,
   },
 } as const;

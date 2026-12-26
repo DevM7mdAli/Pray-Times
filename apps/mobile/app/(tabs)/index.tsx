@@ -28,6 +28,7 @@ import {
 } from "@/components/ui";
 import { Pressable, Text, View } from "@/components/primitives";
 import { useAyah, useFreshAyahNumber, usePrayerDays } from "@/features/prayer-times/queries";
+import { Occasions } from "@/features/prayer-times/occasions";
 import { VoluntaryWorship } from "@/features/prayer-times/voluntary-worship";
 import { useCurrentTime } from "@/lib/clock";
 import { useAppDirection } from "@/lib/direction";
@@ -238,6 +239,7 @@ export default function TodayScreen() {
             upcomingDays={upcomingDays}
             yesterday={yesterday}
           />
+          <Occasions day={day} locale={preferences.locale} now={now} upcomingDays={upcomingDays} />
 
           {today.isFetching && !today.isPending ? (
             <Text className="text-11 text-muted">{t("cached")}</Text>

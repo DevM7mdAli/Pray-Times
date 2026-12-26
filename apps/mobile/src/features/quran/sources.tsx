@@ -1,23 +1,11 @@
-import type { ReactNode } from "react";
-import { Linking } from "react-native";
 import { Trans, useTranslation } from "react-i18next";
+import { RECITATION_SOURCE_URL } from "@pray-times/core";
 import { Text, View } from "@/components/primitives";
+import { SourceLink } from "@/components/source-link";
 import { textVersion, translationVersion } from "@/features/quran/surahs";
 import { usePreferencesStore } from "@/store/preferences-store";
 
-function SourceLink({ children, url }: { children?: ReactNode; url: string }) {
-  return (
-    <Text
-      accessibilityRole="link"
-      className="text-13 text-raml underline"
-      onPress={() => void Linking.openURL(url)}
-    >
-      {children}
-    </Text>
-  );
-}
-
-/** Both sources require to be named and linked, and QuranEnc.com to have its version given. */
+/** The text and translation must be named and linked, and QuranEnc.com have its version given. */
 export function Sources() {
   const { t } = useTranslation();
   const locale = usePreferencesStore((state) => state.locale);
@@ -43,6 +31,13 @@ export function Sources() {
           />
         </Text>
       ) : null}
+      <Text align="auto" className="text-13 text-muted">
+        <Trans
+          components={{ site: <SourceLink url={RECITATION_SOURCE_URL} /> }}
+          i18nKey="quranRecitationSource"
+          t={t}
+        />
+      </Text>
     </View>
   );
 }

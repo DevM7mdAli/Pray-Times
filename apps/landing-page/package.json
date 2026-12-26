@@ -6,6 +6,7 @@
   "dependencies": {
     "@pray-times/adhkar": "workspace:*",
     "@pray-times/core": "workspace:*",
+    "@pray-times/duas": "workspace:*",
     "@pray-times/places": "workspace:*",
     "@pray-times/quran": "workspace:*",
     "@tanstack/react-query": "^5.101.4",

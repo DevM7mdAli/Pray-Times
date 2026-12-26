@@ -11,7 +11,10 @@ A browser extension and web dashboard that show the next prayer in any selected 
 - A Ramadan mode that appears on its own, counting down to imsak and then to iftar.
 - A Ramadan timetable (imsakiyya) at `/ramadan/` and in the mobile app: thirty days for any city, printable on one page, with a choice of first day for places that follow a local moon sighting.
 - The Qur'an at `/quran/` and in the mobile app: page by page as in the Madinah mushaf in Arabic, or verse by verse with an English translation and its footnotes. Both have surah search and remember where the reader stopped.
+- Recitation in the same reader, verse by verse with the verse being recited marked, by a choice of seven reciters. It is streamed from [Al Quran Cloud](https://alquran.cloud), so it needs a connection, and goes on with the phone locked.
+- The next occasions of the Hijri year (births, Eid al-Ghadir, the nights of Qadr and others) on the dashboard and in the mobile app, for places that use the Ithna-Ashari or Tehran method.
 - The whole of Hisn al-Muslim at `/adhkar/` and in the mobile app, in Arabic and English, with its footnotes, chapter search, and a counter for the adhkar that are repeated.
+- 135 duas and ziyarat from [duas.pro](https://duas.pro), in Arabic and English, in place of Hisn al-Muslim for places that use the Ithna-Ashari or Tehran method. 24 of them can be listened to, with the line being recited marked.
 - A qibla compass on the dashboard, computed from fixed coordinates without asking for your location.
 - Any city in the world: a curated offline catalog of Saudi cities, place search, and opt-in location detection — each pinned to fixed coordinates before a time is shown.
 - The calculation authority a country follows, chosen automatically and overridable per place.
@@ -52,6 +55,7 @@ This is a pnpm workspace orchestrated by [Nx](https://nx.dev). Each project keep
 | `@pray-times/core`            | `packages/core`            | `type:lib`     |
 | `@pray-times/places`          | `packages/places`          | `type:lib`     |
 | `@pray-times/adhkar`          | `packages/adhkar`          | `type:lib`     |
+| `@pray-times/duas`            | `packages/duas`            | `type:lib`     |
 | `@pray-times/quran`           | `packages/quran`           | `type:lib`     |
 | `@pray-times/tailwind-preset` | `packages/tailwind-preset` | `type:config`  |
 | `@pray-times/tooling`         | `tooling`                  | `type:tooling` |
@@ -181,6 +185,20 @@ The book is `packages/adhkar/hisn-al-muslim.json`. The Arabic comes from the fil
 **The generated file is not edited by hand.** Rebuild it with `node --import tsx packages/adhkar/src/build.ts <work directory>`. The build undoes typesetting only, and stops if the author's file changes, a chapter or entry is missing, or a translation cannot be matched to its Arabic. The few exceptions are in `packages/adhkar/src/corrections.ts`, each with its reason. One of them restores two phrases in entry 32 that the file dropped and the 1436 AH print has.
 
 **Counters** appear only where the book says to repeat a whole entry. Where only part of an entry is repeated, there is none.
+
+## Duas and ziyarat
+
+Places that use the Ithna-Ashari or Tehran method have these in the same section, at the same address, instead of Hisn al-Muslim. `followsIthnaAshariMethod` decides, as it does for the occasions and the voluntary fasts. The texts are in `packages/duas/texts`, one file for each, and `dua-list.json` names them. Both apps ship them, so reading contacts no one else, and the website downloads only the one that is opened.
+
+**Permission.** The Arabic and the English come from [duas.pro](https://duas.pro), which gave this project permission to use them. The credit stands on every page.
+
+**The generated files are not edited by hand.** Rebuild them with `node --import tsx packages/duas/src/build.ts <work directory>`. The titles and their order are in `packages/duas/src/titles.ts`, and the build stops if duas.pro adds or drops a dua, or if a line is not in both languages.
+
+**Never edit the texts or the translation**, even to fix a mistake: report it to duas.pro, and rebuild once it is corrected there. The only exceptions are the nine lines in `packages/duas/src/approved-lines.ts`, which the project's owner approved one by one. A test compares everything else with a fingerprint of what duas.pro published. Only the headings are this project's own: the titles, and the section numbers in Jawshan Kabir.
+
+**Recordings.** 45 recordings of 24 duas are streamed from duas.pro, so listening needs a connection. The build stores their addresses and the time each line begins. Most of the reciters have no usable Arabic name there, so those are in `RECITER_NAMES` in `packages/duas/src/titles.ts`.
+
+**What duas.pro does not have:** the duas for days 19, 21 and 23 of Ramadan, and numbers 37 and 45 of al-Sahifa al-Sajjadiyya.
 
 ## The Qur'an
 

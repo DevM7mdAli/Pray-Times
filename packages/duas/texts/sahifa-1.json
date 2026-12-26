@@ -1,0 +1,478 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "sahifa-1",
+  "lines": [
+    {
+      "ar": "أَلْحَمْدُ للهِ",
+      "en": "All praise belongs to Allah"
+    },
+    {
+      "ar": "الاوَّلِ بِلا أَوَّل كَانَ قَبْلَهُ،",
+      "en": "The First, without there being a first before Him"
+    },
+    {
+      "ar": "وَ الاخِر بِلاَ آخِر يَكُونُ بَعْدَهُ",
+      "en": "And the Last, without there being a last after Him"
+    },
+    {
+      "ar": "الَّذِي قَصُرَتْ عَنْ رُؤْيَتِهِ أَبْصَارُ النَّاظِرِينَ",
+      "en": "The One whom the eyes of those who look cannot perceive"
+    },
+    {
+      "ar": "وَ عَجَزَتْ عَنْ نَعْتِهِ أَوهامُ اَلْوَاصِفِينَ",
+      "en": "And the imaginations of describers fall short of His description"
+    },
+    {
+      "ar": "ابْتَدَعَ بِقُدْرَتِهِ الْخَلْقَ اَبتِدَاعَاً،",
+      "en": "By His power, He originated creation from nothing"
+    },
+    {
+      "ar": "وَاخْتَرَعَهُمْ عَلَى مَشِيَّتِهِ اخترَاعاً،",
+      "en": "And He invented them according to His will"
+    },
+    {
+      "ar": "ثُمَّ سَلَكَ بِهِمْ طَرِيقَ إرَادَتِهِ،",
+      "en": "Then He led them on the path of His will"
+    },
+    {
+      "ar": "وَبَعَثَهُمْ فِي سَبِيلِ مَحَبَّتِهِ",
+      "en": "And dispatched them in the way of His love"
+    },
+    {
+      "ar": "لايَمْلِكُونَ تَأخِيراً عَمَا قَدَّمَهُمْ إليْهِ",
+      "en": "They have no power to delay what He has brought them to"
+    },
+    {
+      "ar": "وَلا يَسْتَطِيعُونَ تَقَدُّماً إلَى مَا أَخَّرَهُمْ عَنْهُ،",
+      "en": "Nor can they advance to what He has held them back from"
+    },
+    {
+      "ar": "وَ جَعَلَ لِكُلِّ رُوْح مِنْهُمْ",
+      "en": "And He made for every soul among them"
+    },
+    {
+      "ar": "قُوتَاً مَعْلُوماً مَقْسُوماً مِنْ رِزْقِهِ",
+      "en": "A known sustenance apportioned from His provision"
+    },
+    {
+      "ar": "لاَ يَنْقُصُ مَنْ زادَهُ نَاقِصٌ،",
+      "en": "What He increases is not diminished by any who take"
+    },
+    {
+      "ar": "وَلاَ يَزِيدُ مَنْ نَقَصَ منْهُمْ زَائِدٌ",
+      "en": "And what He decreases is not added to by any who add"
+    },
+    {
+      "ar": "ثُمَّ ضَرَبَ لَهُ فِي الْحَيَاةِ أَجَلاً مَوْقُوتاً،",
+      "en": "Then He set for him in life a fixed term"
+    },
+    {
+      "ar": "وَ نَصَبَ لَهُ أَمَداً مَحْدُوداً،",
+      "en": "And established for him a limited span"
+    },
+    {
+      "ar": "يَتَخَطَّأُ إلَيهِ بِأَيَّامِ عُمُرِهِ،",
+      "en": "He proceeds towards it with the days of his life"
+    },
+    {
+      "ar": "وَيَرْهَقُهُ بِأَعْوَامِ دَهْرِهِ،",
+      "en": "And he is driven to it with the years of his age"
+    },
+    {
+      "ar": "حَتَّى إذَا بَلَغَ أَقْصَى أَثَرِهِ،",
+      "en": "Until, when he reaches the furthest extent of his trace"
+    },
+    {
+      "ar": "وَ اسْتَوْعَبَ حِسابَ عُمُرِهِ،",
+      "en": "And completes the measure of his years"
+    },
+    {
+      "ar": "قَبَضهُ إلَى ما نَدَبَهُ إلَيْهِ",
+      "en": "He seizes him to that which He has summoned him"
+    },
+    {
+      "ar": "مِنْ مَوْفُورِ ثَوَابِهِ أَوْ مَحْذُورِ عِقَابِهِ،",
+      "en": "Either to His abundant reward, or to His feared punishment"
+    },
+    {
+      "ar": "لِيَجْزِيَ الَّذِينَ أَساءُوا بِمَا عَمِلُوا",
+      "en": "So that He may recompense those who did evil for what they did"
+    },
+    {
+      "ar": "وَ يَجْزِىَ الَّذِينَ أَحْسَنُوا بِالْحُسْنَى",
+      "en": "And reward those who did good with the best"
+    },
+    {
+      "ar": "عَدْلاً مِنْهُ تَقَدَّسَتْ أَسْمَآؤُهُ،",
+      "en": "As justice from Him—sacred are His Names"
+    },
+    {
+      "ar": "وَتَظَاهَرَتْ ألاؤُهُ،",
+      "en": "And His blessings are manifest"
+    },
+    {
+      "ar": "لاَ يُسْأَلُ عَمَّا يَفْعَلُ وَهُمْ يُسْأَلُونَ",
+      "en": "He is not asked about what He does, but they will be asked"
+    },
+    {
+      "ar": "وَالْحَمْدُ للهِ الَّذِي لَوْ حَبَسَ عَنْ عِبَادِهِ مَعْرِفَةَ",
+      "en": "And praise belongs to Allah, who if He withheld from His servants the knowledge"
+    },
+    {
+      "ar": "حَمْدِهِ عَلَى مَا أَبْلاَهُمْ مِنْ مِنَنِهِ الْمُتَتَابِعَةِ",
+      "en": "Of praising Him for the continuous favors He bestowed upon them"
+    },
+    {
+      "ar": "وَأَسْبَغَ عَلَيْهِمْ مِن نِعَمِهِ الْمُتَظَاهِرَة",
+      "en": "And the numerous blessings He spread upon them"
+    },
+    {
+      "ar": "لَتَصرَّفُوا فِي مِنَنِهِ فَلَمْ يَحْمَدُوهُ",
+      "en": "They would use His bounties but not praise Him"
+    },
+    {
+      "ar": "وَتَوَسَّعُوا فِي رِزْقِهِ فَلَمْ يَشْكُرُوهُ،",
+      "en": "And widen themselves in His provision, but not thank Him"
+    },
+    {
+      "ar": "وَلَوْ كَانُوا كَذلِكَ لَخَرَجُوا مِنْ حُدُودِ الانْسَانِيَّةِ",
+      "en": "And had they been such, they would have left the bounds of humanity"
+    },
+    {
+      "ar": "إلَى حَدِّ الْبَهِيمِيَّةِ،",
+      "en": "And reached the level of animality"
+    },
+    {
+      "ar": ":فَكَانُوا كَمَا وَصَفَ فِي مُحْكَم كِتَابِهِ",
+      "en": "And they would be as He has described in His mighty Book"
+    },
+    {
+      "ar": "( إنْ هُمْ إلا كَالانْعَامِ بَلْ هُمْ أَضَلُّ سَبِيلا )",
+      "en": "“They are nothing but as cattle, rather they are further astray from the path”"
+    },
+    {
+      "ar": "وَالْحَمْدُ لله عَلَى مَا عَرَّفَنا من نفسه",
+      "en": "And all praise to Allah for what He made us know of Himself"
+    },
+    {
+      "ar": "وَأَلْهَمَنَا مِنْ شُكْرِهِ",
+      "en": "And for inspiring us to thank Him"
+    },
+    {
+      "ar": "وَفَتَحَ لَنَا من أبوَابِ الْعِلْمِ بِرُبُوبِيّته",
+      "en": "And for opening to us the doors of knowledge of His Lordship"
+    },
+    {
+      "ar": "وَدَلَّنَا عَلَيْهِ مِنَ الاِخْلاَصِ لَهُ فِي تَوْحِيدِهِ",
+      "en": "And guiding us to Him through sincerity in His Oneness"
+    },
+    {
+      "ar": "وَجَنَّبَنا مِنَ الالْحَادِ وَالشَّكِّ فِي أَمْرِهِ،",
+      "en": "And sparing us from atheism and doubt in His command"
+    },
+    {
+      "ar": "حَمْداً نُعَمَّرُ بِهِ فِيمَنْ حَمِدَهُ مِنْ خَلْقِهِ",
+      "en": "A praise by which we live among those of His creation who praised Him"
+    },
+    {
+      "ar": "وَنَسْبِقُ بِـهِ مَنْ سَبَقَ إلَى رِضَاهُ وَعَفْوِهِ",
+      "en": "And overtake those who hastened to His pleasure and pardon"
+    },
+    {
+      "ar": "حَمْداً يُضِيءُ لَنَا بِهِ ظُلُمَاتِ الْبَرْزَخِ",
+      "en": "A praise that illuminates for us the darkness of the grave"
+    },
+    {
+      "ar": "وَيُسَهِّلُ عَلَيْنَا بِهِ سَبِيلَ الْمَبْعَثِ",
+      "en": "And eases for us the path of resurrection"
+    },
+    {
+      "ar": "وَيُشَرِّفُ بِهِ مَنَازِلَنَا عِنْدَ مَوَاقِفِ الاشْهَادِ",
+      "en": "And honors our places at the stations of witnesses"
+    },
+    {
+      "ar": "يَوْمَ تُجْزَى كُلُّ نَفْس بِمَا كَسَبَتْ وَهُمْ لا يُظْلَمُونَ",
+      "en": "On the day when every soul will be recompensed for what it earned, and they will not be wronged"
+    },
+    {
+      "ar": "(يَوْمَ لاَ يُغْنِي مَوْلىً عَنْ مَوْلىً شَيْئاً وَلاَ هُمْ يُنْصَرُونَ)",
+      "en": "The day when no relative shall avail another in anything, nor shall they be helped"
+    },
+    {
+      "ar": "حَمْداً يَرْتَفِعُ مِنَّا إلَى أَعْلَى عِلِّيِّينَ",
+      "en": "A praise that rises from us to the highest of ‘Illiyīn"
+    },
+    {
+      "ar": "فِي كِتَاب مَرْقُوم يَشْهَدُهُ الْمُقَرَّبُونَ،",
+      "en": "In a written book witnessed by those brought near"
+    },
+    {
+      "ar": "حَمْداً تَقَرُّ بِهِ عُيُونُنَا إذَا بَرِقَت الابْصَارُ",
+      "en": "A praise with which our eyes will be delighted when the eyes stare in fear"
+    },
+    {
+      "ar": "وَتَبْيَضُّ بِهِ وُجُوهُنَا إذَا اسْوَدَّتِ الابْشَارُ،",
+      "en": "And with which our faces will shine when faces are darkened"
+    },
+    {
+      "ar": "حَمْداً نُعْتَقُ بِهِ مِنْ أَلِيمِ نار الله",
+      "en": "A praise by which we are freed from the painful fire of Allah"
+    },
+    {
+      "ar": "الى كَرِيمِ جِوَارِ اللهِ",
+      "en": "Into the noble neighborhood of Allah"
+    },
+    {
+      "ar": "حَمْداً نُزَاحِمُ بِهِ مَلاَئِكَتَهُ الْمُقَرَّبِينَ",
+      "en": "A praise by which we jostle with His nearest angels"
+    },
+    {
+      "ar": "وَنُضَامُّ بِـهِ أَنْبِيآءَهُ الْمُـرْسَلِيْنَ",
+      "en": "And join with His sent prophets"
+    },
+    {
+      "ar": "فِي دَارِ الْمُقَامَةِ الَّتِي لا تَزُولُ",
+      "en": "In the abode of permanence that never fades"
+    },
+    {
+      "ar": "وَمَحَلِّ كَرَامَتِهِ الَّتِي لاَ تَحُولُ",
+      "en": "And in His place of honor that never changes"
+    },
+    {
+      "ar": "وَالْحَمْدُ للهِ الَّذِي اخْتَارَ لَنَا مَحَاسِنَ الْخَلْقِ",
+      "en": "And praise be to Allah, who chose for us the best forms"
+    },
+    {
+      "ar": "وَأَجرى عَلَيْنَا طَيِّبَاتِ الرِّزْقِ",
+      "en": "And made flow upon us the wholesome provisions"
+    },
+    {
+      "ar": "وَجَعَلَ لَنَا الفَضِيلَةَ بِالْمَلَكَةِ عَلَى جَمِيعِ الْخَلْقِ",
+      "en": "And granted us superiority with domination over all creatures"
+    },
+    {
+      "ar": "فَكُلُّ خَلِيقَتِهِ مُنْقَادَةٌ لَنَا بِقُدْرَتِهِ،",
+      "en": "So that all His creation is made submissive to us by His power"
+    },
+    {
+      "ar": "وَصَآئِرَةٌ إلَى طَاعَتِنَا بِعِزَّتِهِ",
+      "en": "And responsive to our obedience by His might"
+    },
+    {
+      "ar": "وَالْحَمْدُ لله الَّذِي أَغْلَقَ عَنَّْا بَابَ الْحَّاجَةِ إلاّ إلَيْهِ",
+      "en": "And praise be to Allah, who closed from us the door of need except towards Him"
+    },
+    {
+      "ar": "فَكَيْفَ نُطِيقُ حَمْدَهُ أَمْ مَتَى نُؤَدِّي شُكْرَهُ؟ لا، مَتى؟",
+      "en": "So how can we bear His praise, or when shall we fulfill His thanks? Never, when?"
+    },
+    {
+      "ar": "وَالْحَمْدُ للهِ الَّذِي رَكَّبَ فِينَا آلاَتِ الْبَسْطِ",
+      "en": "And praise be to Allah, who placed within us the means of expansion"
+    },
+    {
+      "ar": "وَجَعَلَ لَنَا أدَوَاتِ الْقَبْضِ،",
+      "en": "And made for us the tools of contraction"
+    },
+    {
+      "ar": "وَمَتَّعَنا بِاَرْواحِ الْحَياةِ",
+      "en": "And delighted us with the spirits of life"
+    },
+    {
+      "ar": "وَأثْبَتَ فِينَا جَوَارِحَ الْأعْمَال",
+      "en": "And established within us the limbs of action"
+    },
+    {
+      "ar": "وَغَذَّانَا بِطَيِّبَاتِ الرِّزْقِ ،",
+      "en": "And nourished us with the wholesome provisions"
+    },
+    {
+      "ar": "وَأغْنانَا بِفَضْلِهِ",
+      "en": "And enriched us with His bounty"
+    },
+    {
+      "ar": "وَأقْنانَا بِمَنِّهِ",
+      "en": "And granted us sufficiency by His grace"
+    },
+    {
+      "ar": "ثُمّ أَمَرَنَا لِيَخْتَبِرَ طاعَتَنَا،",
+      "en": "Then He commanded us to test our obedience"
+    },
+    {
+      "ar": "وَنَهَانَا لِيَبْتَلِيَ شُكْرَنَا",
+      "en": "And forbade us to try our gratitude"
+    },
+    {
+      "ar": "فَخَالَفْنَا عَنْ طَرِيْقِ أمْرِهِ",
+      "en": "But we opposed the way of His command"
+    },
+    {
+      "ar": "وَرَكِبْنا مُتُونَ زَجْرهِ",
+      "en": "And we mounted upon the backs of His prohibitions"
+    },
+    {
+      "ar": "فَلَم يَبْتَدِرْنَابِعُقُوبَتِه وَلَمْ يُعَاجِلْنَا بِنِقْمَتِهِ",
+      "en": "Yet He did not hasten us with His punishment, nor rush upon us with His vengeance"
+    },
+    {
+      "ar": "بَلْ تَانَّانا بِرَحْمَتِهِ تَكَرُّماً، وَانْتَظَرَ مُراجَعَتَنَا بِرَأفَتِهِ حِلْماً.",
+      "en": "Rather, He deferred us with His mercy graciously, and waited for our return with compassion patiently"
+    },
+    {
+      "ar": "وَالْحَمْدُ للهِ الَّذِي دَلَّنَاعَلَى التَّوْبَةِ",
+      "en": "And praise be to Allah, who guided us to repentance"
+    },
+    {
+      "ar": "الَّتِي لَمْ نُفِدْهَا إلاّ مِنْ فَضْلِهِ،",
+      "en": "Which we would not have attained except by His grace"
+    },
+    {
+      "ar": "فَلَوْ لَمْ نَعْتَدِدْ مِنْ فَضْلِهِ إلاّ بِهَا",
+      "en": "If we counted nothing of His grace except it"
+    },
+    {
+      "ar": "لَقَدْ حَسُنَ بَلاؤُهُ عِنْدَنَا،",
+      "en": "Indeed His trial would be beautiful for us"
+    },
+    {
+      "ar": "وَ جَلَّ إحْسَانُهُ إلَيْنَا،",
+      "en": "And His beneficence great upon us"
+    },
+    {
+      "ar": "وَ جَسُمَ فَضْلُهُ عَلَيْنَا",
+      "en": "And His favor immense upon us"
+    },
+    {
+      "ar": "فَمَا هكذا كَانَتْ سُنَّتُهُ فِي التَّوْبَةِ لِمَنْ كَانَ قَبْلَنَا",
+      "en": "For such was not His custom in repentance with those who were before us"
+    },
+    {
+      "ar": "لَقَدْ وَضَعَ عَنَّا مَا لا طَاقَةَ لَنَا بِهِ،",
+      "en": "Indeed, He has lifted from us that which we had no strength to bear"
+    },
+    {
+      "ar": "وَلَمْ يُكَلِّفْنَا إلاّ وُسْعاً،",
+      "en": "And imposed upon us only what is within our capacity"
+    },
+    {
+      "ar": "وَ لَمْ يُجَشِّمْنَا إلاّ يُسْراً",
+      "en": "And burdened us with nothing but ease"
+    },
+    {
+      "ar": "وَلَمْ يَدَعْ لاَحَـد مِنَّا حُجَّةً وَلاَ عُذْراً",
+      "en": "And He left no proof nor excuse for anyone among us"
+    },
+    {
+      "ar": "فَالْهَالِكُ مِنَّا مَنْ هَلَكَ عَلَيْهِ",
+      "en": "So the doomed among us is he who perishes against Him"
+    },
+    {
+      "ar": "وَ السَّعِيدُ مِنَّا مَنْ رَغِبَ إلَيْهِ",
+      "en": "And the happy among us is he who turns in desire toward Him"
+    },
+    {
+      "ar": "وَ الْحَمْد للهِ بِكُلِّ مَا حَمِدَهُ بِهِ",
+      "en": "And praise be to Allah with every praise with which"
+    },
+    {
+      "ar": "أدْنَى مَلائِكَتِهِ إلَيْهِ",
+      "en": "The nearest of His angels to Him"
+    },
+    {
+      "ar": "وَ أَكْرَمُ خَلِيقَتِهِ عَلَيْهِ",
+      "en": "And the noblest of His creatures from Him"
+    },
+    {
+      "ar": "وَأرْضَى حَامِدِيْهِ لَدَيْهِ",
+      "en": "And the most pleasing of those who praise Him before Him"
+    },
+    {
+      "ar": "حَمْداً يَفْضُلُ سَآئِرَ الْحَمْدِ",
+      "en": "A praise that excels all other praise"
+    },
+    {
+      "ar": "كَفَضْلِ رَبِّنا عَلَى جَمِيعِ خَلْقِهِ",
+      "en": "Like the superiority of our Lord over all His creation"
+    },
+    {
+      "ar": "ثُمَّ لَهُ الْحَمْدُ مَكَانَ كُلِّ نِعْمَة لَهُ عَلَيْنَا",
+      "en": "Then His is the praise in place of every blessing He has given us"
+    },
+    {
+      "ar": "وَ عَلى جَمِيعِ عِبَادِهِ الْمَاضِينَ وَالْبَاقِينَ",
+      "en": "And upon all His servants, those past and those remaining"
+    },
+    {
+      "ar": "عَدَدَ مَا أَحَاطَ بِهِ عِلْمُهُ مِنْ جَمِيعِ الْاشْيَآءِ",
+      "en": "According to the number encompassed by His knowledge of all things"
+    },
+    {
+      "ar": "وَ مَكَانَ كُلِّ وَاحِدَة مِنْهَا عَدَدُهَا أَضْعافَاً مُضَاعَفَةً أَبَداً سَرْمَداً إلَى يَوْمِ الْقِيَامَةِ",
+      "en": "And in place of each one of them multiplied times, forever, endlessly, until the Day of Resurrection"
+    },
+    {
+      "ar": "حَمْداً لاَ مُنْتَهَى لِحَدِّهِ",
+      "en": "A praise without limit to its boundary"
+    },
+    {
+      "ar": "وَ لا حِسَابَ لِعَدَدِهِ",
+      "en": "No reckoning for Its number"
+    },
+    {
+      "ar": "وَ لاَ مَبْلَغَ لِغَايَتِهِ",
+      "en": "No reaching of its goal"
+    },
+    {
+      "ar": "وَ لا انْقِطَاعَ لاَمَدِهِ",
+      "en": "And no end to its duration"
+    },
+    {
+      "ar": "حَمْدَاً يَكُونُ وُصْلَةً إلَى طَاعَتِهِ وَعَفْوِهِ",
+      "en": "A praise that may be a means to His obedience and pardon"
+    },
+    {
+      "ar": "وَ سَبَباً إلَى رِضْوَانِهِ",
+      "en": "And a cause for His pleasure"
+    },
+    {
+      "ar": "وَذَرِيعَةً إلَى مَغْفِرَتِهِ",
+      "en": "And a way to His forgiveness"
+    },
+    {
+      "ar": "وَ طَرِيقاً إلَى جَنَّتِهِ",
+      "en": "And a path to His Garden"
+    },
+    {
+      "ar": "وَخَفِيْراً مِنْ نَقِمَتِهِ",
+      "en": "And a shield from His wrath"
+    },
+    {
+      "ar": "وَ أَمْناً مِنْ غَضَبِهِ",
+      "en": "And a security from His anger"
+    },
+    {
+      "ar": "وَ ظَهِيْراً عَلَى طَاعَتِهِ",
+      "en": "And an aid to His obedience"
+    },
+    {
+      "ar": "وَ حَاجِزاً عَنْ مَعْصِيَتِهِ",
+      "en": "And a barrier against disobedience to Him"
+    },
+    {
+      "ar": "وَعَوْناً عَلَى تَأدِيَةِ حَقِّهِ وَ وَظائِفِهِ",
+      "en": "And a support in fulfilling His right and duties"
+    },
+    {
+      "ar": "حَمْداً نَسْعَدُ بِهِ فِي السُّعَدَاءِ مِنْ أَوْلِيَآئِهِ",
+      "en": "A praise by which we may be among His happy friends"
+    },
+    {
+      "ar": "وَنَصِيرُ بِهِ فِي نَظْمِ الشُّهَدَآءِ بِسُيُوفِ أَعْدَائِهِ",
+      "en": "And by which we may join the martyrs in line, by the swords of His enemies"
+    },
+    {
+      "ar": "إنَّهُ وَلِيٌّ حَمِيدٌ",
+      "en": "Indeed, He is the Praiseworthy Guardian"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-eid-takbirat",
+  "lines": [
+    {
+      "ar": "اللَّهُ اكْبَرُ ٱللَّهُ اكْبَرُ",
+      "en": "Allah is Greater. Allah is Greater."
+    },
+    {
+      "ar": "لاَ إِلٰهَ إِلاَّ اللَّهُ",
+      "en": "There is no god except for Allah."
+    },
+    {
+      "ar": "وَٱللَّهُ اكْبَر ُاللَّهُ اكْبَرُ",
+      "en": "And Allah is Greater. Allah is Greater."
+    },
+    {
+      "ar": "وَلِلَّهِ ٱلْحَمْدُ",
+      "en": "All praise be to Allah."
+    },
+    {
+      "ar": "الْحَمْدُ لِلَّهِ عَلَىٰ مَا هَدَانَا",
+      "en": "All praise be to Allah for He has shown us the Right Path."
+    },
+    {
+      "ar": "وَلَهُ ٱلشُّكْرُ عَلَىٰ مَا اوْلانَا",
+      "en": "All thanks be to Him for that which He has conferred upon us."
+    }
+  ]
+}

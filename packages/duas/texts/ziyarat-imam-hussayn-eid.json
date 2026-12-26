@@ -1,0 +1,230 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "ziyarat-imam-hussayn-eid",
+  "lines": [
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا وَارِثَ آدَمَ صَفْوَةِ ٱللَّهِ",
+      "en": "Peace be upon you, O inheritor of Adam the choice of Allah."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا وَارِثَ نُوحٍ امِينِ ٱللَّهِ",
+      "en": "Peace be upon you, O inheritor of Noah the trustee of Allah."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا وَارِثَ إِبْرَاهِيمَ خَلِيلِ ٱللَّهِ",
+      "en": "Peace be upon you O inheritor of Abraham the Friend of Allah."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا وَارِثَ مُوسَىٰ كَلِيمِ ٱللَّهِ",
+      "en": "Peace be upon you, O inheritor of Moses the spoken by Allah."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا وَارِثَ عِيسَىٰ رُوحِ ٱللَّهِ",
+      "en": "Peace be upon you, O inheritor of Jesus the spirit of Allah."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا وَارِثَ مُحَمَّدٍ",
+      "en": "Peace be upon you, O inheritor of Muhammad,"
+    },
+    {
+      "ar": "صَلَّىٰ ٱللَّهُ عَلَيْهِ وَآلِهِ حَبِيبِ ٱللَّهِ",
+      "en": "blessings of Allah be upon him and his Household, the most-beloved of Allah."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا وَارِثَ عَلِيٍّ حُجَّةِ ٱللَّهِ",
+      "en": "Peace be upon you, O inheritor of `Ali the Argument of Allah."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ ايُّهَا ٱلْوَصِيُّ ٱلْبَرُّ ٱلْتَّقِيُّ",
+      "en": "Peace be upon you, O obedient and pious successor."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا ثَارَ ٱللَّهِ وَٱبْنَ ثَارِهِ وَٱلْوِتْرَ ٱلْمَوْتُورَ",
+      "en": "Peace be upon you, O vengeance of Allah, son of His vengeance, and the unavenged so far."
+    },
+    {
+      "ar": "اشْهَدُ انَّكَ قَدْ اقَمْتَ ٱلصَّلاَةَ",
+      "en": "I bear witness that you performed the prayers,"
+    },
+    {
+      "ar": "وَآتَيْتَ ٱلزَّكَاةَ",
+      "en": "defrayed the poor-rate,"
+    },
+    {
+      "ar": "وَامَرْتَ بِٱلْمَعْرُوفِ",
+      "en": "enjoined the right,"
+    },
+    {
+      "ar": "وَنَهَيْتَ عَنِ ٱلْمُنْكَرِ",
+      "en": "forbade the evil,"
+    },
+    {
+      "ar": "وَجَاهَدْتَ فِي ٱللَّهِ حَقَّ جِهَادِهِ",
+      "en": "and strove for the sake of Allah as exactly as strife must be"
+    },
+    {
+      "ar": "حَتَّىٰ ٱسْتُبيحَ حَرَمُكَ وَقُتِلْتَ مَظْلُوماً",
+      "en": "until your inviolability was violated and you were slain wrongfully."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا ابَا عَبْدِ ٱللَّهِ",
+      "en": "Peace be upon you, O Aba-`Abdullah."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا بْنَ رَسُولِ ٱللَّهِ",
+      "en": "Peace be upon you, O son of Allah’s Messenger."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا بْنَ سَيِّدِ ٱلْوَصِيِّينَ",
+      "en": "Peace be upon you, O son of the chief of the prophets’ successors."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا بْنَ فَاطِمَةَ ٱلزَّهْرَاءِ",
+      "en": "Peace be upon you, O son of Fatimah the luminous lady"
+    },
+    {
+      "ar": "سَيِّدَةِ نِسَاءِ ٱلْعَالَمِينَ",
+      "en": "and the doyenne of the women of the worlds."
+    },
+    {
+      "ar": "اَلسَّلاَمُ عَلَيْكَ يَا بَطَلَ ٱلْمُسْلِمِينَ",
+      "en": "Peace be upon you, O hero of Muslims."
+    },
+    {
+      "ar": "يَا مَوْلاَيَ",
+      "en": "O my master,"
+    },
+    {
+      "ar": "اشْهَدُ انَّكَ كُنْتَ نُوراً فِي ٱلاصْلاَبِ ٱلشَّامِخَةِ",
+      "en": "I bear witness that You were light in the lofty loins"
+    },
+    {
+      "ar": "وَٱلارْحَامِ ٱلْمُطَهَّرَةِ",
+      "en": "and purified wombs."
+    },
+    {
+      "ar": "لَمْ تُنَجِّسْكَ ٱلْجَاهِلِيَّةُ بِانْجَاسِهَا",
+      "en": "The ignorance could not stain you with its impurities"
+    },
+    {
+      "ar": "وَلَمْ تُلْبِسْكَ مِنْ مُدْلَهِمَّاتِ ثِيَابِهَا",
+      "en": "or dress you its gloomy garbs."
+    },
+    {
+      "ar": "وَاشْهَدُ انَّكَ مِنْ دَعَائِمِ ٱلدِّينِ",
+      "en": "I also bear witness that you are one of the pillars of the religion,"
+    },
+    {
+      "ar": "وَارْكَانِ ٱلْمُسْلِمِينَ",
+      "en": "the supports of Muslims,"
+    },
+    {
+      "ar": "وَمَعْقِلِ ٱلْمُؤْمِنِينَ",
+      "en": "and the havens of the faithful believers."
+    },
+    {
+      "ar": "وَاشْهَدُ انَّكَ ٱلإِمَامُ ٱلْبَرُّ ٱلتَّقِيُّ ٱلرَّضِيُّ",
+      "en": "I also bear witness that you are the God-fearing, pious, pleased,"
+    },
+    {
+      "ar": "ٱلزَّكِيُّ ٱلْهَادِي ٱلْمَهْدِيُّ",
+      "en": "pure, guide, and well-guided Imam."
+    },
+    {
+      "ar": "وَاشْهَدُ انَّ ٱلائِمَّةَ مِنْ وُلْدِكَ",
+      "en": "I also bear witness that the Imams from your progeny"
+    },
+    {
+      "ar": "كَلِمَةُ ٱلتَّقْوَىٰ وَاعْلاَمُ ٱلْهُدَىٰ",
+      "en": "are the spokesmen of piety, the signs of guidance,"
+    },
+    {
+      "ar": "وَٱلْعُروَةُ ٱلْوُثْقَىٰ",
+      "en": "the firmest handle (of Islam),"
+    },
+    {
+      "ar": "وَٱلْحُجَّةُ عَلَىٰ اهْلِ ٱلدُّنْيَا",
+      "en": "and the arguments against the inhabitants of this world."
+    },
+    {
+      "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+      "en": "To Allah we belong and to Him is our return."
+    },
+    {
+      "ar": "يَا مَوْلاَيَ انَا مُوَالٍ لِوَلِيِّكُمْ",
+      "en": "O my master, I am loyal to your loyalists"
+    },
+    {
+      "ar": "وَمُعَادٍ لِعَدُوِّكُمْ",
+      "en": "and enemy of your enemies."
+    },
+    {
+      "ar": "وَانَا بِكُمْ مُؤْمِنٌ وَبِإِيَابِكُمْ",
+      "en": "I also believe in you all and in your Return"
+    },
+    {
+      "ar": "مُوقِنٌ بِشَرَايعِ دِينِي",
+      "en": "and I have full confidence in the laws of my religion"
+    },
+    {
+      "ar": "وَخَوَاتيمِ عَمَلِي",
+      "en": "and in the seals of my deeds."
+    },
+    {
+      "ar": "وَقَلْبِي لِقَلْبِكُمْ سِلْمٌ",
+      "en": "My heart is at peace with your heart"
+    },
+    {
+      "ar": "وَامْرِي لاِمْرِكُمْ مُتَّبِعٌ",
+      "en": "and all my affairs are following your commands."
+    },
+    {
+      "ar": "يَا مَوْلاَيَ اتَيْتُكَ خَائِفاً فَآمِنِّي",
+      "en": "O my master, I have come to you fearful; so, (please) secure me."
+    },
+    {
+      "ar": "وَاتَيْتُكَ مُسْتَجِيراً فَاجِرْنِي",
+      "en": "I have come to you seeking shelter; so, (please) grant me shelter."
+    },
+    {
+      "ar": "وَاتَيْتُكَ فَقِيراً فَاغْنِنِي",
+      "en": "I have come to you deprived; so, (please) grant me wealth."
+    },
+    {
+      "ar": "سَيِّدِي وَمَوْلاَيَ",
+      "en": "My chief and master,"
+    },
+    {
+      "ar": "انْتَ مَوْلاَيَ حُجَّةُ ٱللَّهِ عَلَىٰ ٱلْخَلْقِ اجْمَعِينَ",
+      "en": "you are, O my master, Allah’s argument against all of His creatures."
+    },
+    {
+      "ar": "آمَنْتُ بِسِرِّكُمْ وَعَلاَنِيَتِكُمْ",
+      "en": "I believe in your secret and open affairs,"
+    },
+    {
+      "ar": "وَبِظَاهِرِكُمْ وَبَاطِنِكُمْ",
+      "en": "in your visible and invisible affairs,"
+    },
+    {
+      "ar": "وَاوَّلِكُمْ وَآخِرِكُمْ",
+      "en": "and in the foremost and the last of you."
+    },
+    {
+      "ar": "وَاشْهَدُ انَّكَ ٱلتَّالِي لِكِتَابِ ٱللَّهِ وَامينُ ٱللَّهِ",
+      "en": "I also bear witness that you have recited the Book of Allah and you are the Trustee of Allah,"
+    },
+    {
+      "ar": "ٱلدَّاعِي إِلَىٰ ٱللَّهِ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ",
+      "en": "who calls to Allah with wisdom and excellent exhortation."
+    },
+    {
+      "ar": "لَعَنَ ٱللَّهُ امَّةً ظَلَمَتْكَ",
+      "en": "May Allah curse the people who wronged you."
+    },
+    {
+      "ar": "وَلَعَنَ ٱللَّهُ امَّةً سَمِعَتْ بِذٰلِكَ فَرَضِيَتْ بِهِ",
+      "en": "May Allah curse the people who were pleased when they heard of that."
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import { prayerMethodForCity } from "./cities.js";
+import { followsIthnaAshariMethod } from "./cities.js";
 import {
   addDaysToLocalDate,
   compareLocalDates,
@@ -60,14 +60,12 @@ export type VoluntaryFasts = {
 const MAX_OCCASIONS = 2;
 
 /**
- * The Ithna-Ashari and Tehran methods. What is here follows Sunni practice, and
- * theirs has no Duha prayer, reckons the night from a different Maghrib and does
- * not recommend the same fasts.
+ * What is here follows Sunni practice. The Ithna-Ashari and Tehran methods have
+ * no Duha prayer, reckon the night from a different Maghrib and do not
+ * recommend the same fasts.
  */
-const SHIA_METHOD_IDS: readonly number[] = [0, 7];
-
 function followsSunniPractice(city: City): boolean {
-  return !SHIA_METHOD_IDS.includes(prayerMethodForCity(city).id);
+  return !followsIthnaAshariMethod(city);
 }
 
 function clockTime(minutes: number): string {

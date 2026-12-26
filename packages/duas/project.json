@@ -1,0 +1,29 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "@pray-times/duas",
+  "projectType": "library",
+  "sourceRoot": "packages/duas/src",
+  "tags": ["type:lib"],
+  "targets": {
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "{projectRoot}",
+        "command": "tsc -p tsconfig.json --noEmit"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "inputs": [
+        "...",
+        {
+          "externalDependencies": ["tsx"]
+        }
+      ],
+      "options": {
+        "cwd": "{projectRoot}",
+        "command": "node --import tsx --test tests/*.test.ts"
+      }
+    }
+  }
+}

@@ -1,30 +1,16 @@
-import type { ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import {
-  addDaysToLocalDate,
   duhaWindow,
-  formatGregorianDate,
   formatPrayerTime,
-  localDateFor,
   type City,
   type NightTimes,
   type PrayerDay,
 } from "@pray-times/core";
 import { Card } from "../../../components/Card";
+import { useNearDate } from "../../../hooks/useNearDate";
 import { useVoluntaryFasts } from "../../../hooks/useVoluntaryFasts";
 import { useLocale } from "../../../i18n/useLocale";
-
-function Row({ label, note, value }: { label: string; note?: string; value: ReactNode }) {
-  return (
-    <div className="flex items-center justify-between gap-5 border-t border-nur/10 py-3.5">
-      <dt>
-        <strong className="block">{label}</strong>
-        {note ? <span className="block text-11 leading-normal text-muted">{note}</span> : null}
-      </dt>
-      <dd className="m-0 shrink-0 text-end text-muted">{value}</dd>
-    </div>
-  );
-}
+import { DetailRow } from "../components/DetailRow";
 
 /** Duha, the night, and the fasts ahead. Either card is left out when it has nothing to say. */
 export function VoluntaryWorship({
@@ -40,17 +26,12 @@ export function VoluntaryWorship({
 }) {
   const { t } = useTranslation("today");
   const locale = useLocale();
+  const date = useNearDate(city.timeZone, now);
   const duha = duhaWindow(day);
   const fasts = useVoluntaryFasts(city, day, now);
   if (!duha && !night && !fasts) return null;
 
-  const today = localDateFor(city.timeZone, now);
   const time = (value: string) => <time dateTime={value}>{formatPrayerTime(value, locale)}</time>;
-  const date = (value: string) => {
-    if (value === today) return t("fastToday");
-    if (value === addDaysToLocalDate(today, 1)) return t("fastTomorrow");
-    return formatGregorianDate(value, locale, "short");
-  };
 
   return (
     <div className="mt-6 grid grid-cols-2 items-start gap-6 max-tablet:grid-cols-1">
@@ -61,7 +42,7 @@ export function VoluntaryWorship({
           </h2>
           <dl className="m-0">
             {duha ? (
-              <Row
+              <DetailRow
                 label={t("duha")}
                 note={t("duhaNote")}
                 value={
@@ -73,12 +54,12 @@ export function VoluntaryWorship({
             ) : null}
             {night ? (
               <>
-                <Row
+                <DetailRow
                   label={t("nightMiddle")}
                   note={t("nightMiddleNote")}
                   value={time(night.middle)}
                 />
-                <Row
+                <DetailRow
                   label={t("lastThird")}
                   note={t("lastThirdNote")}
                   value={time(night.lastThird)}
@@ -95,9 +76,9 @@ export function VoluntaryWorship({
             {t("fastsTitle")}
           </h2>
           <dl className="m-0">
-            {fasts.weekly ? <Row label={t("fastWeekly")} value={date(fasts.weekly)} /> : null}
+            {fasts.weekly ? <DetailRow label={t("fastWeekly")} value={date(fasts.weekly)} /> : null}
             {fasts.occasions.map(({ kind, from, to }) => (
-              <Row
+              <DetailRow
                 key={kind}
                 label={t(`fast.${kind}`)}
                 note={t(`fastNote.${kind}`)}

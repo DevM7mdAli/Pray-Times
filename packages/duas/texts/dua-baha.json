@@ -1,0 +1,514 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-baha",
+  "lines": [
+    {
+      "ar": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+      "en": "In the Name of God, the All-Merciful, the Most Compassionate."
+    },
+    {
+      "ar": "اَللّهُمَّ صَلِّ عَلى مُحَمَّد وَآلِ مُحَمَّد",
+      "en": "O Allah, bless Muhammad and the family of Muhammad."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ بَهَائِكَ بِابْهَاهُ",
+      "en": "O Allah, I ask You to give me from Your brilliance that beautifies,"
+    },
+    {
+      "ar": "وَكُلُّ بَهَائِكَ بَهِيٌّ",
+      "en": "and all Your glories are radiantly brilliant."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِبَهَائِكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of all Your glories."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ جَمَالِكَ بِاجْمَلِهِ",
+      "en": "O Allah, I ask You to give me from Your refined good that makes more handsome,"
+    },
+    {
+      "ar": "وَكُلُّ جَمَالِكَ جَمِيلٌ",
+      "en": "and all Your refinements are gracefully beautiful."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِجَمَالِكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of all Your beauties."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ جَلالِكَ بِاجَلِّهِ",
+      "en": "O Allah, I ask You to give me from Your majesty that gives grandeur,"
+    },
+    {
+      "ar": "وَكُلُّ جَلالِكَ جَلِيلٌ",
+      "en": "and all Your majestic powers are strongly sublime."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِجَلاَلِكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of all Your powers."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ عَظَمَتِكَ بِاعْظَمِهَا",
+      "en": "O Allah, I ask You to give me from Your greatness that makes great,"
+    },
+    {
+      "ar": "وَكُلُّ عَظَمَتِكَ عَظِيمَةٌ",
+      "en": "and all Your powers are extensively important."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِعَظَمَتِكَ كُلِّهَا",
+      "en": "O Allah, I beseech You in the name of all Your influences."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ نُورِكَ بِانْوَرِهِ",
+      "en": "O Allah, I beseech You to give me from Your light that enlightens,"
+    },
+    {
+      "ar": "وَكُلُّ نُورِكَ نَيِّرٌ",
+      "en": "and all Your enlightenments are luminously bright."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِنُورِكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of all Your lights."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ رَحْمَتِكَ بِاوْسَعِهَا",
+      "en": "O Allah, I ask You to give me from Your mercy that gives much,"
+    },
+    {
+      "ar": "وَكُلُّ رَحْمَتِكَ وَاسِعَةٌ",
+      "en": "and all Your kind leniencies are plenteously many."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِرَحْمَتِكَ كُلِّهَا",
+      "en": "O Allah, I beseech You in the name of all Your compassions."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ كَلِمَاتِكَ بِاتَمِّهَا",
+      "en": "O Allah, I ask You to give me from Your Words that elaborate and conclude,"
+    },
+    {
+      "ar": "وَكُلُّ كَلِمَاتِكَ تَامَّةٌ",
+      "en": "and all Your words are complete and perfect."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِكَلِمَاتِكَ كُلِّهَا",
+      "en": "O Allah, I beseech You in the name of all Your Words."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ كَمَالِكَ بِاكْمَلِهِ",
+      "en": "O Allah, I ask You to give me from Your perfection that brings to fullness,"
+    },
+    {
+      "ar": "وَكُلُّ كَمَالِكَ كَامِلٌ",
+      "en": "and all Your perfections are total and whole."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِكَمَالِكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of all Your perfections."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ اسْمَائِكَ بِاكْبَرِهَا",
+      "en": "O Allah, I ask You to give me from Your Names that make great,"
+    },
+    {
+      "ar": "وَكُلُّ اسْمَائِكَ كَبِيرَةٌ",
+      "en": "and all Your Names are important."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِاسْمَائِكَ كُلِّهَا",
+      "en": "O Allah, I beseech You in the name of all Your Names."
+    },
+    {
+      "ar": "اللَّهُمَّ إِنِّي اسْالُكَ مِنْ عِزَّتِكَ بِاعَزِّهَا",
+      "en": "O Allah, I beseech You to give me from Your authority that surpasses in honor and power,"
+    },
+    {
+      "ar": "وَكُلُّ عِزَّتِكَ عَزِيزَةٌ",
+      "en": "and all Your authorities are rare and supreme."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِعِزِّتِكَ كُلِّهَا",
+      "en": "O Allah, I beseech You in the name of all Your authorities."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ مَشِيئَتِكَ بِامْضَاهَا",
+      "en": "O Allah, I ask You to give me from Your Will that (simultaneously) takes effect,"
+    },
+    {
+      "ar": "وَكُلُّ مَشِيئَتِكَ مَاضِيَةٌ",
+      "en": "and all Your wills are (at once) executed."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِمَشِيئَتِكَ كُلِّهَا",
+      "en": "O Allah, I beseech You in the name of all Your wills."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ قُدْرَتِكَ بِٱلْقُدْرَةِ ٱلَّتِي ٱسْتَطَلْتَ بِهَا عَلَىٰ كُلِّ شَيْءٍ",
+      "en": "O Allah, I ask You to give me from Your that omnipotence which controls everything,"
+    },
+    {
+      "ar": "وَكُلُّ قُدْرَتِكَ مُسْتَطِيلَةٌ",
+      "en": "and at all events Your omnipotence dominates."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِقُدْرَتِكَ كُلِّهَا",
+      "en": "O Allah, I beseech You in the name of Your all-embracing omnipotence."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ عِلْمِكَ بِانْفَذِهِ",
+      "en": "O Allah, I ask You to give me from Your Wisdom that pierces through and enforces,"
+    },
+    {
+      "ar": "وَكُلُّ عِلْمِكَ نَافِذٌ",
+      "en": "and Your Wisdom is altogether effective."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِعِلْمِكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of Your Wisdom."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ قَوْلِكَ بِارْضَاهُ",
+      "en": "O Allah, I ask You to give me from Your promise which always is fulfilled,"
+    },
+    {
+      "ar": "وَكُلُّ قَوْلِكَ رَضِيٌّ",
+      "en": "and all Your promises are kept and fulfilled."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِقَوْلِكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of all Your promises."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ مَسَائِلِكَ بِاحَبِّهَا إِلَيْكَ",
+      "en": "O Allah, I ask You to give me from Your Channels which are most dear to You,"
+    },
+    {
+      "ar": "وَكُلُّ مَسَائِلِكَ إِلَيْكَ حَبِيبَةٌ",
+      "en": "and all that which is dear to You is most desirable."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِمَسَائِلِكَ كُلِّهَا",
+      "en": "O Allah, I beseech You in the name of all Your Channels."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ شَرَفِكَ بِاشْرَفِهِ",
+      "en": "O Allah, I ask You to give me from Your distinctions that vie in glory,"
+    },
+    {
+      "ar": "وَكُلُّ شَرَفِكَ شَرِيفٌ",
+      "en": "and all Your distinctions are noble."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِشَرَفِكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of all Your distinctions."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ سُلْطَانِكَ بِادْوَمِهِ",
+      "en": "O Allah, I ask You to give me from Your sovereignty which lasts and continues forever,"
+    },
+    {
+      "ar": "وَكُلُّ سُلْطَانِكَ دَائِمٌ",
+      "en": "and for all times Your sovereignty is everlasting."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِسُلْطَانِكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of Your absolute sovereignty."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ مُلْكِكَ بِافْخَرِهِ",
+      "en": "O Allah, I ask You to give me from Your kingdom that surpasses in glory and nobility,"
+    },
+    {
+      "ar": "وَكُلُّ مُلْكِكَ فَاخِرٌ",
+      "en": "and in reality Your kingdom alone is the most celebrated and magnificent."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِمُلْكِكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of Your unlimited kingdom."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ عُلُوِّكَ بِاعْلاهُ",
+      "en": "O Allah, I ask You to give me from Your highest height that exalts,"
+    },
+    {
+      "ar": "وَكُلُّ عُلُوِّكَ عَالٍ",
+      "en": "and Your eminence is altogether sublime."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِعُلُوِّكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of Your highest sublimity."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ مَنِّكَ بِاقْدَمِهِ",
+      "en": "O Allah, I ask You to give me from Your bounties which always move ahead, come in advance,"
+    },
+    {
+      "ar": "وَكُلُّ مَنِّكَ قَدِيمٌ",
+      "en": "and all Your bounties are eternal."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِمَنِّكَ كُلِّهِ",
+      "en": "O Allah, I beseech You in the name of all Your bounties."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ مِنْ آيَاتِكَ بِاكْرَمِهَا",
+      "en": "O Allah, I ask You to give me from Your signs which gives out freely,"
+    },
+    {
+      "ar": "وَكُلُّ آيَاتِكَ كَرِيمَةٌ",
+      "en": "and all Your signs are generous."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بآيَاتِكَ كُلِّهَا",
+      "en": "O Allah, I beseech You in the name of all Your signs."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِمَا انْتَ فِيهِ مِنَ ٱلشَّانِ وَٱلْجَبَرُوتِ",
+      "en": "O Allah, I ask You to give me whereby You exercises absolute authority and power,"
+    },
+    {
+      "ar": "وَاسْالُكَ بِكُلِّ شَانٍ وَحْدَهُ وَجَبَرُوتٍ وَحْدَهَا",
+      "en": "I beseech You in the name of (Your) total exclusive omnipotence, and singular absolute authority."
+    },
+    {
+      "ar": "اَللَّهُمَّ إِنِّي اسْالُكَ بِمَا تُجِيبُنِي بِهِ حِينَ اسْالُكَ فَاجِبْنِي يَا اللَّهُ",
+      "en": "O Allah, I ask You to give me whereby You gives answer to my supplication whenever I turn to You; therefore, hear my prayers, O Allah!"
+    }
+  ],
+  "recitations": [
+    {
+      "id": "16b9b222-8cb4-407f-bff1-97981d23ebcf",
+      "reciter": {
+        "ar": "أبو ذر الحلواجي",
+        "en": "Abu Thar Al-Halawaji"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-baha_Abu-Thar-Al-Halawaji_64.mp3",
+      "starts": [
+        0,
+        6767,
+        17709,
+        28326,
+        35245,
+        44529,
+        56765,
+        63669,
+        74026,
+        84121,
+        91032,
+        99796,
+        110978,
+        118673,
+        129309,
+        140464,
+        147651,
+        156948,
+        167297,
+        174736,
+        184326,
+        195261,
+        201620,
+        210660,
+        221550,
+        228188,
+        237500,
+        248393,
+        255300,
+        266722,
+        277349,
+        285330,
+        295164,
+        305530,
+        312448,
+        322825,
+        337463,
+        344092,
+        353390,
+        363494,
+        369325,
+        379420,
+        389519,
+        396707,
+        406009,
+        417440,
+        425145,
+        434441,
+        445076,
+        451449,
+        461560,
+        472970,
+        479877,
+        489176,
+        499018,
+        503797,
+        511240,
+        521342,
+        526399,
+        535690,
+        546059,
+        552690,
+        563045,
+        575261,
+        581913,
+        591209,
+        603458,
+        612804
+      ]
+    },
+    {
+      "id": "606ee3ea-7eff-48bd-ac62-efeac1dfeb3a",
+      "reciter": {
+        "ar": "أسامة العطار",
+        "en": "Usama Al Attar"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-baha_Usama-Al-Attar_64.mp3",
+      "starts": [
+        0,
+        447,
+        699,
+        6695,
+        10443,
+        15947,
+        22448,
+        25944,
+        32191,
+        39191,
+        42199,
+        48443,
+        55942,
+        59449,
+        66197,
+        72698,
+        75693,
+        82948,
+        91192,
+        94941,
+        101701,
+        109699,
+        114446,
+        121693,
+        129195,
+        132941,
+        139700,
+        147200,
+        151193,
+        157695,
+        164697,
+        168443,
+        175446,
+        182692,
+        186698,
+        193696,
+        203948,
+        207700,
+        215698,
+        221443,
+        224695,
+        231698,
+        238951,
+        242193,
+        249448,
+        257945,
+        262949,
+        270697,
+        278455,
+        281705,
+        288447,
+        295692,
+        300195,
+        306951,
+        312942,
+        315948,
+        323695,
+        330195,
+        333691,
+        340693,
+        346948,
+        351440,
+        357942,
+        366697,
+        371192,
+        377695,
+        386191,
+        392946
+      ]
+    },
+    {
+      "id": "88b55ce4-b618-4dbc-ac20-ed8cee69bfef",
+      "reciter": {
+        "ar": "حسين الأكرف",
+        "en": "Hussain Al-Akraf"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-baha_Hussain-Al-Akraf_64.mp3",
+      "starts": [
+        0,
+        23761,
+        29266,
+        41529,
+        48036,
+        57796,
+        69806,
+        77064,
+        86821,
+        98582,
+        106589,
+        117099,
+        129864,
+        137122,
+        148131,
+        158640,
+        165146,
+        175407,
+        187682,
+        196197,
+        203957,
+        215975,
+        222984,
+        233245,
+        246509,
+        253015,
+        262526,
+        273786,
+        280792,
+        291800,
+        303060,
+        309317,
+        317324,
+        329539,
+        336045,
+        344804,
+        361579,
+        368088,
+        378361,
+        389396,
+        395153,
+        404923,
+        416690,
+        421697,
+        430714,
+        443233,
+        450745,
+        460266,
+        470029,
+        477291,
+        484307,
+        496576,
+        504348,
+        514613,
+        524132,
+        529142,
+        535908,
+        547676,
+        553433,
+        561698,
+        573431,
+        580945,
+        588960,
+        601732,
+        608497,
+        616763,
+        628784,
+        637306
+      ]
+    }
+  ]
+}

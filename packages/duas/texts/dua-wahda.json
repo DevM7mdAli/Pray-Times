@@ -1,0 +1,128 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-wahda",
+  "lines": [
+    {
+      "ar": "بِسْمِ اللهِ الرَّحْمنِ الرَّحيمِ",
+      "en": "In the name of God, the All-Merciful, the Most Compassionate."
+    },
+    {
+      "ar": "لاَ إِلهَ إِلاّﷲُ",
+      "en": "There is no deity but God."
+    },
+    {
+      "ar": "إِلهاً وَاحِداً وَ نَحْنُ لَهُ مُسْلِمُونَ.",
+      "en": "The One, and we submit to Him (alone)."
+    },
+    {
+      "ar": "لاَ إِلهَ إِلاّﷲُ",
+      "en": "There is no deity but God."
+    },
+    {
+      "ar": "وَلاَ نَعْبُدُ إِلاَّ إِيَّاهُ،",
+      "en": "We do not worship none but Him,"
+    },
+    {
+      "ar": "مُخْلِصِينَ لَهُ الدَّينَ",
+      "en": "and are sincere in our faith"
+    },
+    {
+      "ar": "وَ لَوْ كَرِهَ الْمُشْرِكُونَ.",
+      "en": "even though the idolaters might not like this."
+    },
+    {
+      "ar": "لاَ إِلهَ إِلاّﷲُ",
+      "en": "There is no deity but God."
+    },
+    {
+      "ar": "رَبُّنَا وَرَبُّ آبائِنَا الأَوَّلِينَ.",
+      "en": "Our Lord and the Lord of our fathers of old."
+    },
+    {
+      "ar": "لاَ إِلهَ إِلاّﷲُ",
+      "en": "There is no deity but God."
+    },
+    {
+      "ar": "وَحْدَهُ وَحْدَهُ وَحْدَهُ،",
+      "en": "He is One,  He is One,  He is One."
+    },
+    {
+      "ar": "أَنْجَزَ وَعْدَهُ،",
+      "en": "He fulfilled His promise"
+    },
+    {
+      "ar": "وَ نَصَرَعَبْدَهُ،",
+      "en": "And granted victory to His servant"
+    },
+    {
+      "ar": "وَأَعَزَّ جُنْدَهُ.",
+      "en": "And honored His soldiers"
+    },
+    {
+      "ar": "وَ هَزَمَ الأَحْزَابَ وَحْدَهُ،",
+      "en": "And defeated the parties alone"
+    },
+    {
+      "ar": "فَلَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ.",
+      "en": "He is the Sovereignty, and all praise"
+    },
+    {
+      "ar": "يُحْيِي وَيُمِيتُ",
+      "en": "He brings to life and causes to die;"
+    },
+    {
+      "ar": "وَيُمِيتُ وَيُحْيِي.",
+      "en": "And causes to die and brings to life"
+    },
+    {
+      "ar": "وَهُوَ حَيٌّ لاَ يَمُوتُ،",
+      "en": "And He is the Ever-Living who dies not"
+    },
+    {
+      "ar": "بِيَدِهِ الْخَيْرُ",
+      "en": "In whose hand is all good"
+    },
+    {
+      "ar": "وَهُوَعَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "en": "And He has power over all things"
+    },
+    {
+      "ar": "اللّهُمّ صَلّ عَلَى مُحَمّدٍ وَآلِ مُحَمّد",
+      "en": "O Allah: Please bless Muhammad and the Household of Muhammad"
+    }
+  ],
+  "recitations": [
+    {
+      "id": "0ba8688c-dcaf-4436-a910-1f8b50126364",
+      "reciter": {
+        "ar": "أسامة العطار",
+        "en": "Usama Al Attar"
+      },
+      "url": "https://dhreftlcbkiqbsprhjqh.supabase.co/storage/v1/object/public/recitations/dua-wahda_Usama-Al-Attar_64.mp3",
+      "starts": [
+        0,
+        7794,
+        12044,
+        19294,
+        23543,
+        28294,
+        31544,
+        35294,
+        39294,
+        44294,
+        48294,
+        52543,
+        55294,
+        58294,
+        61295,
+        65294,
+        69546,
+        72294,
+        75793,
+        79294,
+        81294,
+        85294
+      ]
+    }
+  ]
+}

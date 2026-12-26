@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState, type RefObject } from "react";
 import { useTranslation } from "react-i18next";
 import { Link, useLocation, useNavigationType } from "react-router";
 import {
@@ -10,18 +10,22 @@ import {
 } from "@pray-times/core";
 import { ArrowIcon } from "../../../components/icons";
 import { useLocale } from "../../../i18n/useLocale";
+import { scrollToRecited } from "../../../lib/scrollToRecited";
 import { surahQuery } from "../../../queries/quran";
 import { QURAN_ROUTE } from "../../../routes";
 import { useQuranPlaces } from "../../../stores/quranPlaces";
 import { surahLink } from "../quranParams";
 import { Block, ayahElementId } from "./Block";
+import { RecitationPlayer } from "./RecitationPlayer";
 
 export function SurahReader({
+  surahs,
   info,
   startAyah,
   previous,
   next,
 }: {
+  surahs: readonly QuranSurahInfo[];
   info: QuranSurahInfo;
   startAyah: number;
   previous: QuranSurahInfo | undefined;
@@ -33,6 +37,8 @@ export function SurahReader({
   const remember = useQuranPlaces((state) => state.remember);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const followedLink = useNavigationType() === "PUSH";
+  const readingAyahRef = useRef(startAyah);
+  const [recitedAyah, setRecitedAyah] = useState<number>();
 
   // The link that led here is gone, so the keyboard and screen readers start at the title.
   useEffect(() => {
@@ -64,7 +70,16 @@ export function SurahReader({
       </p>
 
       {surah ? (
-        <SurahText surah={surah} startAyah={startAyah} />
+        <>
+          <SurahText surah={surah} ayahRef={readingAyahRef} recitedAyah={recitedAyah} />
+          <RecitationPlayer
+            surahs={surahs}
+            info={info}
+            ayah={recitedAyah}
+            onAyahChange={setRecitedAyah}
+            readingAyah={() => readingAyahRef.current}
+          />
+        </>
       ) : isError ? (
         <div role="alert">
           <h2 className="m-0 text-19 font-bold">{t("errorTitle")}</h2>
@@ -117,11 +132,19 @@ function showInAddress(ayah: number) {
   window.history.replaceState(window.history.state, "", url);
 }
 
-function SurahText({ surah, startAyah }: { surah: QuranSurah; startAyah: number }) {
+function SurahText({
+  surah,
+  ayahRef,
+  recitedAyah,
+}: {
+  surah: QuranSurah;
+  /** Kept at the ayah being read. */
+  ayahRef: RefObject<number>;
+  recitedAyah: number | undefined;
+}) {
   const locale = useLocale();
   const remember = useQuranPlaces((state) => state.remember);
   const rootRef = useRef<HTMLDivElement>(null);
-  const ayahRef = useRef(startAyah);
   const isFirstPage = useLocation().key === "default";
   // Going back is left to the browser, which knows the exact position.
   const leavesPosition = useRef(useNavigationType() === "POP" && !isFirstPage);
@@ -134,7 +157,11 @@ function SurahText({ surah, startAyah }: { surah: QuranSurah; startAyah: number 
         ?.scrollIntoView({ behavior: "instant" });
     }
     leavesPosition.current = false;
-  }, [locale]);
+  }, [ayahRef, locale]);
+
+  useEffect(() => {
+    if (recitedAyah) scrollToRecited(ayahElementId(recitedAyah));
+  }, [recitedAyah]);
 
   useEffect(() => {
     const root = rootRef.current;
@@ -156,12 +183,12 @@ function SurahText({ surah, startAyah }: { surah: QuranSurah; startAyah: number 
     );
     for (const ayah of root.querySelectorAll("[data-ayah]")) observer.observe(ayah);
     return () => observer.disconnect();
-  }, [locale, remember, surah]);
+  }, [ayahRef, locale, remember, surah]);
 
   return (
     <div ref={rootRef}>
       {surah.blocks.map((block, index) => (
-        <Block key={block.from} surah={surah} index={index} />
+        <Block key={block.from} surah={surah} index={index} recitedAyah={recitedAyah} />
       ))}
     </div>
   );

@@ -20,6 +20,18 @@
   "previous": "السابقة",
   "next": "التالية",
   "notes": "حواشي هذه الآية",
+  "recite": "استمع من هنا",
+  "resume": "متابعة",
+  "pause": "إيقاف مؤقت",
+  "stopReciting": "إنهاء",
+  "previousAyah": "الآية السابقة",
+  "nextAyah": "الآية التالية",
+  "reciter": "القارئ",
+  "player": "التلاوة",
+  "basmala": "البسملة",
+  "recitedAyah": "الآية {{value}}",
+  "reciteError": "تعذر تشغيل التلاوة. تحقق من الاتصال وحاول مجددًا.",
+  "recitationSource": "التلاوات من <site>Al Quran Cloud</site>، وحقوق كل تلاوة لقارئها.",
   "textSource": "نص القرآن من <site>مشروع تنزيل</site>، بالرسم العثماني، الإصدار {{version}}.",
   "translationSource": "ترجمة المعاني: مركز رواد الترجمة، <site>QuranEnc.com</site>، الإصدار {{version}}."
 }

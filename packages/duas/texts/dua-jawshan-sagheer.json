@@ -1,0 +1,2020 @@
+{
+  "source": "duas.pro, used with permission, built by packages/duas/src/build.ts",
+  "id": "dua-jawshan-sagheer",
+  "lines": [
+    {
+      "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمٰنِ ٱلرَّحِيمِ",
+      "en": "In the Name of Allah, the All-beneficent, the All-merciful."
+    },
+    {
+      "ar": "إِلٰهِي كَم مِنْ عَدُوٍّ",
+      "en": "O my God, many an enemy"
+    },
+    {
+      "ar": "ٱنتَضَىٰ عَلَيَّ سَيْفَ عَدَاوَتِهِ",
+      "en": "unsheathed the sword of his hostility against me,"
+    },
+    {
+      "ar": "وَشَحَذَ لِي ظُبَّةَ مُدْيَتِهِ",
+      "en": "honed his dagger's edge against me,"
+    },
+    {
+      "ar": "وَارْهَفَ لِي شَبَا حَدِّهُ",
+      "en": "sharpened the heads of his weapons against me,"
+    },
+    {
+      "ar": "وَدَافَ لِي قَوَاتِلَ سُمُومِهِ",
+      "en": "mixed for me his deadly poisons,"
+    },
+    {
+      "ar": "وَسَدَّدَ إِلَيَّ صَوَائِبَ سِهَامِهِ",
+      "en": "leveled at me his hitting arrow,"
+    },
+    {
+      "ar": "وَلَمْ تَنَمْ عَنِّي عَيْنُ حِرَاسَتِهِ",
+      "en": "kept a sleepless eye on me,"
+    },
+    {
+      "ar": "وَاضْمَرَ انْ يَسُومَنِي ٱلْمَكْرُوهَ",
+      "en": "and decided secretly to target harm to me"
+    },
+    {
+      "ar": "وَيُجَرِّعَنِي ذُعَافَ مَرَارَتِهِ",
+      "en": "and to make me taste the deadly poison of his bitterness."
+    },
+    {
+      "ar": "نَظَرْتَ إِلَىٰ ضَعْفِي عَنِ ٱحْتِمَاِل ٱلْفَوَاِدحِ",
+      "en": "[Amid all that] You considered that I am too weak to bear hardships,"
+    },
+    {
+      "ar": "وَعَجْزِي عَنِ ٱلإِنتِصَارِ مِمَّن قَصَدَنِي بِمُحَارَبَتِهِ",
+      "en": "I am too short to have aid against him who aimed at attacking me,"
+    },
+    {
+      "ar": "وَوَحْدَتِي فِي كَثِيرٍ مِمَّنْ نَاوَانِي وَارْصَدَ لِي",
+      "en": "and You perceived my loneliness to confront many of those who incurred my hostility and laid in wait for me,"
+    },
+    {
+      "ar": "فِيمَا لَمْ اعْمِلْ فِكْرِي فِي ٱلإِرْصَادِ لَهُم بِمِثْلِهِ",
+      "en": "while I have not been ready to give any thought to sitting in ambush and retaliating."
+    },
+    {
+      "ar": "فَايَّدْتَنِي بِقُوَّتِكَ",
+      "en": "So, You came to stand by me with Your might,"
+    },
+    {
+      "ar": "وَشَدَدْتَ ازْرِي بِنُصْرَتِكَ",
+      "en": "made me strong through Your support,"
+    },
+    {
+      "ar": "وَفَلَلْتَ لِي حَدَّهُ",
+      "en": "notched his sharpness against me,"
+    },
+    {
+      "ar": "وَخَذَلْتَهُ بَعْدَ جَمْعِ عَدِيدِهِ وَحَشْدِهِ",
+      "en": "disappointed him although he concentrated all his troops and crowds,"
+    },
+    {
+      "ar": "وَاعْلَيْتَ كَعْبِي عَلَيْهِ",
+      "en": "You gave me the upper hand over him,"
+    },
+    {
+      "ar": "وَوَجَّهْتَ مَا سَدَّدَ إِلَيَّ مِنْ مَكَائِدِهِ إِلَيْهِ",
+      "en": "directed toward him the same traps that he had laid for me,"
+    },
+    {
+      "ar": "وَرَدَدْتَهُ عَلَيْهِ",
+      "en": "and caused him to be engaged with his own traps."
+    },
+    {
+      "ar": "وَلَمْ يَشْفِ غَلِيلَهُ",
+      "en": "Thus, he could not quench his thirst,"
+    },
+    {
+      "ar": "وَلَمْ تَبْرُدْ حَزَازَاتُ غَيْظِهِ",
+      "en": "did not assuage the fury of his anger,"
+    },
+    {
+      "ar": "وَقَدْ عَضَّ عَلَيَّ انَامِلَهُ",
+      "en": "bit his thumb [out of his malice toward me],"
+    },
+    {
+      "ar": "وَادْبَرَ مُوَلِّياً قَدْ اخْفَقَتْ سَرَايَاهُ",
+      "en": "and turned his back fleeing after his pennons had failed."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَكَمْ مِنْ بَاغٍ",
+      "en": "O my God, many a tyrannical oppressor"
+    },
+    {
+      "ar": "بَغَانِي بِمَكَائِدِهِ",
+      "en": "made me the target of his oppressive trickeries,"
+    },
+    {
+      "ar": "وَنَصَبَ لِي اشْرَاكَ مَصَائِدِهِ",
+      "en": "set the traps of his hunting for me,"
+    },
+    {
+      "ar": "وَوَكَّلَ بِي تَفَقُّدَ رِعَايَتِهِ",
+      "en": "continuously spied on me,"
+    },
+    {
+      "ar": "وَاضْبَا إِلَيَّ إِضْبَاءَ ٱلسَّبْعِ لِطَرِيدَتِهِ",
+      "en": "and waylaid me like a beast waylaying its prey"
+    },
+    {
+      "ar": "إنتِظَاراً لاِنْتِهَازِ فُرْصَتِهِ",
+      "en": "in waiting for seizing the best opportunity [to catch me],"
+    },
+    {
+      "ar": "وَهُوَ يُظْهِرُ بَشَاشَةَ ٱلْمَلَقِ",
+      "en": "While he was showing me happy mien flatteringly"
+    },
+    {
+      "ar": "وَيَبْسُطُ وَجْهاً غَيْرَ طَلِقٍ",
+      "en": "and displaying an uncheerful face."
+    },
+    {
+      "ar": "فَلَمَّا رَايْتَ دَغَلَ سَرِيرَتِهِ",
+      "en": "So, when You saw ill intention of his inner self"
+    },
+    {
+      "ar": "وَقُبْحَ مَا ٱنطَوَىٰ عَلَيْهِ لِشَرِيكِهِ فِي مِلَّتِهِ",
+      "en": "and the ugliness of his determination against his partner in religion,"
+    },
+    {
+      "ar": "وَاصْبَحَ مُجْلِباً لِي فِي بَغْيِهِ",
+      "en": "and he became resolute in tyranny against me,"
+    },
+    {
+      "ar": "ارْكَسْتَهُ لاِمِّ رَاسِهِ",
+      "en": "You threw him down headlong"
+    },
+    {
+      "ar": "وَاتَيْتَ بُنيَانَهُ مِنْ اسَاسِهِ",
+      "en": "and demolished his structure from its foundation."
+    },
+    {
+      "ar": "فَصَرَعْتَهُ فِي زُبْيَتِهِ",
+      "en": "So, You knocked him down while he was in loftiness,"
+    },
+    {
+      "ar": "وَرَدَّيْتَهُ فِي مَهْوَىٰ حُفْرَتِهِ",
+      "en": "made him fall in the bottomless depth of his hole,"
+    },
+    {
+      "ar": "وَجَعَلْتَ خَدَّهُ طَبَقاً لِتُرَابِ رِجْلِهِ",
+      "en": "caused his face to be a cover of his foot’s dust,"
+    },
+    {
+      "ar": "وَشَغَلْتَهُ فِي بَدَنِهِ وَرِزْقِهِ",
+      "en": "caused him to be engaged with his body and his earnings,"
+    },
+    {
+      "ar": "وَرَمَيْتَهُ بِحَجَرِهِ",
+      "en": "hurled him with his own stone,"
+    },
+    {
+      "ar": "وَخَنَقْتَهُ بِوَتَرِهِ",
+      "en": "suffocated him with his own rope,"
+    },
+    {
+      "ar": "وَذَكَّيْتَهُ بِمَشَاقِصِهِ",
+      "en": "slaughtered him with his own arrowhead,"
+    },
+    {
+      "ar": "وَكَبَبْتَهُ لِمِنْخَرِهِ",
+      "en": "overturned him to his nose,"
+    },
+    {
+      "ar": "وَرَدَدْتَ كَيْدَهُ فِي نَحْرِهِ",
+      "en": "turned his plot to his own neck,"
+    },
+    {
+      "ar": "وَرَبَقْتَهُ بِنَدَامَتِهِ",
+      "en": "lassoed him with his remorse,"
+    },
+    {
+      "ar": "وَفَسَاتَهُ بِحَسْرَتِهِ",
+      "en": "and stretched him with is regret."
+    },
+    {
+      "ar": "فَٱسْتَخْذَا وَتَضَاءَلَ بَعْدَ نَخْوَتِهِ",
+      "en": "So, he became lowly and dwindled after his arrogance,"
+    },
+    {
+      "ar": "وَٱنقَمَعَ بَعْدَ ٱسْتِطَالَتِهِ",
+      "en": "was crushed after his haughtiness;"
+    },
+    {
+      "ar": "ذَلِيلاً مَاسُوراً فِي رِبْقِ حِبَالَتِهِ",
+      "en": "humble and captured in the lasso of his trap"
+    },
+    {
+      "ar": "ٱلَّتِي كَانَ يُؤَمِّلُ انْ يَرَانِي فِيهَا يَوْمَ سَطْوَتِهِ",
+      "en": "in which he expected to see me in the days of his influence."
+    },
+    {
+      "ar": "وَقَدْ كِدْتُ يَا رَبِّ لَوْلاَ رَحْمَتُكَ",
+      "en": "In fact, O my Lord, I was—had it not been for Your mercy—"
+    },
+    {
+      "ar": "انْ يَحِلَّ بِي مَا حَلَّ بِسَاحَتِهِ",
+      "en": "about to encounter the same as he had encountered."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَكَمْ مِنْ حَاسِدٍ شَرِقَ بِحَسْرَتِهِ",
+      "en": "O my God, many an envier choked with his regret"
+    },
+    {
+      "ar": "وَعَدُوٍّ شَجِيَ بِغَيْظِهِ",
+      "en": "and an enemy became grieved out of his fury,"
+    },
+    {
+      "ar": "وَسَلَقَنِي بِحَدِّ لِسَانِهِ",
+      "en": "smit me with his sharp tongue,"
+    },
+    {
+      "ar": "وَوَخَزَنِي بِمُوقِ عَيْنِهِ",
+      "en": "pricked me with the inner corner of his eye,"
+    },
+    {
+      "ar": "وَجَعَلَنِي غَرَضاً لِمَرَامِيهِ",
+      "en": "made me the object of his intentions,"
+    },
+    {
+      "ar": "وَقَلَّدَنِي خِلاَلاً لَمْ تَزَلْ فِيهِ",
+      "en": "and gird me with dispositions that are still his."
+    },
+    {
+      "ar": "نَاديْتُكَ يَا رَبِّ مُسْتَجِيراً بِكَ",
+      "en": "Therefore, I called upon You, O my Lord, seeking Your shelter,"
+    },
+    {
+      "ar": "وَاثِقاً بِسُرْعَةِ إِجَابَتِكَ",
+      "en": "having full confidence in the immediateness of Your response,"
+    },
+    {
+      "ar": "مُتَوَكِّلاً عَلَىٰ مَا لَمْ ازَلْ اتَعَرَّفُهُ",
+      "en": "trusting in that which I am still receiving from You;"
+    },
+    {
+      "ar": "مِن حُسْنِ دِفَاعِكَ",
+      "en": "namely, the excellence of Your defense of me,"
+    },
+    {
+      "ar": "عَالِماً انَّهُ لاَ يُضْطَهَدُ مَنْ اوَىٰ إِلَىٰ ظِلِّ كَنَفِكَ",
+      "en": "having full knowledge that whoever harbors under the shade of Your protection will never be persecuted,"
+    },
+    {
+      "ar": "وَلَن تَقْرَعَ ٱلْحَوَادِثُ مَنْ لَجَا إِلَىٰ مَعْقِلِ ٱلاِنْتِصَارِ بِكَ",
+      "en": "and whoever takes refuge in the fortress of the seeking of Your support will never be exposed to the strikes of misfortunes."
+    },
+    {
+      "ar": "فَحَصَّنْتَنِي مِنْ بَاسِهِ بِقُدْرَتِكَ",
+      "en": "So, You safeguarded me from his prowess with Your omnipotence."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَكَمْ مِنْ سَحَائِبِ مَكْرُوهٍ جَلَّيْتَهَا",
+      "en": "O my God, many clouds of misfortune You have dispersed,"
+    },
+    {
+      "ar": "وَسَمَاءِ نِعْمَةٍ مَطَرْتَهَا",
+      "en": "much rain of bliss You have poured,"
+    },
+    {
+      "ar": "وَجَدَاوِلِ كَرَامَةٍ اجْرَيْتَهَا",
+      "en": "many streams of conferral You have made flow,"
+    },
+    {
+      "ar": "وَاعْيُنِ احْدَاثٍ طَمَسْتَهَا",
+      "en": "many springs of troubles You have effaced,"
+    },
+    {
+      "ar": "وَنَاشِئَةِ رَحْمَةٍ نشَرْتَهَا",
+      "en": "many launches of mercy You have spread,"
+    },
+    {
+      "ar": "وَجُنَّةِ عَافِيَةٍ الْبَسْتَهَا",
+      "en": "many armors of wellbeing You have adorned [us with],"
+    },
+    {
+      "ar": "وَغَوَامِرِ كُرُبَاتٍ كَشَفْتَهَا",
+      "en": "many overwhelming calamities You have removed,"
+    },
+    {
+      "ar": "وَامُورٍ جَارِيَةٍ قَدَّرْتَهَا",
+      "en": "and many continual events of goodness You have decided."
+    },
+    {
+      "ar": "لَمْ تُعْجِزْكَ إِذْ طَلَبْتَهَا",
+      "en": "They would never render You impotent when You determined them to happen,"
+    },
+    {
+      "ar": "وَلَمْ تَمْتَنِعْ مِنْكَ إِذْ ارَدْتَهَا",
+      "en": "and could never stop responding to You when You wanted them to be."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَكَمْ مِنْ ظَنٍّ حَسَنٍ حَقَّقْتَ",
+      "en": "O my God, many an excellent hope You have achieved,"
+    },
+    {
+      "ar": "وَمِن كَسْرِ إِمْلاَقٍ جَبَرْتَ",
+      "en": "many breaking poverty You have set,"
+    },
+    {
+      "ar": "وَمِن مَسْكَنَةٍ فَادِحَةٍ حَوَّلْتَ",
+      "en": "many gross neediness You have shunted,"
+    },
+    {
+      "ar": "وَمِن صَرْعَةٍ مُهْلِكَةٍ نعَشْتَ",
+      "en": "many destructive blows You have revived (me from them),"
+    },
+    {
+      "ar": "وَمِن مَشَقَّةٍ ارَحْتَ",
+      "en": "and many hardships You have relieved (me of them)."
+    },
+    {
+      "ar": "لاَ تُسْالُ عَمَّا تَفْعَلُ",
+      "en": "You cannot be questioned concerning that which You do"
+    },
+    {
+      "ar": "وَهُمْ يُسْالُونَ",
+      "en": "and they shall be questioned."
+    },
+    {
+      "ar": "وَلاَ يَنقُصُكَ مَا انفَقْتَ",
+      "en": "That which You spend never decreases You."
+    },
+    {
+      "ar": "وَلَقَدْ سُئِلْتَ فَاعْطَيْتَ",
+      "en": "When You have been besought, You gave;"
+    },
+    {
+      "ar": "وَلَمْ تُسْالْ فَٱبْتَدَاتَ",
+      "en": "and although You have not been besought, You took the initiative to give."
+    },
+    {
+      "ar": "وَٱسْتُمِيحَ بَابُ فَضْلِكَ فَمَا اكْديْتَ",
+      "en": "When the door of Your favoring was knocked, You have not withheld."
+    },
+    {
+      "ar": "ابَيْتَ إِلاَّ إِنْعَاماً وَامْتِنَاناً",
+      "en": "You have insisted on nothing but favoring and bestowal"
+    },
+    {
+      "ar": "وَابَيْتَ إِلاَّ تَطَوُّلاً يَا رَبِّ وَإِحْسَاناً",
+      "en": "and You, O my Lord, have also insisted on giving generously and beneficently."
+    },
+    {
+      "ar": "وَابَيْتُ إِلاَّ ٱنتِهَاكاً لِحُرُمَاتِكَ",
+      "en": "But as for me, I insisted on nothing but violation of Your prohibitions,"
+    },
+    {
+      "ar": "وَٱجْتِرَاءاً عَلَىٰ مَعَاصِيكَ",
+      "en": "daring to commit acts of disobedience to You,"
+    },
+    {
+      "ar": "وَتَعَدِّياً لِحُدُودِكَ",
+      "en": "transgressing Your limits,"
+    },
+    {
+      "ar": "وَغَفْلَةً عَنْ وَعِيدِكَ",
+      "en": "passing over Your threats,"
+    },
+    {
+      "ar": "وَطَاعَةً لِعَدُوِّي وَعَدُوِّكَ",
+      "en": "and obeying Your and my enemy."
+    },
+    {
+      "ar": "لَمْ يَمْنَعْكَ يَا إِلٰهِي وَنَاصِرِي إِخْلاَلِي بِٱلشُّكْرِ",
+      "en": "My failure to be thankful to You has not made You, O my God and Helper,"
+    },
+    {
+      "ar": "عَنْ إِتْمَامِ إِحْسَانِكَ",
+      "en": "stop perfecting Your favors on me."
+    },
+    {
+      "ar": "وَلاَ حَجَزَنِي ذٰلِكَ عَنِ ٱرْتِكَابِ مَسَاخِطِكَ",
+      "en": "Likewise, this has not prevented me from committing sins that You dislike."
+    },
+    {
+      "ar": "اَللَّهُمَّ وَهٰذَا مَقَامُ عَبْدٍ ذَلِيلٍ",
+      "en": "O my God, this is the situation of a humble servant [of You],"
+    },
+    {
+      "ar": "ٱعْتَرَفَ لَكَ بِٱلتَّوْحِيدِ",
+      "en": "who professes Your Oneness,"
+    },
+    {
+      "ar": "وَاقَرَّ عَلَىٰ نَفْسِهِ بِٱلتَّقْصِيرِ فِي ادَاءِ حَقِّكَ",
+      "en": "confesses of his failure to carry out his duty towards You,"
+    },
+    {
+      "ar": "وَشَهِدَ لَكَ بِسُبُوغِ نِعْمَتِكَ عَلَيْهِ",
+      "en": "and testifies to Your ample favoring on him,"
+    },
+    {
+      "ar": "وَجَمِيلِ عَادَتِكَ عِندَهُ",
+      "en": "Your excellent habits in treating him,"
+    },
+    {
+      "ar": "وَإِحْسَانِكَ إِلَيْهِ",
+      "en": "and Your bestowal of graces upon him."
+    },
+    {
+      "ar": "فَهَبْ لِي يَا إِلٰهِي وَسَيِّدِي مِنْ فَضْلِكَ",
+      "en": "So, my God and Master, confer upon me an amount of Your benevolence"
+    },
+    {
+      "ar": "مَا ارِيدُهُ سَبَباً إِلَىٰ رَحْمَتِكَ",
+      "en": "that I can use as a path taking me to Your mercy,"
+    },
+    {
+      "ar": "وَاتَّخِذُهُ سُلَّماً اعْرُجُ فِيهِ إِلَىٰ مَرْضَاتِكَ",
+      "en": "as a ladder by which I ascend to Your satisfaction,"
+    },
+    {
+      "ar": "وَآمَنُ بِهِ مِنْ سَخَطِكَ",
+      "en": "and I can be secured from Your wrath"
+    },
+    {
+      "ar": "بِعِزَّتِكَ وَطَوْلِكَ",
+      "en": "in the name of Your might and supremacy"
+    },
+    {
+      "ar": "وَبِحَقِّ نَبِيِّكَ مُحَمَّدٍ",
+      "en": "and in the name of Your Prophet, Muhammad,"
+    },
+    {
+      "ar": "صَلَّىٰ ٱللَّهُ عَلَيْهِ وَآلِهِ",
+      "en": "may Your blessings be upon him and his Household."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَكَمْ مِنْ عَبْدٍ",
+      "en": "My God, many a servant [of You]"
+    },
+    {
+      "ar": "امْسَىٰ وَاصْبَحَ فِي كَرْبِ ٱلْمَوْتِ",
+      "en": "is in eves and morns suffering the agony of death,"
+    },
+    {
+      "ar": "وَحَشْرَجَةِ ٱلصَّدْرِ",
+      "en": "and the rattles of death,"
+    },
+    {
+      "ar": "وَٱلنَّظَرِ إِلىٰ مَا تَقْشَعِرُّ مِنْهُ ٱلْجُلُودُ",
+      "en": "experiencing that which shudders the skins"
+    },
+    {
+      "ar": "وَتَفْزَعُ لَهُ ٱلْقُلُوبُ",
+      "en": "and horrifies the hearts;"
+    },
+    {
+      "ar": "وَانَا فِي عَافِيَةٍ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "but I am safe from all that."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَكَمْ مِنْ عَبْدٍ",
+      "en": "My God, many a servant [of You]"
+    },
+    {
+      "ar": "امْسَىٰ وَاصْبَحَ سَقِيماً مُوجَعاً",
+      "en": "is in eves and morns ailing and feeling pain"
+    },
+    {
+      "ar": "فِي انَّةٍ وَعَوِيلٍ",
+      "en": "with moans and wails,"
+    },
+    {
+      "ar": "يَتَقَلَّبُ فِي غَمِّهِ",
+      "en": "and is rolling over and over with anguish;"
+    },
+    {
+      "ar": "لاَ يَجِدُ مَحِيصاً",
+      "en": "neither finding any way of escaping it"
+    },
+    {
+      "ar": "وَلاَ يُسِيغُ طَعَاماً وَلاَ شَرَاباً",
+      "en": "nor is he finding the taste of any food or drink;"
+    },
+    {
+      "ar": "وَانَا فِي صِحَّةٍ مِنَ ٱلْبَدَنِ",
+      "en": "while I am enjoying body health"
+    },
+    {
+      "ar": "وَسَلاَمَةٍ مِنَ ٱلْعَيْشِ",
+      "en": "and safe living."
+    },
+    {
+      "ar": "كُلُّ ذٰلِكَ مِنْكَ",
+      "en": "All that [wellbeing] is from You."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَكَمْ مِنْ عَبْدٍ",
+      "en": "O my God, many a servant [of You]"
+    },
+    {
+      "ar": "امْسَىٰ وَاصْبَحَ خَائِفاً مَرْعُوباً",
+      "en": "is in eves and morns fearful, frightened,"
+    },
+    {
+      "ar": "مُشْفِقاً وَجِلاً",
+      "en": "terrified, scared,"
+    },
+    {
+      "ar": "هَارِباً طَرِيداً",
+      "en": "fugitive, runaway,"
+    },
+    {
+      "ar": "مُنجَحِراً فِي مَضِيقٍ",
+      "en": "hiding in a tight burrow"
+    },
+    {
+      "ar": "وَمَخْبَاةٍ مِنَ المَخَابِئِ",
+      "en": "or in an ordinary den;"
+    },
+    {
+      "ar": "قَدْ ضَاقَتْ عَلَيْهِ ٱلارْضُ بِرُحْبِهَا",
+      "en": "while the entire spacious earth has become too narrow to secure him a place."
+    },
+    {
+      "ar": "لاَ يَجِدُ حِيلَةً",
+      "en": "He thus cannot devise any plan"
+    },
+    {
+      "ar": "وَلاَ مَنجىٰ وَلاَ مَاوىٰ",
+      "en": "or find any shelter or retreat."
+    },
+    {
+      "ar": "وَانَا فِي امْنٍ وَطُمَانِينَةٍ وَعَافِيَةٍ",
+      "en": "While I am living in security, tranquility, and good health;"
+    },
+    {
+      "ar": "مِن ذٰلِكَ كُلِّهِ",
+      "en": "all of which is from You."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَسَيِّدِي",
+      "en": "O my God and Master,"
+    },
+    {
+      "ar": "وَكَمْ مِنْ عَبْدٍ",
+      "en": "many a servant [of You]"
+    },
+    {
+      "ar": "امْسَىٰ وَاصْبَحَ مَغْلُولاً",
+      "en": "is in eves and morns enchained"
+    },
+    {
+      "ar": "مُكَبَّلاً فِي ٱلْحَدِيدِ",
+      "en": "and shackled in iron shackles"
+    },
+    {
+      "ar": "بِايْدِي ٱلْعُدَاةِ لاَ يَرْحَمُونَهُ",
+      "en": "in the hands of his enemies whom show him no mercy;"
+    },
+    {
+      "ar": "فَقِيداً مِنْ اهْلِهِ وَوَلَدِهِ",
+      "en": "[and he is] separated from his family members and children"
+    },
+    {
+      "ar": "مُنقَطِعاً عَنْ إِخْوَانِهِ وَبَلَدِهِ",
+      "en": "and detached from his friends and country;"
+    },
+    {
+      "ar": "يَتَوَقَّعُ كُلَّ سَاعَةٍ بِايِّ قَتْلَةٍ يُقْتَلُ",
+      "en": "each hour, he wonders what kind of killing he will be killed"
+    },
+    {
+      "ar": "وَبِايِّ مُثْلَةٍ يُمَثَّلُ بِهِ",
+      "en": "and what kind of mutilation he will be mutilated."
+    },
+    {
+      "ar": "وَانَا فِي عَافِيَةٍ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "But I am safe from all this."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَكَمْ مِنْ عَبْدٍ",
+      "en": "My God, many a servant [of You]"
+    },
+    {
+      "ar": "امْسَىٰ وَاصْبَحَ يُقَاسِي ٱلْحَرْبَ",
+      "en": "is in eves and morns contending in war,"
+    },
+    {
+      "ar": "وَمُبَاشَرَةِ ٱلْقِتَاِل بِنَفْسِهِ",
+      "en": "conducting the fighting by himself,"
+    },
+    {
+      "ar": "قَدْ غَشِيَتْهُ ٱلاعْدَاءُ مِنْ كُلِّ جَانِبٍ",
+      "en": "and is surrounded by enemies from all sides"
+    },
+    {
+      "ar": "بِٱلسُّيُوفِ وَٱلرِّمَاحِ وَآلَةِ ٱلْحَرْبِ",
+      "en": "with swords, spears, and instruments of wars."
+    },
+    {
+      "ar": "يَتَقَعْقَعُ فِي ٱلْحَدِيدِ",
+      "en": "He is trembling inside iron [i.e. his armor],"
+    },
+    {
+      "ar": "قَدْ بَلَغَ مَجْهُودَهُ",
+      "en": "and trying desperately to do everything possible."
+    },
+    {
+      "ar": "لاَ يَعْرِفُ حِيلَةً",
+      "en": "He cannot find any further means"
+    },
+    {
+      "ar": "وَلاَ يَجِدُ مَهْرَباً",
+      "en": "and cannot find any escape."
+    },
+    {
+      "ar": "قَدْ ادْنِفَ بِٱلْجِرَاحَاتِ",
+      "en": "He is seriously experiencing wounds"
+    },
+    {
+      "ar": "اوْ مُتَشَحِّطاً بِدَمِهِ",
+      "en": "or is totally covered with his blood"
+    },
+    {
+      "ar": "تَحْتَ ٱلسَّنَابِكِ وَٱلارْجُلِ",
+      "en": "[struggling] under the toes of the hooves and under feet;"
+    },
+    {
+      "ar": "يَتَمَنَّىٰ شَرْبَةً مِنْ مَاٍء",
+      "en": "he desires a drink of water"
+    },
+    {
+      "ar": "اوْ نَظْرَةً إِلَىٰ اهْلِهِ وَوَلَدِهِ",
+      "en": "or a look at his folk and children"
+    },
+    {
+      "ar": "لاَ يَقْدِرُ عَلَيْهَا",
+      "en": "but he cannot get it."
+    },
+    {
+      "ar": "وَانَا فِي عَافِيَةٍ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "While I am safe from all that."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَكَمْ مِنْ عَبْدٍ",
+      "en": "My God, many a servant [of You]"
+    },
+    {
+      "ar": "امْسَىٰ وَاصْبَحَ فِي ظُلُمَاتِ ٱلْبِحَارِ",
+      "en": "is in eves and morns living in the darkness of seas,"
+    },
+    {
+      "ar": "وَعَوَاصِفِ ٱلرِّيَاحِ",
+      "en": "in the storms of winds,"
+    },
+    {
+      "ar": "وَٱلاهْوَاِل وَٱلامْوَاجِ",
+      "en": "and in horrors and billows;"
+    },
+    {
+      "ar": "يَتَوَقَّعُ ٱلْغَرَقَ وَٱلْهَلاَكَ",
+      "en": "anticipating drowning and perdition;"
+    },
+    {
+      "ar": "لاَ يَقْدِر علىٰ حِيلَةٍ",
+      "en": "he does not have any means in his power;"
+    },
+    {
+      "ar": "اوْ مُبْتَلىٰ بِصَاعِقَةٍ",
+      "en": "or is afflicted with a thunderbolt,"
+    },
+    {
+      "ar": "اوْ هَدْمٍ اوْ حَرْقٍ",
+      "en": "demolition, burning,"
+    },
+    {
+      "ar": "اوْ شَرقٍ اوْ خَسْفٍ",
+      "en": "or choking, swallowing of the earth,"
+    },
+    {
+      "ar": "اوْ مَسْخٍ اوْ قَذْفٍ",
+      "en": "deformation, or striking."
+    },
+    {
+      "ar": "وَانَا فِي عَافِيَةٍ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "While I am safe from all that."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَكَمْ مِنْ عَبْدٍ",
+      "en": "My God, many a servant [of You]"
+    },
+    {
+      "ar": "امْسَىٰ وَاصْبَحَ مُسَافِراً",
+      "en": "is in eves and morns on journeys,"
+    },
+    {
+      "ar": "شَاخِصاً عَنْ اهْلِهِ وَوَلَدِهِ",
+      "en": "far away from his family members and sons,"
+    },
+    {
+      "ar": "مُتَحَيِّراً فِي ٱلْمَفَاوِزِ",
+      "en": "bewildered in deserts,"
+    },
+    {
+      "ar": "تَائِهاً مَعَ ٱلْوُحُوشِ وَٱلْبَهَائِمِ وَٱلْهَوَامِّ",
+      "en": "wandering with beasts, wild animals, and pests,"
+    },
+    {
+      "ar": "وَحِيداً فَرِيداً",
+      "en": "alone and forlorn;"
+    },
+    {
+      "ar": "لاَ يَعْرِفُ حِيلَةً",
+      "en": "he can find no way out"
+    },
+    {
+      "ar": "وَلاَ يَهْتَدِي سَبِيلاً",
+      "en": "nor can he follow any right path;"
+    },
+    {
+      "ar": "اوْ مُتَاذِّياً بِبَرْدٍ اوْ حَرٍّ",
+      "en": "or is suffering cold, hot weather,"
+    },
+    {
+      "ar": "اوْ جُوعٍ اوْ عُرْيٍ",
+      "en": "hunger, nudity,"
+    },
+    {
+      "ar": "اوْ غَيْرِهِ مِنَ ٱلشَّدَائِدِ",
+      "en": "or other sorts of tribulations"
+    },
+    {
+      "ar": "مِمَّا انَا مِنْهُ خِلْوٌ",
+      "en": "of which I am free;"
+    },
+    {
+      "ar": "فِي عَافِيَةٍ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "and I am released from all that."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَمَوْلايَ وَسَيِّدِي",
+      "en": "My God, Master, and Lord,"
+    },
+    {
+      "ar": "وَكَمْ مِنْ عَبْدٍ",
+      "en": "many a servant [of You]"
+    },
+    {
+      "ar": "امْسَىٰ وَاصْبَحَ فَقِيراً عَائِلاً",
+      "en": "is in eves and morns poor, needy,"
+    },
+    {
+      "ar": "عَارِياً مُمْلِقاً",
+      "en": "naked, deprived,"
+    },
+    {
+      "ar": "مُخْفِقاً مَهْجُوراً",
+      "en": "abortive, abandoned,"
+    },
+    {
+      "ar": "جَائِعاً ظَمْآنَ",
+      "en": "hungry, and thirsty;"
+    },
+    {
+      "ar": "يَنتَظِرُ مَنْ يَعُودُ عَلَيْهِ بِفَضْلٍ",
+      "en": "expecting someone to bestow a favor upon him;"
+    },
+    {
+      "ar": "اوْ عَبْدٍ وَجِيهٍ عِندَكَ",
+      "en": "or many a slave—who enjoys a high standing with You"
+    },
+    {
+      "ar": "هُوَ اوْجَهُ مِنِّي عِندَكَ",
+      "en": "or who is superior in prominence than I am in Your view"
+    },
+    {
+      "ar": "وَاشَدُّ عِبَادَةً لَكَ",
+      "en": "and more worshipping for You than I am—"
+    },
+    {
+      "ar": "مَغْلُولاً مَقْهُوراً",
+      "en": "is chained and subdued;"
+    },
+    {
+      "ar": "قَدْ حُمِّلَ ثِقْلاً مِنْ تَعَبِ ٱلْعَنَاءِ",
+      "en": "he has been overloaded with the exhaustion of pains,"
+    },
+    {
+      "ar": "وَشِدَّةِ ٱلْعُبُودِيَّةِ",
+      "en": "the hardship of slavery,"
+    },
+    {
+      "ar": "وَكُلْفَةِ ٱلرِّقِّ",
+      "en": "the encumbrance of serfdom,"
+    },
+    {
+      "ar": "وَثِقْلِ ٱلضَّرِيبَةِ",
+      "en": "and the burden of imposition;"
+    },
+    {
+      "ar": "اوْ مُبْتَلَىٰ بِبَلاَءٍ شَدِيدٍ",
+      "en": "or is encountering a hard tribulation"
+    },
+    {
+      "ar": "لاَ قِبَلَ لَهُ بِهِ إِلاَّ بِمَنِّكَ عَلَيْهِ",
+      "en": "that he cannot stand except by a favor that You bestow upon him;"
+    },
+    {
+      "ar": "وَانَا ٱلْمَخْدُومُ ٱلْمُنَعَّمُ",
+      "en": "while I am served, turning in bliss,"
+    },
+    {
+      "ar": "ٱلْمُعَافَىٰ ٱلْمُكَرَّمُ",
+      "en": "relieved from that, honored,"
+    },
+    {
+      "ar": "فِي عَافِيَةٍ مِمَّا هُوَ فِيهِ",
+      "en": "and released from what that one suffers."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ عَلَىٰ ذٰلِكَ كُلِّهِ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "إِلٰهِي وَسَيِّدِي",
+      "en": "My God and Master,"
+    },
+    {
+      "ar": "وَكَمْ مِنْ عَبْدٍ امْسَىٰ وَاصْبَحَ",
+      "en": "many a servant [of You] is in eves and morns"
+    },
+    {
+      "ar": "شَرِيداً طَرِيداً",
+      "en": "homeless, fugitive,"
+    },
+    {
+      "ar": "حَيْرَانَ مُتَحَيِّراً",
+      "en": "confused, bewildered,"
+    },
+    {
+      "ar": "جَائِعاً خَائِفاً",
+      "en": "hungry, and afraid"
+    },
+    {
+      "ar": "فِي ٱلصَّحَارِي وَٱلْبَرَارِي",
+      "en": "in deserts and wild lands;"
+    },
+    {
+      "ar": "قَدْ احْرَقَهُ ٱلْحَرُّ وَٱلْبَرْدُ",
+      "en": "he is burnt by hot and cold weather"
+    },
+    {
+      "ar": "وَهُوَ فِي ضُرٍّ مِنَ ٱلعَيْشِ",
+      "en": "while he is suffering harsh living,"
+    },
+    {
+      "ar": "وَضَنكٍ مِنَ ٱلحَيَاةِ",
+      "en": "barely sufficient manner of living,"
+    },
+    {
+      "ar": "وَذُلٍّ مِنَ ٱلمَقَامِ",
+      "en": "and humble position;"
+    },
+    {
+      "ar": "يَنظُرُ إِلَىٰ نَفْسِهِ حَسْرَةً",
+      "en": "he looks at himself with grief"
+    },
+    {
+      "ar": "لاَ يَقْدِرُ لَهَا عَلَىٰ ضُرٍّ وَلاَ نَفْعٍ",
+      "en": "because he cannot make any harm or benefit to himself;"
+    },
+    {
+      "ar": "وَانَا خِلْوٌ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "but I am free from all that"
+    },
+    {
+      "ar": "بِجُودِكَ وَكَرَمِكَ",
+      "en": "on account of Your magnanimity and generosity."
+    },
+    {
+      "ar": "فَلَكَ ٱلْحَمْدُ يَا رَبِّ",
+      "en": "So, all praise be to You, O Lord;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces;"
+    },
+    {
+      "ar": "وَٱرْحَمْنِي بِرَحْمَتِكَ",
+      "en": "and have mercy upon me, by Your mercy;"
+    },
+    {
+      "ar": "يَا ارْحَمَ ٱلرَّاحِمِينَ",
+      "en": "O most Merciful of all those who show mercy."
+    },
+    {
+      "ar": "إِلٰهِي وَسَيِّدِي",
+      "en": "My God and Master,"
+    },
+    {
+      "ar": "وَكَمْ مِنْ عَبْدٍ امْسَىٰ وَاصْبَحَ",
+      "en": "many a servant [of You] is in eves and morns"
+    },
+    {
+      "ar": "عَلِيلاً مَرِيضاً",
+      "en": "ailing, ill,"
+    },
+    {
+      "ar": "سَقِيماً مُدْنِفاً",
+      "en": "sick, and seriously unwell;"
+    },
+    {
+      "ar": "عَلَىٰ فُرُشِ ٱلْعِلَّةِ وَفِي لِبَاسِهَا",
+      "en": "[laid] on the bed of ailment and dressed with it;"
+    },
+    {
+      "ar": "يَتَقَلَّبُ يَمِيناً وَشِمَالاً",
+      "en": "he turns right and left [unrestfully]"
+    },
+    {
+      "ar": "لاَ يَعْرِفُ شَيْئاً مِنْ لَذَّةِ ٱلطَّعَامِ",
+      "en": "and cannot find the good taste of food"
+    },
+    {
+      "ar": "وَلاَ مِنْ لَذَّةِ ٱلشَّرَابِ",
+      "en": "or the good taste of drink;"
+    },
+    {
+      "ar": "يَنظُرُ إِلَىٰ نَفْسِهِ حَسْرَةً",
+      "en": "he looks at himself with grief"
+    },
+    {
+      "ar": "لاَ يَسْتَطِيعُ لَهَا ضَرّاً وَلاَ نَفْعاً",
+      "en": "because he cannot make any harm or benefit to himself."
+    },
+    {
+      "ar": "وَانَا خِلْوٌ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "While I am free from all that"
+    },
+    {
+      "ar": "بِجُودِكَ وَكَرَمِكَ",
+      "en": "on account of Your magnanimity and generosity."
+    },
+    {
+      "ar": "فَلاَ إلٰهَ إِلاَّ انْتَ سُبْحانَكَ",
+      "en": "So, there is no god save You. All glory be to You;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لَكَ مِنَ ٱلعَابِدِينَ",
+      "en": "and include me with the worshippers of You,"
+    },
+    {
+      "ar": "وَلِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "those who are thankful for Your bounties,"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces;"
+    },
+    {
+      "ar": "وَٱرْحَمْنِي بِرَحْمَتِكَ",
+      "en": "and have mercy upon me, by Your mercy;"
+    },
+    {
+      "ar": "يَا ارْحَمَ ٱلرَّاحِمِينَ",
+      "en": "O most Merciful of all those who show mercy."
+    },
+    {
+      "ar": "مَوْلايَ وَسَيِّدِي",
+      "en": "My Lord and Master,"
+    },
+    {
+      "ar": "وَكَمْ مِنْ عَبْدٍ امْسَىٰ وَاصْبَحَ",
+      "en": "many a servant [of You] is in eves and morns"
+    },
+    {
+      "ar": "وَقَدْ دَنَا يَوْمُهُ مِنْ حَتْفِهِ",
+      "en": "receiving the day of his death;"
+    },
+    {
+      "ar": "وَاحَدْقَ بِهِ مَلَكُ ٱلْمَوْتِ فِي اعْوَانِهِ",
+      "en": "and the Angel of Death and his assistants are gazing at him;"
+    },
+    {
+      "ar": "يُعَالِجُ سَكَرَاتِ ٱلْمَوْتِ وَحِيَاضَهُ",
+      "en": "he is thus suffering the agonies and pains of death."
+    },
+    {
+      "ar": "تَدُورُ عَيْنَاهُ يَمِيناً وَشِمَالاً",
+      "en": "His eyes are turning right and left,"
+    },
+    {
+      "ar": "يَنظُرُ إِلَىٰ احِبَّائِهِ وَاوِدَّائِهِ وَاخِلاَّئِهِ",
+      "en": "looking at his dear, beloved, and intimate friends;"
+    },
+    {
+      "ar": "قَدْ مُنِعَ مِنَ ٱلكَلاَمِ",
+      "en": "he is restrained from ability to talk"
+    },
+    {
+      "ar": "وَحُجِبَ عَنْ ٱلْخِطَابِ",
+      "en": "and withheld from speaking."
+    },
+    {
+      "ar": "يَنظُرُ إِلَىٰ نَفْسِهِ حَسْرَةً",
+      "en": "He looks at himself with grief"
+    },
+    {
+      "ar": "لاَ يَسْتَطِيعُ لَهَا ضَرّاً وَلاَ نَفْعاً",
+      "en": "because he cannot make any harm or benefit to himself;"
+    },
+    {
+      "ar": "وَانَا خِلْوٌ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "but I am free from all that"
+    },
+    {
+      "ar": "بِجُودِكَ وَكَرَمِكَ",
+      "en": "on account of Your magnanimity and generosity."
+    },
+    {
+      "ar": "فَلاَ إلٰهَ إِلاَّ انْتَ سُبْحانَكَ",
+      "en": "So, there is no god save You. All glory be to You;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces;"
+    },
+    {
+      "ar": "وَٱرْحَمْنِي بِرَحْمَتِكَ",
+      "en": "and have mercy upon me, by Your mercy."
+    },
+    {
+      "ar": "يَا ارْحَمَ ٱلرَّاحِمِينَ",
+      "en": "O most Merciful of all those who show mercy!"
+    },
+    {
+      "ar": "إِلٰهِي وَمَوْلايَ وَسَيِّدِي",
+      "en": "My God, Lord, and Master,"
+    },
+    {
+      "ar": "وَكَمْ مِنْ عَبْدٍ امْسَىٰ وَاصْبَحَ",
+      "en": "many a servant [of You] is in eves and morns"
+    },
+    {
+      "ar": "فِي مَضَائِقِ ٱلْحُبُوسِ وَٱلسُّجُونِ",
+      "en": "in the straits of jails and prisons"
+    },
+    {
+      "ar": "وَكُرَبِهَا وَذُلهِّا وَحَدِيدِهَا",
+      "en": "and in their agonies, humiliation, and iron;"
+    },
+    {
+      "ar": "يَتَدَاوَلُهُ اعْوَانُهَا وَزَبَانِيَتُهَا",
+      "en": "controlled by their keepers and guards;"
+    },
+    {
+      "ar": "فَلاَ يَدْرِي ايُّ حَالٍ يُفْعَلُ بِهِ",
+      "en": "so, he has no idea what will be done to him"
+    },
+    {
+      "ar": "وَايُّ مُثْلَةٍ يُمَثَّلُ بِهِ",
+      "en": "and which punishment will be set upon him."
+    },
+    {
+      "ar": "فَهُوَ فِي ضُرٍّ مِنَ ٱلعَيْشِ",
+      "en": "He is suffering harsh living"
+    },
+    {
+      "ar": "وَضَنكٍ مِنَ ٱلحَيَاةِ",
+      "en": "and barely sufficient manner of living."
+    },
+    {
+      "ar": "يَنظُرُ إِلَىٰ نَفْسِهِ حَسْرَةً",
+      "en": "He looks at himself with grief"
+    },
+    {
+      "ar": "لاَ يَسْتَطِيعُ لَهَا ضَرّاً وَلاَ نَفْعاً",
+      "en": "because he cannot make any harm or benefit to himself;"
+    },
+    {
+      "ar": "وَانَا خِلْوٌ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "but I am free from all that"
+    },
+    {
+      "ar": "بِجُودِكَ وَكَرَمِكَ",
+      "en": "on account of Your magnanimity and generosity."
+    },
+    {
+      "ar": "فَلاَ إلٰهَ إِلاَّ انْتَ سُبْحانَكَ",
+      "en": "So, there is no god save You. All glory be to You;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لَكَ مِنَ ٱلعَابِدِينَ",
+      "en": "and include me with the worshippers of You,"
+    },
+    {
+      "ar": "وَلِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "those who are thankful for Your bounties,"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces;"
+    },
+    {
+      "ar": "وَٱرْحَمْنِي بِرَحْمَتِكَ",
+      "en": "and have mercy upon me, by Your mercy,"
+    },
+    {
+      "ar": "يَا ارْحَمَ ٱلرَّاحِمِينَ",
+      "en": "O most Merciful of all those who show mercy."
+    },
+    {
+      "ar": "إِلٰهِي وَمَوْلايَ وَسَيِّدِي",
+      "en": "My God, Lord, and Master,"
+    },
+    {
+      "ar": "وَكَمْ مِنْ عَبْدٍ امْسَىٰ وَاصْبَحَ",
+      "en": "many a servant [of You] is in eves and morns"
+    },
+    {
+      "ar": "قَدِ ٱسْتَمَرَّ عَلَيْهِ ٱلْقَضَاءُ",
+      "en": "permanently suffering under the vicissitudes of time,"
+    },
+    {
+      "ar": "وَاحْدَقَ بِهِ ٱلْبَلاءُ",
+      "en": "surrounded by hardships,"
+    },
+    {
+      "ar": "وَفَارَقَ اوِدَّاءَهُ وَاحِبَّاءَهُ وَاخِلاَّءَهُ",
+      "en": "departing his dear, beloved, and intimate friends,"
+    },
+    {
+      "ar": "وَامْسَىٰ اسِيراً حَقِيراً ذَليِلاً",
+      "en": "receiving the evenings while he is imprisoned, humiliated, and lowly,"
+    },
+    {
+      "ar": "فِي ايدِي ٱلْكُفَّارِ وَٱلاعْدَاءِ",
+      "en": "in the hands of the unbelievers and the enemies"
+    },
+    {
+      "ar": "يَتَدَاوَلُونَهُ يَمِيناً وَشِمَالاً",
+      "en": "who dominate him from the right and the left;"
+    },
+    {
+      "ar": "قَدْ حُصِرَ فِي ٱلْمَطَامِيرِ",
+      "en": "he has been locked up in cellars"
+    },
+    {
+      "ar": "وَثُقِّلَ بِٱلْحَدِيدِ",
+      "en": "and overloaded with iron (shackles);"
+    },
+    {
+      "ar": "لاَ يَرَىٰ شَيْئاً مِنْ ضِيَاءِ ٱلدُّنيَا",
+      "en": "he cannot see any of the light of the world"
+    },
+    {
+      "ar": "وَلاَ مِنْ رَوْحِهَا",
+      "en": "nor any of its rest;"
+    },
+    {
+      "ar": "يَنظُرُ إِلَىٰ نَفْسِهِ حَسْرَةً",
+      "en": "he looks at himself with grief"
+    },
+    {
+      "ar": "لاَ يَسْتَطِيعُ لَهَا ضَرّاًوَ لاَ نَفْعاً",
+      "en": "because he cannot make any harm or benefit to himself;"
+    },
+    {
+      "ar": "وَانَا خِلْوٌ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "but I am free from all that"
+    },
+    {
+      "ar": "بِجُودِكَ وَكَرَمِكَ",
+      "en": "on account of Your magnanimity and generosity."
+    },
+    {
+      "ar": "فَلاَ إِلٰهَ إِلاَّ انْتَ سُبْحانَكَ",
+      "en": "So, there is no god save You. All glory be to You;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لَكَ مِنَ ٱلعَابِدِينَ",
+      "en": "and include me with the worshippers of You,"
+    },
+    {
+      "ar": "وَلِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "those who are thankful for Your bounties,"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces;"
+    },
+    {
+      "ar": "وَٱرْحَمْنِي بِرَحْمَتِكَ",
+      "en": "and have mercy upon me, by Your mercy,"
+    },
+    {
+      "ar": "يَا ارْحَمَ ٱلرَّاحِمِينَ",
+      "en": "O most Merciful of all those who show mercy."
+    },
+    {
+      "ar": "إِلٰهِي وَمَوْلايَ وَسَيِّدِي",
+      "en": "My God, Lord, and Master;"
+    },
+    {
+      "ar": "وَكَمْ مِنْ عَبْدٍ امْسَىٰ وَاصْبَحَ",
+      "en": "many a servant [of You] in eves and morns"
+    },
+    {
+      "ar": "وَقَدِ ٱشْتَاقَ إِلَىٰ ٱلدُّنْيَا بِٱلرَّغْبَةِ فِيهَا",
+      "en": "has desirously longed for the worldly pleasures"
+    },
+    {
+      "ar": "إِلَىٰ انْ خَاطَرَ بِنَفْسِهِ وَمَاِلهِ",
+      "en": "that he risked himself and his property"
+    },
+    {
+      "ar": "حِرْصاً مِنْهُ عَلَيْهَا",
+      "en": "out of his greediness of them (i.e. these pleasures)."
+    },
+    {
+      "ar": "قَدْ رَكِبَ ٱلْفُلْكَ وَكُسِرَتْ بِهِ",
+      "en": "He thus embarked on a ship, which was then broken;"
+    },
+    {
+      "ar": "وَهُوَ فِي آفَاقِ ٱلْبِحَارِ وَظُلَمِهَا",
+      "en": "so, he is in the horizons and murk of oceans;"
+    },
+    {
+      "ar": "يَنظُرُ إِلَىٰ نَفْسِهِ حَسْرَةً",
+      "en": "he looks at himself with grief"
+    },
+    {
+      "ar": "لاَ يَقْدِرُ لَهَا عَلَىٰ ضَرٍّ وَلاَ نَفْعٍ",
+      "en": "because he cannot make any harm or benefit to himself;"
+    },
+    {
+      "ar": "وَانَا خِلْوٌ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "but I am free from all that"
+    },
+    {
+      "ar": "بِجُودِكَ وَكَرَمِكَ",
+      "en": "on account of Your magnanimity and generosity."
+    },
+    {
+      "ar": "فَلاَ إِلٰهَ إِلاَّ انْتَ سُبْحانَكَ",
+      "en": "So, there is no god save You. All glory be to You;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لَكَ مِنَ ٱلعَابِدِينَ",
+      "en": "and include me with the worshippers of You,"
+    },
+    {
+      "ar": "وَلِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "those who are thankful for Your bounties,"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces;"
+    },
+    {
+      "ar": "وَٱرْحَمْنِي بِرَحْمَتِكَ",
+      "en": "and have mercy upon me, by Your mercy,"
+    },
+    {
+      "ar": "يَا ارْحَمَ ٱلرَّاحِمِينَ",
+      "en": "O most Merciful of all those who show mercy."
+    },
+    {
+      "ar": "إِلٰهِي وَمَوْلايَ وسَيِّدِي",
+      "en": "My God, Lord, and Master,"
+    },
+    {
+      "ar": "وَكَمْ مِنْ عَبْدٍ امْسَىٰ وَاصْبَحَ",
+      "en": "many a servant [of You] is in eves and morns"
+    },
+    {
+      "ar": "قَدِ ٱسْتَمَرَّ عَلَيْهِ ٱلْقَضَاءُ",
+      "en": "permanently suffering under the vicissitudes of time"
+    },
+    {
+      "ar": "وَاحْدَقَ بِهِ ٱلْبَلاَءُ",
+      "en": "and is surrounded by hardships,"
+    },
+    {
+      "ar": "وَٱلْكُفَّارُ وَٱلاعْدَاءُ",
+      "en": "unbelievers, and enemies;"
+    },
+    {
+      "ar": "وَاخَذَتْهُ ٱلرِّمَاحُ وَٱلسُّيُوفُ وَٱلسِّهَامُ",
+      "en": "and is taken up by spears, swords, and arrows;"
+    },
+    {
+      "ar": "وَجُدِّلَ صَرِيعاً",
+      "en": "and he was then knocked down and thrown to the ground."
+    },
+    {
+      "ar": "وَقَدْ شَرِبَتِ ٱلارْضُ مِنْ دَمِهِ",
+      "en": "The soil swallowed his blood"
+    },
+    {
+      "ar": "وَاكَلَتِ ٱلسِّبَاعُ وَٱلطَّيْرُ مِنْ لَحْمِهِ",
+      "en": "and beasts and birds munched his flesh."
+    },
+    {
+      "ar": "وَانَا خِلْوٌ مِنْ ذٰلِكَ كُلِّهِ",
+      "en": "But I am free from all that"
+    },
+    {
+      "ar": "بِجُودِكَ وَكَرَمِكَ",
+      "en": "on account of Your magnanimity and generosity"
+    },
+    {
+      "ar": "لاَ بِٱسْتِحْقَاقٍ منِي",
+      "en": "although I do not deserve it."
+    },
+    {
+      "ar": "يَا لاَ إِلٰهَ إِلاَّ انْتَ سُبْحانَكَ",
+      "en": "O He save Whom there is no god. All glory be to You;"
+    },
+    {
+      "ar": "مِنْ مُقْتَدِرٍ لاَ يُغْلَبُ",
+      "en": "You are invulnerably Omnipotent"
+    },
+    {
+      "ar": "وَذِي انَاةٍ لاَ يَعْجَلُ",
+      "en": "and prudently Forbearing."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "Bless Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces;"
+    },
+    {
+      "ar": "وَٱرْحَمْنِي بِرَحْمَتِكَ",
+      "en": "and have mercy upon me, by Your mercy,"
+    },
+    {
+      "ar": "يَا ارْحَمَ ٱلرَّاحِمِينَ",
+      "en": "O most Merciful of all those who show mercy;"
+    },
+    {
+      "ar": "وَعِزَّتِكَ يَا كَرِيمُ",
+      "en": "and by Your might; O All-generous."
+    },
+    {
+      "ar": "َلاطْلُبَنَّ مِمَّا لَديْكَ",
+      "en": "I will insistently ask for that which is with You,"
+    },
+    {
+      "ar": "وََلالِحَّنَّ عَلَيْكَ",
+      "en": "persist on You,"
+    },
+    {
+      "ar": "وََلامُدَّنَّ يَدِيَ نَحْوَكَ",
+      "en": "and extend my hand towards You,"
+    },
+    {
+      "ar": "مَعَ جُرْمِهَا إِلَيْكَ",
+      "en": "although it has committed offenses against You."
+    },
+    {
+      "ar": "يَا رَبِّ فَبِمَنْ اعُوذُ",
+      "en": "O my Lord, whose protection should I seek"
+    },
+    {
+      "ar": "وَبِمَنْ الُوذُ",
+      "en": "and whose refuge should I take?"
+    },
+    {
+      "ar": "لاَ احَدَ لِي إِلاَّ انتَ",
+      "en": "None can stand for me save You."
+    },
+    {
+      "ar": "افَتَرُدَّنِي وَانتَ مُعَوَّلِي",
+      "en": "Will You reject me while You are my one and only confidence"
+    },
+    {
+      "ar": "وَعَلَيْكَ مُتَّكَلِي",
+      "en": "and upon You alone do I rely?"
+    },
+    {
+      "ar": "اسْالُكَ بِٱسْمِكَ ٱلَّذِي وَضَعْتَهُ عَلىٰ ٱلسَّمَاءِ فَٱسْتَقَلَّتْ",
+      "en": "I thus beseech You in the name of Your Name that when You put it on the heavens, they raised,"
+    },
+    {
+      "ar": "وَعَلَىٰ ٱلارْضِ فَٱسْتَقَرَّتْ",
+      "en": "when You put it on the earth, it settled down,"
+    },
+    {
+      "ar": "وَعَلَىٰ ٱلْجِبَاِل فَرَسَتْ",
+      "en": "when You put it on the mountains, they became firm,"
+    },
+    {
+      "ar": "وَعَلَىٰ ٱللَّيْلِ فَاظْلَمَ",
+      "en": "when You put it on the night, it darkled,"
+    },
+    {
+      "ar": "وَعَلَىٰ ٱلنَّهَارِ فَٱسْتَنَارَ",
+      "en": "and when You put it on the daylight, it lit up,"
+    },
+    {
+      "ar": "ان تُصَلِّيَ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "[I beseech You] to bless Muhammad and the Household of Muhammad,"
+    },
+    {
+      "ar": "وَان تَقْضِيَ لِي حَوَائِجِي كُلَّهَا",
+      "en": "satisfy all my wants,"
+    },
+    {
+      "ar": "وَتَغْفِرَ لِي ذُنُوبِي كُلَّهَا",
+      "en": "forgive all my sins,"
+    },
+    {
+      "ar": "صَغِيرَهَا وَكَبِيرَهَا",
+      "en": "the trivial and the significant,"
+    },
+    {
+      "ar": "وَتُوَسِّعَ عَلَيَّ مِنَ ٱلرِّزْقِ",
+      "en": "and expand my sustenance"
+    },
+    {
+      "ar": "مَا تُبَلِّغُنِي بِهِ شَرَفَ ٱلدُّنيَا وَٱلآخِرَةِ",
+      "en": "to the scope that I can attain the honor of this world and the Hereafter."
+    },
+    {
+      "ar": "يَا ارْحَمَ ٱلرَّاحِمِينَ",
+      "en": "O most Merciful of all those who show mercy!"
+    },
+    {
+      "ar": "مَوْلايَ بِكَ ٱسْتَعَنتُ",
+      "en": "My Master, Your help do I seek;"
+    },
+    {
+      "ar": "فَصَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ وَاعنِي",
+      "en": "so, bless Muhammad and the Household of Muhammad and help me!"
+    },
+    {
+      "ar": "وَبِكَ ٱسْتَجَرْتُ فَاجِرْنِي",
+      "en": "Your protection do I seek; so, (please) protect me."
+    },
+    {
+      "ar": "وَاغْننِي بِطَاعَتِكَ عَنْ طَاعَةِ عِبَادِكَ",
+      "en": "Through my obedience to You, (please) suffice me from obedience to Your servants."
+    },
+    {
+      "ar": "وَبِمَسْالَتِكَ عَنْ مَسْالَةِ خَلْقِكَ",
+      "en": "Through my entreaty to You; (please) suffice me from beseeching Your creatures."
+    },
+    {
+      "ar": "وَٱنقُلْنِي مِنْ ذُلِّ ٱلْفَقْرِ إِلَىٰ عِزِّ ٱلْغِنَىٰ",
+      "en": "Transfer me from the humiliation of poverty to the honor of richness"
+    },
+    {
+      "ar": "وَمِن ذُلِّ ٱلْمَعَاصِي إِلَىٰ عِزِّ ٱلطَّاعَةِ",
+      "en": "and from the humiliation of acts of disobedience to You to the honor of obedience to You."
+    },
+    {
+      "ar": "فَقَدْ فَضَّلْتَنِي عَلَىٰ كَثِيرٍ مِنْ خَلْقِكَ",
+      "en": "You have really given me preference over many of Your creatures"
+    },
+    {
+      "ar": "جُوداً مِنكَ وَكَرَماً",
+      "en": "out of Your magnanimity and generosity,"
+    },
+    {
+      "ar": "لاَ بِٱسْتِحْقَاقٍ منِي",
+      "en": "although I do not deserve it."
+    },
+    {
+      "ar": "إِلٰهِي فَلَكَ ٱلْحَمْدُ عَلَىٰ ذَلَك كُلِّهِ",
+      "en": "My God, all praise be to You for all that."
+    },
+    {
+      "ar": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+      "en": "(Please) send blessings to Muhammad and the Household of Muhammad"
+    },
+    {
+      "ar": "وَٱجْعَلْنِي لِنَعْمَائِكَ مِنَ ٱلشَّاكِرِينَ",
+      "en": "and include me with those who are thankful for Your bounties"
+    },
+    {
+      "ar": "وَلآِلاَئِكَ مِنَ ٱلذَّاكِرِينَ",
+      "en": "and those who permanently mention Your graces."
+    },
+    {
+      "ar": "ثم اسجد وقل الآتي:",
+      "en": "You should then prostrate yourself and say the following:",
+      "isInstruction": true
+    },
+    {
+      "ar": "سَجَدَ وَجْهِيَ ٱلذَّلِيلُ",
+      "en": "My lowly face is humbly prostrating"
+    },
+    {
+      "ar": "لِوَجْهِكَ ٱلْعَزِيزِ ٱلْجَلِيلِ",
+      "en": "before Your All-majestic and Almighty Face."
+    },
+    {
+      "ar": "سَجَدَ وَجْهِيَ ٱلْبَاِلي ٱلْفَانِي",
+      "en": "My rotten, mortal face is prostrating"
+    },
+    {
+      "ar": "لِوَجْهِكَ ٱلدَّائِمِ ٱلْبَاقِي",
+      "en": "before Your Everlasting, Eternal Face."
+    },
+    {
+      "ar": "سَجَدَ وَجْهِيَ ٱلْفَقِيرُ",
+      "en": "My poor face is prostrating"
+    },
+    {
+      "ar": "لِوَجْهِكَ ٱلْغَنِيِّ ٱلْكَبِيرِ",
+      "en": "before Your All-dependent and All-great Face."
+    },
+    {
+      "ar": "سَجَدَ وَجْهِي وَسَمْعِي وَبَصَرِي",
+      "en": "Prostrating are my face, my hearing, my sight,"
+    },
+    {
+      "ar": "وَلَحْمِي وَدَمِي وَجِلْدِي",
+      "en": "my flesh, my blood, my skin,"
+    },
+    {
+      "ar": "وَعَظْمِي وَمَا اقَلَّتِ ٱلارْضُ منِي",
+      "en": "my bones, and whatever part of me that is carried by the earth"
+    },
+    {
+      "ar": "لِلَّهِ رَبِّ ٱلْعَالَمِينَ",
+      "en": "before Allah, the Lord of the Worlds."
+    },
+    {
+      "ar": "اللَّهُمَّ عُدْ عَلَىٰ جَهْلِي بِحِلْمِكَ",
+      "en": "O Allah, return upon my ignorance with Your indulgence,"
+    },
+    {
+      "ar": "وَعَلَىٰ فَقْرِي بِغِنَاكَ",
+      "en": "upon my neediness with Your self-sufficiency,"
+    },
+    {
+      "ar": "وَعَلَىٰ ذُلِّي بِعِزِّكَ وَسُلْطَانِكَ",
+      "en": "upon my humiliation with Your Almightiness and Authority,"
+    },
+    {
+      "ar": "وَعَلَىٰ ضَعْفِي بِقُوَّتِكَ",
+      "en": "upon my powerlessness with Your omnipotence,"
+    },
+    {
+      "ar": "وَعَلَىٰ خَوْفِي بِامْنِكَ",
+      "en": "upon my fearfulness with Your security,"
+    },
+    {
+      "ar": "وَعَلَىٰ ذُنُوبِي وَخَطَايَايَ بِعَفْوِكَ وَرَحْمَتِكَ",
+      "en": "and upon my sins and offenses with Your pardon and mercy."
+    },
+    {
+      "ar": "يَا رَحْمٰنُ يَا رَحِيمُ",
+      "en": "O All-beneficent! O All-merciful!"
+    },
+    {
+      "ar": "اللَّهُمَّ إنِي ادْرَا بِكَ فِي نَحْرِ…",
+      "en": "O Allah, I seek You to protect me against…"
+    },
+    {
+      "ar": "الآن، يمكنك ذكر اسم عدوك",
+      "en": "Now, you may mention the name of your enemy",
+      "isInstruction": true
+    },
+    {
+      "ar": "وَاعُوذُ بِكَ مِنْ شَرِّهِ",
+      "en": "I seek Your protection against his evils;"
+    },
+    {
+      "ar": "فَٱكْفنِيهِ بِمَا كَفَيْتَ بِهِ انْبِيَاءَكَ",
+      "en": "so, (please) save me from him just as You have saved Your Prophets,"
+    },
+    {
+      "ar": "وَاوْلِيَاءَكَ مِنْ خَلْقِكَ",
+      "en": "Your intimate servants among Your creatures,"
+    },
+    {
+      "ar": "وَصَاِلحِ عِبَادِكَ",
+      "en": "and Your righteous servants"
+    },
+    {
+      "ar": "مِن فَرَاعِنَةِ خَلْقِكَ",
+      "en": "against the tyrants amongst Your creatures,"
+    },
+    {
+      "ar": "وَطُغَاةِ عُدَاتِكَ",
+      "en": "and the oppressors amongst Your enemies"
+    },
+    {
+      "ar": "وَشَرِّ جَمِيعِ خَلْقِكَ",
+      "en": "and against the evil of all Your creatures."
+    },
+    {
+      "ar": "بِرَحْمَتِكَ يَا ارْحَمَ ٱلرَّاحِمِينَ",
+      "en": "[I ask You] in the name of Your mercy; O most Merciful of all those who show mercy!"
+    },
+    {
+      "ar": "إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "en": "Verily, You have power over all things."
+    },
+    {
+      "ar": "وَحَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ",
+      "en": "Sufficient unto us is Allah; He is the best protector."
+    }
+  ]
+}

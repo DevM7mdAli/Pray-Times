@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
-import { isRamadanSeason } from "@pray-times/core";
+import { followsIthnaAshariMethod, isRamadanSeason } from "@pray-times/core";
 import { SiteFooter } from "../../components/SiteFooter";
 import { usePrayerDays } from "../../hooks/usePrayerDays";
 import { useDocumentLocale } from "../../i18n/useLocale";
@@ -11,6 +11,7 @@ import { AyahPanel } from "./sections/AyahPanel";
 import { DayStatePanel } from "./sections/DayStatePanel";
 import { IqamahSettingsPanel } from "./sections/IqamahSettingsPanel";
 import { NextPrayerCard } from "./sections/NextPrayerCard";
+import { Occasions } from "./sections/Occasions";
 import { RamadanPanel } from "./sections/RamadanPanel";
 import { ScheduleCard } from "./sections/ScheduleCard";
 import { TodayIntro } from "./sections/TodayIntro";
@@ -19,7 +20,7 @@ import { VoluntaryWorship } from "./sections/VoluntaryWorship";
 import { WebAlertsPanel } from "./sections/WebAlertsPanel";
 
 export function TodayPage() {
-  const { t } = useTranslation(["today", "ramadan", "adhkar", "quran"]);
+  const { t } = useTranslation(["today", "ramadan", "adhkar", "duas", "quran"]);
   const { city, now, day, next, nextDay, fasting, night, status, retry } = usePrayerDays();
 
   useDocumentLocale({ title: t("documentTitle") });
@@ -45,7 +46,7 @@ export function TodayPage() {
                 {t("quran:todayLink")}
               </Link>
               <Link className="text-raml underline underline-offset-4" to={ADHKAR_ROUTE}>
-                {t("adhkar:todayLink")}
+                {t(followsIthnaAshariMethod(city) ? "duas:todayLink" : "adhkar:todayLink")}
               </Link>
               {isRamadanSeason(day) ? (
                 <Link className="text-raml underline underline-offset-4" to={RAMADAN_ROUTE}>
@@ -54,6 +55,7 @@ export function TodayPage() {
               ) : null}
             </p>
             <VoluntaryWorship city={city} day={day} night={night} now={now} />
+            <Occasions city={city} day={day} now={now} />
             <IqamahSettingsPanel day={day} />
           </>
         ) : (
