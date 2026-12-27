@@ -6,24 +6,24 @@ import { Counter } from "@/features/adhkar/counter";
 /** A paragraph of the book: its Arabic, the translation for English readers, and its footnotes. */
 export function Entry({ entry, locale }: { entry: AdhkarEntry; locale: SupportedLocale }) {
   return (
-    <View className="border-nur/10 gap-4 border-t py-6">
+    <View className="border-line gap-4 border-t py-6">
       <View className="gap-1">
         {entry.number ? (
-          <Text align="auto" className="text-13 text-muted">
+          <Text align="auto" className="text-13 text-ink">
             {localizedNumber(entry.number, locale)}
           </Text>
         ) : null}
         <Text
           accessibilityLanguage="ar"
           align="right"
-          className="font-quran text-nur text-2xl leading-12"
+          className="font-quran text-layl text-2xl leading-12"
           contentDirection="rtl"
         >
           {footnoted(entry.text.ar, locale, "rtl")}
         </Text>
       </View>
       {locale === "en" ? (
-        <Text align="auto" className="text-15 text-nur">
+        <Text align="auto" className="text-15 text-layl">
           {footnoted(entry.text.en, locale, "ltr")}
         </Text>
       ) : null}

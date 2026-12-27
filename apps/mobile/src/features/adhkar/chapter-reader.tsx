@@ -13,15 +13,15 @@ function Neighbour({ chapter, label }: { chapter: AdhkarChapter; label: string }
   return (
     <Pressable
       accessibilityRole="button"
-      className="rounded-13 bg-layl-soft min-h-14 justify-center px-4 py-3"
+      className="rounded-13 border-line min-h-14 justify-center border bg-white px-4 py-3"
       onPress={() => router.setParams({ chapter: chapter.id })}
     >
-      <Text align="auto" className="text-13 text-muted">
+      <Text align="auto" className="text-13 text-ink">
         {label}
       </Text>
       <Text
         align="auto"
-        className={`text-nur ${locale === "ar" ? "font-quran text-19 leading-9" : "text-15 font-bold"}`}
+        className={`text-layl ${locale === "ar" ? "font-quran text-19 leading-9" : "text-15 font-bold"}`}
       >
         {chapter.title[locale]}
       </Text>
@@ -46,7 +46,7 @@ export function ChapterReader({ id }: { id: string }) {
   };
 
   return (
-    <SafeAreaView className="bg-layl flex-1" style={viewStyle}>
+    <SafeAreaView className="bg-nur flex-1" edges={["top", "left", "right"]} style={viewStyle}>
       {/* A new key starts each chapter at its top, with its counters at zero. */}
       <ScrollView
         className="flex-1"
@@ -60,15 +60,15 @@ export function ChapterReader({ id }: { id: string }) {
           className="min-h-11 flex-row items-center gap-2 self-start pe-4"
           onPress={goBack}
         >
-          <Text className="text-raml" contentDirection="ltr">
+          <Text className="text-layl" contentDirection="ltr">
             {isRtl ? "›" : "‹"}
           </Text>
-          <Text className="text-raml font-bold">{t("adhkar")}</Text>
+          <Text className="text-layl font-bold">{t("adhkar")}</Text>
         </Pressable>
         <Text
           accessibilityRole="header"
           align="auto"
-          className={`text-nur mt-2 mb-5 ${locale === "ar" ? "font-quran text-29 leading-14" : "text-27 font-bold"}`}
+          className={`text-layl mt-2 mb-5 ${locale === "ar" ? "font-quran text-29 leading-14" : "text-27 font-bold"}`}
         >
           {chapter.title[locale]}
         </Text>

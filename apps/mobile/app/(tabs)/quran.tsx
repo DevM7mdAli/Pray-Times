@@ -25,23 +25,23 @@ function SurahRow({ surah }: { surah: QuranSurahInfo }) {
   return (
     <Pressable
       accessibilityRole="button"
-      className="border-nur/10 mx-5 min-h-14 flex-row items-center gap-3 border-b py-2"
+      className="border-line mx-5 min-h-14 flex-row items-center gap-3 border-b py-2"
       onPress={() => openSurah({ surah: surah.number })}
     >
       <View className="w-8 items-start">
-        <Text className="text-15 text-muted">{localizedNumber(surah.number, locale)}</Text>
+        <Text className="text-15 text-ink">{localizedNumber(surah.number, locale)}</Text>
       </View>
       <View className="flex-1">
-        <Text align="auto" className="text-17 text-nur font-bold">
+        <Text align="auto" className="text-17 text-layl font-bold">
           {locale === "ar" ? surah.name : surah.transliteration}
         </Text>
         {locale === "en" ? (
-          <Text align="auto" className="text-13 text-muted">
+          <Text align="auto" className="text-13 text-ink">
             {surah.meaning}
           </Text>
         ) : null}
       </View>
-      <Text className="text-13 text-muted">
+      <Text className="text-13 text-ink">
         {t("quranAyahCount", { value: localizedNumber(surah.ayahCount, locale) })}
       </Text>
     </Pressable>
@@ -55,7 +55,7 @@ function ContinueReading() {
   if (places.length === 0) return null;
   return (
     <View className="gap-3">
-      <Text accessibilityRole="header" align="auto" className="text-19 text-nur font-bold">
+      <Text accessibilityRole="header" align="auto" className="text-19 text-layl font-bold">
         {t("quranContinueTitle")}
       </Text>
       {places.map((place) => {
@@ -63,14 +63,14 @@ function ContinueReading() {
         return (
           <Pressable
             accessibilityRole="button"
-            className="rounded-13 bg-layl-soft min-h-14 flex-row items-center justify-between gap-3 px-4 py-3"
+            className="rounded-13 border-line min-h-14 flex-row items-center justify-between gap-3 border bg-white px-4 py-3"
             key={place.surah}
             onPress={() => openSurah(place)}
           >
-            <Text align="auto" className="text-17 text-nur flex-1 font-bold">
+            <Text align="auto" className="text-17 text-layl flex-1 font-bold">
               {locale === "ar" ? surah.name : surah.transliteration}
             </Text>
-            <Text className="text-13 text-muted">
+            <Text className="text-13 text-ink">
               {t("quranPage", { value: localizedNumber(place.page, locale) })}
             </Text>
           </Pressable>
@@ -86,7 +86,7 @@ export default function QuranScreen() {
   const [query, setQuery] = useState("");
 
   return (
-    <SafeAreaView className="bg-layl flex-1" style={viewStyle}>
+    <SafeAreaView className="bg-nur flex-1" edges={["top", "left", "right"]} style={viewStyle}>
       <FlatList
         contentContainerStyle={{ paddingBottom: 40, paddingTop: 20 }}
         data={findSurahs(surahs, query)}
@@ -94,29 +94,29 @@ export default function QuranScreen() {
         keyboardDismissMode="on-drag"
         keyboardShouldPersistTaps="handled"
         ListEmptyComponent={
-          <Text align="auto" className="text-15 text-muted mx-5">
+          <Text align="auto" className="text-15 text-ink mx-5">
             {t("quranNoResults", { query: query.trim() })}
           </Text>
         }
         ListFooterComponent={<Sources />}
         ListHeaderComponent={
           <View className="mx-5 mb-2 gap-8">
-            <Text accessibilityRole="header" align="auto" className="text-29 text-nur font-bold">
+            <Text accessibilityRole="header" align="auto" className="text-29 text-layl font-bold">
               {t("quranTitle")}
             </Text>
             <ContinueReading />
             <View className="gap-3">
-              <Text accessibilityRole="header" align="auto" className="text-19 text-nur font-bold">
+              <Text accessibilityRole="header" align="auto" className="text-19 text-layl font-bold">
                 {t("quranSurahsTitle")}
               </Text>
               <View className="gap-1.5">
-                <Text align="auto" className="text-13 text-muted">
+                <Text align="auto" className="text-13 text-ink">
                   {t("quranSearch")}
                 </Text>
                 <TextInput
                   accessibilityLabel={t("quranSearch")}
                   autoCorrect={false}
-                  className="rounded-13 border-nur/15 bg-layl-soft text-nur border px-4 py-3"
+                  className="rounded-13 border-line-strong text-layl border bg-white px-4 py-3"
                   clearButtonMode="while-editing"
                   onChangeText={setQuery}
                   returnKeyType="search"

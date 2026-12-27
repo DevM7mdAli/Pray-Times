@@ -23,7 +23,7 @@ export default function TabsLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: "#4da8da",
+        tabBarActiveTintColor: "#0b1736",
         tabBarInactiveTintColor: "#667592",
         tabBarLabelStyle: {
           fontSize: 12,
@@ -31,8 +31,8 @@ export default function TabsLayout() {
           writingDirection: isRtl ? "rtl" : "ltr",
         },
         tabBarStyle: {
-          backgroundColor: "#071128",
-          borderTopColor: "#173267",
+          backgroundColor: "#ffffff",
+          borderTopColor: "#d9e0ec",
           paddingTop: 6,
         },
       }}

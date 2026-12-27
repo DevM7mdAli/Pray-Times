@@ -42,7 +42,7 @@ export function VoluntaryWorship({
     <>
       {duha || night ? (
         <Card className="gap-4">
-          <Text className="text-22 text-nur font-bold">{t("nightTitle")}</Text>
+          <Text className="text-22 text-layl font-bold">{t("nightTitle")}</Text>
           <View>
             {duha ? (
               <DetailRow
@@ -71,7 +71,7 @@ export function VoluntaryWorship({
 
       {fasts ? (
         <Card className="gap-4">
-          <Text className="text-22 text-nur font-bold">{t("fastsTitle")}</Text>
+          <Text className="text-22 text-layl font-bold">{t("fastsTitle")}</Text>
           <View>
             {fasts.weekly ? (
               <DetailRow label={t("fastWeekly")} values={[date(fasts.weekly)]} />
@@ -88,7 +88,7 @@ export function VoluntaryWorship({
             ))}
           </View>
           {fasts.occasions.length > 0 ? (
-            <Text className="text-11 text-muted">{t("fastsDateNote")}</Text>
+            <Text className="text-11 text-ink">{t("fastsDateNote")}</Text>
           ) : null}
         </Card>
       ) : null}

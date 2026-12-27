@@ -24,16 +24,16 @@ function DuaRow({ dua }: { dua: DuaInfo }) {
       accessibilityLabel={
         dua.isRecited ? `${dua.title[locale]}. ${t("duasRecited")}` : dua.title[locale]
       }
-      className="border-nur/10 mx-5 min-h-14 flex-row items-center gap-3 border-b py-2"
+      className="border-line mx-5 min-h-14 flex-row items-center gap-3 border-b py-2"
       onPress={() => openDua(dua.id)}
     >
       <Text
         align="auto"
-        className={`text-nur flex-1 ${locale === "ar" ? "font-quran text-19 leading-9" : "text-15"}`}
+        className={`text-layl flex-1 ${locale === "ar" ? "font-quran text-19 leading-9" : "text-15"}`}
       >
         {dua.title[locale]}
       </Text>
-      {dua.isRecited ? <PlayMark size={16} /> : null}
+      {dua.isRecited ? <PlayMark isOnLight size={16} /> : null}
     </Pressable>
   );
 }
@@ -48,14 +48,14 @@ export function DuaContents() {
   const sections = findDuas(duaGroups, query).map(({ id, duas }) => ({ id, data: duas }));
 
   return (
-    <SafeAreaView className="bg-layl flex-1" style={viewStyle}>
+    <SafeAreaView className="bg-nur flex-1" edges={["top", "left", "right"]} style={viewStyle}>
       <SectionList
         contentContainerStyle={{ paddingBottom: 40, paddingTop: 20 }}
         keyExtractor={(dua) => dua.id}
         keyboardDismissMode="on-drag"
         keyboardShouldPersistTaps="handled"
         ListEmptyComponent={
-          <Text align="auto" className="text-15 text-muted mx-5 mt-6">
+          <Text align="auto" className="text-15 text-ink mx-5 mt-6">
             {t("duasNoResults", { query: query.trim() })}
           </Text>
         }
@@ -63,27 +63,27 @@ export function DuaContents() {
         ListHeaderComponent={
           <View className="mx-5 gap-8">
             <View className="gap-1">
-              <Text accessibilityRole="header" align="auto" className="text-29 text-nur font-bold">
+              <Text accessibilityRole="header" align="auto" className="text-29 text-layl font-bold">
                 {t("duasTitle")}
               </Text>
-              <Text align="auto" className="text-17 text-raml">
+              <Text align="auto" className="text-17 text-ink">
                 {t("duasSubtitle")}
               </Text>
             </View>
 
             <View className="gap-3">
-              <Text accessibilityRole="header" align="auto" className="text-19 text-nur font-bold">
+              <Text accessibilityRole="header" align="auto" className="text-19 text-layl font-bold">
                 {t("duasToday")}
               </Text>
               <View className="flex-row flex-wrap justify-between gap-y-3">
                 {duasForDate(today).map((id) => (
                   <Pressable
                     accessibilityRole="button"
-                    className="rounded-13 bg-layl-soft min-h-16 w-[48.5%] justify-center px-4 py-3"
+                    className="rounded-13 border-line min-h-16 w-[48.5%] justify-center border bg-white px-4 py-3"
                     key={id}
                     onPress={() => openDua(id)}
                   >
-                    <Text align="auto" className="text-15 text-nur font-bold">
+                    <Text align="auto" className="text-15 text-layl font-bold">
                       {allDuas.find((dua) => dua.id === id)?.title[locale]}
                     </Text>
                   </Pressable>
@@ -92,13 +92,13 @@ export function DuaContents() {
             </View>
 
             <View className="gap-1.5">
-              <Text align="auto" className="text-13 text-muted">
+              <Text align="auto" className="text-13 text-ink">
                 {t("duasSearch")}
               </Text>
               <TextInput
                 accessibilityLabel={t("duasSearch")}
                 autoCorrect={false}
-                className="rounded-13 border-nur/15 bg-layl-soft text-nur border px-4 py-3"
+                className="rounded-13 border-line-strong text-layl border bg-white px-4 py-3"
                 clearButtonMode="while-editing"
                 onChangeText={setQuery}
                 returnKeyType="search"
@@ -112,7 +112,7 @@ export function DuaContents() {
           <Text
             accessibilityRole="header"
             align="auto"
-            className="text-19 text-nur mx-5 mt-8 mb-1 font-bold"
+            className="text-19 text-layl mx-5 mt-8 mb-1 font-bold"
           >
             {t(`duasGroup.${section.id}`)}
           </Text>

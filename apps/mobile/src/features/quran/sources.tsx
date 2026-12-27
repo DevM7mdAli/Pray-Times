@@ -11,7 +11,7 @@ export function Sources() {
   const locale = usePreferencesStore((state) => state.locale);
   return (
     <View className="mx-5 mt-8 gap-2">
-      <Text align="auto" className="text-13 text-muted">
+      <Text align="auto" className="text-13 text-ink">
         <Trans
           components={{ site: <SourceLink url="https://tanzil.net" /> }}
           i18nKey="quranTextSource"
@@ -20,7 +20,7 @@ export function Sources() {
         />
       </Text>
       {locale === "en" ? (
-        <Text align="auto" className="text-13 text-muted">
+        <Text align="auto" className="text-13 text-ink">
           <Trans
             components={{
               site: <SourceLink url="https://quranenc.com/en/browse/english_rwwad" />,
@@ -31,7 +31,7 @@ export function Sources() {
           />
         </Text>
       ) : null}
-      <Text align="auto" className="text-13 text-muted">
+      <Text align="auto" className="text-13 text-ink">
         <Trans
           components={{ site: <SourceLink url={RECITATION_SOURCE_URL} /> }}
           i18nKey="quranRecitationSource"

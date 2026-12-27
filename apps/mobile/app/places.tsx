@@ -13,10 +13,10 @@ import { usePreferencesStore } from "@/store/preferences-store";
 function PlaceRow({ city, detail, onPress }: { city: City; detail?: string; onPress: () => void }) {
   const locale = usePreferencesStore((state) => state.locale);
   return (
-    <Pressable className="border-nur/10 border-b py-4" onPress={onPress}>
+    <Pressable className="border-line border-b py-4" onPress={onPress}>
       <DirectionalStack gap={4}>
-        <Text className="text-17 text-nur font-bold">{cityName(city, locale)}</Text>
-        {detail ? <Text className="text-13 text-muted">{detail}</Text> : null}
+        <Text className="text-17 text-layl font-bold">{cityName(city, locale)}</Text>
+        {detail ? <Text className="text-13 text-ink">{detail}</Text> : null}
       </DirectionalStack>
     </Pressable>
   );
@@ -73,35 +73,34 @@ export default function PlacesScreen() {
   return (
     <Screen>
       <DirectionalStack gap={4}>
-        <Text className="text-29 text-nur font-bold">{t("chooseCity")}</Text>
-        <Text className="text-15 text-muted">{t("verifiedTimes")}</Text>
+        <Text className="text-29 text-layl font-bold">{t("chooseCity")}</Text>
       </DirectionalStack>
 
       <OutlineButton onPress={() => void useLocation()}>
         {locating ? t("locating") : t("useLocation")}
       </OutlineButton>
-      {locationError ? <Text className="text-fajr">{locationError}</Text> : null}
+      {locationError ? <Text className="text-fajr-deep">{locationError}</Text> : null}
 
       <Card className="gap-3">
-        <Text className="text-13 text-muted font-bold">{t("searchPlaces")}</Text>
+        <Text className="text-13 text-ink font-bold">{t("searchPlaces")}</Text>
         <TextInput
-          className="rounded-13 border-nur/15 bg-layl text-nur border px-4 py-3"
+          className="rounded-13 border-line-strong text-layl border bg-white px-4 py-3"
           onChangeText={setQuery}
           placeholder={t("searchPlaceholder")}
-          placeholderTextColor="#aebbd4"
+          placeholderTextColor="#667592"
           value={query}
         />
-        {search.isFetching ? <ActivityIndicator color="#4da8da" /> : null}
-        {search.isError ? <Text className="text-fajr">{t("unavailable")}</Text> : null}
+        {search.isFetching ? <ActivityIndicator color="#0b1736" /> : null}
+        {search.isError ? <Text className="text-fajr-deep">{t("unavailable")}</Text> : null}
         {query.trim().length >= 2 &&
         !search.isFetching &&
         !search.isError &&
         results.length === 0 ? (
-          <Text className="text-muted">{t("noResults")}</Text>
+          <Text className="text-ink">{t("noResults")}</Text>
         ) : null}
         {results.length > 0 ? (
           <View>
-            <Text className="text-13 text-muted mb-1 font-bold">{t("searchResults")}</Text>
+            <Text className="text-13 text-ink mb-1 font-bold">{t("searchResults")}</Text>
             {results.map((result) => (
               <PlaceRow
                 city={result.city}
@@ -115,7 +114,7 @@ export default function PlacesScreen() {
       </Card>
 
       <Card>
-        <Text className="text-13 text-muted mb-1 font-bold">{t("builtInCities")}</Text>
+        <Text className="text-13 text-ink mb-1 font-bold">{t("builtInCities")}</Text>
         {builtInCities.map((city) => (
           <PlaceRow city={city} key={city.id} onPress={() => choose(city)} />
         ))}

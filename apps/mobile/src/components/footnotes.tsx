@@ -12,7 +12,7 @@ export function footnoted(
     part.kind === "text" ? (
       part.text
     ) : (
-      <Text className="text-13 text-raml" contentDirection={direction} key={index}>
+      <Text className="text-13 text-raml-deep" contentDirection={direction} key={index}>
         {/* Tied to the word before it, so it never starts a line. */}
         {`\u00a0(${localizedNumber(part.number, locale)})`}
       </Text>
@@ -32,8 +32,8 @@ export function Footnotes({
     <View className="gap-2">
       {notes.map((note, index) => (
         <View className="flex-row gap-2" key={index}>
-          <Text className="text-13 text-raml">{localizedNumber(index + 1, locale)}</Text>
-          <Text align="auto" className="text-13 text-muted flex-1">
+          <Text className="text-13 text-raml-deep">{localizedNumber(index + 1, locale)}</Text>
+          <Text align="auto" className="text-13 text-ink flex-1">
             {note}
           </Text>
         </View>

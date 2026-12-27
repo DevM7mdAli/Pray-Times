@@ -23,18 +23,18 @@ const Line = memo(function Line({
   locale: SupportedLocale;
 }) {
   return (
-    <View className={`px-5 ${isRecited ? "bg-raml/15" : ""}`}>
+    <View className={`px-5 ${isRecited ? "bg-raml/50" : ""}`}>
       {line.section ? (
         <Text
           accessibilityRole="header"
           align="auto"
-          className="text-17 text-raml mt-7 mb-1 font-bold"
+          className="text-17 text-raml-deep mt-7 mb-1 font-bold"
         >
           {line.section[locale]}
         </Text>
       ) : null}
       {line.isInstruction ? (
-        <Text align="auto" className="text-15 text-raml mt-5 mb-2">
+        <Text align="auto" className="text-15 text-raml-deep mt-5 mb-2">
           {line[locale]}
         </Text>
       ) : (
@@ -42,13 +42,13 @@ const Line = memo(function Line({
           <Text
             accessibilityLanguage="ar"
             align="right"
-            className="font-quran text-nur text-2xl leading-12"
+            className="font-quran text-layl text-2xl leading-12"
             contentDirection="rtl"
           >
             {line.ar}
           </Text>
           {locale === "en" ? (
-            <Text align="auto" className="text-15 text-muted">
+            <Text align="auto" className="text-15 text-ink">
               {line.en}
             </Text>
           ) : null}
@@ -65,15 +65,15 @@ function Neighbour({ dua, label }: { dua: DuaInfo; label: string }) {
   return (
     <Pressable
       accessibilityRole="button"
-      className="rounded-13 bg-layl-soft min-h-14 justify-center px-4 py-3"
+      className="rounded-13 border-line min-h-14 justify-center border bg-white px-4 py-3"
       onPress={() => router.setParams({ chapter: dua.id })}
     >
-      <Text align="auto" className="text-13 text-muted">
+      <Text align="auto" className="text-13 text-ink">
         {label}
       </Text>
       <Text
         align="auto"
-        className={`text-nur ${locale === "ar" ? "font-quran text-19 leading-9" : "text-15 font-bold"}`}
+        className={`text-layl ${locale === "ar" ? "font-quran text-19 leading-9" : "text-15 font-bold"}`}
       >
         {dua.title[locale]}
       </Text>
@@ -124,7 +124,7 @@ function DuaText({ dua, index }: { dua: Dua; index: number }) {
           <Text
             accessibilityRole="header"
             align="auto"
-            className={`text-nur mx-5 mb-4 ${locale === "ar" ? "font-quran text-29 leading-14" : "text-27 font-bold"}`}
+            className={`text-layl mx-5 mb-4 ${locale === "ar" ? "font-quran text-29 leading-14" : "text-27 font-bold"}`}
           >
             {allDuas[index]?.title[locale]}
           </Text>
@@ -172,25 +172,25 @@ export function DuaReader({ id }: { id: string }) {
   };
 
   return (
-    <SafeAreaView className="bg-layl flex-1" style={viewStyle}>
-      <View className="border-nur/10 border-b px-5 py-2">
+    <SafeAreaView className="bg-nur flex-1" edges={["top", "left", "right"]} style={viewStyle}>
+      <View className="border-line border-b px-5 py-2">
         <Pressable
           accessibilityLabel={t("back")}
           accessibilityRole="button"
           className="min-h-11 flex-row items-center gap-2 self-start pe-4"
           onPress={goBack}
         >
-          <Text className="text-raml" contentDirection="ltr">
+          <Text className="text-layl" contentDirection="ltr">
             {isRtl ? "›" : "‹"}
           </Text>
-          <Text className="text-raml font-bold">{t("duasAll")}</Text>
+          <Text className="text-layl font-bold">{t("duasAll")}</Text>
         </Pressable>
       </View>
       {/* A new key starts each dua at its top, with its counters at zero. */}
       {dua ? (
         <DuaText dua={dua} index={index} key={id} />
       ) : (
-        <ActivityIndicator className="mt-10" color="#f2d6a2" />
+        <ActivityIndicator className="mt-10" color="#0b1736" />
       )}
     </SafeAreaView>
   );

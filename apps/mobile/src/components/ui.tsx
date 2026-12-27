@@ -8,7 +8,7 @@ export function Screen({ children }: { children: ReactNode }) {
   const { width } = useWindowDimensions();
 
   return (
-    <SafeAreaView className="bg-layl flex-1" style={viewStyle}>
+    <SafeAreaView className="bg-nur flex-1" edges={["top", "left", "right"]} style={viewStyle}>
       <ScrollView
         className="flex-1"
         contentContainerClassName="pb-10 pt-5"
@@ -30,7 +30,14 @@ export function Screen({ children }: { children: ReactNode }) {
 }
 
 export function Card({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return <View className={`rounded-22 bg-layl-soft p-5 ${className}`}>{children}</View>;
+  return (
+    <View className={`rounded-20 border-line border bg-white p-5 ${className}`}>{children}</View>
+  );
+}
+
+/** The one navy card on a screen, for what the reader came to see. */
+export function FeaturedCard({ children }: { children: ReactNode }) {
+  return <View className="rounded-20 bg-layl gap-5 p-5">{children}</View>;
 }
 
 export function DirectionalStack({ children, gap = 0 }: { children: ReactNode; gap?: number }) {
@@ -48,10 +55,6 @@ export function DirectionalStack({ children, gap = 0 }: { children: ReactNode; g
       {children}
     </NativeView>
   );
-}
-
-export function Kicker({ children }: { children: ReactNode }) {
-  return <Text className="text-11 text-raml font-bold tracking-widest uppercase">{children}</Text>;
 }
 
 export function PrimaryButton({
@@ -87,10 +90,10 @@ export function OutlineButton({
 }) {
   return (
     <Pressable
-      className={`rounded-13 border-nur/20 items-center border px-4 py-3 ${className}`}
+      className={`rounded-13 border-line-strong items-center border px-4 py-3 ${className}`}
       onPress={onPress}
     >
-      <Text className="text-nur font-bold">{children}</Text>
+      <Text className="text-layl font-bold">{children}</Text>
     </Pressable>
   );
 }

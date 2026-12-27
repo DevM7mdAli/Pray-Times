@@ -57,7 +57,7 @@ function shortDate(date: string, locale: SupportedLocale): string {
 /** `auto` follows the writing direction, so wrapped Arabic lines start at the right edge. */
 function Note({ children }: { children: ReactNode }) {
   return (
-    <Text align="auto" className="text-13 text-muted">
+    <Text align="auto" className="text-13 text-ink">
       {children}
     </Text>
   );
@@ -78,7 +78,7 @@ function StartPicker({
   return (
     <View className="gap-3">
       <View className="gap-1">
-        <Text align="auto" className="text-17 text-nur font-bold">
+        <Text align="auto" className="text-17 text-layl font-bold">
           {t("ramadanStart")}
         </Text>
         <Note>{t("ramadanStartNote")}</Note>
@@ -100,18 +100,21 @@ function StartPicker({
               ].join(", ")}
               accessibilityRole="radio"
               accessibilityState={{ checked: isSelected }}
-              className={`rounded-10 min-h-14 flex-1 items-center justify-center border p-2 ${isSelected ? "border-sama bg-sama/20" : "border-nur/15"}`}
+              className={`rounded-10 min-h-14 flex-1 items-center justify-center border p-2 ${isSelected ? "border-layl bg-layl" : "border-line-strong bg-white"}`}
               key={option}
               onPress={() => onChange(option)}
             >
               <Text
                 align="center"
-                className={`text-13 font-bold ${isSelected ? "text-nur" : "text-muted"}`}
+                className={`text-13 font-bold ${isSelected ? "text-nur" : "text-ink"}`}
               >
                 {shortDate(date, locale)}
               </Text>
               {isCalculated ? (
-                <Text align="center" className="text-11 text-muted">
+                <Text
+                  align="center"
+                  className={`text-11 ${isSelected ? "text-muted" : "text-ink"}`}
+                >
                   {t("ramadanCalculated")}
                 </Text>
               ) : null}
@@ -158,27 +161,27 @@ const DayRow = memo(function DayRow({
       accessibilityLabel={label}
       accessibilityRole="button"
       accessibilityState={{ expanded: isExpanded }}
-      className={`border-nur/10 gap-2 border-t p-3 ${isToday ? "bg-sama/10" : ""}`}
+      className={`border-line gap-2 border-t p-3 ${isToday ? "bg-raml/50" : ""}`}
       onLayout={isToday ? (event) => onTodayLayout(event.nativeEvent.layout.y) : undefined}
       onPress={() => setIsExpanded((value) => !value)}
     >
       <View className="flex-row items-center gap-1">
         <View className="w-6 items-start">
-          <Text className={`text-15 font-bold ${isToday ? "text-raml" : "text-nur"}`}>
+          <Text className={`text-15 font-bold ${isToday ? "text-raml-deep" : "text-layl"}`}>
             {localizedNumber(row.number, locale)}
           </Text>
         </View>
         <View className="flex-1 items-start">
-          <Text align="auto" className="text-13 text-muted">
+          <Text align="auto" className="text-13 text-ink">
             {shortDate(row.date, locale)}
           </Text>
-          {isToday ? <Text className="text-11 text-raml font-bold">{t("today")}</Text> : null}
+          {isToday ? <Text className="text-11 text-raml-deep font-bold">{t("today")}</Text> : null}
         </View>
-        <Text align="center" className={`${TIME_COLUMN} text-13 text-nur`}>
+        <Text align="center" className={`${TIME_COLUMN} text-13 text-layl`}>
           {row.imsak ? time(row.imsak) : "—"}
         </Text>
         {FASTING_KEYS.map((key) => (
-          <Text align="center" className={`${TIME_COLUMN} text-13 text-nur font-bold`} key={key}>
+          <Text align="center" className={`${TIME_COLUMN} text-13 text-layl font-bold`} key={key}>
             {time(row.timings[key])}
           </Text>
         ))}
@@ -188,7 +191,7 @@ const DayRow = memo(function DayRow({
           {keys
             .filter((key) => key !== "Fajr" && key !== "Maghrib")
             .map((key) => (
-              <Text className="text-13 text-muted" key={key}>
+              <Text className="text-13 text-ink" key={key}>
                 {name(key)} {time(row.timings[key])}
               </Text>
             ))}
@@ -196,7 +199,7 @@ const DayRow = memo(function DayRow({
       ) : null}
       {row.onlyIfCompleted ? (
         <View className="ps-7">
-          <Text align="auto" className="text-13 text-raml">
+          <Text align="auto" className="text-13 text-raml-deep">
             {t("ramadanIfCompleted")}
           </Text>
         </View>
@@ -211,17 +214,17 @@ function ColumnHeadings({ city, locale }: { city: City; locale: SupportedLocale 
   return (
     <View
       accessibilityElementsHidden
-      className="rounded-t-15 bg-layl-soft flex-row items-end gap-1 p-3"
+      className="rounded-t-15 flex-row items-end gap-1 bg-white p-3"
       importantForAccessibility="no-hide-descendants"
     >
       <View className="flex-1 items-start">
-        <Text className="text-11 text-muted font-bold" maxFontSizeMultiplier={MAX_HEADING_SCALE}>
+        <Text className="text-11 text-ink font-bold" maxFontSizeMultiplier={MAX_HEADING_SCALE}>
           {t("ramadanDay")}
         </Text>
       </View>
       <Text
         align="center"
-        className={`${TIME_COLUMN} text-11 text-muted font-bold`}
+        className={`${TIME_COLUMN} text-11 text-ink font-bold`}
         maxFontSizeMultiplier={MAX_HEADING_SCALE}
       >
         {t("imsak")}
@@ -229,7 +232,7 @@ function ColumnHeadings({ city, locale }: { city: City; locale: SupportedLocale 
       {FASTING_KEYS.map((key) => (
         <Text
           align="center"
-          className={`${TIME_COLUMN} text-11 text-muted font-bold`}
+          className={`${TIME_COLUMN} text-11 text-ink font-bold`}
           key={key}
           maxFontSizeMultiplier={MAX_HEADING_SCALE}
         >
@@ -308,7 +311,7 @@ export default function RamadanScreen() {
   };
 
   return (
-    <SafeAreaView className="bg-layl flex-1" style={viewStyle}>
+    <SafeAreaView className="bg-nur flex-1" edges={["top", "left", "right"]} style={viewStyle}>
       <View className="flex-1">
         <ScrollView
           className="flex-1"
@@ -328,10 +331,10 @@ export default function RamadanScreen() {
                 className="min-h-11 flex-row items-center gap-2 pe-4"
                 onPress={goBack}
               >
-                <Text className="text-raml" contentDirection="ltr">
+                <Text className="text-layl" contentDirection="ltr">
                   {isRtl ? "›" : "‹"}
                 </Text>
-                <Text className="text-raml font-bold">{t("back")}</Text>
+                <Text className="text-layl font-bold">{t("back")}</Text>
               </Pressable>
               {timetable ? (
                 <Pressable
@@ -339,16 +342,16 @@ export default function RamadanScreen() {
                   className="min-h-11 justify-center ps-4"
                   onPress={share}
                 >
-                  <Text className="text-raml font-bold">{t("share")}</Text>
+                  <Text className="text-layl font-bold">{t("share")}</Text>
                 </Pressable>
               ) : null}
             </View>
 
             <View className="gap-1">
-              <Text accessibilityRole="header" align="auto" className="text-29 text-nur font-bold">
+              <Text accessibilityRole="header" align="auto" className="text-29 text-layl font-bold">
                 {t("ramadanTimetable")}
               </Text>
-              <Text align="auto" className="text-15 text-muted">
+              <Text align="auto" className="text-15 text-ink">
                 {year ? `${t("ramadanYear", { year })} · ` : ""}
                 {cityName(city, locale)}
               </Text>
@@ -373,18 +376,18 @@ export default function RamadanScreen() {
               </>
             ) : status === "loading" ? (
               <Card className="items-center gap-3 py-12">
-                <ActivityIndicator color="#4da8da" />
-                <Text className="text-muted">{t("loading")}</Text>
+                <ActivityIndicator color="#0b1736" />
+                <Text className="text-ink">{t("loading")}</Text>
               </Card>
             ) : status === "no-usable-times" ? (
               <Card>
-                <Text align="auto" className="text-15 text-nur">
+                <Text align="auto" className="text-15 text-layl">
                   {t("ramadanNoUsableTimes")}
                 </Text>
               </Card>
             ) : (
               <Card className="items-center gap-4 py-10">
-                <Text align="center" className="text-17 text-fajr font-bold">
+                <Text align="center" className="text-17 text-fajr-deep font-bold">
                   {t("unavailable")}
                 </Text>
                 <PrimaryButton onPress={() => void (today.data ? refetch() : today.refetch())}>
@@ -412,7 +415,7 @@ export default function RamadanScreen() {
                 rowsY.current = event.nativeEvent.layout.y;
               }}
             >
-              <View className="rounded-b-15 bg-layl-soft overflow-hidden">
+              <View className="rounded-b-15 overflow-hidden bg-white">
                 {timetable.rows.map((row) => (
                   <DayRow
                     city={city}
@@ -433,7 +436,7 @@ export default function RamadanScreen() {
         </ScrollView>
         {timetable && areHeadingsPinned ? (
           // The page colour covers the rows passing behind the rounded corners.
-          <View className="bg-layl absolute inset-x-0 top-0 px-5">
+          <View className="bg-nur absolute inset-x-0 top-0 px-5">
             <ColumnHeadings city={city} locale={locale} />
           </View>
         ) : null}

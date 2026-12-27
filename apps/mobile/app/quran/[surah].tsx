@@ -32,16 +32,16 @@ function Neighbour({
   return (
     <Pressable
       accessibilityRole="button"
-      className="rounded-13 bg-layl-soft min-h-14 justify-center px-4 py-3"
+      className="rounded-13 border-line min-h-14 justify-center border bg-white px-4 py-3"
       onPress={() => {
         onOpen?.();
         router.setParams({ surah: String(surah.number), ayah: undefined });
       }}
     >
-      <Text align="auto" className="text-13 text-muted">
+      <Text align="auto" className="text-13 text-ink">
         {label}
       </Text>
-      <Text align="auto" className="text-17 text-nur font-bold">
+      <Text align="auto" className="text-17 text-layl font-bold">
         {name(surah)}
       </Text>
     </Pressable>
@@ -150,7 +150,7 @@ function SurahText({
         renderItem={({ item }) => (
           <>
             {item === rows[0] ? (
-              <Text align="auto" className="text-13 text-muted mx-5 mt-4">
+              <Text align="auto" className="text-13 text-ink mx-5 mt-4">
                 {locale === "en" ? `${info.meaning} · ` : null}
                 {t("quranAyahCount", { value: localizedNumber(info.ayahCount, locale) })} ·{" "}
                 {t(`quranRevelation.${info.revelation}`)}
@@ -191,20 +191,20 @@ export default function SurahScreen() {
   };
 
   return (
-    <SafeAreaView className="bg-layl flex-1" style={viewStyle}>
-      <View className="border-nur/10 flex-row items-center justify-between gap-4 border-b px-5 py-2">
+    <SafeAreaView className="bg-nur flex-1" edges={["top", "left", "right"]} style={viewStyle}>
+      <View className="border-line flex-row items-center justify-between gap-4 border-b px-5 py-2">
         <Pressable
           accessibilityLabel={t("back")}
           accessibilityRole="button"
           className="min-h-11 flex-row items-center gap-2 pe-4"
           onPress={goBack}
         >
-          <Text className="text-raml" contentDirection="ltr">
+          <Text className="text-layl" contentDirection="ltr">
             {isRtl ? "›" : "‹"}
           </Text>
-          <Text className="text-raml font-bold">{t("quranAllSurahs")}</Text>
+          <Text className="text-layl font-bold">{t("quranAllSurahs")}</Text>
         </Pressable>
-        <Text accessibilityRole="header" className="text-17 text-nur shrink font-bold">
+        <Text accessibilityRole="header" className="text-17 text-layl shrink font-bold">
           {t("quranSurah", { name: name(place.surah) })}
         </Text>
       </View>
@@ -217,7 +217,7 @@ export default function SurahScreen() {
           surah={surah}
         />
       ) : (
-        <ActivityIndicator className="mt-10" color="#f2d6a2" />
+        <ActivityIndicator className="mt-10" color="#0b1736" />
       )}
     </SafeAreaView>
   );

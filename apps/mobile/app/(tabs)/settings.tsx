@@ -12,7 +12,7 @@ import {
   prayerNameForCity,
   type IqamahTimeSetting,
 } from "@pray-times/core";
-import { Card, DirectionalStack, Kicker, Screen } from "@/components/ui";
+import { Card, DirectionalStack, Screen } from "@/components/ui";
 import { Pressable, Text, TextInput, View } from "@/components/primitives";
 import {
   disablePrayerNotifications,
@@ -33,10 +33,10 @@ function SettingButton({
 }) {
   return (
     <Pressable
-      className={`rounded-10 flex-1 p-2 ${active ? "bg-sama/20" : "border-nur/10 border"}`}
+      className={`rounded-10 flex-1 p-2 ${active ? "bg-layl" : "border-line-strong border"}`}
       onPress={onPress}
     >
-      <Text align="center" className={`text-11 font-bold ${active ? "text-nur" : "text-muted"}`}>
+      <Text align="center" className={`text-11 font-bold ${active ? "text-nur" : "text-ink"}`}>
         {label}
       </Text>
     </Pressable>
@@ -48,7 +48,7 @@ function OffsetInput({ value, onChange }: { value: number; onChange: (value: num
   useEffect(() => setDraft(String(value)), [value]);
   return (
     <TextInput
-      className="rounded-10 border-nur/15 bg-layl text-nur h-10 border px-3 text-center"
+      className="rounded-10 border-line-strong text-layl h-10 border bg-white px-3 text-center"
       align="center"
       contentDirection="ltr"
       keyboardType="number-pad"
@@ -69,7 +69,7 @@ function ExactTimeInput({ value, onChange }: { value: string; onChange: (value: 
   useEffect(() => setDraft(value), [value]);
   return (
     <TextInput
-      className="rounded-10 border-nur/15 bg-layl text-nur h-10 border px-3 text-center"
+      className="rounded-10 border-line-strong text-layl h-10 border bg-white px-3 text-center"
       align="center"
       contentDirection="ltr"
       keyboardType="numbers-and-punctuation"
@@ -122,25 +122,24 @@ export default function SettingsScreen() {
 
   return (
     <Screen>
-      <DirectionalStack gap={8}>
-        <Kicker>{t("settings")}</Kicker>
-        <Text className="text-29 text-nur font-bold">{t("settings")}</Text>
+      <DirectionalStack>
+        <Text className="text-29 text-layl font-bold">{t("settings")}</Text>
       </DirectionalStack>
 
       <Card className="gap-4">
         <DirectionalStack>
-          <Text className="text-17 text-nur font-bold">{t("language")}</Text>
+          <Text className="text-17 text-layl font-bold">{t("language")}</Text>
         </DirectionalStack>
         <View className="flex-row gap-3">
           {(["en", "ar"] as const).map((locale) => (
             <Pressable
-              className={`rounded-13 flex-1 px-4 py-3 ${preferences.locale === locale ? "bg-raml" : "border-nur/20 border"}`}
+              className={`rounded-13 flex-1 px-4 py-3 ${preferences.locale === locale ? "bg-layl" : "border-line-strong border"}`}
               key={locale}
               onPress={() => setLocale(locale)}
             >
               <Text
                 align="center"
-                className={`font-bold ${preferences.locale === locale ? "text-layl" : "text-nur"}`}
+                className={`font-bold ${preferences.locale === locale ? "text-nur" : "text-layl"}`}
               >
                 {locale === "ar" ? "العربية" : "English"}
               </Text>
@@ -152,25 +151,27 @@ export default function SettingsScreen() {
       <Card className="gap-4">
         <View className="flex-row items-center justify-between gap-4">
           <View className="flex-1 gap-1">
-            <Text className="text-17 text-nur font-bold">{t("notifications")}</Text>
-            <Text className="text-13 text-muted">{t("notificationsBody")}</Text>
+            <Text className="text-17 text-layl font-bold">{t("notifications")}</Text>
+            <Text className="text-13 text-ink">{t("notificationsBody")}</Text>
           </View>
           <Switch
             onValueChange={(value) => void changeNotifications(value)}
-            thumbColor={preferences.notificationsEnabled ? "#f2d6a2" : "#aebbd4"}
+            thumbColor="#ffffff"
+            trackColor={{ false: "#b9c5dc", true: "#0b1736" }}
             value={preferences.notificationsEnabled}
           />
         </View>
-        {notificationError ? <Text className="text-fajr">{notificationError}</Text> : null}
+        {notificationError ? <Text className="text-fajr-deep">{notificationError}</Text> : null}
         <DirectionalStack>
-          <Text className="text-13 text-muted font-bold">{t("alertMeFor")}</Text>
+          <Text className="text-13 text-ink font-bold">{t("alertMeFor")}</Text>
         </DirectionalStack>
         {prayerKeysForCity(city).map((key) => (
           <View className="flex-row items-center justify-between py-1" key={key}>
-            <Text className="text-nur">{prayerNameForCity(key, city, preferences.locale)}</Text>
+            <Text className="text-layl">{prayerNameForCity(key, city, preferences.locale)}</Text>
             <Switch
               onValueChange={(value) => setPrayerEnabled(key, value)}
-              thumbColor={preferences.enabledPrayers[key] ? "#f2d6a2" : "#aebbd4"}
+              thumbColor="#ffffff"
+              trackColor={{ false: "#b9c5dc", true: "#0b1736" }}
               value={preferences.enabledPrayers[key]}
             />
           </View>
@@ -179,8 +180,8 @@ export default function SettingsScreen() {
 
       <Card className="gap-4">
         <DirectionalStack gap={4}>
-          <Text className="text-17 text-nur font-bold">{t("iqamahTitle")}</Text>
-          <Text className="text-13 text-muted">{t("iqamahDescription")}</Text>
+          <Text className="text-17 text-layl font-bold">{t("iqamahTitle")}</Text>
+          <Text className="text-13 text-ink">{t("iqamahDescription")}</Text>
         </DirectionalStack>
         {prayerKeysForCity(city).map((key) => {
           const setting = preferences.iqamahByCity[city.id]?.[key];
@@ -194,8 +195,8 @@ export default function SettingsScreen() {
             setIqamahSetting(city.id, key, next);
           };
           return (
-            <View className="border-nur/10 gap-3 border-t pt-4" key={key}>
-              <Text className="text-nur font-bold">
+            <View className="border-line gap-3 border-t pt-4" key={key}>
+              <Text className="text-layl font-bold">
                 {prayerNameForCity(key, city, preferences.locale)}
               </Text>
               <View className="flex-row gap-2">
@@ -225,7 +226,7 @@ export default function SettingsScreen() {
                       }
                     />
                   </View>
-                  <Text className="text-13 text-muted">{t("iqamahMinutes")}</Text>
+                  <Text className="text-13 text-ink">{t("iqamahMinutes")}</Text>
                 </View>
               ) : setting?.mode === "exact" ? (
                 <ExactTimeInput
@@ -240,14 +241,14 @@ export default function SettingsScreen() {
 
       <Card className="gap-3">
         <DirectionalStack gap={4}>
-          <Text className="text-17 text-nur font-bold">{t("calculation")}</Text>
-          <Text className="text-13 text-muted">{cityName(city, preferences.locale)}</Text>
+          <Text className="text-17 text-layl font-bold">{t("calculation")}</Text>
+          <Text className="text-13 text-ink">{cityName(city, preferences.locale)}</Text>
         </DirectionalStack>
         <Pressable
-          className="rounded-13 border-nur/15 border px-4 py-3"
+          className="rounded-13 border-line border px-4 py-3"
           onPress={() => setMethodOverride(city.id)}
         >
-          <Text className="text-nur font-bold">
+          <Text className="text-layl font-bold">
             {t("defaultMethod")} ·{" "}
             {prayerMethodName(
               prayerMethodForCity({ ...city, methodId: undefined }),
@@ -257,24 +258,26 @@ export default function SettingsScreen() {
         </Pressable>
         {allPrayerMethods().map((method) => (
           <Pressable
-            className={`rounded-13 px-4 py-3 ${city.methodId === method.id ? "bg-sama/20" : "border-nur/10 border"}`}
+            className={`rounded-13 px-4 py-3 ${city.methodId === method.id ? "bg-layl" : "border-line-strong border"}`}
             key={method.id}
             onPress={() => setMethodOverride(city.id, method.id)}
           >
-            <Text className="text-nur">{prayerMethodName(method, preferences.locale)}</Text>
+            <Text className={city.methodId === method.id ? "text-nur font-bold" : "text-layl"}>
+              {prayerMethodName(method, preferences.locale)}
+            </Text>
           </Pressable>
         ))}
       </Card>
 
       <Pressable
-        className="rounded-13 border-nur/20 items-center border px-4 py-3"
+        className="rounded-13 border-line-strong items-center border px-4 py-3"
         onPress={() => router.push("/places")}
       >
-        <Text className="text-nur font-bold">{t("choosePlace")}</Text>
+        <Text className="text-layl font-bold">{t("choosePlace")}</Text>
       </Pressable>
 
-      <View className="border-nur/10 border-t pt-5">
-        <Text align="center" className="text-13 text-muted leading-6">
+      <View className="border-line border-t pt-5">
+        <Text align="center" className="text-13 text-ink leading-6">
           {t("dedication")}
         </Text>
       </View>

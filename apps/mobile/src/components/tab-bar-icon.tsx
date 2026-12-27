@@ -70,9 +70,9 @@ export function TabBarIcon({ color, focused, name, size }: TabBarIconProps) {
           <Line x1="4" x2="20" y1="6" y2="6" />
           <Line x1="4" x2="20" y1="12" y2="12" />
           <Line x1="4" x2="20" y1="18" y2="18" />
-          <Circle cx="9" cy="6" fill={focused ? color : "#071128"} r="2" />
-          <Circle cx="15" cy="12" fill={focused ? color : "#071128"} r="2" />
-          <Circle cx="8" cy="18" fill={focused ? color : "#071128"} r="2" />
+          <Circle cx="9" cy="6" fill={focused ? color : "#ffffff"} r="2" />
+          <Circle cx="15" cy="12" fill={focused ? color : "#ffffff"} r="2" />
+          <Circle cx="8" cy="18" fill={focused ? color : "#ffffff"} r="2" />
         </>
       ) : null}
     </Svg>

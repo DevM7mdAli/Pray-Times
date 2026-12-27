@@ -24,17 +24,17 @@ function ChapterRow({ chapter }: { chapter: AdhkarChapter }) {
   return (
     <Pressable
       accessibilityRole="button"
-      className="border-nur/10 mx-5 min-h-14 flex-row items-center gap-3 border-b py-2"
+      className="border-line mx-5 min-h-14 flex-row items-center gap-3 border-b py-2"
       onPress={() => openChapter(chapter.id)}
     >
       <View className="w-8 items-start">
-        <Text className="text-15 text-muted">
+        <Text className="text-15 text-ink">
           {locale === "ar" ? arabicNumerals(number) : number}
         </Text>
       </View>
       <Text
         align="auto"
-        className={`text-nur flex-1 ${locale === "ar" ? "font-quran text-19 leading-9" : "text-15"}`}
+        className={`text-layl flex-1 ${locale === "ar" ? "font-quran text-19 leading-9" : "text-15"}`}
       >
         {chapter.title[locale]}
       </Text>
@@ -48,7 +48,7 @@ export function AdhkarContents() {
   const [query, setQuery] = useState("");
 
   return (
-    <SafeAreaView className="bg-layl flex-1" style={viewStyle}>
+    <SafeAreaView className="bg-nur flex-1" edges={["top", "left", "right"]} style={viewStyle}>
       <FlatList
         contentContainerStyle={{ paddingBottom: 40, paddingTop: 20 }}
         data={findAdhkarChapters(adhkarBook().chapters, query)}
@@ -56,45 +56,45 @@ export function AdhkarContents() {
         keyboardDismissMode="on-drag"
         keyboardShouldPersistTaps="handled"
         ListEmptyComponent={
-          <Text align="auto" className="text-15 text-muted mx-5">
+          <Text align="auto" className="text-15 text-ink mx-5">
             {t("adhkarNoResults", { query: query.trim() })}
           </Text>
         }
         ListFooterComponent={
-          <Text align="auto" className="text-13 text-muted mx-5 mt-6">
+          <Text align="auto" className="text-13 text-ink mx-5 mt-6">
             {t("adhkarSource")}
           </Text>
         }
         ListHeaderComponent={
           <View className="mx-5 mb-2 gap-8">
             <View className="gap-1">
-              <Text accessibilityRole="header" align="auto" className="text-29 text-nur font-bold">
+              <Text accessibilityRole="header" align="auto" className="text-29 text-layl font-bold">
                 {t("adhkarBook")}
               </Text>
-              <Text align="auto" className="text-17 text-raml">
+              <Text align="auto" className="text-17 text-ink">
                 {t("adhkarSubtitle")}
               </Text>
-              <Text align="auto" className="text-13 text-muted mt-2">
+              <Text align="auto" className="text-13 text-ink mt-2">
                 {t("adhkarAuthor")}
               </Text>
-              <Text align="auto" className="text-13 text-muted">
+              <Text align="auto" className="text-13 text-ink">
                 {t("adhkarWaqf")}
               </Text>
             </View>
 
             <View className="gap-3">
-              <Text accessibilityRole="header" align="auto" className="text-19 text-nur font-bold">
+              <Text accessibilityRole="header" align="auto" className="text-19 text-layl font-bold">
                 {t("adhkarDailyTitle")}
               </Text>
               <View className="flex-row flex-wrap justify-between gap-y-3">
                 {DAILY_ADHKAR_CHAPTERS.map((id) => (
                   <Pressable
                     accessibilityRole="button"
-                    className="rounded-13 bg-layl-soft min-h-16 w-[48.5%] justify-center px-4 py-3"
+                    className="rounded-13 border-line min-h-16 w-[48.5%] justify-center border bg-white px-4 py-3"
                     key={id}
                     onPress={() => openChapter(id)}
                   >
-                    <Text align="auto" className="text-15 text-nur font-bold">
+                    <Text align="auto" className="text-15 text-layl font-bold">
                       {t(`adhkarDaily.${id}`)}
                     </Text>
                   </Pressable>
@@ -103,17 +103,17 @@ export function AdhkarContents() {
             </View>
 
             <View className="gap-3">
-              <Text accessibilityRole="header" align="auto" className="text-19 text-nur font-bold">
+              <Text accessibilityRole="header" align="auto" className="text-19 text-layl font-bold">
                 {t("adhkarChapters")}
               </Text>
               <View className="gap-1.5">
-                <Text align="auto" className="text-13 text-muted">
+                <Text align="auto" className="text-13 text-ink">
                   {t("adhkarSearch")}
                 </Text>
                 <TextInput
                   accessibilityLabel={t("adhkarSearch")}
                   autoCorrect={false}
-                  className="rounded-13 border-nur/15 bg-layl-soft text-nur border px-4 py-3"
+                  className="rounded-13 border-line-strong text-layl border bg-white px-4 py-3"
                   clearButtonMode="while-editing"
                   onChangeText={setQuery}
                   returnKeyType="search"

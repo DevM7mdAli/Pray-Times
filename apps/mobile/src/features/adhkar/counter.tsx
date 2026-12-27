@@ -8,7 +8,7 @@ export function Counter({ locale, total }: { locale: SupportedLocale; total: num
   const { t } = useTranslation();
   const [count, setCount] = useState(0);
   const isDone = count === total;
-  const colour = isDone ? "text-success" : "text-raml";
+  const colour = isDone ? "text-nur" : "text-layl";
 
   return (
     <Pressable
@@ -17,7 +17,7 @@ export function Counter({ locale, total }: { locale: SupportedLocale; total: num
         total: localizedNumber(total, locale),
       })}
       accessibilityRole="button"
-      className={`rounded-13 min-h-12 min-w-36 flex-row items-center justify-between gap-4 self-start border px-4 ${isDone ? "border-success" : "border-raml/40"}`}
+      className={`rounded-13 min-h-12 min-w-36 flex-row items-center justify-between gap-4 self-start border px-4 ${isDone ? "border-layl bg-layl" : "border-line-strong bg-white"}`}
       onPress={() => setCount(isDone ? 0 : count + 1)}
     >
       <Text className={`font-bold ${colour}`}>{t(isDone ? "adhkarCounted" : "adhkarCount")}</Text>

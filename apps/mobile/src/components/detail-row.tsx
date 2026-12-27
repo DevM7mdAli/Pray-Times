@@ -13,15 +13,15 @@ export function DetailRow({
   return (
     <View
       accessible
-      className="border-nur/10 flex-row items-center justify-between gap-4 border-t py-4"
+      className="border-line flex-row items-center justify-between gap-4 border-t py-4"
     >
       <View className="flex-1 gap-0.5">
-        <Text className="text-nur font-bold">{label}</Text>
-        {note ? <Text className="text-11 text-muted">{note}</Text> : null}
+        <Text className="text-layl font-bold">{label}</Text>
+        {note ? <Text className="text-11 text-ink">{note}</Text> : null}
       </View>
       <View className="items-end">
         {values.map((value) => (
-          <Text className="text-muted" key={value}>
+          <Text className="text-ink" key={value}>
             {value}
           </Text>
         ))}

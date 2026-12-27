@@ -25,7 +25,7 @@ export function Occasions({
 
   return (
     <Card className="gap-4">
-      <Text className="text-22 text-nur font-bold">{t("occasionsTitle")}</Text>
+      <Text className="text-22 text-layl font-bold">{t("occasionsTitle")}</Text>
       <View>
         {occasions.map(({ kind, date, isNight }) => (
           <DetailRow
@@ -36,7 +36,7 @@ export function Occasions({
           />
         ))}
       </View>
-      <Text className="text-11 text-muted">{t("occasionsDateNote")}</Text>
+      <Text className="text-11 text-ink">{t("occasionsDateNote")}</Text>
     </Card>
   );
 }

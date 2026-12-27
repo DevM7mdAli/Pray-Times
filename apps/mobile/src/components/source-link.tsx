@@ -7,7 +7,7 @@ export function SourceLink({ children, url }: { children?: ReactNode; url: strin
   return (
     <Text
       accessibilityRole="link"
-      className="text-13 text-raml underline"
+      className="text-13 text-raml-deep underline"
       onPress={() => void Linking.openURL(url)}
     >
       {children}

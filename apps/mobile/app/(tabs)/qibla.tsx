@@ -8,13 +8,14 @@ import { useShallow } from "zustand/react/shallow";
 import {
   cityName,
   compassPointFor,
+  localizedNumber,
   deviceHeadingFrom,
   isHeadingAccuracyLow,
   qiblaFor,
   qiblaForCity,
   smoothHeading,
 } from "@pray-times/core";
-import { Card, DirectionalStack, Kicker, OutlineButton, Screen } from "@/components/ui";
+import { Card, DirectionalStack, OutlineButton, Screen } from "@/components/ui";
 import { Text, View } from "@/components/primitives";
 import { selectedCityForPreferences, usePreferencesStore } from "@/store/preferences-store";
 
@@ -134,9 +135,8 @@ export default function QiblaScreen() {
 
   return (
     <Screen>
-      <DirectionalStack gap={8}>
-        <Kicker>{t("qibla")}</Kicker>
-        <Text className="text-29 text-nur font-bold">
+      <DirectionalStack>
+        <Text className="text-29 text-layl font-bold">
           {t("qiblaFrom", { city: cityName(city, preferences.locale) })}
         </Text>
       </DirectionalStack>
@@ -144,25 +144,18 @@ export default function QiblaScreen() {
       <Card className="items-center gap-6">
         {qibla.atHaram ? (
           <View className="items-center gap-2">
-            <Text align="center" className="text-22 text-nur font-bold">
+            <Text align="center" className="text-22 text-layl font-bold">
               {t("atHaram")}
             </Text>
-            <Text align="center" className="text-muted">
+            <Text align="center" className="text-ink">
               {t("atHaramBody")}
             </Text>
           </View>
         ) : (
           <>
-            <Svg height={260} viewBox="0 0 200 200" width={260}>
+            <Svg height={260} viewBox="-12 -12 224 224" width={260}>
               <G transform={`rotate(${roseRotation} 100 100)`}>
-                <Circle
-                  cx="100"
-                  cy="100"
-                  fill="#0b1736"
-                  r="88"
-                  stroke="#4da8da"
-                  strokeOpacity={0.4}
-                />
+                <Circle cx="100" cy="100" fill="#0b1736" r="88" />
                 <Circle
                   cx="100"
                   cy="100"
@@ -185,14 +178,14 @@ export default function QiblaScreen() {
                   />
                 ))}
                 <SvgText
-                  fill="#aebbd4"
+                  fill="#425171"
                   fontSize="13"
                   fontWeight="700"
                   textAnchor="middle"
                   x="100"
-                  y="17"
+                  y="6"
                 >
-                  N
+                  {t("compassNorth")}
                 </SvgText>
                 <G transform={`rotate(${qibla.bearing} 100 100)`}>
                   <Path d="M100 30 L112 112 L100 104 L88 112 Z" fill="#e9806e" />
@@ -202,15 +195,16 @@ export default function QiblaScreen() {
             </Svg>
             <View className="w-full gap-5">
               <DirectionalStack gap={4}>
-                <Text className="text-11 text-muted">{t("bearing")}</Text>
-                <Text className="text-27 text-raml font-bold" contentDirection="ltr">
-                  {Math.round(qibla.bearing)}° · {compassPointFor(qibla.bearing)}
+                <Text className="text-11 text-ink">{t("bearing")}</Text>
+                <Text className="text-27 text-layl font-bold">
+                  {localizedNumber(Math.round(qibla.bearing), preferences.locale)}°{" "}
+                  {t(`compassPoints.${compassPointFor(qibla.bearing)}`)}
                 </Text>
               </DirectionalStack>
               <DirectionalStack gap={4}>
-                <Text className="text-11 text-muted">{t("distance")}</Text>
-                <Text className="text-27 text-raml font-bold" contentDirection="ltr">
-                  {distance} km
+                <Text className="text-11 text-ink">{t("distance")}</Text>
+                <Text className="text-27 text-layl font-bold">
+                  {localizedNumber(distance, preferences.locale)} {t("kilometres")}
                 </Text>
               </DirectionalStack>
             </View>
@@ -223,14 +217,14 @@ export default function QiblaScreen() {
                   isMissing,
                   isTrueNorth,
                 }).map((key) => (
-                  <Text align="center" className="text-muted" key={key}>
+                  <Text align="center" className="text-ink" key={key}>
                     {t(key)}
                   </Text>
                 ))
               : null}
             {isDenied ? (
               <>
-                <Text align="center" className="text-muted">
+                <Text align="center" className="text-ink">
                   {t("compassDenied")}
                 </Text>
                 <OutlineButton onPress={() => void allowLocation()}>

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Svg, { Path } from "react-native-svg";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useTranslation } from "react-i18next";
 import { Pressable, Text, View } from "@/components/primitives";
 import { useAppDirection } from "@/lib/direction";
@@ -46,11 +47,11 @@ function IconButton({
   );
 }
 
-/** Marks what can be listened to. */
-export function PlayMark({ size }: { size: number }) {
+/** Marks what can be listened to: gold on the navy bar, a deeper gold on a light page. */
+export function PlayMark({ isOnLight = false, size }: { isOnLight?: boolean; size: number }) {
   return (
     <Svg height={size} viewBox="0 0 24 24" width={size}>
-      <Path d={ICONS.play} fill="#f2d6a2" />
+      <Path d={ICONS.play} fill={isOnLight ? "#85611c" : "#f2d6a2"} />
     </Svg>
   );
 }
@@ -121,12 +122,17 @@ export function PlayerBar({
 }) {
   const { t } = useTranslation();
   const { isRtl } = useAppDirection();
+  const insets = useSafeAreaInsets();
   const [isChoosing, setIsChoosing] = useState(false);
   const isOpen = position !== undefined;
   const reciterName = reciters.find(({ id }) => id === reciterId)?.name;
 
   return (
-    <View accessibilityLabel={t("quranPlayer")} className="bg-layl-soft px-3 py-1">
+    <View
+      accessibilityLabel={t("quranPlayer")}
+      className="bg-layl px-3 pt-1"
+      style={{ paddingBottom: Math.max(insets.bottom, 4) }}
+    >
       {isChoosing ? (
         <ReciterList
           chosenId={reciterId}

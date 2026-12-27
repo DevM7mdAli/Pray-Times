@@ -142,7 +142,7 @@ function HydrationGate() {
 export default function RootLayout() {
   return (
     <AppQueryProvider>
-      <StatusBar style="light" />
+      <StatusBar style="dark" />
       <HydrationGate />
     </AppQueryProvider>
   );
