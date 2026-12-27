@@ -15,7 +15,7 @@ function PlaceRow({ city, detail, onPress }: { city: City; detail?: string; onPr
   return (
     <Pressable className="border-line border-b py-4" onPress={onPress}>
       <DirectionalStack gap={4}>
-        <Text className="text-17 text-layl font-bold">{cityName(city, locale)}</Text>
+        <Text className="text-17 text-layl self-stretch font-bold">{cityName(city, locale)}</Text>
         {detail ? <Text className="text-13 text-ink">{detail}</Text> : null}
       </DirectionalStack>
     </Pressable>
