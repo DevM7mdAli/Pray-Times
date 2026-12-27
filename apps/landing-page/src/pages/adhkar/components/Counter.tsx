@@ -14,7 +14,7 @@ export function Counter({ total }: { total: number }) {
   return (
     <button
       className={`mt-5 inline-flex min-h-12 min-w-36 cursor-pointer touch-manipulation select-none items-center justify-between gap-4 rounded-13 border px-4 font-bold ${
-        done ? "border-success text-success" : "border-raml/[0.42] text-raml hover:border-raml"
+        done ? "border-layl bg-layl text-nur" : "border-line-strong text-layl hover:border-layl"
       }`}
       type="button"
       onClick={() => setCount(done ? 0 : count + 1)}

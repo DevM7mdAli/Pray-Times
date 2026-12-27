@@ -33,7 +33,7 @@ export function DuaReader({ info, previous, next }: DuaView) {
   return (
     <article className="mx-auto max-w-3xl">
       <Link
-        className="inline-flex min-h-11 items-center gap-2 text-raml hover:text-raml-pale"
+        className="inline-flex min-h-11 items-center gap-2 font-bold text-layl hover:underline hover:underline-offset-4"
         to={ADHKAR_ROUTE}
       >
         <ArrowIcon className="size-4 stroke-2 ltr:rotate-180" />
@@ -61,7 +61,7 @@ export function DuaReader({ info, previous, next }: DuaView) {
             />
           ) : null}
           <nav
-            className="mt-6 flex justify-between gap-6 border-t border-nur/10 pt-6"
+            className="mt-6 flex justify-between gap-6 border-t border-line pt-6"
             aria-label={t("nav")}
           >
             {previous ? <Neighbour dua={previous} label={t("previous")} /> : null}
@@ -71,7 +71,7 @@ export function DuaReader({ info, previous, next }: DuaView) {
       ) : isError ? (
         <div role="alert">
           <p className="m-0 text-19 font-bold">{t("errorTitle")}</p>
-          <p className="mb-4 mt-1 text-muted">{t("errorBody")}</p>
+          <p className="mb-4 mt-1 text-ink">{t("errorBody")}</p>
           {/* Browsers remember a failed import, so only a new page load tries again. */}
           <button
             className="min-h-11 cursor-pointer rounded-10 border-0 bg-raml px-4 text-13 font-bold text-layl hover:bg-raml-pale"
@@ -120,21 +120,21 @@ const Line = memo(function Line({
     <div
       id={lineElementId(index)}
       data-dua-line
-      className={clsx("-mx-2 px-2", isRecited && "rounded-10 bg-raml/15")}
+      className={clsx("-mx-2 px-2", isRecited && "rounded-10 bg-raml/50")}
     >
       {line.section ? (
-        <h2 className="mb-2 mt-9 font-display text-17 font-bold text-raml">
+        <h2 className="mb-2 mt-9 font-display text-17 font-bold text-raml-deep">
           {line.section[locale]}
         </h2>
       ) : null}
       {line.isInstruction ? (
-        <p className="mb-3 mt-7 text-15 text-raml">{line[locale]}</p>
+        <p className="mb-3 mt-7 text-15 text-raml-deep">{line[locale]}</p>
       ) : (
         <div className="py-2.5">
           <p className="m-0 font-quran text-22 leading-loose" lang="ar" dir="rtl">
             {line.ar}
           </p>
-          {locale === "en" ? <p className="mb-0 mt-1 text-15 text-muted">{line.en}</p> : null}
+          {locale === "en" ? <p className="mb-0 mt-1 text-15 text-ink">{line.en}</p> : null}
           {line.repeat ? <Counter total={line.repeat} /> : null}
         </div>
       )}
@@ -153,8 +153,11 @@ function Neighbour({
 }) {
   const locale = useLocale();
   return (
-    <Link className={`min-w-0 flex-1 hover:text-raml ${className}`} to={duaLink(dua)}>
-      <span className="block text-13 text-muted">{label}</span>
+    <Link
+      className={`min-w-0 flex-1 hover:underline hover:underline-offset-4 ${className}`}
+      to={duaLink(dua)}
+    >
+      <span className="block text-13 text-ink">{label}</span>
       {dua.title[locale]}
     </Link>
   );

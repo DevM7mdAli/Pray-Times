@@ -11,12 +11,12 @@ export function DetailRow({
   value: ReactNode;
 }) {
   return (
-    <div className="flex items-center justify-between gap-5 border-t border-nur/10 py-3.5">
+    <div className="flex items-center justify-between gap-5 border-t border-line py-3.5">
       <dt>
         <strong className="block">{label}</strong>
-        {note ? <span className="block text-11 leading-normal text-muted">{note}</span> : null}
+        {note ? <span className="block text-13 leading-normal text-ink">{note}</span> : null}
       </dt>
-      <dd className="m-0 shrink-0 text-end text-muted">{value}</dd>
+      <dd className="m-0 shrink-0 text-end text-ink">{value}</dd>
     </div>
   );
 }

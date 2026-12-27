@@ -14,7 +14,7 @@ export function Sources({
   const { t } = useTranslation("quran");
   const locale = useLocale();
   return (
-    <div className="mx-auto mt-10 grid max-w-3xl gap-1 text-13 text-muted">
+    <div className="mx-auto mt-10 grid max-w-3xl gap-1 text-13 text-ink">
       <p className="m-0">
         <Trans
           t={t}

@@ -5,7 +5,7 @@ import duaList from "@pray-times/duas/dua-list.json";
 import { SiteFooter } from "../../components/SiteFooter";
 import { SourceLink } from "../../components/SourceLink";
 import { useDocumentLocale, useLocale } from "../../i18n/useLocale";
-import { TodayHeader } from "../today/components/TodayHeader";
+import { SiteHeader } from "../../components/SiteHeader";
 import { DuaContents } from "./components/DuaContents";
 import { DuaReader } from "./components/DuaReader";
 import { duaFrom } from "./duaParams";
@@ -23,11 +23,11 @@ export function DuasPage() {
   });
 
   return (
-    <div className="min-h-screen bg-layl text-nur antialiased">
-      <TodayHeader />
+    <div className="min-h-screen bg-nur text-layl antialiased">
+      <SiteHeader />
       <main className="mx-auto w-shell-today pb-14 pt-10 max-mobile:w-[calc(100%-28px)] max-mobile:pt-7">
         {view ? <DuaReader key={view.info.id} {...view} /> : <DuaContents groups={groups} />}
-        <p className="mx-auto mb-0 mt-10 max-w-3xl text-13 text-muted">
+        <p className="mx-auto mb-0 mt-10 max-w-3xl text-13 text-ink">
           <Trans
             t={t}
             i18nKey="source"

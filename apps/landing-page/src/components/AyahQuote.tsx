@@ -1,12 +1,10 @@
 import clsx from "clsx";
 import { useTranslation } from "react-i18next";
-import type { Ayah } from "@pray-times/core";
+import { localizedNumber, type Ayah } from "@pray-times/core";
 import { useLocale } from "../i18n/useLocale";
 
 /**
- * The verse and its attribution. Returns a fragment rather than its own
- * blockquote, because the landing page and the Today panel each already have a
- * wrapper of their own; only the paragraph's colour and width differ.
+ * The verse and its attribution. Returns a fragment, for the caller's own blockquote.
  */
 export function AyahQuote({ ayah, className = "" }: { ayah: Ayah; className?: string }) {
   const { t } = useTranslation("common");
@@ -16,11 +14,15 @@ export function AyahQuote({ ayah, className = "" }: { ayah: Ayah; className?: st
 
   return (
     <>
-      <p className={clsx("m-0 font-quran text-display-md", className)} lang="ar" dir="rtl">
+      <p
+        className={clsx("m-0 font-quran text-display-md leading-loose", className)}
+        lang="ar"
+        dir="rtl"
+      >
         ﴿{ayah.text}﴾
       </p>
-      <cite className="mt-3 block font-display text-xs font-bold not-italic text-fajr">
-        {surah} · {t("verseNumber")} {ayah.numberInSurah}
+      <cite className="mt-3 block font-display text-13 font-bold not-italic text-ink">
+        {surah} · {t("verseNumber")} {localizedNumber(ayah.numberInSurah, locale)}
       </cite>
     </>
   );

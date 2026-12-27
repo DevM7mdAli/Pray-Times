@@ -34,9 +34,9 @@ export function VoluntaryWorship({
   const time = (value: string) => <time dateTime={value}>{formatPrayerTime(value, locale)}</time>;
 
   return (
-    <div className="mt-6 grid grid-cols-2 items-start gap-6 max-tablet:grid-cols-1">
+    <div className="mt-6 grid grid-cols-2 gap-6 max-tablet:grid-cols-1">
       {duha || night ? (
-        <Card className="bg-layl-soft/[0.72] p-7.5" aria-labelledby="night-title">
+        <Card className="bg-white p-7.5" aria-labelledby="night-title">
           <h2 className="mb-4 mt-0 font-display text-2xl font-bold" id="night-title">
             {t("nightTitle")}
           </h2>
@@ -71,7 +71,7 @@ export function VoluntaryWorship({
       ) : null}
 
       {fasts ? (
-        <Card className="bg-layl-soft/[0.72] p-7.5" aria-labelledby="fasts-title">
+        <Card className="bg-white p-7.5" aria-labelledby="fasts-title">
           <h2 className="mb-4 mt-0 font-display text-2xl font-bold" id="fasts-title">
             {t("fastsTitle")}
           </h2>
@@ -94,7 +94,7 @@ export function VoluntaryWorship({
             ))}
           </dl>
           {fasts.occasions.length > 0 ? (
-            <p className="mb-0 mt-3 text-11 text-muted">{t("fastsDateNote")}</p>
+            <p className="mb-0 mt-3 text-13 text-ink">{t("fastsDateNote")}</p>
           ) : null}
         </Card>
       ) : null}

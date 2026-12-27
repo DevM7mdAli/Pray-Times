@@ -19,7 +19,7 @@ import { SiteFooter } from "../../components/SiteFooter";
 import { useDocumentLocale, useLocale } from "../../i18n/useLocale";
 import { useSelectedCity } from "../../stores/preferences";
 import { LocationPicker } from "../today/components/LocationPicker";
-import { TodayHeader } from "../today/components/TodayHeader";
+import { SiteHeader } from "../../components/SiteHeader";
 import { TimetableActions } from "./components/TimetableActions";
 import { TimetableTable } from "./components/TimetableTable";
 import { clearLinkedCity, sharesTimes, writeStart } from "./timetableParams";
@@ -72,9 +72,9 @@ export function RamadanPage() {
   const last = timetable?.rows.at(-1);
 
   return (
-    <div className="min-h-screen bg-layl text-nur antialiased print:min-h-0 print:bg-white print:text-black">
+    <div className="min-h-screen bg-nur text-layl antialiased print:min-h-0 print:bg-white print:text-black">
       <div className="print:hidden">
-        <TodayHeader />
+        <SiteHeader />
       </div>
 
       <main className="mx-auto w-shell-today pb-14 pt-10 max-mobile:w-[calc(100%-28px)] max-mobile:pt-7 print:w-full print:p-0">
@@ -88,7 +88,7 @@ export function RamadanPage() {
               {title}
               <span
                 className={clsx(
-                  "block text-raml print:text-black",
+                  "block text-ink print:text-black",
                   isUnnamedPlace(city) && "print:hidden"
                 )}
               >
@@ -101,7 +101,7 @@ export function RamadanPage() {
                 {formatGregorianDate(last.date, locale, "long")}
               </p>
             ) : null}
-            <p className="m-0 text-muted print:text-13 print:text-black">
+            <p className="m-0 text-ink print:text-13 print:text-black">
               {t("method", { method: prayerMethodName(method, locale) })}
             </p>
           </div>
@@ -119,7 +119,7 @@ export function RamadanPage() {
           <p className="mb-0 mt-5 print:hidden">
             {t("linkNotice")}{" "}
             <button
-              className="cursor-pointer border-0 bg-transparent p-0 text-raml underline underline-offset-4"
+              className="cursor-pointer border-0 bg-transparent p-0 text-layl underline decoration-fajr decoration-2 underline-offset-4"
               type="button"
               onClick={showOwnCity}
             >
@@ -137,7 +137,7 @@ export function RamadanPage() {
                 {t("startLabel")}
               </label>
               <select
-                className="min-h-11 w-full rounded-10 border border-nur/20 bg-layl-soft px-3 text-nur"
+                className="min-h-11 w-full rounded-10 border border-line-strong bg-white px-3 text-layl"
                 id="ramadan-start"
                 aria-describedby="ramadan-start-help"
                 value={timetable.startShift}
@@ -161,7 +161,7 @@ export function RamadanPage() {
                   </option>
                 ))}
               </select>
-              <p className="m-0 text-13 text-muted" id="ramadan-start-help">
+              <p className="m-0 text-13 text-ink" id="ramadan-start-help">
                 {t("startHelp")}
               </p>
             </div>
@@ -171,7 +171,9 @@ export function RamadanPage() {
             open={pickerOpen}
             onToggle={(event) => setPickerOpen(event.currentTarget.open)}
           >
-            <summary className="cursor-pointer py-2.5 text-raml">{t("changeCity")}</summary>
+            <summary className="w-fit cursor-pointer py-2.5 font-bold text-layl">
+              {t("changeCity")}
+            </summary>
             <div className="pt-2">
               <LocationPicker
                 shownCityId={link.chooseCity ? "" : link.city?.id}
@@ -189,7 +191,7 @@ export function RamadanPage() {
               today={today}
               lastDayNoteId={LAST_DAY_NOTE_ID}
             />
-            <div className="mt-4 grid gap-1 text-13 text-muted print:mt-2 print:gap-0 print:text-11 print:text-black">
+            <div className="mt-4 grid gap-1 text-13 text-ink print:mt-2 print:gap-0 print:text-11 print:text-black">
               <p className="m-0" id={LAST_DAY_NOTE_ID}>
                 * {t("lastDayNote")}
               </p>
@@ -208,14 +210,14 @@ export function RamadanPage() {
         ) : status === "unavailable" ? (
           <div className="mt-10" role="status">
             <h2 className="m-0 text-19 font-bold">{t("unavailableTitle")}</h2>
-            <p className="mb-0 mt-1 max-w-prose text-muted">{t("unavailableBody")}</p>
+            <p className="mb-0 mt-1 max-w-prose text-ink">{t("unavailableBody")}</p>
           </div>
         ) : (
           <div className="mt-10" role="alert">
             <h2 className="m-0 text-19 font-bold">
               {status === "zone-mismatch" ? t("today:errorZoneTitle") : t("errorTitle")}
             </h2>
-            <p className="mb-4 mt-1 max-w-prose text-muted">
+            <p className="mb-4 mt-1 max-w-prose text-ink">
               {status === "zone-mismatch" ? t("today:errorZoneBody") : t("errorBody")}
             </p>
             <button

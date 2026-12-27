@@ -7,7 +7,7 @@ import { useDocumentLocale, useLocale } from "../../i18n/useLocale";
 import { adhkarQuery } from "../../queries/adhkar";
 import { useSelectedCity } from "../../stores/preferences";
 import { DuasPage } from "../duas/DuasPage";
-import { TodayHeader } from "../today/components/TodayHeader";
+import { SiteHeader } from "../../components/SiteHeader";
 import { chapterFrom } from "./adhkarParams";
 import { BookContents } from "./components/BookContents";
 import { ChapterReader } from "./components/ChapterReader";
@@ -29,8 +29,8 @@ function HisnAlMuslim() {
   });
 
   return (
-    <div className="min-h-screen bg-layl text-nur antialiased">
-      <TodayHeader />
+    <div className="min-h-screen bg-nur text-layl antialiased">
+      <SiteHeader />
       <main className="mx-auto w-shell-today pb-14 pt-10 max-mobile:w-[calc(100%-28px)] max-mobile:pt-7">
         {view ? (
           <ChapterReader key={view.chapter.id} {...view} />
@@ -39,7 +39,7 @@ function HisnAlMuslim() {
         ) : isError ? (
           <div role="alert">
             <h1 className="m-0 text-19 font-bold">{t("errorTitle")}</h1>
-            <p className="mb-4 mt-1 text-muted">{t("errorBody")}</p>
+            <p className="mb-4 mt-1 text-ink">{t("errorBody")}</p>
             {/* Browsers remember a failed import, so only a new page load tries again. */}
             <button
               className="min-h-11 cursor-pointer rounded-10 border-0 bg-raml px-4 text-13 font-bold text-layl hover:bg-raml-pale"

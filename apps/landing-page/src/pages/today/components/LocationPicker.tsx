@@ -97,11 +97,11 @@ export function LocationPicker({
   };
 
   return (
-    <div className="col-start-2 row-span-3 row-start-1 grid min-w-[265px] max-w-md gap-4 max-tablet:col-start-1 max-tablet:row-auto max-tablet:mt-5 max-tablet:max-w-none">
-      <label className="grid gap-2 text-xs text-muted">
-        <span>{t("common:city")}</span>
+    <div className="grid w-80 gap-1 max-mobile:w-full">
+      <label>
+        <span className="sr-only">{t("common:city")}</span>
         <select
-          className="min-h-[54px] w-full rounded-15 border border-nur/[0.18] bg-layl-soft px-[17px] font-body text-15 font-bold text-nur"
+          className="min-h-12 w-full rounded-15 border border-line-strong bg-white px-[17px] font-body text-15 font-bold text-layl"
           value={shownCityId ?? cityId}
           onChange={(event) => onSelect(event.target.value)}
           aria-label={t("selectCity")}
@@ -130,92 +130,96 @@ export function LocationPicker({
         </select>
       </label>
 
-      <div className="relative grid gap-[7px]">
-        <label className="text-xs text-muted" htmlFor={`${listId}-input`}>
-          {t("searchLabel")}
-        </label>
-        <input
-          id={`${listId}-input`}
-          className="min-h-[46px] rounded-13 border border-nur/[0.16] bg-layl/60 px-[15px] text-nur focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sama"
-          type="search"
-          value={query}
-          placeholder={t("searchPlaceholder")}
-          autoComplete="off"
-          role="combobox"
-          aria-expanded={results.length > 0}
-          aria-controls={listId}
-          onChange={(event) => setQuery(event.target.value)}
-        />
-        {searching ? (
-          <p className="m-0 text-xs text-muted" role="status">
-            {t("searching")}
-          </p>
-        ) : null}
-        {failed ? (
-          <p className="m-0 text-xs text-muted" role="status">
-            {t("failed")}
-          </p>
-        ) : null}
-        {long && !searching && !failed && results.length === 0 ? (
-          <p className="m-0 text-xs text-muted" role="status">
-            {t("noResults")}
-          </p>
-        ) : null}
-        {results.length > 0 ? (
-          <ul
-            className="absolute inset-x-0 top-full z-[5] mt-1.5 max-h-[17rem] list-none overflow-y-auto rounded-15 border border-sama/[0.34] bg-layl-soft p-1.5 shadow-[0_24px_60px_rgba(0,0,0,0.42)]"
-            id={listId}
-            role="listbox"
-            aria-label={t("searchLabel")}
-          >
-            {results.map((suggestion) => (
-              <li key={suggestion.city.id}>
-                <button
-                  className="grid w-full cursor-pointer gap-0.5 rounded-10 border-0 bg-transparent px-3 py-2.5 text-start text-inherit hover:bg-sama/15 hover:outline-none focus-visible:bg-sama/15 focus-visible:outline-none"
-                  type="button"
-                  role="option"
-                  aria-selected="false"
-                  onClick={() => choose(suggestion)}
-                >
-                  <strong>{cityName(suggestion.city, locale)}</strong>
-                  <span className="text-xs text-muted">
-                    {locale === "ar" ? suggestion.contextAr : suggestion.contextEn}
-                  </span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        ) : null}
-        <p className="text-11">{t("hint")}</p>
-      </div>
+      <details open={shownCityId === "" || undefined}>
+        <summary className="w-fit cursor-pointer py-2.5 text-13 font-bold text-layl">
+          {t("otherPlace")}
+        </summary>
+        <div className="relative grid gap-[7px]">
+          <label className="text-13 text-ink" htmlFor={`${listId}-input`}>
+            {t("searchLabel")}
+          </label>
+          <input
+            id={`${listId}-input`}
+            className="min-h-[46px] rounded-13 border border-line-strong bg-white px-[15px] text-layl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sama"
+            type="search"
+            value={query}
+            placeholder={t("searchPlaceholder")}
+            autoComplete="off"
+            role="combobox"
+            aria-expanded={results.length > 0}
+            aria-controls={listId}
+            onChange={(event) => setQuery(event.target.value)}
+          />
+          {searching ? (
+            <p className="m-0 text-13 text-ink" role="status">
+              {t("searching")}
+            </p>
+          ) : null}
+          {failed ? (
+            <p className="m-0 text-13 text-ink" role="status">
+              {t("failed")}
+            </p>
+          ) : null}
+          {long && !searching && !failed && results.length === 0 ? (
+            <p className="m-0 text-13 text-ink" role="status">
+              {t("noResults")}
+            </p>
+          ) : null}
+          {results.length > 0 ? (
+            <ul
+              className="absolute inset-x-0 top-full z-[5] mt-1.5 max-h-[17rem] list-none overflow-y-auto rounded-15 border border-line bg-white p-1.5 shadow-lg"
+              id={listId}
+              role="listbox"
+              aria-label={t("searchLabel")}
+            >
+              {results.map((suggestion) => (
+                <li key={suggestion.city.id}>
+                  <button
+                    className="grid w-full cursor-pointer gap-0.5 rounded-10 border-0 bg-transparent px-3 py-2.5 text-start text-inherit hover:bg-surface-panel hover:outline-none focus-visible:bg-surface-panel focus-visible:outline-none"
+                    type="button"
+                    role="option"
+                    aria-selected="false"
+                    onClick={() => choose(suggestion)}
+                  >
+                    <strong>{cityName(suggestion.city, locale)}</strong>
+                    <span className="text-13 text-ink">
+                      {locale === "ar" ? suggestion.contextAr : suggestion.contextEn}
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+        </div>
 
-      <div className="grid justify-items-start gap-[7px]">
-        <button
-          className="min-h-10 cursor-pointer rounded-xl border border-nur/[0.18] bg-transparent px-[15px] text-13 font-bold text-nur disabled:cursor-progress disabled:opacity-60 [&:hover:not(:disabled)]:bg-nur/[0.08]"
-          type="button"
-          onClick={detect}
-          disabled={detectState === "detecting"}
-        >
-          {detectState === "detecting" ? t("detecting") : t("detect")}
-        </button>
-        {detectState === "denied" ? (
-          <p className="m-0 text-xs text-muted" role="status">
-            {t("detectDenied")}
-          </p>
-        ) : null}
-        {detectState === "failed" ? (
-          <p className="m-0 text-xs text-muted" role="status">
-            {t("detectFailed")}
-          </p>
-        ) : null}
-        {detectState === "unsupported" ? (
-          <p className="m-0 text-xs text-muted" role="status">
-            {t("detectUnsupported")}
-          </p>
-        ) : null}
-        <p className="text-11">{t("detectNote")}</p>
-        <p className="text-11">{t("attribution")}</p>
-      </div>
+        <div className="mt-3 grid justify-items-start gap-[7px]">
+          <button
+            className="min-h-10 cursor-pointer rounded-xl border border-line-strong bg-transparent px-[15px] text-13 font-bold text-layl disabled:cursor-progress disabled:opacity-60 [&:hover:not(:disabled)]:bg-surface-panel"
+            type="button"
+            onClick={detect}
+            disabled={detectState === "detecting"}
+          >
+            {detectState === "detecting" ? t("detecting") : t("detect")}
+          </button>
+          {detectState === "denied" ? (
+            <p className="m-0 text-13 text-ink" role="status">
+              {t("detectDenied")}
+            </p>
+          ) : null}
+          {detectState === "failed" ? (
+            <p className="m-0 text-13 text-ink" role="status">
+              {t("detectFailed")}
+            </p>
+          ) : null}
+          {detectState === "unsupported" ? (
+            <p className="m-0 text-13 text-ink" role="status">
+              {t("detectUnsupported")}
+            </p>
+          ) : null}
+          <p className="m-0 text-13 text-ink">{t("detectNote")}</p>
+          <p className="m-0 text-13 text-ink">{t("attribution")}</p>
+        </div>
+      </details>
     </div>
   );
 }

@@ -23,7 +23,7 @@ export function NextPrayerCard({
 
   return (
     <Card
-      className="relative min-h-[380px] overflow-hidden bg-layl-soft bg-[image:linear-gradient(145deg,rgba(77,168,218,0.23),rgba(20,36,73,0.76))] p-[35px] max-mobile:min-h-[330px] max-mobile:p-[26px]"
+      className="relative min-h-[380px] bg-layl p-[35px] text-nur max-mobile:min-h-[330px] max-mobile:p-[26px]"
       aria-labelledby="next-prayer-title"
     >
       {next && nextDay ? (
@@ -57,10 +57,6 @@ export function NextPrayerCard({
           </strong>
         </div>
       )}
-      <div
-        className="absolute -end-[70px] top-[-70px] h-[250px] w-[250px] rounded-full bg-fajr/20 blur-[15px]"
-        aria-hidden="true"
-      />
     </Card>
   );
 }

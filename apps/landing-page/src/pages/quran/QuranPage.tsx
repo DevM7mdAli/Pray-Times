@@ -4,7 +4,7 @@ import type { QuranSurahList } from "@pray-times/core";
 import surahList from "@pray-times/quran/surah-list.json";
 import { SiteFooter } from "../../components/SiteFooter";
 import { useDocumentLocale, useLocale } from "../../i18n/useLocale";
-import { TodayHeader } from "../today/components/TodayHeader";
+import { SiteHeader } from "../../components/SiteHeader";
 import { Sources } from "./components/Sources";
 import { SurahList } from "./components/SurahList";
 import { SurahReader } from "./components/SurahReader";
@@ -22,8 +22,8 @@ export function QuranPage() {
   useDocumentLocale({ title: name ? `${t("surah", { name })} | ${t("title")}` : t("title") });
 
   return (
-    <div className="min-h-screen bg-layl text-nur antialiased">
-      <TodayHeader />
+    <div className="min-h-screen bg-nur text-layl antialiased">
+      <SiteHeader />
       <main className="mx-auto w-shell-today pb-14 pt-10 max-mobile:w-[calc(100%-28px)] max-mobile:pt-7">
         {place ? (
           <SurahReader

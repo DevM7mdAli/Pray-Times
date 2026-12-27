@@ -49,7 +49,7 @@ export function TimetableActions({
           {t("print")}
         </button>
         <button
-          className={`${BUTTON} border border-nur/20 bg-transparent text-nur hover:bg-nur/10`}
+          className={`${BUTTON} border border-line bg-transparent text-layl hover:bg-surface-panel`}
           type="button"
           onClick={() => void share()}
         >
@@ -68,7 +68,7 @@ export function TimetableActions({
         ) : null}
       </p>
       {cityById(city.id) ? null : (
-        <p className="mb-0 mt-2 text-13 text-muted">{t("shareOwnPlace")}</p>
+        <p className="mb-0 mt-2 text-13 text-ink">{t("shareOwnPlace")}</p>
       )}
     </div>
   );

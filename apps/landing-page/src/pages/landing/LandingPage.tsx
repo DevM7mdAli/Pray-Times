@@ -1,15 +1,12 @@
 import { useTranslation } from "react-i18next";
 import { SiteFooter } from "../../components/SiteFooter";
 import { useDocumentLocale } from "../../i18n/useLocale";
-import { SiteHeader } from "./components/SiteHeader";
-import { ClosingSection } from "./sections/ClosingSection";
-import { DaylineSection } from "./sections/DaylineSection";
+import { SiteHeader } from "../../components/SiteHeader";
 import { EverywhereSection } from "./sections/EverywhereSection";
 import { FeaturesSection } from "./sections/FeaturesSection";
 import { HeroSection } from "./sections/HeroSection";
 import { MethodSection } from "./sections/MethodSection";
 import { PrivacySection } from "./sections/PrivacySection";
-import { VerseSection } from "./sections/VerseSection";
 import { WidgetSection } from "./sections/WidgetSection";
 
 export function LandingPage() {
@@ -24,11 +21,8 @@ export function LandingPage() {
         <FeaturesSection />
         <EverywhereSection />
         <WidgetSection />
-        <DaylineSection />
         <MethodSection />
         <PrivacySection />
-        <VerseSection />
-        <ClosingSection />
       </main>
       <SiteFooter />
     </div>

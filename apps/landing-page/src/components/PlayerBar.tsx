@@ -90,7 +90,7 @@ export function PlayerBar({
             {t("reciter")}
           </label>
           <select
-            className="min-h-11 min-w-0 rounded-11 border border-nur/[0.18] bg-layl-soft px-2.5 text-13 text-nur max-mobile:flex-1"
+            className="min-h-11 min-w-0 rounded-11 border border-nur/[0.18] bg-layl-soft px-2.5 text-13 text-nur [--arrow:var(--arrow-light)] max-mobile:flex-1"
             id="reciter-select"
             value={reciterId}
             onChange={(event) => onReciterChange(event.target.value)}

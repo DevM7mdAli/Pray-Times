@@ -51,7 +51,7 @@ export function SurahReader({
   return (
     <article className="mx-auto max-w-3xl">
       <Link
-        className="inline-flex min-h-11 items-center gap-2 text-raml hover:text-raml-pale"
+        className="inline-flex min-h-11 items-center gap-2 font-bold text-layl hover:underline hover:underline-offset-4"
         to={QURAN_ROUTE}
       >
         <ArrowIcon className="size-4 stroke-2 ltr:rotate-180" />
@@ -64,7 +64,7 @@ export function SurahReader({
       >
         {t("surah", { name: name(info) })}
       </h1>
-      <p className="mb-6 mt-1 text-13 text-muted">
+      <p className="mb-6 mt-1 text-13 text-ink">
         {locale === "en" ? `${info.meaning} · ` : null}
         {t("ayahCount", { value: localizedNumber(info.ayahCount, locale) })} · {t(info.revelation)}
       </p>
@@ -83,7 +83,7 @@ export function SurahReader({
       ) : isError ? (
         <div role="alert">
           <h2 className="m-0 text-19 font-bold">{t("errorTitle")}</h2>
-          <p className="mb-4 mt-1 text-muted">{t("errorBody")}</p>
+          <p className="mb-4 mt-1 text-ink">{t("errorBody")}</p>
           {/* Browsers remember a failed import, so only a new page load tries again. */}
           <button
             className="min-h-11 cursor-pointer rounded-10 border-0 bg-raml px-4 text-13 font-bold text-layl hover:bg-raml-pale"
@@ -100,22 +100,25 @@ export function SurahReader({
       )}
 
       <nav
-        className="mt-8 flex justify-between gap-6 border-t border-nur/10 pt-6"
+        className="mt-8 flex justify-between gap-6 border-t border-line pt-6"
         aria-label={t("surahNav")}
       >
         {previous ? (
-          <Link className="hover:text-raml" to={surahLink({ surah: previous.number })}>
-            <span className="block text-13 text-muted">{t("previous")}</span>
+          <Link
+            className="hover:underline hover:underline-offset-4"
+            to={surahLink({ surah: previous.number })}
+          >
+            <span className="block text-13 text-ink">{t("previous")}</span>
             {name(previous)}
           </Link>
         ) : null}
         {next ? (
           <Link
-            className="ms-auto text-end hover:text-raml"
+            className="ms-auto text-end hover:underline hover:underline-offset-4"
             to={surahLink({ surah: next.number })}
             onClick={() => remember({ surah: next.number, ayah: 1, page: next.page }, info.number)}
           >
-            <span className="block text-13 text-muted">{t("next")}</span>
+            <span className="block text-13 text-ink">{t("next")}</span>
             {name(next)}
           </Link>
         ) : null}

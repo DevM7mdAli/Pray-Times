@@ -26,13 +26,13 @@ export function SurahList({ surahs }: { surahs: readonly QuranSurahInfo[] }) {
               return surah ? (
                 <li key={place.surah}>
                   <Link
-                    className="flex h-full min-h-16 flex-col justify-center rounded-13 border border-nur/[0.13] bg-layl-soft px-4 py-3 hover:border-raml"
+                    className="flex h-full min-h-16 flex-col justify-center rounded-13 border border-line bg-white px-4 py-3 hover:border-layl"
                     to={surahLink(place)}
                   >
                     <span className="font-bold">
                       {locale === "ar" ? surah.name : surah.transliteration}
                     </span>
-                    <span className="text-13 text-muted">
+                    <span className="text-13 text-ink">
                       {t("page", { value: localizedNumber(place.page, locale) })}
                     </span>
                   </Link>
@@ -50,7 +50,7 @@ export function SurahList({ surahs }: { surahs: readonly QuranSurahInfo[] }) {
             {t("searchLabel")}
           </label>
           <input
-            className="min-h-11 w-80 rounded-10 border border-nur/20 bg-layl-soft px-3 text-base text-nur max-mobile:w-full"
+            className="min-h-11 w-80 rounded-10 border border-line-strong bg-white px-3 text-base text-layl max-mobile:w-full"
             id="surah-search"
             type="search"
             autoComplete="off"
@@ -61,23 +61,21 @@ export function SurahList({ surahs }: { surahs: readonly QuranSurahInfo[] }) {
       </div>
       <ul className="m-0 list-none p-0">
         {found.map((surah) => (
-          <li key={surah.number} className="border-b border-nur/10">
+          <li key={surah.number} className="border-b border-line">
             <Link
-              className="flex items-center gap-3 py-3 hover:text-raml"
+              className="flex items-center gap-3 py-3 hover:underline hover:underline-offset-4"
               to={surahLink({ surah: surah.number })}
             >
-              <span className="w-8 shrink-0 text-muted">
-                {localizedNumber(surah.number, locale)}
-              </span>
+              <span className="w-8 shrink-0 text-ink">{localizedNumber(surah.number, locale)}</span>
               {locale === "ar" ? (
                 <span className="flex-1 font-bold">{surah.name}</span>
               ) : (
                 <span className="flex-1">
                   <span className="block font-bold">{surah.transliteration}</span>
-                  <span className="block text-13 text-muted">{surah.meaning}</span>
+                  <span className="block text-13 text-ink">{surah.meaning}</span>
                 </span>
               )}
-              <span className="text-13 text-muted">
+              <span className="text-13 text-ink">
                 {t("ayahCount", { value: localizedNumber(surah.ayahCount, locale) })}
               </span>
             </Link>

@@ -1,7 +1,10 @@
+import type { ReactNode } from "react";
+import clsx from "clsx";
 import { useTranslation } from "react-i18next";
 import {
   CITIES,
   cityName,
+  followsIthnaAshariMethod,
   formatHijriDate,
   formatPrayerTime,
   formatRemainingTime,
@@ -11,203 +14,174 @@ import {
   type PrayerDay,
 } from "@pray-times/core";
 import { useLocale } from "../../../i18n/useLocale";
+import { usePreferences, useSelectedCity } from "../../../stores/preferences";
 import { ICON_BASE } from "../../../styles/tokens";
 import { LiveWidget } from "./LiveWidget";
 
-function ProductIcon({
-  name,
-  className = "",
-}: {
-  name: "today" | "qibla" | "settings";
-  className?: string;
-}) {
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden="true" className={`${ICON_BASE} ${className}`}>
-      {name === "today" ? (
-        <>
-          <circle cx="12" cy="12" r="3.5" />
-          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19" />
-        </>
-      ) : null}
-      {name === "qibla" ? (
-        <>
-          <circle cx="12" cy="12" r="9" />
-          <path d="m15.8 8.2-2.3 5.3-5.3 2.3 2.3-5.3 5.3-2.3Z" />
-        </>
-      ) : null}
-      {name === "settings" ? (
-        <>
-          <path d="M4 6h16M4 12h16M4 18h16" />
-          <circle cx="9" cy="6" r="2" />
-          <circle cx="15" cy="12" r="2" />
-          <circle cx="8" cy="18" r="2" />
-        </>
-      ) : null}
-    </svg>
-  );
-}
+const TABS = ["today", "quran", "adhkar", "qibla", "settings"] as const;
 
+/** The mobile app's own tab bar icons. */
+const TAB_ICONS: Record<(typeof TABS)[number], ReactNode> = {
+  today: (
+    <>
+      <circle cx="12" cy="12" r="3.5" />
+      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19" />
+    </>
+  ),
+  quran: (
+    <path d="M12 6.5C10 5 7 4.5 3 4.5V18c4 0 7 .5 9 2 2-1.5 5-2 9-2V4.5c-4 0-7 .5-9 2Zm0 0V20" />
+  ),
+  adhkar: (
+    <>
+      <circle cx="12" cy="9.8" r="7" strokeDasharray="0.1 4.79" strokeWidth="3.4" />
+      <path d="M12 18.4V22" />
+    </>
+  ),
+  qibla: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <path d="m15.8 8.2-2.3 5.3-5.3 2.3 2.3-5.3 5.3-2.3Z" />
+    </>
+  ),
+  settings: (
+    <>
+      <path d="M4 6h16M4 12h16M4 18h16" />
+      <circle className="fill-white" cx="9" cy="6" r="2" />
+      <circle className="fill-white" cx="15" cy="12" r="2" />
+      <circle className="fill-white" cx="8" cy="18" r="2" />
+    </>
+  ),
+};
+
+/** The phone app's Today screen, with real times for the reader's own city. */
 export function MobileProductVisual({
   day,
   loading,
   failed,
-  cityId,
-  onCityChange,
 }: {
   day?: PrayerDay;
   loading: boolean;
   failed: boolean;
-  cityId: string;
-  onCityChange: (cityId: string) => void;
 }) {
-  const { t } = useTranslation(["landing", "common"]);
+  const { t } = useTranslation(["landing", "common", "adhkar", "duas"]);
   const locale = useLocale();
+  const city = useSelectedCity();
+  const savedCities = usePreferences((state) => state.savedCities);
+  const selectCity = usePreferences((state) => state.selectCity);
   const next = day ? nextPrayerFor(day) : undefined;
-  const schedule = day ? prayerKeysForCity(day.city).slice(0, 4) : [];
-  const labels = {
-    today: locale === "ar" ? "اليوم" : "Today",
-    qibla: locale === "ar" ? "القبلة" : "Qibla",
-    settings: locale === "ar" ? "الإعدادات" : "Settings",
-  } as const;
+
+  const tabLabels = {
+    today: t("tabs.today"),
+    quran: t("tabs.quran"),
+    adhkar: t(followsIthnaAshariMethod(city) ? "duas:navTitle" : "adhkar:navTitle"),
+    qibla: t("tabs.qibla"),
+    settings: t("tabs.settings"),
+  };
 
   return (
-    <div className="relative min-h-[690px] w-full max-w-[560px] justify-self-end max-tablet:justify-self-center max-mobile:min-h-[620px]">
-      <div
-        className="absolute inset-x-[-12%] bottom-[2%] top-[5%] animate-aura-breathe rounded-full bg-[image:radial-gradient(ellipse,rgba(77,168,218,0.26),transparent_67%)] blur-xl"
-        aria-hidden="true"
-      />
-      <div
-        className="absolute end-[-8%] top-[16%] size-[220px] rounded-full border border-sama/20 opacity-70 before:absolute before:inset-7 before:rounded-full before:border before:border-sama/15 after:absolute after:inset-[58px] after:rounded-full after:border after:border-raml/20 after:content-[''] max-mobile:hidden"
-        aria-hidden="true"
-      />
+    <div className="flex items-end justify-end gap-5 max-tablet:justify-center">
+      <LiveWidget className="mb-12 shrink max-[1160px]:hidden" day={day} size="small" />
 
       <section
-        className="relative z-[1] ms-auto w-[356px] overflow-hidden rounded-[48px] border-[7px] border-layl-deep bg-layl text-nur shadow-[0_40px_90px_-35px_rgba(11,23,54,0.72),inset_0_1px_rgba(255,255,255,0.12)] max-mobile:mx-auto max-mobile:w-[min(100%,344px)]"
+        className="relative w-[356px] shrink-0 overflow-hidden rounded-[48px] border-[7px] border-layl-deep bg-nur text-layl shadow-[0_30px_60px_-30px_rgba(11,23,54,0.6)] max-mobile:w-full max-mobile:max-w-[356px] max-mobile:shrink"
         aria-label={t("livePreview")}
       >
-        <div className="relative h-[640px] overflow-hidden bg-[image:radial-gradient(circle_at_50%_-10%,rgba(77,168,218,0.24),transparent_34%)] px-[18px] pb-[70px] pt-[55px] max-mobile:h-[600px]">
-          <span
-            className="absolute start-1/2 top-[12px] h-[29px] w-[105px] -translate-x-1/2 rounded-full bg-black"
-            aria-hidden="true"
-          />
-          <div className="flex items-center justify-between gap-3">
-            <div>
-              <span className="text-10 font-extrabold text-raml">{labels.today}</span>
-              <h2 className="mb-0 mt-1 font-display text-[24px] font-bold leading-tight">
-                {locale === "ar" ? "أوقات الصلاة اليوم" : "Today’s prayer times"}
-              </h2>
-            </div>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-nur/10 bg-nur/5 px-2.5 py-1 text-[9px] text-muted before:size-1.5 before:rounded-full before:bg-success before:content-['']">
-              {t("liveLabel")}
-            </span>
-          </div>
+        <span
+          className="absolute inset-x-0 top-3 mx-auto h-7 w-[105px] rounded-full bg-black"
+          aria-hidden="true"
+        />
+        <div className="px-[18px] pb-4 pt-14">
+          <h2 className="m-0 font-display text-22 font-bold">{t("tabs.today")}</h2>
 
-          <label className="mt-4 flex items-center justify-between gap-3 rounded-15 border border-nur/10 bg-layl-soft px-3.5 py-3 text-10 text-muted">
+          <label className="mt-3 flex items-center justify-between gap-3 rounded-15 border border-line bg-white ps-3.5 text-13 text-ink">
             {t("common:city")}
             <select
-              className="max-w-[150px] cursor-pointer border-0 bg-transparent text-end text-11 font-extrabold text-nur"
-              value={cityId}
-              onChange={(event) => onCityChange(event.target.value)}
+              className="min-h-11 min-w-0 max-w-[190px] cursor-pointer border-0 bg-transparent text-end text-13 font-bold text-layl"
+              value={city.id}
+              onChange={(event) => selectCity(event.target.value)}
               aria-label={t("choosePreviewCity")}
             >
-              {CITIES.map((option) => (
-                <option className="bg-layl-soft" key={option.id} value={option.id}>
+              {[...CITIES, ...savedCities].map((option) => (
+                <option key={option.id} value={option.id}>
                   {cityName(option, locale)}
                 </option>
               ))}
             </select>
           </label>
 
-          <div className="mt-3 rounded-20 bg-layl-raised p-4">
-            {loading ? (
-              <div className="grid min-h-[128px] place-content-center justify-items-center text-center text-muted">
-                <span className="size-7 rotate-45 animate-float rounded-orb border-[6px] border-sama" />
-                <span className="mt-3 text-10">{t("loadingDay")}</span>
-              </div>
-            ) : failed || !day || !next ? (
-              <div className="grid min-h-[128px] place-content-center text-center text-10 text-muted">
-                {t("unavailableTimes")}
-              </div>
-            ) : (
+          <div className="mt-3 min-h-[142px] rounded-20 bg-layl p-4 text-nur">
+            {next && day ? (
               <>
-                <span className="text-10 font-extrabold text-raml">
+                <span className="text-13 font-bold text-raml">
                   {next.isTomorrow ? t("common:nextPrayerTomorrow") : t("common:nextPrayer")}
                 </span>
-                <strong className="mt-1 block font-display text-27">
-                  {prayerNameForCity(next.key, day.city, locale)}
-                </strong>
-                <time className="mt-0.5 block font-display text-19 text-raml">
-                  {formatPrayerTime(next.time, locale)}
-                </time>
-                <div className="mt-3 flex items-center justify-between border-t border-nur/10 pt-3 text-10 text-muted">
+                <div className="mt-1 flex items-baseline justify-between gap-3">
+                  <strong className="font-display text-27">
+                    {prayerNameForCity(next.key, day.city, locale)}
+                  </strong>
+                  <time className="font-display text-19 text-raml">
+                    {formatPrayerTime(next.time, locale)}
+                  </time>
+                </div>
+                <div className="mt-3 flex items-center justify-between border-t border-nur/10 pt-3 text-13 text-muted">
                   <span>{t("common:remaining")}</span>
-                  <strong className="text-11 text-nur">
+                  <strong className="text-nur">
                     {formatRemainingTime(next.minutesUntil, locale)}
                   </strong>
                 </div>
               </>
+            ) : (
+              <p className="m-0 text-13 text-muted" role="status">
+                {loading ? t("loadingDay") : failed ? t("unavailableTimes") : null}
+              </p>
             )}
           </div>
 
-          <div className="mt-3 rounded-20 bg-layl-raised p-4">
-            <div className="flex items-end justify-between gap-3">
-              <div>
-                <span className="text-[9px] text-muted">
-                  {day ? cityName(day.city, locale) : t("common:city")}
-                </span>
-                <strong className="mt-0.5 block font-display text-15">{t("schedule")}</strong>
-              </div>
-              <span className="text-[8px] text-muted">
+          <div className="mt-3 rounded-20 border border-line bg-white p-4">
+            <div className="flex items-baseline justify-between gap-3 pb-2">
+              <strong className="font-display text-15">{t("schedule")}</strong>
+              <span className="text-11 text-ink">
                 {day ? formatHijriDate(day.hijri, locale) : ""}
               </span>
             </div>
-            <div className="mt-2">
-              {schedule.map((key) => (
-                <div
-                  className="flex items-center gap-2 border-t border-nur/10 py-2 text-10"
-                  key={key}
-                >
-                  <span
-                    className={
-                      key === next?.key
-                        ? "size-1.5 rounded-full bg-raml"
-                        : "size-1.5 rounded-full bg-muted"
-                    }
-                  />
-                  <span className="flex-1 font-bold">
-                    {day ? prayerNameForCity(key, day.city, locale) : ""}
-                  </span>
-                  <time className={key === next?.key ? "font-bold text-raml" : "text-muted"}>
-                    {day ? formatPrayerTime(day.timings[key], locale) : ""}
-                  </time>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="absolute inset-x-0 bottom-0 grid h-[62px] grid-cols-3 border-t border-nur/10 bg-layl-deep px-5">
-            {(["today", "qibla", "settings"] as const).map((name) => (
-              <span
-                className={
-                  name === "today"
-                    ? "grid place-content-center justify-items-center gap-0.5 text-[8px] text-sama"
-                    : "grid place-content-center justify-items-center gap-0.5 text-[8px] text-muted"
-                }
-                key={name}
+            {prayerKeysForCity(city).map((key) => (
+              <div
+                className={clsx(
+                  "flex items-center justify-between py-2 text-13",
+                  key === next?.key
+                    ? "-mx-2 rounded-10 bg-layl px-2 font-bold text-raml"
+                    : "border-t border-line"
+                )}
+                key={key}
               >
-                <ProductIcon className="size-[18px] stroke-[1.8]" name={name} />
-                {labels[name]}
-              </span>
+                <span>{prayerNameForCity(key, city, locale)}</span>
+                <time>{day ? formatPrayerTime(day.timings[key], locale) : ""}</time>
+              </div>
             ))}
           </div>
         </div>
-      </section>
 
-      <LiveWidget
-        className="absolute bottom-[46px] start-[-18px] z-[2] -rotate-3 max-mobile:bottom-[24px] max-mobile:start-[-4px] max-mobile:origin-bottom-left max-mobile:scale-[0.78] rtl:rotate-3 rtl:max-mobile:origin-bottom-right"
-        day={day}
-        size="small"
-      />
+        <div className="grid grid-cols-5 border-t border-line bg-white px-2 pb-4 pt-2.5">
+          {TABS.map((name) => (
+            <span
+              className={clsx(
+                "grid justify-items-center gap-1 text-10",
+                name === "today" ? "font-bold text-layl" : "text-ink-faint"
+              )}
+              key={name}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                className={`${ICON_BASE} size-5 stroke-[1.8]`}
+              >
+                {TAB_ICONS[name]}
+              </svg>
+              {tabLabels[name]}
+            </span>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

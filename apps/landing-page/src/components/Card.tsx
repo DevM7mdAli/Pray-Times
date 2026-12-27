@@ -15,23 +15,8 @@ export function Card({
   "className" | "children"
 >) {
   return (
-    <section
-      className={clsx(
-        "rounded-27 border border-nur/[0.13] shadow-[0_24px_80px_rgba(0,0,0,0.16)]",
-        className
-      )}
-      {...rest}
-    >
+    <section className={clsx("rounded-20 border border-line", className)} {...rest}>
       {children}
     </section>
-  );
-}
-
-/** Small all-caps label that opens a dashboard panel. */
-export function Kicker({ className = "", children }: { className?: string; children: ReactNode }) {
-  return (
-    <p className={clsx("text-11 font-extrabold tracking-[0.09em] text-raml", className)}>
-      {children}
-    </p>
   );
 }

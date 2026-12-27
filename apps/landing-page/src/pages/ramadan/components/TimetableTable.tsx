@@ -14,9 +14,9 @@ import {
 import { useLocale } from "../../../i18n/useLocale";
 
 const CELL =
-  "border-b border-nur/10 px-3 py-2.5 text-start max-tablet:px-1.5 max-mobile:px-0.5 max-mobile:py-1.5 print:border-black/20 print:px-1.5 print:py-1";
+  "border-b border-line px-3 py-2.5 text-start max-tablet:px-1.5 max-mobile:px-0.5 max-mobile:py-1.5 print:border-black/20 print:px-1.5 print:py-1";
 const HEAD =
-  "sticky top-0 border-b border-nur/25 bg-layl px-3 py-2.5 text-start align-top font-bold max-tablet:px-1.5 max-mobile:px-0.5 max-mobile:text-11 print:static print:border-black print:bg-transparent print:px-1.5 print:py-1";
+  "sticky top-0 border-b border-line-strong bg-nur px-3 py-2.5 text-start align-top font-bold max-tablet:px-1.5 max-mobile:px-0.5 max-mobile:text-11 print:static print:border-black print:bg-transparent print:px-1.5 print:py-1";
 
 /** Twelve-hour without the period: the column already says which half of the day it is. */
 function columnTime(value: string, locale: SupportedLocale): string {
@@ -79,7 +79,7 @@ export function TimetableTable({
           const isToday = row.date === today;
           return (
             <tr
-              className={clsx(isToday && "bg-raml/15 print:bg-transparent")}
+              className={clsx(isToday && "bg-raml/50 print:bg-transparent")}
               key={row.number}
               aria-current={isToday ? "date" : undefined}
             >
@@ -94,7 +94,7 @@ export function TimetableTable({
               <td className={clsx(CELL, "whitespace-nowrap max-mobile:text-11")}>
                 <DateLabel date={row.date} locale={locale} />
                 {isToday ? (
-                  <strong className="ms-2 text-raml max-mobile:ms-0 max-mobile:block print:hidden">
+                  <strong className="ms-2 text-raml-deep max-mobile:ms-0 max-mobile:block print:hidden">
                     {t("todayMark")}
                   </strong>
                 ) : null}
@@ -113,9 +113,7 @@ export function TimetableTable({
                 <td
                   className={clsx(
                     CELL,
-                    key === "Fajr" || key === "Maghrib"
-                      ? "font-bold"
-                      : "text-muted print:text-black"
+                    key === "Fajr" || key === "Maghrib" ? "font-bold" : "text-ink print:text-black"
                   )}
                   key={key}
                 >

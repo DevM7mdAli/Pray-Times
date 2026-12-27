@@ -19,14 +19,14 @@ export function DuaContents({ groups }: { groups: readonly DuaGroup[] }) {
   return (
     <>
       <h1 className="m-0 font-display text-29 font-bold leading-snug">{t("title")}</h1>
-      <p className="mb-0 mt-1 text-17 text-raml">{t("subtitle")}</p>
+      <p className="mb-0 mt-1 text-17 text-ink">{t("subtitle")}</p>
 
       <h2 className="mb-3 mt-10 font-display text-19 font-bold">{t("todayTitle")}</h2>
       <ul className="m-0 grid list-none grid-cols-4 gap-3 p-0 max-tablet:grid-cols-2">
         {duasForDate(today).map((id) => (
           <li key={id}>
             <Link
-              className="flex h-full min-h-16 items-center rounded-13 border border-nur/10 bg-layl-soft px-4 py-3 font-bold hover:border-raml"
+              className="flex h-full min-h-16 items-center rounded-13 border border-line bg-white px-4 py-3 font-bold hover:border-layl"
               to={duaLink({ id })}
             >
               {duas.find((dua) => dua.id === id)?.title[locale]}
@@ -40,7 +40,7 @@ export function DuaContents({ groups }: { groups: readonly DuaGroup[] }) {
           {t("searchLabel")}
         </label>
         <input
-          className="min-h-11 w-full rounded-10 border border-nur/20 bg-layl-soft px-3 text-base text-nur"
+          className="min-h-11 w-full rounded-10 border border-line-strong bg-white px-3 text-base text-layl"
           id="dua-search"
           type="search"
           autoComplete="off"
@@ -55,14 +55,14 @@ export function DuaContents({ groups }: { groups: readonly DuaGroup[] }) {
           </h2>
           <ul className="m-0 list-none columns-2 gap-10 p-0 max-tablet:columns-1">
             {group.duas.map((dua) => (
-              <li key={dua.id} className="break-inside-avoid border-b border-nur/10">
+              <li key={dua.id} className="break-inside-avoid border-b border-line">
                 <Link
-                  className="flex items-center justify-between gap-3 py-3 hover:text-raml"
+                  className="flex items-center justify-between gap-3 py-3 hover:underline hover:underline-offset-4"
                   to={duaLink(dua)}
                 >
                   {dua.title[locale]}
                   {dua.isRecited ? (
-                    <span className="text-raml" title={t("recited")}>
+                    <span className="text-raml-deep" title={t("recited")}>
                       <PlayIcon className="size-4" />
                       <span className="sr-only">{t("recited")}</span>
                     </span>

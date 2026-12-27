@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import { useTranslation } from "react-i18next";
 import {
   cityName,
@@ -33,15 +34,15 @@ export function ScheduleCard({
   const iqamahByCity = usePreferences((state) => state.iqamahByCity);
 
   return (
-    <Card className="bg-layl-soft/[0.72] p-7.5" aria-labelledby="today-schedule-title">
+    <Card className="bg-white p-7.5" aria-labelledby="today-schedule-title">
       <div className="mb-4 flex items-end justify-between gap-6 max-mobile:flex-col max-mobile:items-start max-mobile:gap-2">
         <div>
-          <p className="m-0 text-[12px] text-muted">{cityName(city, locale)}</p>
+          <p className="m-0 text-13 text-ink">{cityName(city, locale)}</p>
           <h2 className="m-0 mt-0.75 font-display text-2xl font-bold" id="today-schedule-title">
             {t("schedule")}
           </h2>
         </div>
-        <span className="text-[12px] text-muted">{formatHijriDate(day.hijri, locale)}</span>
+        <span className="text-13 text-ink">{formatHijriDate(day.hijri, locale)}</span>
       </div>
       <div>
         {dayTimeline(day).map((entry) => {
@@ -53,23 +54,21 @@ export function ScheduleCard({
             <div
               className={
                 isNext
-                  ? `-mx-2 ${ROW} rounded-13 border border-sama/[0.35] bg-sama/10 px-[18px]`
-                  : `${ROW} border-t border-nur/10 px-2.5`
+                  ? `-mx-2 ${ROW} rounded-13 bg-layl px-[18px] text-nur`
+                  : `${ROW} border-t border-line px-2.5`
               }
               key={entry.kind === "prayer" ? entry.key : entry.kind}
             >
               <span
-                className={
-                  isNext
-                    ? "size-2 rounded-full border border-raml bg-raml shadow-[0_0_14px_rgba(242,214,162,0.7)]"
-                    : isMarker
-                      ? "size-1.5 rounded-full border border-dashed border-muted"
-                      : "size-2 rounded-full border border-muted"
-                }
+                className={clsx(
+                  "size-2 rounded-full border",
+                  isNext ? "border-raml bg-raml" : "border-ink-faint",
+                  isMarker && "invisible"
+                )}
                 aria-hidden="true"
               />
               <div className="grid gap-0.5">
-                <strong className={isMarker ? "font-medium text-muted" : undefined}>
+                <strong className={isMarker ? "font-medium text-ink" : undefined}>
                   {entry.kind === "prayer"
                     ? prayerNameForCity(entry.key, day.city, locale)
                     : entry.kind === "sunrise"
@@ -77,17 +76,17 @@ export function ScheduleCard({
                       : sunsetName(locale)}
                 </strong>
                 {entry.kind !== "prayer" ? (
-                  <span className="text-11 text-muted">
+                  <span className="text-13 text-ink">
                     {t(entry.kind === "sunrise" ? "sunriseNote" : "sunsetNote")}
                   </span>
                 ) : iqamah ? (
-                  <span className="text-11 text-raml">
+                  <span className={clsx("text-13", isNext ? "text-raml" : "text-raml-deep")}>
                     {t("iqamahShort")} ·{" "}
                     {formatPrayerTime(iqamahTimeFor(entry.time, iqamah), locale)}
                   </span>
                 ) : null}
               </div>
-              <time className={isNext ? "font-bold text-raml" : "text-muted"} dateTime={entry.time}>
+              <time className={isNext ? "font-bold text-raml" : "text-ink"} dateTime={entry.time}>
                 {formatPrayerTime(entry.time, locale)}
               </time>
             </div>

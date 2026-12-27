@@ -126,7 +126,7 @@ const preset = createRequire(import.meta.url)("@pray-times/tailwind-preset");
 const presetKeys = {
   "text-display": Object.keys(preset.theme.extend.fontSize).filter((k) => k.startsWith("display-")),
   shadow: Object.keys(preset.theme.extend.boxShadow),
-  animate: Object.keys(preset.theme.extend.animation),
+  animate: Object.keys(preset.theme.extend.animation ?? {}),
 };
 
 const arbitraryByApp = new Map();

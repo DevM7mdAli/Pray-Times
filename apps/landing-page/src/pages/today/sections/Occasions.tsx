@@ -19,7 +19,7 @@ export function Occasions({ city, day, now }: { city: City; day: PrayerDay; now:
   if (occasions.length === 0) return null;
 
   return (
-    <Card className="mt-6 bg-layl-soft/[0.72] p-7.5" aria-labelledby="occasions-title">
+    <Card className="mt-6 bg-white p-7.5" aria-labelledby="occasions-title">
       <h2 className="mb-4 mt-0 font-display text-2xl font-bold" id="occasions-title">
         {t("occasionsTitle")}
       </h2>
@@ -33,7 +33,7 @@ export function Occasions({ city, day, now }: { city: City; day: PrayerDay; now:
           />
         ))}
       </dl>
-      <p className="mb-0 mt-3 text-11 text-muted">{t("occasionsDateNote")}</p>
+      <p className="mb-0 mt-3 text-13 text-ink">{t("occasionsDateNote")}</p>
     </Card>
   );
 }

@@ -19,8 +19,8 @@ export function BookContents({ book }: { book: AdhkarBook }) {
   return (
     <>
       <h1 className="m-0 font-display text-29 font-bold leading-snug">{t("title")}</h1>
-      <p className="mb-0 mt-1 text-17 text-raml">{t("subtitle")}</p>
-      <p className="mb-0 mt-3 text-muted">
+      <p className="mb-0 mt-1 text-17 text-ink">{t("subtitle")}</p>
+      <p className="mb-0 mt-3 text-ink">
         {t("author")}
         <span className="block">{t("waqf")}</span>
       </p>
@@ -30,7 +30,7 @@ export function BookContents({ book }: { book: AdhkarBook }) {
         {DAILY_ADHKAR_CHAPTERS.map((id) => (
           <li key={id}>
             <Link
-              className="flex h-full min-h-16 items-center rounded-13 border border-nur/[0.13] bg-layl-soft px-4 py-3 font-bold hover:border-raml"
+              className="flex h-full min-h-16 items-center rounded-13 border border-line bg-white px-4 py-3 font-bold hover:border-layl"
               to={chapterLink({ id })}
             >
               {t(`daily.${id}`)}
@@ -46,7 +46,7 @@ export function BookContents({ book }: { book: AdhkarBook }) {
             {t("searchLabel")}
           </label>
           <input
-            className="min-h-11 w-80 rounded-10 border border-nur/20 bg-layl-soft px-3 text-base text-nur max-mobile:w-full"
+            className="min-h-11 w-80 rounded-10 border border-line-strong bg-white px-3 text-base text-layl max-mobile:w-full"
             id="adhkar-search"
             type="search"
             autoComplete="off"
@@ -58,10 +58,13 @@ export function BookContents({ book }: { book: AdhkarBook }) {
       {chapters.length > 0 ? (
         <ul className="m-0 list-none columns-2 gap-10 p-0 max-tablet:columns-1">
           {chapters.map((chapter) => (
-            <li key={chapter.id} className="break-inside-avoid border-b border-nur/10">
-              <Link className="flex gap-3 py-3 hover:text-raml" to={chapterLink(chapter)}>
+            <li key={chapter.id} className="break-inside-avoid border-b border-line">
+              <Link
+                className="flex gap-3 py-3 hover:underline hover:underline-offset-4"
+                to={chapterLink(chapter)}
+              >
                 {/* The introduction and the merit of dhikr come before chapter 1. */}
-                <span className="w-7 shrink-0 text-muted">
+                <span className="w-7 shrink-0 text-ink">
                   {/^\d+$/.test(chapter.id)
                     ? locale === "ar"
                       ? arabicNumerals(chapter.id)
@@ -78,7 +81,7 @@ export function BookContents({ book }: { book: AdhkarBook }) {
         {chapters.length === 0 ? t("noResults", { query: query.trim() }) : null}
       </p>
 
-      <p className="mb-0 mt-8 max-w-prose text-13 text-muted">{t("source")}</p>
+      <p className="mb-0 mt-8 max-w-prose text-13 text-ink">{t("source")}</p>
     </>
   );
 }

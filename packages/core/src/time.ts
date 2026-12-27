@@ -454,7 +454,7 @@ export function prayerMethodName(method: PrayerMethod, locale: SupportedLocale):
 
 export function formatHijriDate(hijri: HijriDate, locale: SupportedLocale): string {
   return locale === "ar"
-    ? `${hijri.day} ${hijri.monthAr} ${hijri.year} هـ`
+    ? `${arabicNumerals(hijri.day)} ${hijri.monthAr} ${arabicNumerals(hijri.year)} هـ`
     : `${hijri.day} ${hijri.monthEn} ${hijri.year} AH`;
 }
 

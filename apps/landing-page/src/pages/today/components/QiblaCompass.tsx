@@ -13,7 +13,7 @@ import {
   type SupportedLocale,
 } from "@pray-times/core";
 import { useLocale } from "../../../i18n/useLocale";
-import { Card, Kicker } from "../../../components/Card";
+import { Card } from "../../../components/Card";
 
 type HeadingState = "idle" | "live" | "unsupported" | "denied";
 
@@ -125,33 +125,32 @@ export function QiblaCompass({ city }: { city: City }) {
   }).format(Math.round(qibla.bearing));
 
   return (
-    <Card className="mt-6 bg-layl-soft/[0.72] px-7.5 py-[27px]" aria-labelledby="qibla-title">
-      <Kicker className="m-0">{t("kicker")}</Kicker>
-      <h2 className="mb-[22px] mt-1 font-display text-2xl font-bold" id="qibla-title">
+    <Card className="mt-6 bg-white px-7.5 py-[27px]" aria-labelledby="qibla-title">
+      <h2 className="mb-[22px] mt-0 font-display text-2xl font-bold" id="qibla-title">
         {t("heading")} {cityName(city, locale)}
       </h2>
 
       {qibla.atHaram ? (
         <div>
           <strong className="font-display text-[24px] font-bold">{t("atHaram")}</strong>
-          <p className="mb-0 mt-1.5 text-13 text-muted">{t("atHaramBody")}</p>
+          <p className="mb-0 mt-1.5 text-13 text-ink">{t("atHaramBody")}</p>
         </div>
       ) : (
         <>
           <div className="flex flex-wrap items-center gap-8">
             <div
-              className="w-[190px] flex-none"
+              className="w-52 flex-none"
               role="img"
               aria-label={`${bearingLabel}° ${t(`points.${point}`)}`}
             >
-              <svg className="block h-auto w-full" viewBox="0 0 200 200" aria-hidden="true">
+              <svg className="block h-auto w-full" viewBox="-12 -12 224 224" aria-hidden="true">
                 <g
                   style={{
                     transform: `rotate(${roseRotation}deg)`,
                     transformOrigin: "100px 100px",
                   }}
                 >
-                  <circle className="fill-layl/70 stroke-sama/40" cx="100" cy="100" r="88" />
+                  <circle className="fill-layl stroke-layl" cx="100" cy="100" r="88" />
                   <circle className="fill-none stroke-nur/10" cx="100" cy="100" r="66" />
                   {Array.from({ length: 24 }, (_, index) => (
                     <line
@@ -171,28 +170,16 @@ export function QiblaCompass({ city }: { city: City }) {
                       }}
                     />
                   ))}
-                  <text
-                    className="fill-muted text-13 font-bold [text-anchor:middle]"
-                    x="100"
-                    y="16"
-                  >
+                  <text className="fill-ink text-13 font-bold [text-anchor:middle]" x="100" y="6">
                     {t("north")}
                   </text>
-                  <text
-                    className="fill-muted text-13 font-bold [text-anchor:middle]"
-                    x="192"
-                    y="105"
-                  >
+                  <text className="fill-ink text-13 font-bold [text-anchor:middle]" x="199" y="105">
                     {t("east")}
                   </text>
-                  <text
-                    className="fill-muted text-13 font-bold [text-anchor:middle]"
-                    x="100"
-                    y="196"
-                  >
+                  <text className="fill-ink text-13 font-bold [text-anchor:middle]" x="100" y="204">
                     {t("south")}
                   </text>
-                  <text className="fill-muted text-13 font-bold [text-anchor:middle]" x="8" y="105">
+                  <text className="fill-ink text-13 font-bold [text-anchor:middle]" x="1" y="105">
                     {t("west")}
                   </text>
                   <g
@@ -211,58 +198,58 @@ export function QiblaCompass({ city }: { city: City }) {
             <div>
               <dl className="m-0 grid gap-4">
                 <div>
-                  <dt className="text-11 text-muted">{t("fromNorth")}</dt>
+                  <dt className="text-13 text-ink">{t("fromNorth")}</dt>
                   <dd className="mb-0 mt-0.75 flex flex-wrap items-baseline gap-2.5">
-                    <strong className="font-display text-27 font-bold text-raml">
+                    <strong className="font-display text-27 font-bold text-layl">
                       {bearingLabel}°
                     </strong>
-                    <span className="max-w-[26rem] text-xs text-muted">{t(`points.${point}`)}</span>
+                    <span className="max-w-[26rem] text-13 text-ink">{t(`points.${point}`)}</span>
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-11 text-muted">{t("distance")}</dt>
+                  <dt className="text-13 text-ink">{t("distance")}</dt>
                   <dd className="mb-0 mt-0.75 flex flex-wrap items-baseline gap-2.5">
-                    <strong className="font-display text-27 font-bold text-raml">
+                    <strong className="font-display text-27 font-bold text-layl">
                       {formatDistance(qibla.distanceKm, locale)} {locale === "ar" ? "كم" : "km"}
                     </strong>
                   </dd>
                 </div>
               </dl>
-              <p className="mb-0 mt-4 max-w-md text-xs text-muted">{t("note")}</p>
+              <p className="mb-0 mt-4 max-w-md text-13 text-ink">{t("note")}</p>
             </div>
           </div>
 
-          <div className="mt-[22px] flex flex-wrap items-center gap-3.5 border-t border-nur/10 pt-[18px]">
+          <div className="mt-[22px] flex flex-wrap items-center gap-3.5 border-t border-line pt-[18px]">
             {headingState === "live" ? (
               <div className="grid gap-1.5" role="status">
                 {deviceHeading === undefined ? (
-                  <p className="m-0 text-xs text-muted">{t("waiting")}</p>
+                  <p className="m-0 text-13 text-ink">{t("waiting")}</p>
                 ) : (
                   <>
-                    <p className="m-0 text-xs text-muted">{t("aligning")}</p>
+                    <p className="m-0 text-13 text-ink">{t("aligning")}</p>
                     {isAccuracyLow ? (
-                      <p className="m-0 text-xs text-muted">{t("calibrate")}</p>
+                      <p className="m-0 text-13 text-ink">{t("calibrate")}</p>
                     ) : null}
-                    {isTrueNorth ? null : <p className="m-0 text-xs text-muted">{t("magnetic")}</p>}
+                    {isTrueNorth ? null : <p className="m-0 text-13 text-ink">{t("magnetic")}</p>}
                   </>
                 )}
               </div>
             ) : (
               <>
                 <button
-                  className="min-h-[42px] cursor-pointer rounded-xl border border-nur/[0.18] bg-transparent px-[18px] font-bold text-nur"
+                  className="min-h-[42px] cursor-pointer rounded-xl border border-line-strong bg-transparent px-[18px] font-bold text-layl"
                   type="button"
                   onClick={() => void enableCompass()}
                 >
                   {t("align")}
                 </button>
                 {headingState === "unsupported" ? (
-                  <p className="m-0 text-xs text-muted" role="status">
+                  <p className="m-0 text-13 text-ink" role="status">
                     {t("unsupported")}
                   </p>
                 ) : null}
                 {headingState === "denied" ? (
-                  <p className="m-0 text-xs text-muted" role="status">
+                  <p className="m-0 text-13 text-ink" role="status">
                     {t("denied")}
                   </p>
                 ) : null}

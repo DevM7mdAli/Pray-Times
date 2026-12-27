@@ -24,85 +24,87 @@ export function IqamahSettingsPanel({ day }: { day: PrayerDay }) {
   const settings = iqamahByCity[day.city.id] ?? {};
 
   return (
-    <Card className="mt-6 bg-layl-soft/[0.72] p-7.5" aria-labelledby="iqamah-settings-title">
-      <div className="max-w-2xl">
-        <h2 className="m-0 font-display text-2xl font-bold" id="iqamah-settings-title">
-          {t("iqamahTitle")}
-        </h2>
-        <p className="mb-0 mt-2 text-13 leading-6 text-muted">{t("iqamahDescription")}</p>
-      </div>
+    <Card className="mt-6 bg-white p-7.5" aria-labelledby="iqamah-settings-title">
+      <details>
+        <summary className="cursor-pointer">
+          <h2 className="m-0 inline font-display text-2xl font-bold" id="iqamah-settings-title">
+            {t("iqamahTitle")}
+          </h2>
+          <p className="mb-0 mt-2 text-15 text-ink">{t("iqamahDescription")}</p>
+        </summary>
 
-      <div className="mt-5 grid gap-2.5">
-        {prayerKeysForCity(day.city).map((key) => {
-          const setting = settings[key];
-          return (
-            <div
-              className="grid grid-cols-3 items-center gap-3 rounded-13 border border-nur/10 bg-layl/30 p-3 max-mobile:grid-cols-1"
-              key={key}
-            >
-              <strong className="text-13 text-nur">
-                {prayerNameForCity(key, day.city, locale)}
-              </strong>
-              <select
-                className="min-h-10 min-w-0 rounded-11 border border-nur/[0.18] bg-layl-soft px-3 text-13 text-nur"
-                aria-label={`${prayerNameForCity(key, day.city, locale)} · ${t("iqamahTitle")}`}
-                value={setting?.mode ?? "none"}
-                onChange={(event) => {
-                  const mode = event.target.value;
-                  setIqamahSetting(
-                    day.city.id,
-                    key,
-                    mode === "none"
-                      ? undefined
-                      : defaultSetting(mode as IqamahTimeSetting["mode"], day, key)
-                  );
-                }}
+        <div className="mt-5 grid gap-2.5">
+          {prayerKeysForCity(day.city).map((key) => {
+            const setting = settings[key];
+            return (
+              <div
+                className="grid grid-cols-3 items-center gap-3 rounded-13 border border-line bg-surface-panel p-3 max-mobile:grid-cols-1"
+                key={key}
               >
-                <option value="none">{t("iqamahNotSet")}</option>
-                <option value="offset">{t("iqamahOffset")}</option>
-                <option value="exact">{t("iqamahExact")}</option>
-              </select>
+                <strong className="text-13 text-layl">
+                  {prayerNameForCity(key, day.city, locale)}
+                </strong>
+                <select
+                  className="min-h-10 min-w-0 rounded-11 border border-line-strong bg-white px-3 text-13 text-layl"
+                  aria-label={`${prayerNameForCity(key, day.city, locale)} · ${t("iqamahTitle")}`}
+                  value={setting?.mode ?? "none"}
+                  onChange={(event) => {
+                    const mode = event.target.value;
+                    setIqamahSetting(
+                      day.city.id,
+                      key,
+                      mode === "none"
+                        ? undefined
+                        : defaultSetting(mode as IqamahTimeSetting["mode"], day, key)
+                    );
+                  }}
+                >
+                  <option value="none">{t("iqamahNotSet")}</option>
+                  <option value="offset">{t("iqamahOffset")}</option>
+                  <option value="exact">{t("iqamahExact")}</option>
+                </select>
 
-              {setting?.mode === "offset" ? (
-                <label className="flex min-w-0 items-center gap-2 text-11 text-muted">
+                {setting?.mode === "offset" ? (
+                  <label className="flex min-w-0 items-center gap-2 text-13 text-ink">
+                    <input
+                      className="min-h-10 min-w-0 flex-1 rounded-11 border border-line-strong bg-white px-3 text-center text-13 text-layl"
+                      type="number"
+                      min="0"
+                      max="180"
+                      step="1"
+                      value={setting.minutes}
+                      onChange={(event) => {
+                        const candidate = Number(event.target.value);
+                        if (!Number.isFinite(candidate)) return;
+                        const minutes = Math.min(180, Math.max(0, Math.round(candidate)));
+                        setIqamahSetting(day.city.id, key, { mode: "offset", minutes });
+                      }}
+                    />
+                    <span>{t("iqamahMinutes")}</span>
+                  </label>
+                ) : setting?.mode === "exact" ? (
                   <input
-                    className="min-h-10 min-w-0 flex-1 rounded-11 border border-nur/[0.18] bg-layl-soft px-3 text-center text-13 text-nur"
-                    type="number"
-                    min="0"
-                    max="180"
-                    step="1"
-                    value={setting.minutes}
+                    className="min-h-10 min-w-0 rounded-11 border border-line-strong bg-white px-3 text-center text-13 text-layl"
+                    aria-label={`${prayerNameForCity(key, day.city, locale)} · ${t("iqamahExact")}`}
+                    type="time"
+                    value={setting.time}
                     onChange={(event) => {
-                      const candidate = Number(event.target.value);
-                      if (!Number.isFinite(candidate)) return;
-                      const minutes = Math.min(180, Math.max(0, Math.round(candidate)));
-                      setIqamahSetting(day.city.id, key, { mode: "offset", minutes });
+                      if (event.target.value) {
+                        setIqamahSetting(day.city.id, key, {
+                          mode: "exact",
+                          time: event.target.value,
+                        });
+                      }
                     }}
                   />
-                  <span>{t("iqamahMinutes")}</span>
-                </label>
-              ) : setting?.mode === "exact" ? (
-                <input
-                  className="min-h-10 min-w-0 rounded-11 border border-nur/[0.18] bg-layl-soft px-3 text-center text-13 text-nur"
-                  aria-label={`${prayerNameForCity(key, day.city, locale)} · ${t("iqamahExact")}`}
-                  type="time"
-                  value={setting.time}
-                  onChange={(event) => {
-                    if (event.target.value) {
-                      setIqamahSetting(day.city.id, key, {
-                        mode: "exact",
-                        time: event.target.value,
-                      });
-                    }
-                  }}
-                />
-              ) : (
-                <span className="text-center text-muted">—</span>
-              )}
-            </div>
-          );
-        })}
-      </div>
+                ) : (
+                  <span className="text-center text-ink">—</span>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </details>
     </Card>
   );
 }

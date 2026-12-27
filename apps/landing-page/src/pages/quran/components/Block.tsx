@@ -15,14 +15,14 @@ const ARABIC = "m-0 font-quran text-ayah";
 /** How far down the window a link to an ayah puts it. */
 const LANDING = "scroll-mt-[10vh]";
 
-const RECITED = "rounded-10 bg-raml/15";
+const RECITED = "rounded-10 bg-raml/50";
 
 export function ayahElementId(ayah: number): string {
   return `ayah-${ayah}`;
 }
 
 function AyahNumber({ number }: { number: number }) {
-  return <span className="whitespace-nowrap text-raml">﴿{arabicNumerals(number)}﴾</span>;
+  return <span className="whitespace-nowrap text-raml-deep">﴿{arabicNumerals(number)}﴾</span>;
 }
 
 /** One page of the mushaf: running text in Arabic, or ayah by ayah beside its translation. */
@@ -43,10 +43,10 @@ export function Block({
 
   return (
     <section>
-      <p className="mb-3 mt-6 flex justify-between border-t border-nur/10 pt-3 text-13 text-muted">
+      <p className="mb-3 mt-6 flex justify-between border-t border-line pt-3 text-13 text-ink">
         <span>{startsPage ? t("page", { value: localizedNumber(block.page, locale) }) : null}</span>
         {block.juz ? (
-          <strong className="text-raml">
+          <strong className="text-raml-deep">
             {t("juz", { value: localizedNumber(block.juz, locale) })}
           </strong>
         ) : null}
@@ -100,7 +100,7 @@ function TranslatedAyah({
         {ayah.ar} <AyahNumber number={number} />
       </p>
       <p className="mb-0 mt-3 text-15">
-        <span className="text-muted">{number}.</span> <FootnotedText text={ayah.en} id={id} />
+        <span className="text-ink">{number}.</span> <FootnotedText text={ayah.en} id={id} />
       </p>
       <Footnotes notes={ayah.notes ?? []} id={id} label={t("notes")} />
     </div>

@@ -12,10 +12,14 @@ module.exports = {
         },
         sama: "#4da8da",
         raml: {
+          // text on light surfaces
+          deep: "#85611c",
           DEFAULT: "#f2d6a2",
           pale: "#fff8e9",
         },
         fajr: {
+          // text on light surfaces
+          deep: "#b3402d",
           DEFAULT: "#e9806e",
           pale: "#ffc5b7",
         },
@@ -96,57 +100,16 @@ module.exports = {
       boxShadow: {
         // Elevation of a raised dashboard/dialog panel.
         card: "0 24px 80px rgba(0, 0, 0, 0.16)",
-        // Lift applied to a button or card on hover.
-        lift: "0 13px 24px rgba(11, 23, 54, 0.2)",
       },
       width: {
         // shared page-content width, used by every landing-page section
-        shell: "min(1160px, calc(100% - 48px))",
+        shell: "min(1120px, calc(100% - 48px))",
         "shell-today": "min(1120px, calc(100% - 40px))",
       },
       screens: {
         mobile: "600px",
         tablet: "830px",
         nav: "1040px",
-      },
-      transitionTimingFunction: {
-        reveal: "cubic-bezier(0.22, 1, 0.36, 1)",
-      },
-      transitionDuration: {
-        reveal: "720ms",
-      },
-      // Stagger steps for the scroll-reveal sequence.
-      transitionDelay: {
-        30: "30ms",
-        70: "70ms",
-        90: "90ms",
-        110: "110ms",
-        140: "140ms",
-        190: "190ms",
-      },
-      keyframes: {
-        float: {
-          "50%": { transform: "translateY(-5px) rotate(45deg)" },
-        },
-        "aura-breathe": {
-          "50%": { opacity: "0.72", scale: "1.08" },
-        },
-        "live-pulse": {
-          "70%, 100%": { boxShadow: "0 0 0 10px rgba(233, 128, 110, 0)" },
-        },
-        "path-flow": {
-          to: { backgroundPosition: "220% 0" },
-        },
-        "compass-breathe": {
-          "50%": { filter: "drop-shadow(0 0 12px rgba(77, 168, 218, 0.42))" },
-        },
-      },
-      animation: {
-        float: "float 2.6s ease-in-out infinite",
-        "aura-breathe": "aura-breathe 6s ease-in-out infinite",
-        "live-pulse": "live-pulse 2.4s ease-out infinite",
-        "path-flow": "path-flow 6s linear infinite",
-        "compass-breathe": "compass-breathe 4.5s ease-in-out infinite",
       },
     },
   },

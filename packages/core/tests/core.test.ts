@@ -213,6 +213,10 @@ test("Arabic time keeps leading-zero minutes and identifies the next prayer", ()
     formatHijriDate({ day: "17", monthAr: "صفر", monthEn: "Safar", year: "1448" }, "en"),
     "17 Safar 1448 AH"
   );
+  assert.equal(
+    formatHijriDate({ day: "17", monthAr: "صفر", monthEn: "Safar", year: "1448" }, "ar"),
+    "١٧ صفر ١٤٤٨ هـ"
+  );
   const day = parsePrayerDayResponse(prayerPayload(), riyadh, "31-07-2026");
   const next = nextPrayerFor(day, new Date("2026-07-31T11:30:00+03:00"));
   assert.equal(next.key, "Dhuhr");

@@ -13,31 +13,26 @@ export function DayStatePanel({ status, onRetry }: { status: LoadStatus; onRetry
 
   if (!failed) {
     return (
-      <Card
-        className="mt-[52px] bg-layl-soft/[0.72] px-7.5 py-[54px] text-center"
-        aria-live="polite"
-      >
+      <Card className="mt-[52px] bg-white px-7.5 py-[54px] text-center" aria-live="polite">
         <span
-          className="mx-auto mb-4 mt-0 grid size-[52px] animate-spin place-items-center rounded-full border border-sama/[0.55] border-t-transparent font-extrabold text-fajr"
+          className="mx-auto mb-4 mt-0 grid size-[52px] animate-spin place-items-center rounded-full border border-sama/[0.55] border-t-transparent font-extrabold text-fajr-deep"
           aria-hidden="true"
         />
-        <p className="text-muted">{t("refreshing")}</p>
+        <p className="text-ink">{t("refreshing")}</p>
       </Card>
     );
   }
 
   return (
-    <Card className="mt-[52px] bg-layl-soft/[0.72] px-7.5 py-[54px] text-center" role="alert">
+    <Card className="mt-[52px] bg-white px-7.5 py-[54px] text-center" role="alert">
       <span
-        className="mx-auto mb-4 mt-0 grid size-[52px] place-items-center rounded-full border border-fajr/[0.55] font-extrabold text-fajr"
+        className="mx-auto mb-4 mt-0 grid size-[52px] place-items-center rounded-full border border-fajr/[0.55] font-extrabold text-fajr-deep"
         aria-hidden="true"
       >
         !
       </span>
       <h2 className="mb-2">{status === "zone-mismatch" ? t("errorZoneTitle") : t("errorTitle")}</h2>
-      <p className="text-muted">
-        {status === "zone-mismatch" ? t("errorZoneBody") : t("errorBody")}
-      </p>
+      <p className="text-ink">{status === "zone-mismatch" ? t("errorZoneBody") : t("errorBody")}</p>
       <button
         className="min-h-11 cursor-pointer rounded-xl border-0 bg-raml px-[22px] font-extrabold text-layl"
         type="button"

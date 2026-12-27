@@ -22,7 +22,7 @@ export function ChapterReader({ chapter, previous, next }: ChapterView) {
   return (
     <article className="mx-auto max-w-3xl">
       <Link
-        className="inline-flex min-h-11 items-center gap-2 text-raml hover:text-raml-pale"
+        className="inline-flex min-h-11 items-center gap-2 font-bold text-layl hover:underline hover:underline-offset-4"
         to={ADHKAR_ROUTE}
       >
         <ArrowIcon className="size-4 stroke-2 ltr:rotate-180" />
@@ -41,7 +41,7 @@ export function ChapterReader({ chapter, previous, next }: ChapterView) {
       ))}
 
       <nav
-        className="flex justify-between gap-6 border-t border-nur/10 pt-6"
+        className="flex justify-between gap-6 border-t border-line pt-6"
         aria-label={t("chapterNav")}
       >
         {previous ? <Neighbour chapter={previous} label={t("previous")} /> : null}
@@ -62,8 +62,11 @@ function Neighbour({
 }) {
   const locale = useLocale();
   return (
-    <Link className={`max-w-[48%] hover:text-raml ${className}`} to={chapterLink(chapter)}>
-      <span className="block text-13 text-muted">{label}</span>
+    <Link
+      className={`max-w-[48%] hover:underline hover:underline-offset-4 ${className}`}
+      to={chapterLink(chapter)}
+    >
+      <span className="block text-13 text-ink">{label}</span>
       {chapter.title[locale]}
     </Link>
   );
