@@ -57,7 +57,7 @@ export function FeaturesSection() {
           <h3 className={CARD_TITLE}>{t("dayTitle")}</h3>
           <p className={CARD_BODY}>{t("dayBody")}</p>
           <Link className={CARD_LINK} to={TODAY_ROUTE}>
-            {t("dayAction")} <ArrowIcon className={ARROW} />
+            {t("openToday")} <ArrowIcon className={ARROW} />
           </Link>
         </article>
       </div>
@@ -72,7 +72,7 @@ function QuranCard() {
 
   return (
     <article className="col-span-4 flex flex-col rounded-20 bg-layl p-7.5 text-nur max-tablet:col-span-1 max-mobile:p-6">
-      <h3 className="m-0 font-display text-22 font-bold">{t("quranTitle")}</h3>
+      <h3 className="m-0 font-display text-22 font-bold">{t("quran:title")}</h3>
       <p className="mb-0 mt-3 max-w-2xl text-15 text-muted">{t("quranBody")}</p>
       <p
         className="my-5 min-h-52 text-pretty border-t border-nur/10 pt-5 font-quran text-ayah max-mobile:min-h-96"
@@ -120,7 +120,6 @@ function DailyReadingCard() {
       <h3 className="m-0 font-display text-22 font-bold text-layl">
         {t(readsDuas ? "duas:title" : "adhkar:title")}
       </h3>
-      <p className={CARD_BODY}>{t(readsDuas ? "duas:subtitle" : "adhkar:subtitle")}</p>
       <ul className="mb-0 mt-5 list-none p-0">
         {links.map(({ to, label }) => (
           <li key={to} className="border-t border-line">

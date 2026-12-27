@@ -42,7 +42,8 @@ export default function QiblaScreen() {
   const [isMissing, setIsMissing] = useState(false);
   // The live compass must point from where the device is, not from the chosen
   // city, which may be elsewhere or tens of kilometres wide.
-  const qibla = isAligned && devicePosition ? qiblaFor(devicePosition) : qiblaForCity(city);
+  const position = isAligned ? devicePosition : undefined;
+  const qibla = position ? qiblaFor(position) : qiblaForCity(city);
   // Headings are measured from the top of the device in portrait. The app is
   // portrait-only on phones, but an iPad can still rotate the interface.
   const { width, height } = useWindowDimensions();
@@ -137,7 +138,9 @@ export default function QiblaScreen() {
     <Screen>
       <DirectionalStack>
         <Text className="text-29 text-layl font-bold">
-          {t("qiblaFrom", { city: cityName(city, preferences.locale) })}
+          {position
+            ? t("qiblaFromHere")
+            : t("qiblaFrom", { city: cityName(city, preferences.locale) })}
         </Text>
       </DirectionalStack>
 
@@ -210,7 +213,6 @@ export default function QiblaScreen() {
             </View>
             {isAligned
               ? compassNotices({
-                  devicePosition: devicePosition !== undefined,
                   heading: heading !== undefined,
                   isAccuracyLow,
                   isLandscape,
@@ -245,11 +247,9 @@ type CompassNotice =
   | "compassPortrait"
   | "compassActive"
   | "compassCalibrate"
-  | "compassMagnetic"
-  | "compassFromDevice";
+  | "compassMagnetic";
 
 function compassNotices(state: {
-  devicePosition: boolean;
   heading: boolean;
   isAccuracyLow: boolean;
   isLandscape: boolean;
@@ -260,6 +260,5 @@ function compassNotices(state: {
   if (!state.heading) return [state.isMissing ? "compassMissing" : "compassWaiting"];
   const notices: CompassNotice[] = [state.isAccuracyLow ? "compassCalibrate" : "compassActive"];
   if (!state.isTrueNorth) notices.push("compassMagnetic");
-  if (state.devicePosition) notices.push("compassFromDevice");
   return notices;
 }

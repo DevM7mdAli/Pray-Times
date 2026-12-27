@@ -1,18 +1,16 @@
 {
   "selectCity": "Choose a city",
-  "presets": "Built-in cities",
-  "saved": "Places you added",
-  "searchLabel": "Search for a city anywhere",
-  "searchPlaceholder": "Search for a city…",
+  "presets": "Cities",
+  "saved": "Your places",
+  "searchLabel": "Search for a city",
   "searching": "Searching…",
   "noResults": "No matching place.",
   "failed": "Search is unavailable. Check your connection.",
   "detect": "Use my current location",
   "detecting": "Finding you…",
-  "detectDenied": "Location access was refused. Choose or search for a city instead.",
-  "detectFailed": "Your location could not be determined. Choose or search for a city instead.",
+  "detectDenied": "Location access was refused.",
+  "detectFailed": "Your location could not be found.",
   "detectUnsupported": "This browser cannot report a location.",
-  "detectNote": "Coordinates are rounded to about a kilometre and only sent to fetch prayer times.",
-  "attribution": "Place search by Open-Meteo, place names from GeoNames and Wikidata",
-  "otherPlace": "Another city, or where I am"
+  "attribution": "Places from Open-Meteo, GeoNames and Wikidata",
+  "otherPlace": "Another city"
 }

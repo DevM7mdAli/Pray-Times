@@ -27,6 +27,8 @@ export type PrayerDays = {
   /** The night under way, or tonight once Fajr has passed. */
   night: NightTimes | undefined;
   status: LoadStatus;
+  /** The day on screen is the saved copy, because it could not be fetched again. */
+  refreshFailed: boolean;
   retry: () => void;
 };
 
@@ -69,6 +71,7 @@ export function usePrayerDays(): PrayerDays {
       now
     ),
     status: loadStatusFor(today),
+    refreshFailed: day !== undefined && (today.isError || today.isPaused),
     retry: () => void today.refetch(),
   };
 }

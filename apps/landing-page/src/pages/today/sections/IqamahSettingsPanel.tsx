@@ -30,7 +30,6 @@ export function IqamahSettingsPanel({ day }: { day: PrayerDay }) {
           <h2 className="m-0 inline font-display text-2xl font-bold" id="iqamah-settings-title">
             {t("iqamahTitle")}
           </h2>
-          <p className="mb-0 mt-2 text-15 text-ink">{t("iqamahDescription")}</p>
         </summary>
 
         <div className="mt-5 grid gap-2.5">
@@ -97,9 +96,7 @@ export function IqamahSettingsPanel({ day }: { day: PrayerDay }) {
                       }
                     }}
                   />
-                ) : (
-                  <span className="text-center text-ink">—</span>
-                )}
+                ) : null}
               </div>
             );
           })}

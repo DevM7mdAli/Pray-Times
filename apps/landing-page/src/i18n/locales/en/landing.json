@@ -6,8 +6,7 @@
   "navigationLabel": "Main navigation",
   "openToday": "Open today’s times",
   "heroTitle": "Prayer times for your city",
-  "heroLead": "And with them the whole Qur’an with seven reciters, daily adhkar, the qibla, and a Ramadan timetable you can print.",
-  "heroNote": "Free, with no account",
+  "heroLead": "With the Qur’an, adhkar, the qibla and a Ramadan timetable.",
   "livePreview": "The phone app’s Today screen",
   "choosePreviewCity": "Choose a city",
   "loadingDay": "Loading today’s times…",
@@ -20,44 +19,28 @@
     "settings": "Settings"
   },
   "featuresTitle": "What’s inside",
-  "quranTitle": "The whole Qur’an, read and recited",
-  "quranBody": "Page by page as in the Madinah mushaf, or verse by verse with an English translation. Seven reciters to choose from. The verse being recited is marked, and your place is kept.",
+  "quranBody": "With seven reciters and an English translation.",
   "quranAction": "Read and listen",
-  "ramadanBody": "Imsak and prayer times for all thirty days in any city, on one page to print or share.",
+  "ramadanBody": "All thirty days on one page, to print or share.",
   "ramadanAction": "Open the timetable",
   "qiblaTitle": "Qibla",
-  "qiblaBody": "{{degrees}}° {{point}} from {{city}}. On a phone, the compass turns with you.",
+  "qiblaBody": "{{degrees}}° {{point}} from {{city}}.",
   "qiblaAction": "See the compass",
-  "dayTitle": "Around the prayers",
-  "dayBody": "Your mosque’s iqamah times, duha, the last third of the night, and the next voluntary fasts.",
-  "dayAction": "See today",
-  "everywhereTitle": "On the web, in your browser, on your phone",
+  "dayTitle": "Today",
+  "dayBody": "Iqamah, duha, the last third of the night and voluntary fasts.",
+  "everywhereTitle": "On the web and your phone",
   "webSurfaceTitle": "Website",
-  "webSurfaceBody": "Works in any browser. It can alert you at the prayers you choose, even after you close the page.",
-  "webSurfaceAction": "Open today’s times",
+  "webSurfaceBody": "Prayer alerts, even after you close the page.",
   "extensionSurfaceTitle": "Browser extension",
-  "extensionSurfaceBody": "The time left until the next prayer on the toolbar icon, and the day’s times in one click. For Chrome, Edge, Firefox and Safari.",
+  "extensionSurfaceBody": "A countdown on the toolbar, for Chrome, Edge, Firefox and Safari.",
   "extensionSurfaceAction": "Download from GitHub",
   "appSurfaceTitle": "Phone app",
-  "appSurfaceBody": "Everything on the website, with prayer alerts and home-screen widgets, for iPhone and Android.",
+  "appSurfaceBody": "Prayer alerts and home-screen widgets, for iPhone and Android.",
   "appSurfaceStatus": "In testing, not in the stores yet",
   "widgetTitle": "Home-screen widgets",
-  "widgetBody": "The next prayer in the small size, or the whole day in the medium one. They come with the phone app.",
+  "widgetBody": "With the phone app.",
   "methodTitle": "Where the times come from",
-  "method": {
-    "calculation": {
-      "title": "Calculation",
-      "body": "From the AlAdhan service, by the method your country follows. You can choose another for each city."
-    },
-    "checks": {
-      "title": "Checks",
-      "body": "The city, date, time zone and method in the answer must match what was asked for. If they don’t, no time is shown."
-    },
-    "accuracy": {
-      "title": "Your mosque",
-      "body": "Calculated times can differ by a few minutes from your mosque or local authority."
-    }
-  },
+  "methodBody": "From AlAdhan, by the method your country follows. They can differ by a few minutes from your mosque.",
   "privacyTitle": "What is stored",
-  "privacyBody": "Your cities and settings stay on your device. Your location is asked for only when you press the button, and is rounded to about a kilometre. If you turn on alerts, an anonymous subscription is stored to send them. Cloudflare Web Analytics counts visits."
+  "privacyBody": "Your cities and settings stay on your device. Your location is used only when you ask, rounded to about a kilometre. Alerts store an anonymous subscription. Cloudflare Web Analytics counts visits."
 }

@@ -1,18 +1,16 @@
 {
   "selectCity": "اختر المدينة",
-  "presets": "مدن جاهزة",
-  "saved": "أماكن أضفتها",
-  "searchLabel": "ابحث عن مدينة في أي مكان",
-  "searchPlaceholder": "ابحث عن مدينة…",
+  "presets": "المدن",
+  "saved": "أماكنك",
+  "searchLabel": "ابحث عن مدينة",
   "searching": "نبحث…",
   "noResults": "لا توجد نتيجة مطابقة.",
   "failed": "تعذّر البحث الآن. تحقق من الاتصال.",
   "detect": "استخدم موقعي الحالي",
   "detecting": "نحدد موقعك…",
-  "detectDenied": "لم يُسمح بالوصول إلى الموقع. اختر مدينة أو ابحث عنها.",
-  "detectFailed": "تعذّر تحديد الموقع. اختر مدينة أو ابحث عنها.",
+  "detectDenied": "لم يُسمح بالوصول إلى الموقع.",
+  "detectFailed": "تعذّر تحديد موقعك.",
   "detectUnsupported": "هذا المتصفح لا يوفر تحديد الموقع.",
-  "detectNote": "نقرّب الإحداثيات إلى نحو كيلومتر، ولا ترسل إلا لجلب المواقيت.",
-  "attribution": "بحث الأماكن عبر Open-Meteo، وأسماؤها من GeoNames وWikidata",
-  "otherPlace": "مدينة أخرى، أو موقعي الحالي"
+  "attribution": "الأماكن من Open-Meteo وGeoNames وWikidata",
+  "otherPlace": "مدينة أخرى"
 }

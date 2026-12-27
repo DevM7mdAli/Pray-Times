@@ -46,7 +46,7 @@ export function AyahPanel() {
           </blockquote>
         ) : (
           <p className={`mb-0 mt-[34px] ${ayah.isError ? "text-fajr-deep" : "text-ink"}`}>
-            {ayah.isError ? t("ayahError") : t("ayahLoading")}
+            {ayah.isError ? t("ayahError") : t("loading")}
           </p>
         )}
       </div>

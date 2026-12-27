@@ -1,7 +1,6 @@
 import clsx from "clsx";
 import { useTranslation } from "react-i18next";
 import {
-  cityName,
   dayTimeline,
   formatHijriDate,
   iqamahTimeFor,
@@ -14,7 +13,7 @@ import {
 } from "@pray-times/core";
 import { Card } from "../../../components/Card";
 import { useLocale } from "../../../i18n/useLocale";
-import { usePreferences, useSelectedCity } from "../../../stores/preferences";
+import { usePreferences } from "../../../stores/preferences";
 
 const ROW = "grid min-h-[57px] grid-cols-[14px_1fr_auto] items-center gap-3";
 
@@ -30,18 +29,14 @@ export function ScheduleCard({
 }) {
   const { t } = useTranslation("today");
   const locale = useLocale();
-  const city = useSelectedCity();
   const iqamahByCity = usePreferences((state) => state.iqamahByCity);
 
   return (
     <Card className="bg-white p-7.5" aria-labelledby="today-schedule-title">
       <div className="mb-4 flex items-end justify-between gap-6 max-mobile:flex-col max-mobile:items-start max-mobile:gap-2">
-        <div>
-          <p className="m-0 text-13 text-ink">{cityName(city, locale)}</p>
-          <h2 className="m-0 mt-0.75 font-display text-2xl font-bold" id="today-schedule-title">
-            {t("schedule")}
-          </h2>
-        </div>
+        <h2 className="m-0 font-display text-2xl font-bold" id="today-schedule-title">
+          {t("schedule")}
+        </h2>
         <span className="text-13 text-ink">{formatHijriDate(day.hijri, locale)}</span>
       </div>
       <div>
@@ -75,11 +70,7 @@ export function ScheduleCard({
                       ? sunriseName(locale)
                       : sunsetName(locale)}
                 </strong>
-                {entry.kind !== "prayer" ? (
-                  <span className="text-13 text-ink">
-                    {t(entry.kind === "sunrise" ? "sunriseNote" : "sunsetNote")}
-                  </span>
-                ) : iqamah ? (
+                {entry.kind === "prayer" && iqamah ? (
                   <span className={clsx("text-13", isNext ? "text-raml" : "text-raml-deep")}>
                     {t("iqamahShort")} ·{" "}
                     {formatPrayerTime(iqamahTimeFor(entry.time, iqamah), locale)}

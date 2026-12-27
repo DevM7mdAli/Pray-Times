@@ -416,7 +416,7 @@ test("sunrise is parsed when offered and never blocks a verified day", () => {
   }
 });
 
-test("sunset is parsed as Al-Ghurub without replacing Maghrib", () => {
+test("sunset is parsed without replacing Maghrib", () => {
   const day = parsePrayerDayResponse(prayerPayload(), riyadh, "31-07-2026");
   assert.equal(day.sunset, "18:31");
   assert.equal(day.timings.Maghrib, "18:38");

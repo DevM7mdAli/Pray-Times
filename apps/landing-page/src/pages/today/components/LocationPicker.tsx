@@ -135,15 +135,12 @@ export function LocationPicker({
           {t("otherPlace")}
         </summary>
         <div className="relative grid gap-[7px]">
-          <label className="text-13 text-ink" htmlFor={`${listId}-input`}>
-            {t("searchLabel")}
-          </label>
           <input
-            id={`${listId}-input`}
+            aria-label={t("searchLabel")}
             className="min-h-[46px] rounded-13 border border-line-strong bg-white px-[15px] text-layl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sama"
             type="search"
             value={query}
-            placeholder={t("searchPlaceholder")}
+            placeholder={t("searchLabel")}
             autoComplete="off"
             role="combobox"
             aria-expanded={results.length > 0}
@@ -216,7 +213,6 @@ export function LocationPicker({
               {t("detectUnsupported")}
             </p>
           ) : null}
-          <p className="m-0 text-13 text-ink">{t("detectNote")}</p>
           <p className="m-0 text-13 text-ink">{t("attribution")}</p>
         </div>
       </details>

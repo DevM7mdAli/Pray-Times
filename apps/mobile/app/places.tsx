@@ -82,11 +82,11 @@ export default function PlacesScreen() {
       {locationError ? <Text className="text-fajr-deep">{locationError}</Text> : null}
 
       <Card className="gap-3">
-        <Text className="text-13 text-ink font-bold">{t("searchPlaces")}</Text>
         <TextInput
+          accessibilityLabel={t("searchPlaces")}
           className="rounded-13 border-line-strong text-layl border bg-white px-4 py-3"
           onChangeText={setQuery}
-          placeholder={t("searchPlaceholder")}
+          placeholder={t("searchPlaces")}
           placeholderTextColor="#667592"
           value={query}
         />
@@ -100,7 +100,6 @@ export default function PlacesScreen() {
         ) : null}
         {results.length > 0 ? (
           <View>
-            <Text className="text-13 text-ink mb-1 font-bold">{t("searchResults")}</Text>
             {results.map((result) => (
               <PlaceRow
                 city={result.city}

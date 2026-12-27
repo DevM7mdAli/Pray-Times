@@ -215,7 +215,6 @@ export function QiblaCompass({ city }: { city: City }) {
                   </dd>
                 </div>
               </dl>
-              <p className="mb-0 mt-4 max-w-md text-13 text-ink">{t("note")}</p>
             </div>
           </div>
 

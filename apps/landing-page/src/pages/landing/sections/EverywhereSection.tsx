@@ -89,7 +89,7 @@ export function EverywhereSection() {
           body={t("webSurfaceBody")}
           action={
             <Link className={ACTION} to={TODAY_ROUTE}>
-              {t("webSurfaceAction")}
+              {t("openToday")}
               <ArrowIcon className="size-4 stroke-2 rtl:rotate-180" />
             </Link>
           }

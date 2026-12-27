@@ -150,10 +150,7 @@ export default function SettingsScreen() {
 
       <Card className="gap-4">
         <View className="flex-row items-center justify-between gap-4">
-          <View className="flex-1 gap-1">
-            <Text className="text-17 text-layl font-bold">{t("notifications")}</Text>
-            <Text className="text-13 text-ink">{t("notificationsBody")}</Text>
-          </View>
+          <Text className="text-17 text-layl flex-1 font-bold">{t("notifications")}</Text>
           <Switch
             onValueChange={(value) => void changeNotifications(value)}
             thumbColor="#ffffff"
@@ -162,26 +159,31 @@ export default function SettingsScreen() {
           />
         </View>
         {notificationError ? <Text className="text-fajr-deep">{notificationError}</Text> : null}
-        <DirectionalStack>
-          <Text className="text-13 text-ink font-bold">{t("alertMeFor")}</Text>
-        </DirectionalStack>
-        {prayerKeysForCity(city).map((key) => (
-          <View className="flex-row items-center justify-between py-1" key={key}>
-            <Text className="text-layl">{prayerNameForCity(key, city, preferences.locale)}</Text>
-            <Switch
-              onValueChange={(value) => setPrayerEnabled(key, value)}
-              thumbColor="#ffffff"
-              trackColor={{ false: "#b9c5dc", true: "#0b1736" }}
-              value={preferences.enabledPrayers[key]}
-            />
-          </View>
-        ))}
+        {preferences.notificationsEnabled ? (
+          <>
+            <DirectionalStack>
+              <Text className="text-13 text-ink font-bold">{t("alertMeFor")}</Text>
+            </DirectionalStack>
+            {prayerKeysForCity(city).map((key) => (
+              <View className="flex-row items-center justify-between py-1" key={key}>
+                <Text className="text-layl">
+                  {prayerNameForCity(key, city, preferences.locale)}
+                </Text>
+                <Switch
+                  onValueChange={(value) => setPrayerEnabled(key, value)}
+                  thumbColor="#ffffff"
+                  trackColor={{ false: "#b9c5dc", true: "#0b1736" }}
+                  value={preferences.enabledPrayers[key]}
+                />
+              </View>
+            ))}
+          </>
+        ) : null}
       </Card>
 
       <Card className="gap-4">
-        <DirectionalStack gap={4}>
+        <DirectionalStack>
           <Text className="text-17 text-layl font-bold">{t("iqamahTitle")}</Text>
-          <Text className="text-13 text-ink">{t("iqamahDescription")}</Text>
         </DirectionalStack>
         {prayerKeysForCity(city).map((key) => {
           const setting = preferences.iqamahByCity[city.id]?.[key];

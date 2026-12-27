@@ -44,7 +44,6 @@ export function VoluntaryWorship({
             {duha ? (
               <DetailRow
                 label={t("duha")}
-                note={t("duhaNote")}
                 value={
                   <>
                     {time(duha.start)} – {time(duha.end)}
@@ -54,16 +53,8 @@ export function VoluntaryWorship({
             ) : null}
             {night ? (
               <>
-                <DetailRow
-                  label={t("nightMiddle")}
-                  note={t("nightMiddleNote")}
-                  value={time(night.middle)}
-                />
-                <DetailRow
-                  label={t("lastThird")}
-                  note={t("lastThirdNote")}
-                  value={time(night.lastThird)}
-                />
+                <DetailRow label={t("nightMiddle")} value={time(night.middle)} />
+                <DetailRow label={t("lastThird")} value={time(night.lastThird)} />
               </>
             ) : null}
           </dl>
@@ -81,7 +72,7 @@ export function VoluntaryWorship({
               <DetailRow
                 key={kind}
                 label={t(`fast.${kind}`)}
-                note={t(`fastNote.${kind}`)}
+                note={kind === "arafah" || kind === "shawwal" ? t(`fastNote.${kind}`) : undefined}
                 value={
                   <>
                     <span className="block">{date(from)}</span>

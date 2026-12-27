@@ -7,18 +7,19 @@ import { SiteHeader } from "../../components/SiteHeader";
 import { AyahPanel } from "./sections/AyahPanel";
 import { DayStatePanel } from "./sections/DayStatePanel";
 import { IqamahSettingsPanel } from "./sections/IqamahSettingsPanel";
+import { MethodPanel } from "./sections/MethodPanel";
 import { NextPrayerCard } from "./sections/NextPrayerCard";
 import { Occasions } from "./sections/Occasions";
 import { RamadanPanel } from "./sections/RamadanPanel";
 import { ScheduleCard } from "./sections/ScheduleCard";
 import { TodayIntro } from "./sections/TodayIntro";
-import { VerificationPanel } from "./sections/VerificationPanel";
 import { VoluntaryWorship } from "./sections/VoluntaryWorship";
 import { WebAlertsPanel } from "./sections/WebAlertsPanel";
 
 export function TodayPage() {
   const { t } = useTranslation("today");
-  const { city, now, day, next, nextDay, fasting, night, status, retry } = usePrayerDays();
+  const { city, now, day, next, nextDay, fasting, night, status, refreshFailed, retry } =
+    usePrayerDays();
 
   useDocumentLocale({ title: t("documentTitle") });
 
@@ -52,7 +53,7 @@ export function TodayPage() {
         <QiblaCompass city={city} />
         <AyahPanel />
 
-        {day ? <VerificationPanel day={day} city={city} status={status} /> : null}
+        {day ? <MethodPanel city={city} refreshFailed={refreshFailed} /> : null}
       </main>
 
       <SiteFooter />

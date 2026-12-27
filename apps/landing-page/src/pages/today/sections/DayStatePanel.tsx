@@ -18,7 +18,7 @@ export function DayStatePanel({ status, onRetry }: { status: LoadStatus; onRetry
           className="mx-auto mb-4 mt-0 grid size-[52px] animate-spin place-items-center rounded-full border border-sama/[0.55] border-t-transparent font-extrabold text-fajr-deep"
           aria-hidden="true"
         />
-        <p className="text-ink">{t("refreshing")}</p>
+        <p className="text-ink">{t("loading")}</p>
       </Card>
     );
   }

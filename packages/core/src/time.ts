@@ -367,7 +367,7 @@ export function fastingStatusFor(day: PrayerDay, now = new Date()): FastingStatu
 }
 
 const SUNRISE_NAMES: Record<SupportedLocale, string> = { ar: "الشروق", en: "Sunrise" };
-const SUNSET_NAMES: Record<SupportedLocale, string> = { ar: "الغروب", en: "Al-Ghurub" };
+const SUNSET_NAMES: Record<SupportedLocale, string> = { ar: "الغروب", en: "Sunset" };
 
 export function sunriseName(locale: SupportedLocale): string {
   return SUNRISE_NAMES[locale];
@@ -461,13 +461,4 @@ export function formatHijriDate(hijri: HijriDate, locale: SupportedLocale): stri
   return locale === "ar"
     ? `${arabicNumerals(hijri.day)} ${hijri.monthAr} ${arabicNumerals(hijri.year)} هـ`
     : `${hijri.day} ${hijri.monthEn} ${hijri.year} AH`;
-}
-
-export function formatUpdatedAt(value: string, timeZone: string, locale: SupportedLocale): string {
-  return new Intl.DateTimeFormat(locale === "ar" ? "ar-SA" : "en-US", {
-    hour: "numeric",
-    minute: "2-digit",
-    hour12: true,
-    timeZone,
-  }).format(new Date(value));
 }

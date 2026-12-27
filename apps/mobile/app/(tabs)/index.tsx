@@ -177,10 +177,7 @@ export default function TodayScreen() {
 
           <Card className="gap-4">
             <View className="flex-row items-end justify-between gap-4">
-              <View className="gap-1">
-                <Text className="text-13 text-ink">{cityName(city, preferences.locale)}</Text>
-                <Text className="text-22 text-layl font-bold">{t("schedule")}</Text>
-              </View>
+              <Text className="text-22 text-layl font-bold">{t("schedule")}</Text>
               <Text className="text-11 text-ink">
                 {formatHijriDate(day.hijri, preferences.locale)}
               </Text>
@@ -218,11 +215,7 @@ export default function TodayScreen() {
                             ? sunriseName(preferences.locale)
                             : sunsetName(preferences.locale)}
                       </Text>
-                      {entry.kind !== "prayer" ? (
-                        <Text className="text-11 text-ink">
-                          {t(entry.kind === "sunrise" ? "sunriseNote" : "sunsetNote")}
-                        </Text>
-                      ) : iqamah ? (
+                      {entry.kind === "prayer" && iqamah ? (
                         <Text className={`text-13 ${isNext ? "text-raml" : "text-ink"}`}>
                           {t("iqamahShort")} ·{" "}
                           {formatPrayerTime(iqamahTimeFor(entry.time, iqamah), preferences.locale)}
@@ -246,10 +239,6 @@ export default function TodayScreen() {
             yesterday={yesterday}
           />
           <Occasions day={day} locale={preferences.locale} now={now} upcomingDays={upcomingDays} />
-
-          {today.isFetching && !today.isPending ? (
-            <Text className="text-11 text-ink">{t("cached")}</Text>
-          ) : null}
 
           <Card className="gap-4">
             <DirectionalStack gap={4}>

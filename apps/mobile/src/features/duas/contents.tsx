@@ -62,14 +62,9 @@ export function DuaContents() {
         ListFooterComponent={<DuaSource />}
         ListHeaderComponent={
           <View className="mx-5 gap-8">
-            <View className="gap-1">
-              <Text accessibilityRole="header" align="auto" className="text-29 text-layl font-bold">
-                {t("duasTitle")}
-              </Text>
-              <Text align="auto" className="text-17 text-ink">
-                {t("duasSubtitle")}
-              </Text>
-            </View>
+            <Text accessibilityRole="header" align="auto" className="text-29 text-layl font-bold">
+              {t("duasTitle")}
+            </Text>
 
             <View className="gap-3">
               <Text accessibilityRole="header" align="auto" className="text-19 text-layl font-bold">

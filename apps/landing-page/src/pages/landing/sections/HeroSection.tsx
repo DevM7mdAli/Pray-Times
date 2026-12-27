@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import { Shell } from "../../../components/Shell";
-import { ArrowIcon, CheckIcon } from "../../../components/icons";
+import { ArrowIcon } from "../../../components/icons";
 import { usePrayerDays } from "../../../hooks/usePrayerDays";
 import { TODAY_ROUTE } from "../../../routes";
 import { BUTTON_PRIMARY, HEADING, LINK } from "../../../styles/tokens";
@@ -24,9 +24,6 @@ export function HeroSection() {
             {t("featuresTitle")}
           </a>
         </div>
-        <p className="mb-0 mt-5 inline-flex items-center gap-2 text-13 text-ink">
-          <CheckIcon className="size-4 stroke-ink stroke-[2.2]" /> {t("heroNote")}
-        </p>
       </div>
 
       <MobileProductVisual

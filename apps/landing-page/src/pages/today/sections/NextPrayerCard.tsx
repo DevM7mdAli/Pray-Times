@@ -53,7 +53,7 @@ export function NextPrayerCard({
             {t("common:nextPrayerTomorrow")}
           </p>
           <strong className="max-w-[25rem] font-display text-display-md font-semibold leading-[1.35] text-raml">
-            {t("refreshing")}
+            {t("loading")}
           </strong>
         </div>
       )}

@@ -35,6 +35,15 @@ export async function loadPushApiUrl(): Promise<string | undefined> {
   }
 }
 
+/** Safari on iPhone and iPad has web push only for pages added to the Home Screen. */
+export function isIosBrowserTab(): boolean {
+  // iPadOS reports itself as a Mac, but no Mac has a touch screen.
+  const isIos =
+    /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+    (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  return isIos && !window.matchMedia("(display-mode: standalone)").matches;
+}
+
 export function supportsWebPush(): boolean {
   return "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
 }

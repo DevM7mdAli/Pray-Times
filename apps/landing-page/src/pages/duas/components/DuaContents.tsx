@@ -19,7 +19,6 @@ export function DuaContents({ groups }: { groups: readonly DuaGroup[] }) {
   return (
     <>
       <h1 className="m-0 font-display text-29 font-bold leading-snug">{t("title")}</h1>
-      <p className="mb-0 mt-1 text-17 text-ink">{t("subtitle")}</p>
 
       <h2 className="mb-3 mt-10 font-display text-19 font-bold">{t("todayTitle")}</h2>
       <ul className="m-0 grid list-none grid-cols-4 gap-3 p-0 max-tablet:grid-cols-2">
