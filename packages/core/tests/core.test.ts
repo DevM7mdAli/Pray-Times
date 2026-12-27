@@ -256,6 +256,26 @@ test("next prayer advances immediately after a prayer timestamp", () => {
   assert.equal(afterIsha.minutesUntil, 414);
 });
 
+test("after the last prayer the next one takes tomorrow's own time", () => {
+  const day = parsePrayerDayResponse(prayerPayload(), riyadh, "31-07-2026");
+  const tomorrow = {
+    ...day,
+    requestedDate: "01-08-2026",
+    timings: { ...day.timings, Fajr: "03:55" },
+  };
+  const night = new Date("2026-07-31T18:00:00.000Z");
+  const next = nextPrayerFor(day, night, tomorrow);
+  assert.equal(next.key, "Fajr");
+  assert.equal(next.time, "03:55");
+  assert.equal(next.isTomorrow, true);
+  assert.equal(next.minutesUntil, 415);
+  // Earlier in the day tomorrow changes nothing.
+  assert.equal(
+    nextPrayerFor(day, new Date("2026-07-31T08:00:00.000Z"), tomorrow).isTomorrow,
+    false
+  );
+});
+
 test("combined windows follow the method, and no city is singled out", () => {
   // Every bundled city is an ordinary entry on its country's authority.
   for (const city of CITIES) {

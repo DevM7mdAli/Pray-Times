@@ -51,11 +51,11 @@ export function usePrayerDays(): PrayerDays {
     prayerDayQuery(city, beforeFajr ? addDaysToLocalDate(localDate, -1) : "")
   );
   const todayNext = day ? nextPrayerFor(day, now) : undefined;
-  const next = todayNext?.isTomorrow
-    ? tomorrow.data
-      ? nextPrayerFor(tomorrow.data, now)
-      : undefined
-    : todayNext;
+  // Tomorrow's prayer is shown only at its own time, never at an estimate.
+  const next =
+    day && todayNext?.isTomorrow
+      ? tomorrow.data && nextPrayerFor(day, now, tomorrow.data)
+      : todayNext;
 
   return {
     city,

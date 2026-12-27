@@ -1,19 +1,15 @@
 import { Link } from "react-router";
-import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { localDateFor } from "@pray-times/core";
 import { Shell } from "../../../components/Shell";
 import { ArrowIcon, CheckIcon } from "../../../components/icons";
-import { prayerDayQuery } from "../../../queries/prayerDay";
+import { usePrayerDays } from "../../../hooks/usePrayerDays";
 import { TODAY_ROUTE } from "../../../routes";
-import { useSelectedCity } from "../../../stores/preferences";
 import { BUTTON_PRIMARY, HEADING, LINK } from "../../../styles/tokens";
 import { MobileProductVisual } from "../components/MobileProductVisual";
 
 export function HeroSection() {
   const { t } = useTranslation("landing");
-  const city = useSelectedCity();
-  const prayerDay = useQuery(prayerDayQuery(city, localDateFor(city.timeZone)));
+  const { day, next, status } = usePrayerDays();
 
   return (
     <Shell className="grid grid-cols-[1fr_1fr] items-center gap-12 py-14 max-tablet:grid-cols-1 max-tablet:py-10">
@@ -34,9 +30,9 @@ export function HeroSection() {
       </div>
 
       <MobileProductVisual
-        day={prayerDay.data}
-        failed={prayerDay.isError}
-        loading={prayerDay.isPending}
+        day={day}
+        failed={status === "error" || status === "zone-mismatch"}
+        next={next}
       />
     </Shell>
   );

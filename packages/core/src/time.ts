@@ -279,7 +279,11 @@ export function buildPrayerSchedule(
     .sort((left, right) => left.scheduledTime - right.scheduledTime);
 }
 
-export function nextPrayerFor(day: PrayerDay, now = new Date()): NextPrayer {
+/**
+ * The next prayer, which after the last one belongs to tomorrow. Without
+ * tomorrow's own times that is an estimate from today's, a minute or two out.
+ */
+export function nextPrayerFor(day: PrayerDay, now = new Date(), tomorrow?: PrayerDay): NextPrayer {
   const prayerKeys = prayerKeysForCity(day.city);
   for (const key of prayerKeys) {
     const time = day.timings[key];
@@ -293,6 +297,7 @@ export function nextPrayerFor(day: PrayerDay, now = new Date()): NextPrayer {
       };
     }
   }
+  if (tomorrow) return { ...nextPrayerFor(tomorrow, now), isTomorrow: true };
   const firstKey = prayerKeys[0] ?? "Fajr";
   const firstTime = day.timings[firstKey];
   const nextDate = addDaysToLocalDate(day.requestedDate, 1);

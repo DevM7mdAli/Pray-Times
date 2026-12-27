@@ -1,16 +1,12 @@
-import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { localDateFor } from "@pray-times/core";
 import { Shell } from "../../../components/Shell";
-import { prayerDayQuery } from "../../../queries/prayerDay";
-import { useSelectedCity } from "../../../stores/preferences";
+import { usePrayerDays } from "../../../hooks/usePrayerDays";
 import { HEADING } from "../../../styles/tokens";
 import { LiveWidget } from "../components/LiveWidget";
 
 export function WidgetSection() {
   const { t } = useTranslation("landing");
-  const city = useSelectedCity();
-  const prayerDay = useQuery(prayerDayQuery(city, localDateFor(city.timeZone)));
+  const { day, next } = usePrayerDays();
 
   return (
     <section className="bg-layl py-20 text-nur max-mobile:py-14">
@@ -20,8 +16,8 @@ export function WidgetSection() {
           <p className="mb-0 mt-5 max-w-md text-17 text-muted">{t("widgetBody")}</p>
         </div>
         <div className="flex flex-wrap gap-4">
-          <LiveWidget className="flex-none" day={prayerDay.data} size="small" />
-          <LiveWidget className="min-w-72 flex-1" day={prayerDay.data} size="medium" />
+          <LiveWidget className="flex-none" day={day} next={next} size="small" />
+          <LiveWidget className="min-w-72 flex-1" day={day} next={next} size="medium" />
         </div>
       </Shell>
     </section>

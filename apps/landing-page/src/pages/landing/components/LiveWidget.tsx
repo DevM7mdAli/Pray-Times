@@ -3,25 +3,27 @@ import {
   cityName,
   formatPrayerTime,
   formatRemainingTime,
-  nextPrayerFor,
   prayerKeysForCity,
   prayerNameForCity,
+  type NextPrayer,
   type PrayerDay,
 } from "@pray-times/core";
 import { useLocale } from "../../../i18n/useLocale";
 
 export function LiveWidget({
   day,
+  next,
   size,
   className = "",
 }: {
   day?: PrayerDay;
+  next?: NextPrayer;
   size: "small" | "medium";
   className?: string;
 }) {
   const { t } = useTranslation(["landing", "common"]);
   const locale = useLocale();
-  const next = day ? nextPrayerFor(day) : undefined;
+  const nextToday = next?.isTomorrow ? undefined : next?.key;
   const rows = day ? prayerKeysForCity(day.city) : [];
 
   if (size === "small") {
@@ -76,10 +78,10 @@ export function LiveWidget({
         <div className="mt-2 grid gap-1.5">
           {rows.map((key) => (
             <div className="flex items-center justify-between gap-4 text-11" key={key}>
-              <span className={key === next?.key ? "font-bold text-nur" : "text-nur/80"}>
+              <span className={key === nextToday ? "font-bold text-nur" : "text-nur/80"}>
                 {day ? prayerNameForCity(key, day.city, locale) : "—"}
               </span>
-              <time className={key === next?.key ? "font-bold text-raml" : "text-muted"}>
+              <time className={key === nextToday ? "font-bold text-raml" : "text-muted"}>
                 {day ? formatPrayerTime(day.timings[key], locale) : ""}
               </time>
             </div>

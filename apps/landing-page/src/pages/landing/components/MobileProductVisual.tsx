@@ -8,9 +8,9 @@ import {
   formatHijriDate,
   formatPrayerTime,
   formatRemainingTime,
-  nextPrayerFor,
   prayerKeysForCity,
   prayerNameForCity,
+  type NextPrayer,
   type PrayerDay,
 } from "@pray-times/core";
 import { useLocale } from "../../../i18n/useLocale";
@@ -56,11 +56,11 @@ const TAB_ICONS: Record<(typeof TABS)[number], ReactNode> = {
 /** The phone app's Today screen, with real times for the reader's own city. */
 export function MobileProductVisual({
   day,
-  loading,
+  next,
   failed,
 }: {
   day?: PrayerDay;
-  loading: boolean;
+  next?: NextPrayer;
   failed: boolean;
 }) {
   const { t } = useTranslation(["landing", "common", "adhkar", "duas"]);
@@ -68,7 +68,6 @@ export function MobileProductVisual({
   const city = useSelectedCity();
   const savedCities = usePreferences((state) => state.savedCities);
   const selectCity = usePreferences((state) => state.selectCity);
-  const next = day ? nextPrayerFor(day) : undefined;
 
   const tabLabels = {
     today: t("tabs.today"),
@@ -80,7 +79,7 @@ export function MobileProductVisual({
 
   return (
     <div className="flex items-end justify-end gap-5 max-tablet:justify-center">
-      <LiveWidget className="mb-12 shrink max-[1160px]:hidden" day={day} size="small" />
+      <LiveWidget className="mb-12 shrink max-[1160px]:hidden" day={day} next={next} size="small" />
 
       <section
         className="relative w-[356px] shrink-0 overflow-hidden rounded-[48px] border-[7px] border-layl-deep bg-nur text-layl shadow-[0_30px_60px_-30px_rgba(11,23,54,0.6)] max-mobile:w-full max-mobile:max-w-[356px] max-mobile:shrink"
@@ -132,7 +131,7 @@ export function MobileProductVisual({
               </>
             ) : (
               <p className="m-0 text-13 text-muted" role="status">
-                {loading ? t("loadingDay") : failed ? t("unavailableTimes") : null}
+                {failed ? t("unavailableTimes") : t("loadingDay")}
               </p>
             )}
           </div>
@@ -148,7 +147,7 @@ export function MobileProductVisual({
               <div
                 className={clsx(
                   "flex items-center justify-between py-2 text-13",
-                  key === next?.key
+                  key === next?.key && !next.isTomorrow
                     ? "-mx-2 rounded-10 bg-layl px-2 font-bold text-raml"
                     : "border-t border-line"
                 )}
