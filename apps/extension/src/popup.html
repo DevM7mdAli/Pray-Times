@@ -6,83 +6,19 @@
     <link rel="stylesheet" href="styles.css" />
     <title>أوقات الصلاة</title>
   </head>
-  <body class="m-0 min-w-[360px] bg-layl font-body text-sm leading-normal text-nur">
-    <main
-      class="min-h-[552px] w-[min(100%,400px)] overflow-hidden bg-layl bg-[image:radial-gradient(circle_at_50%_-10%,rgba(77,168,218,0.22),transparent_35%),linear-gradient(160deg,theme(colors.layl.raised)_0%,theme(colors.layl.DEFAULT)_58%)] p-5 antialiased"
-      aria-labelledby="app-title"
-    >
-      <header class="flex items-center justify-between gap-3">
-        <div class="flex items-center gap-2.5">
-          <img
-            class="size-10 rounded-xl shadow-[0_8px_20px_rgba(0,0,0,0.25)]"
-            src="icons/icon-48.png"
-            width="40"
-            height="40"
-            alt=""
-          />
-          <div>
-            <p
-              class="mb-px mt-0 text-11 font-bold tracking-[0.08em] text-raml"
-              data-i18n="brandKicker"
-            >
-              مسار اليوم
-            </p>
-            <h1
-              class="mb-0 font-display text-lg leading-[1.2]"
-              id="app-title"
-              data-i18n="extensionName"
-            >
-              أوقات الصلاة
-            </h1>
-          </div>
-        </div>
-        <div class="flex items-center gap-2">
-          <button
-            class="inline-grid size-10 size-11 flex-none cursor-pointer place-items-center rounded-13 rounded-xl border border-nur/[0.16] bg-nur/[0.06] font-display text-xs font-bold transition-[background,transform] duration-200 hover:-translate-y-px hover:bg-nur/[0.12]"
-            id="language-button"
-            type="button"
-            aria-label="التبديل إلى الإنجليزية"
-          >
-            EN
-          </button>
-          <button
-            class="inline-grid size-11 flex-none cursor-pointer place-items-center rounded-13 border border-nur/[0.16] bg-nur/[0.06] transition-[background,transform] duration-200 hover:-translate-y-px hover:bg-nur/[0.12]"
-            id="settings-button"
-            type="button"
-            data-i18n-aria-label="settingsLabel"
-            aria-label="إعدادات المدينة وطريقة الحساب"
-          >
-            <svg
-              class="size-[19px] fill-none stroke-current stroke-[1.7]"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path
-                d="M12 8.2A3.8 3.8 0 1 0 12 15.8 3.8 3.8 0 0 0 12 8.2Zm8.3 4.55-1.77.73a6.9 6.9 0 0 1-.53 1.27l.71 1.78-1.82 1.82-1.78-.71a6.9 6.9 0 0 1-1.27.53l-.73 1.77h-2.58l-.73-1.77a6.9 6.9 0 0 1-1.27-.53l-1.78.71-1.82-1.82.71-1.78a6.9 6.9 0 0 1-.53-1.27l-1.77-.73v-2.58l1.77-.73c.13-.44.3-.87.53-1.27l-.71-1.78 1.82-1.82 1.78.71c.4-.23.83-.4 1.27-.53l.73-1.77h2.58l.73 1.77c.44.13.87.3 1.27.53l1.78-.71 1.82 1.82-.71 1.78c.23.4.4.83.53 1.27l1.77.73v2.58Z"
-              />
-            </svg>
-          </button>
-        </div>
-      </header>
-
-      <section
-        class="mt-5 flex flex-wrap items-center gap-2 rounded-15 border border-nur/[0.12] bg-layl-soft/[0.68] pb-[9px] pl-[7px] pr-[10px] pt-[9px]"
-        data-i18n-aria-label="cityArea"
-        aria-label="اختيار المدينة"
-      >
-        <label class="whitespace-nowrap text-xs text-muted" for="city-select" data-i18n="city"
-          >المدينة</label
+  <body class="m-0 min-w-[360px] bg-nur font-body text-sm leading-normal text-layl">
+    <main class="w-[min(100%,400px)] p-4 antialiased" aria-labelledby="app-title">
+      <header class="flex items-center gap-2">
+        <img class="size-9 rounded-10" src="icons/icon-48.png" width="36" height="36" alt="" />
+        <h1
+          class="m-0 me-auto font-display text-base font-bold"
+          id="app-title"
+          data-i18n="extensionName"
         >
-        <select
-          class="min-w-0 flex-1 cursor-pointer border-0 bg-transparent font-bold text-nur"
-          id="city-select"
-          aria-describedby="city-help"
-        ></select>
-        <span class="sr-only" id="city-help" data-i18n="cityHelp"
-          >اختيار المدينة يحفظ على هذا الجهاز فقط.</span
-        >
+          أوقات الصلاة
+        </h1>
         <button
-          class="inline-grid size-11 size-9 flex-none cursor-pointer place-items-center rounded-10 rounded-13 border border-0 border-nur/[0.16] bg-nur/[0.06] transition-[background,transform] duration-200 hover:-translate-y-px hover:bg-nur/[0.12] [&[aria-busy='true']_svg]:animate-spin"
+          class="inline-grid size-10 flex-none cursor-pointer place-items-center rounded-11 border border-line-strong bg-white text-layl transition-colors duration-200 hover:border-layl hover:bg-layl hover:text-nur [&[aria-busy='true']_svg]:animate-spin"
           id="refresh-button"
           type="button"
           data-i18n-aria-label="refreshTimes"
@@ -98,44 +34,104 @@
             />
           </svg>
         </button>
-        <div class="relative grid basis-full gap-1.25">
-          <label class="sr-only" for="city-search" data-i18n="searchCity"
-            >ابحث عن مدينة في أي مكان</label
+        <button
+          class="inline-grid size-10 flex-none cursor-pointer place-items-center rounded-11 border border-line-strong bg-white font-display text-xs font-bold text-layl transition-colors duration-200 hover:border-layl hover:bg-layl hover:text-nur"
+          id="language-button"
+          type="button"
+          aria-label="التبديل إلى الإنجليزية"
+        >
+          EN
+        </button>
+        <button
+          class="inline-grid size-10 flex-none cursor-pointer place-items-center rounded-11 border border-line-strong bg-white text-layl transition-colors duration-200 hover:border-layl hover:bg-layl hover:text-nur"
+          id="settings-button"
+          type="button"
+          data-i18n-aria-label="settingsLabel"
+          aria-label="إعدادات المدينة وطريقة الحساب"
+        >
+          <svg
+            class="size-[19px] fill-none stroke-current stroke-[1.7]"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
           >
-          <input
-            class="min-h-9 w-full rounded-11 border border-nur/[0.16] bg-layl/[0.55] px-3 text-xs text-nur focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-raml"
-            id="city-search"
-            type="search"
-            autocomplete="off"
-            data-i18n-placeholder="searchPlaceholder"
-            placeholder="ابحث عن مدينة…"
-          />
-          <p
-            class="m-0 text-11 text-muted empty:hidden"
-            id="city-search-status"
-            role="status"
-            aria-live="polite"
-          ></p>
-          <ul
-            class="absolute inset-x-0 top-full z-[6] mt-1 max-h-[190px] list-none overflow-y-auto rounded-xl border border-sama/[0.34] bg-layl-soft p-1 shadow-[0_18px_42px_rgba(0,0,0,0.45)]"
-            id="city-search-results"
-            hidden
-          ></ul>
-          <button
-            class="cursor-pointer justify-self-start rounded-10 border border-nur/[0.18] bg-transparent px-[11px] py-1.5 text-11 font-bold text-muted disabled:cursor-progress disabled:opacity-60 [&:hover:not(:disabled)]:bg-nur/[0.08] [&:hover:not(:disabled)]:text-nur"
-            id="detect-button"
-            type="button"
-            data-i18n="detectLocation"
-          >
-            استخدم موقعي الحالي
-          </button>
-        </div>
+            <path
+              d="M12 8.2A3.8 3.8 0 1 0 12 15.8 3.8 3.8 0 0 0 12 8.2Zm8.3 4.55-1.77.73a6.9 6.9 0 0 1-.53 1.27l.71 1.78-1.82 1.82-1.78-.71a6.9 6.9 0 0 1-1.27.53l-.73 1.77h-2.58l-.73-1.77a6.9 6.9 0 0 1-1.27-.53l-1.78.71-1.82-1.82.71-1.78a6.9 6.9 0 0 1-.53-1.27l-1.77-.73v-2.58l1.77-.73c.13-.44.3-.87.53-1.27l-.71-1.78 1.82-1.82 1.78.71c.4-.23.83-.4 1.27-.53l.73-1.77h2.58l.73 1.77c.44.13.87.3 1.27.53l1.78-.71 1.82 1.82-.71 1.78c.23.4.4.83.53 1.27l1.77.73v2.58Z"
+            />
+          </svg>
+        </button>
+      </header>
+
+      <section class="mt-4" data-i18n-aria-label="cityArea" aria-label="اختيار المدينة">
+        <label class="sr-only" for="city-select" data-i18n="city">المدينة</label>
+        <select
+          class="min-h-11 w-full cursor-pointer rounded-13 border border-line-strong bg-white px-3 font-bold text-layl"
+          id="city-select"
+          aria-describedby="city-help"
+        ></select>
+        <span class="sr-only" id="city-help" data-i18n="cityHelp"
+          >اختيار المدينة يحفظ على هذا الجهاز فقط.</span
+        >
+        <details id="other-place">
+          <summary class="w-fit cursor-pointer py-2 text-xs font-bold" data-i18n="otherPlace">
+            مدينة أخرى، أو موقعي الحالي
+          </summary>
+          <div class="relative grid gap-2">
+            <label class="sr-only" for="city-search" data-i18n="searchCity"
+              >ابحث عن مدينة في أي مكان</label
+            >
+            <input
+              class="min-h-10 w-full rounded-11 border border-line-strong bg-white px-3 text-13 text-layl"
+              id="city-search"
+              type="search"
+              autocomplete="off"
+              data-i18n-placeholder="searchPlaceholder"
+              placeholder="ابحث عن مدينة…"
+            />
+            <p
+              class="m-0 text-xs text-ink empty:hidden"
+              id="city-search-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <ul
+              class="absolute inset-x-0 top-10 z-[6] m-0 mt-1 max-h-[190px] list-none overflow-y-auto rounded-xl border border-line bg-white p-1 shadow-lg"
+              id="city-search-results"
+              hidden
+            ></ul>
+            <button
+              class="min-h-10 cursor-pointer justify-self-start rounded-11 border border-line-strong bg-white px-3 text-xs font-bold text-layl hover:bg-surface-panel disabled:cursor-progress disabled:opacity-60"
+              id="detect-button"
+              type="button"
+              data-i18n="detectLocation"
+            >
+              استخدم موقعي الحالي
+            </button>
+            <p class="mb-2 mt-0 text-xs text-ink" data-i18n="detectNote">
+              يُقرَّب الموقع إلى نحو كيلومتر.
+            </p>
+          </div>
+        </details>
       </section>
 
-      <div class="mx-0.5 mt-[15px] flex items-baseline justify-between gap-3 text-xs">
-        <p class="m-0 text-muted" id="date-line" aria-live="polite">اختر مدينة لعرض مواقيت اليوم</p>
+      <p
+        class="m-0 min-h-0 text-xs text-ink empty:hidden data-[state=error]:mb-2 data-[state=error]:text-fajr-deep"
+        id="status-line"
+        role="status"
+        aria-live="polite"
+      ></p>
+
+      <section
+        class="min-h-52"
+        id="prayer-panel"
+        aria-live="polite"
+        data-i18n-aria-label="extensionName"
+        aria-label="مواقيت الصلاة"
+      ></section>
+
+      <div class="mt-3 flex items-baseline justify-between gap-3 text-xs">
+        <p class="m-0 text-ink" id="date-line" aria-live="polite">اختر مدينة لعرض مواقيت اليوم</p>
         <a
-          class="-my-1 flex-none py-1 text-raml underline decoration-raml/40 underline-offset-4 hover:decoration-raml"
+          class="flex-none py-1 font-bold underline decoration-fajr decoration-2 underline-offset-4"
           id="ramadan-timetable-link"
           target="_blank"
           rel="noreferrer"
@@ -144,65 +140,35 @@
           >إمساكية رمضان</a
         >
       </div>
-      <p
-        class="mx-0.5 mb-0 mt-0.75 min-h-5 text-xs text-raml data-[state=error]:text-fajr-pale"
-        id="status-line"
-        role="status"
-        aria-live="polite"
-      ></p>
+      <p class="m-0 mt-1 text-xs text-ink" id="source-line">اختر مدينة لعرض طريقة الحساب</p>
 
-      <section
-        id="prayer-panel"
-        class="min-h-52"
-        aria-live="polite"
-        data-i18n-aria-label="extensionName"
-        aria-label="مواقيت الصلاة"
-      ></section>
-
-      <section
-        class="mt-[15px] border-t border-nur/[0.12] pt-[15px]"
-        aria-labelledby="ayah-heading"
-      >
-        <div class="flex items-center gap-2 text-raml">
-          <span
-            class="h-px w-[22px] bg-[image:linear-gradient(90deg,transparent,theme(colors.raml.DEFAULT))]"
-            aria-hidden="true"
-          ></span>
-          <h2 class="m-0 text-xs" id="ayah-heading" data-i18n="verseTitle">آية مختارة</h2>
-        </div>
-        <div class="min-h-[58px] px-px pb-0 pt-2.5" id="ayah-content" aria-live="polite"></div>
+      <section class="mt-4 border-t border-line pt-4" aria-labelledby="ayah-heading">
+        <h2 class="sr-only" id="ayah-heading" data-i18n="verseTitle">آية</h2>
+        <div class="min-h-[58px]" id="ayah-content" aria-live="polite"></div>
       </section>
 
-      <footer class="mt-[13px] border-t border-nur/10 pt-3 text-10 text-muted">
-        <p class="m-0" id="source-line">اختر مدينة لعرض طريقة الحساب</p>
-        <p
-          class="mb-0 mt-3 border-t border-nur/10 pt-3 text-center leading-5 text-nur/75"
-          data-i18n="dedication"
-        >
+      <footer class="mt-4 border-t border-line pt-3 text-11 leading-5 text-ink">
+        <p class="m-0" data-i18n="dedication">
           تم صناعة هذا العمل بواسطة محمد العجمي و يهدى ثواب هذا العمل الى روح والدي علي احمد العجمي
         </p>
       </footer>
     </main>
 
     <dialog
-      class="max-h-[min(720px,calc(100vh-28px))] w-[min(calc(100%-28px),372px)] overflow-y-auto rounded-21 border border-nur/[0.18] bg-layl-soft p-[19px] text-nur shadow-[0_24px_90px_rgba(0,0,0,0.5)] backdrop:bg-[rgba(2,8,24,0.72)] backdrop:backdrop-blur-[3px]"
+      class="max-h-[min(720px,calc(100vh-28px))] w-[min(calc(100%-28px),372px)] overflow-y-auto rounded-20 border border-line bg-white p-4 text-layl shadow-xl backdrop:bg-layl/60"
       id="settings-dialog"
       aria-labelledby="settings-title"
     >
-      <div class="flex items-center justify-between gap-3">
-        <div>
-          <p
-            class="mb-px mt-0 text-11 font-bold tracking-[0.08em] text-raml"
-            data-i18n="settingsKicker"
-          >
-            دقة البيانات
-          </p>
-          <h2 class="m-0 font-display text-xl" id="settings-title" data-i18n="settingsTitle">
-            كيف نعرض الوقت؟
-          </h2>
-        </div>
+      <div class="mb-4 flex items-center justify-between gap-3">
+        <h2
+          class="m-0 font-display text-xl font-bold"
+          id="settings-title"
+          data-i18n="settingsTitle"
+        >
+          الإعدادات
+        </h2>
         <button
-          class="inline-grid size-11 flex-none cursor-pointer place-items-center rounded-13 border border-nur/[0.16] bg-nur/[0.06] transition-[background,transform] duration-200 hover:-translate-y-px hover:bg-nur/[0.12]"
+          class="inline-grid size-10 flex-none cursor-pointer place-items-center rounded-11 border border-line-strong bg-white text-xl text-layl transition-colors duration-200 hover:border-layl hover:bg-layl hover:text-nur"
           id="close-settings"
           type="button"
           data-i18n-aria-label="closeSettings"
@@ -211,60 +177,117 @@
           ×
         </button>
       </div>
-      <dl class="my-[19px]">
-        <div class="border-b border-nur/10 py-3">
-          <dt class="font-bold text-raml" data-i18n="locationLabel">الموقع</dt>
-          <dd class="mb-0 mt-0.75 text-xs text-muted" data-i18n="locationDetail">
-            إحداثيات ثابتة للمدينة التي تختارها
-          </dd>
-        </div>
-        <div class="border-b border-nur/10 py-3">
-          <dt class="font-bold text-raml">
-            <label for="method-select" data-i18n="methodLabel">طريقة الحساب</label>
-          </dt>
-          <dd class="mb-0 mt-0.75 text-xs text-muted">
-            <select
-              class="min-h-[34px] w-full rounded-10 border border-nur/[0.18] bg-layl-soft px-[9px] text-xs text-nur"
-              id="method-select"
-            >
-              <option>اختر مدينة أولًا لعرض طرق الحساب</option>
-            </select>
-            <span class="mt-1 block text-10 text-raml" id="method-hint"></span>
-          </dd>
-        </div>
-        <div class="border-b border-nur/10 py-3">
-          <dt class="font-bold text-raml" data-i18n="verificationLabel">التحقق</dt>
-          <dd class="mb-0 mt-0.75 text-xs text-muted" data-i18n="verificationDetail">
-            نرفض النتيجة إذا اختلف التاريخ أو الإحداثيات أو المنطقة الزمنية
-          </dd>
-        </div>
-      </dl>
-      <section
-        class="mb-[18px] rounded-2xl border border-sama/[0.28] bg-layl/[0.46] p-[15px]"
-        aria-labelledby="iqamah-title"
-      >
-        <h3 class="mb-1 mt-0 font-display text-sm" id="iqamah-title" data-i18n="iqamahTitle">
-          وقت الإقامة
-        </h3>
-        <p class="mb-3 mt-0 text-11 leading-normal text-muted" data-i18n="iqamahDescription">
-          اختر وقتًا ثابتًا أو عدد الدقائق بعد دخول وقت الصلاة. تحفظ الإعدادات لهذه المدينة فقط.
+
+      <section class="mb-4 rounded-15 border border-line p-3.5">
+        <label
+          class="mb-2 block font-display text-sm font-bold"
+          for="method-select"
+          data-i18n="methodLabel"
+          >طريقة الحساب</label
+        >
+        <select
+          class="min-h-10 w-full rounded-11 border border-line-strong bg-white px-3 text-xs text-layl"
+          id="method-select"
+        >
+          <option>اختر مدينة أولًا لعرض طرق الحساب</option>
+        </select>
+        <span class="mt-1 block text-xs text-ink empty:hidden" id="method-hint"></span>
+        <p class="mb-0 mt-2 text-xs text-ink" data-i18n="accuracyNote">
+          قد تختلف المواقيت المحسوبة دقائق عن إعلان المسجد أو الجهة المحلية.
         </p>
-        <div class="grid gap-2.5" id="iqamah-settings"></div>
       </section>
-      <p class="mb-4 mt-0 text-xs text-nur/90" data-i18n="accuracyNote">
-        قد تختلف المواقيت المحسوبة دقائق عن إعلان المسجد أو الجهة المحلية.
-      </p>
+
       <section
-        class="mb-[18px] mt-0 rounded-2xl border border-sama/[0.28] bg-layl/[0.46] p-[15px]"
-        aria-labelledby="badge-title"
+        class="mb-4 rounded-15 border border-line p-3.5"
+        aria-labelledby="notifications-title"
       >
-        <div class="flex items-start justify-between gap-3.5">
+        <div class="flex items-center justify-between gap-3.5">
+          <h3
+            class="m-0 font-display text-sm font-bold"
+            id="notifications-title"
+            data-i18n="notificationsTitle"
+          >
+            تنبيهات الصلاة
+          </h3>
+          <label class="relative inline-flex flex-none">
+            <span class="sr-only" data-i18n="notificationsToggle">تفعيل تنبيهات الصلاة</span>
+            <input
+              class="peer pointer-events-none absolute opacity-0"
+              id="notification-toggle"
+              type="checkbox"
+            />
+            <span
+              class="h-[25px] w-11 cursor-pointer rounded-full bg-line-strong transition-colors duration-200 after:absolute after:m-[3px] after:block after:size-[19px] after:rounded-full after:bg-white after:transition-transform after:duration-200 after:content-[''] peer-checked:bg-layl peer-checked:after:translate-x-[19px] peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-[3px] peer-focus-visible:outline-fajr rtl:peer-checked:after:-translate-x-[19px]"
+              aria-hidden="true"
+            ></span>
+          </label>
+        </div>
+        <p
+          class="mb-0 mt-2 text-xs text-ink data-[state=error]:text-fajr-deep"
+          id="notification-permission"
+          role="status"
+        ></p>
+        <fieldset
+          class="m-0 mt-3 border-0 p-0 disabled:opacity-50"
+          id="prayer-notification-options"
+        >
+          <legend class="sr-only" data-i18n="prayerNotifications">
+            الصلوات التي تريد تنبيهًا لها
+          </legend>
+          <div class="flex flex-wrap gap-2">
+            <label class="[&[hidden]]:hidden"
+              ><input class="peer sr-only" id="prayer-toggle-Fajr" type="checkbox" /><span
+                class="block cursor-pointer rounded-full border border-line-strong px-3 py-1.5 text-xs text-ink peer-checked:border-layl peer-checked:bg-layl peer-checked:text-nur peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-fajr"
+                data-prayer-label="Fajr"
+              ></span>
+            </label>
+            <label class="[&[hidden]]:hidden"
+              ><input class="peer sr-only" id="prayer-toggle-Dhuhr" type="checkbox" /><span
+                class="block cursor-pointer rounded-full border border-line-strong px-3 py-1.5 text-xs text-ink peer-checked:border-layl peer-checked:bg-layl peer-checked:text-nur peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-fajr"
+                data-prayer-label="Dhuhr"
+              ></span>
+            </label>
+            <label class="[&[hidden]]:hidden"
+              ><input class="peer sr-only" id="prayer-toggle-Asr" type="checkbox" /><span
+                class="block cursor-pointer rounded-full border border-line-strong px-3 py-1.5 text-xs text-ink peer-checked:border-layl peer-checked:bg-layl peer-checked:text-nur peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-fajr"
+                data-prayer-label="Asr"
+              ></span>
+            </label>
+            <label class="[&[hidden]]:hidden"
+              ><input class="peer sr-only" id="prayer-toggle-Maghrib" type="checkbox" /><span
+                class="block cursor-pointer rounded-full border border-line-strong px-3 py-1.5 text-xs text-ink peer-checked:border-layl peer-checked:bg-layl peer-checked:text-nur peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-fajr"
+                data-prayer-label="Maghrib"
+              ></span>
+            </label>
+            <label class="[&[hidden]]:hidden"
+              ><input class="peer sr-only" id="prayer-toggle-Isha" type="checkbox" /><span
+                class="block cursor-pointer rounded-full border border-line-strong px-3 py-1.5 text-xs text-ink peer-checked:border-layl peer-checked:bg-layl peer-checked:text-nur peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-fajr"
+                data-prayer-label="Isha"
+              ></span>
+            </label>
+          </div>
+        </fieldset>
+        <button
+          class="mt-3 min-h-10 w-full cursor-pointer rounded-11 border border-line-strong bg-white text-xs font-bold text-layl hover:bg-surface-panel disabled:cursor-not-allowed disabled:opacity-45"
+          id="test-notification"
+          type="button"
+          data-i18n="testNotification"
+        >
+          إرسال إشعار تجريبي
+        </button>
+        <p class="mb-0 mt-2 text-xs text-ink" data-i18n="notificationTimingNote">
+          لا يستطيع المتصفح إيقاظ الجهاز من السكون. يظهر التنبيه المتأخر خلال ١٠ دقائق فقط.
+        </p>
+      </section>
+
+      <section class="mb-4 rounded-15 border border-line p-3.5" aria-labelledby="badge-title">
+        <div class="flex items-center justify-between gap-3.5">
           <div>
-            <h3 class="mb-0.75 mt-0 font-display text-sm" id="badge-title" data-i18n="badgeTitle">
+            <h3 class="m-0 font-display text-sm font-bold" id="badge-title" data-i18n="badgeTitle">
               العد التنازلي على الأيقونة
             </h3>
-            <p class="m-0 text-11 text-muted" data-i18n="badgeDescription">
-              يظهر الوقت المتبقي للصلاة القادمة على أيقونة الإضافة دون فتح النافذة.
+            <p class="mb-0 mt-1 text-xs text-ink" data-i18n="badgeDescription">
+              الوقت المتبقي للصلاة القادمة على أيقونة الإضافة.
             </p>
           </div>
           <label class="relative inline-flex flex-none">
@@ -275,106 +298,34 @@
               type="checkbox"
             />
             <span
-              class="h-[25px] w-11 cursor-pointer rounded-full border border-nur/20 bg-nur/[0.12] transition-colors duration-200 after:absolute after:m-0.5 after:block after:size-[19px] after:rounded-full after:bg-nur after:transition-transform after:duration-200 after:content-[''] peer-checked:bg-sama peer-checked:after:translate-x-[19px] peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-[3px] peer-focus-visible:outline-raml rtl:peer-checked:after:-translate-x-[19px]"
+              class="h-[25px] w-11 cursor-pointer rounded-full bg-line-strong transition-colors duration-200 after:absolute after:m-[3px] after:block after:size-[19px] after:rounded-full after:bg-white after:transition-transform after:duration-200 after:content-[''] peer-checked:bg-layl peer-checked:after:translate-x-[19px] peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-[3px] peer-focus-visible:outline-fajr rtl:peer-checked:after:-translate-x-[19px]"
               aria-hidden="true"
             ></span>
           </label>
         </div>
       </section>
-      <section
-        class="mb-[18px] mt-0 rounded-2xl border border-sama/[0.28] bg-layl/[0.46] p-[15px]"
-        aria-labelledby="notifications-title"
-      >
-        <div class="flex items-start justify-between gap-3.5">
-          <div>
-            <h3
-              class="mb-0.75 mt-0 font-display text-sm"
-              id="notifications-title"
-              data-i18n="notificationsTitle"
-            >
-              تنبيهات الصلاة
-            </h3>
-            <p class="m-0 text-11 text-muted" data-i18n="notificationsDescription">
-              إشعار عند دخول وقت الصلاة أو نافذة الجمع، حتى عندما تكون النافذة مغلقة.
-            </p>
-          </div>
-          <label class="relative inline-flex flex-none">
-            <span class="sr-only" data-i18n="notificationsToggle">تفعيل تنبيهات الصلاة</span>
-            <input
-              class="peer pointer-events-none absolute opacity-0"
-              id="notification-toggle"
-              type="checkbox"
-            />
-            <span
-              class="h-[25px] w-11 cursor-pointer rounded-full border border-nur/20 bg-nur/[0.12] transition-colors duration-200 after:absolute after:m-0.5 after:block after:size-[19px] after:rounded-full after:bg-nur after:transition-transform after:duration-200 after:content-[''] peer-checked:bg-sama peer-checked:after:translate-x-[19px] peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-[3px] peer-focus-visible:outline-raml rtl:peer-checked:after:-translate-x-[19px]"
-              aria-hidden="true"
-            ></span>
-          </label>
-        </div>
-        <p
-          class="m-0 mt-2.5 min-h-[17px] text-11 text-raml data-[state=error]:text-fajr-pale"
-          id="notification-permission"
-          role="status"
-        ></p>
-        <fieldset
-          class="mb-3 mt-[13px] border-0 p-0 disabled:opacity-50"
-          id="prayer-notification-options"
+
+      <section class="mb-4 rounded-15 border border-line p-3.5" aria-labelledby="iqamah-title">
+        <h3
+          class="mb-1 mt-0 font-display text-sm font-bold"
+          id="iqamah-title"
+          data-i18n="iqamahTitle"
         >
-          <legend class="mb-[7px] text-11 text-nur/90" data-i18n="prayerNotifications">
-            الصلوات التي تريد تنبيهًا لها
-          </legend>
-          <div class="grid grid-cols-3 gap-[7px]">
-            <label class="[&[hidden]]:hidden">
-              <input class="accent-sama" id="prayer-toggle-Fajr" type="checkbox" /><span
-                class="rounded-9 flex min-h-[34px] items-center gap-1.25 border border-nur/[0.12] px-2 py-1.5 text-11 text-nur/95"
-                data-prayer-label="Fajr"
-              ></span>
-            </label>
-            <label class="[&[hidden]]:hidden">
-              <input class="accent-sama" id="prayer-toggle-Dhuhr" type="checkbox" /><span
-                class="rounded-9 flex min-h-[34px] items-center gap-1.25 border border-nur/[0.12] px-2 py-1.5 text-11 text-nur/95"
-                data-prayer-label="Dhuhr"
-              ></span>
-            </label>
-            <label class="[&[hidden]]:hidden">
-              <input class="accent-sama" id="prayer-toggle-Asr" type="checkbox" /><span
-                class="rounded-9 flex min-h-[34px] items-center gap-1.25 border border-nur/[0.12] px-2 py-1.5 text-11 text-nur/95"
-                data-prayer-label="Asr"
-              ></span>
-            </label>
-            <label class="[&[hidden]]:hidden">
-              <input class="accent-sama" id="prayer-toggle-Maghrib" type="checkbox" /><span
-                class="rounded-9 flex min-h-[34px] items-center gap-1.25 border border-nur/[0.12] px-2 py-1.5 text-11 text-nur/95"
-                data-prayer-label="Maghrib"
-              ></span>
-            </label>
-            <label class="[&[hidden]]:hidden">
-              <input class="accent-sama" id="prayer-toggle-Isha" type="checkbox" /><span
-                class="rounded-9 flex min-h-[34px] items-center gap-1.25 border border-nur/[0.12] px-2 py-1.5 text-11 text-nur/95"
-                data-prayer-label="Isha"
-              ></span>
-            </label>
-          </div>
-        </fieldset>
-        <button
-          class="min-h-[38px] w-full cursor-pointer rounded-10 border border-raml/[0.35] bg-raml/[0.08] font-bold text-raml disabled:cursor-not-allowed disabled:opacity-45"
-          id="test-notification"
-          type="button"
-          data-i18n="testNotification"
-        >
-          إرسال إشعار تجريبي
-        </button>
-        <p class="mt-[9px] text-11 leading-normal text-muted" data-i18n="notificationTimingNote">
-          لا يستطيع المتصفح إيقاظ الجهاز من السكون. يظهر التنبيه المتأخر خلال ١٠ دقائق فقط.
+          وقت الإقامة
+        </h3>
+        <p class="mb-3 mt-0 text-xs text-ink" data-i18n="iqamahDescription">
+          وقت ثابت، أو عدد الدقائق بعد الأذان. يُحفظ لهذه المدينة فقط.
         </p>
+        <div class="grid gap-2" id="iqamah-settings"></div>
       </section>
+
       <button
-        class="min-h-11 w-full cursor-pointer rounded-13 border-0 bg-raml font-extrabold text-layl transition-[transform,filter] duration-200 hover:-translate-y-px hover:brightness-105"
+        class="min-h-11 w-full cursor-pointer rounded-13 border-0 bg-layl font-bold text-nur hover:bg-layl-lift"
         id="close-settings-primary"
         type="button"
-        data-i18n="understood"
+        data-i18n="done"
       >
-        فهمت
+        تم
       </button>
     </dialog>
 

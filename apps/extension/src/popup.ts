@@ -20,6 +20,7 @@ import {
   isSupportedLocale,
   localeDirection,
   localDateFor,
+  localizedNumber,
   nextPrayerFor,
   prayerKeysForCity,
   prayerMethodForCity,
@@ -95,6 +96,7 @@ let settingsWriteQueue: Promise<void> = Promise.resolve();
 
 const citySelect = requiredElement<HTMLSelectElement>("city-select");
 const citySearch = requiredElement<HTMLInputElement>("city-search");
+const otherPlace = requiredElement<HTMLDetailsElement>("other-place");
 const searchResults = requiredElement<HTMLUListElement>("city-search-results");
 const searchStatus = requiredElement<HTMLElement>("city-search-status");
 const detectButton = requiredElement<HTMLButtonElement>("detect-button");
@@ -178,7 +180,7 @@ function populateCities(): void {
     const group = document.createElement("optgroup");
     group.label = label;
     cities.forEach((city) => {
-      const option = element("option", "bg-layl-soft");
+      const option = element("option");
       option.value = city.id;
       option.textContent = cityName(city, locale);
       group.append(option);
@@ -204,14 +206,14 @@ function renderSearchResults(suggestions: readonly PlaceSuggestion[]): void {
     const item = document.createElement("li");
     const button = element(
       "button",
-      "grid w-full cursor-pointer gap-px rounded-lg border-0 bg-transparent px-[9px] py-[7px] text-start text-inherit hover:bg-sama/[0.18] hover:outline-none focus-visible:bg-sama/[0.18] focus-visible:outline-none"
+      "grid w-full cursor-pointer gap-px rounded-lg border-0 bg-transparent px-[9px] py-[7px] text-start text-inherit hover:bg-surface-panel hover:outline-none focus-visible:bg-surface-panel focus-visible:outline-none"
     );
     button.type = "button";
     button.append(element("strong", "text-xs", cityName(suggestion.city, locale)));
     button.append(
       element(
         "span",
-        "text-10 text-muted",
+        "text-11 text-ink",
         locale === "ar" ? suggestion.contextAr : suggestion.contextEn
       )
     );
@@ -236,6 +238,7 @@ async function selectPlace(place: City): Promise<void> {
   else saved[index] = place;
   await persistSettings({ ...extensionSettings, cityId: place.id, savedCities: saved });
   citySearch.value = "";
+  otherPlace.open = false;
   renderSearchResults([]);
   setSearchStatus();
   populateCities();
@@ -325,39 +328,29 @@ function renderRamadanTimetableLink(): void {
 function ramadanPanel(day: PrayerDay): HTMLElement | undefined {
   const status = fastingStatusFor(day);
   if (!status) return undefined;
-  const panel = element(
-    "div",
-    "mb-3.5 rounded-15 border border-raml/[0.32] px-[15px] py-[13px] bg-[linear-gradient(135deg,rgba(242,214,162,0.14),rgba(233,128,110,0.08))]"
-  );
-  panel.append(
-    element(
-      "p",
-      "mb-1.25 mt-0 text-10 font-extrabold tracking-[0.08em] text-raml",
-      text("ramadanKicker")
-    )
-  );
-  const main = element("div", "flex items-baseline gap-[9px]");
+  const panel = element("div", "mb-3 rounded-15 border border-raml bg-raml-pale px-4 py-3");
+  const main = element("div", "flex items-baseline gap-2");
   if (status.phase === "completed") {
-    main.append(element("strong", "font-display text-[17px]", text("fastCompleted")));
+    main.append(element("strong", "font-display text-base", text("fastCompleted")));
     main.append(
       element(
         "span",
-        "text-11 text-muted",
+        "text-xs text-ink",
         `${text("fastCompletedDetail")} ${formatPrayerTime(day.timings.Maghrib, locale)}`
       )
     );
   } else {
     const label = status.phase === "suhoor" ? text("suhoorLabel") : text("iftarLabel");
-    main.append(element("span", "text-11 text-muted", label));
+    main.append(element("span", "text-xs text-ink", label));
     main.append(
       element(
         "strong",
-        "font-display text-[17px]",
+        "font-display text-base",
         formatRemainingTime(status.minutesUntil ?? 0, locale)
       )
     );
     main.append(
-      element("time", "ms-auto text-xs text-raml", formatPrayerTime(status.time ?? "", locale))
+      element("time", "ms-auto text-xs text-ink", formatPrayerTime(status.time ?? "", locale))
     );
   }
   panel.append(main);
@@ -370,60 +363,46 @@ function renderPrayerDay(day: PrayerDay): void {
   const fragment = document.createDocumentFragment();
   const ramadan = ramadanPanel(day);
   if (ramadan) fragment.append(ramadan);
-  const summary = element(
-    "div",
-    "mt-1 rounded-21 border border-sama/[0.35] p-[19px] shadow-[inset_0_1px_rgba(245,248,255,0.08)] bg-[linear-gradient(135deg,rgba(77,168,218,0.15),rgba(20,36,73,0.66))]"
-  );
-  summary.append(
+  const summary = element("div", "rounded-20 bg-layl p-4 text-nur");
+  const heading = element("div", "flex items-baseline justify-between gap-3 text-xs");
+  heading.append(
     element(
-      "p",
-      "mb-2 text-xs font-bold text-raml",
+      "span",
+      "font-bold text-raml",
       next.isTomorrow ? text("nextPrayerTomorrow") : text("nextPrayer")
-    )
-  );
-  const main = element("div", "flex items-end justify-between gap-3");
-  main.append(
+    ),
     element(
-      "strong",
-      "font-display text-27 leading-[1.1]",
-      prayerNameForCity(next.key, day.city, locale)
-    )
-  );
-  main.append(
-    element(
-      "time",
-      "font-display text-29 font-bold tracking-[-0.04em] tabular-nums",
-      formatPrayerTime(next.time, locale)
-    )
-  );
-  summary.append(main);
-  summary.append(
-    element(
-      "p",
-      "mb-0 mt-[13px] text-xs text-muted",
+      "span",
+      "text-muted",
       `${text("remaining")} ${formatRemainingTime(next.minutesUntil, locale)}`
     )
   );
+  const main = element("div", "mt-2 flex items-baseline justify-between gap-3");
+  main.append(
+    element(
+      "strong",
+      "font-display text-27 font-bold",
+      prayerNameForCity(next.key, day.city, locale)
+    ),
+    element("time", "font-display text-22 text-raml", formatPrayerTime(next.time, locale))
+  );
+  summary.append(heading, main);
   fragment.append(summary);
 
-  const path = element(
-    "div",
-    "relative mx-0.5 mb-0 mt-[17px] grid auto-cols-fr grid-flow-col gap-0.75 " +
-      "before:absolute before:inset-x-[7px] before:top-[10px] before:h-0.5 before:opacity-[0.68] " +
-      "before:bg-[image:linear-gradient(90deg,theme(colors.fajr.DEFAULT),theme(colors.sama),theme(colors.raml.DEFAULT))] " +
-      "before:content-['']"
+  const schedule = element(
+    "ul",
+    "m-0 mt-3 list-none rounded-20 border border-line bg-white px-4 py-1"
   );
   for (const entry of dayTimeline(day)) {
     const isNext = entry.kind === "prayer" && entry.key === next.key;
-    const isMarker = entry.kind !== "prayer";
-    const classes = [PRAYER_NODE];
-    if (isNext) classes.push(PRAYER_NODE_NEXT, "font-bold text-nur");
-    // Sunrise divides the day without being a prayer, so it reads as a marker.
-    else if (isMarker) classes.push(PRAYER_NODE_MARKER, "text-muted opacity-[0.72]");
-    else classes.push(PRAYER_NODE_DOT, "text-muted");
-    const node = element("div", classes.join(" "));
-    if (isNext) node.setAttribute("aria-current", "time");
-    node.append(
+    // Sunrise and sunset divide the day without being prayers.
+    const tone = entry.kind !== "prayer" ? "text-ink" : isNext ? "font-bold" : "";
+    const row = element(
+      "li",
+      `flex min-h-8 items-center justify-between gap-3 border-t border-line text-13 first:border-t-0 ${tone}`
+    );
+    if (isNext) row.setAttribute("aria-current", "time");
+    row.append(
       element(
         "span",
         undefined,
@@ -434,84 +413,59 @@ function renderPrayerDay(day: PrayerDay): void {
             : sunsetName(locale)
       )
     );
-    node.append(element("time", "tabular-nums text-inherit", formatPrayerTime(entry.time, locale)));
-    if (entry.kind === "prayer") {
-      const iqamah = extensionSettings.iqamahByCity[day.city.id]?.[entry.key];
-      if (iqamah) {
-        node.append(
-          element(
-            "span",
-            "font-bold tabular-nums text-raml",
-            `${text("iqamahShort")} ${formatPrayerTime(iqamahTimeFor(entry.time, iqamah), locale)}`
-          )
-        );
-      }
+    const iqamah =
+      entry.kind === "prayer"
+        ? extensionSettings.iqamahByCity[day.city.id]?.[entry.key]
+        : undefined;
+    if (iqamah) {
+      row.append(
+        element(
+          "span",
+          "ms-auto text-xs font-normal text-ink",
+          `${text("iqamahShort")} ${formatPrayerTime(iqamahTimeFor(entry.time, iqamah), locale)}`
+        )
+      );
     }
-    path.append(node);
+    row.append(element("time", "tabular-nums", formatPrayerTime(entry.time, locale)));
+    schedule.append(row);
   }
-  fragment.append(path);
+  fragment.append(schedule);
   prayerPanel.replaceChildren(fragment);
 }
 
-// Timeline node markers. Each state picks exactly one dot variant so no two
-// conflicting `before:` utilities land on the same element.
-const PRAYER_NODE =
-  "relative z-[1] grid justify-items-center gap-1.25 text-center text-10 " +
-  "before:rounded-full before:border-2 before:content-['']";
-const PRAYER_NODE_DOT =
-  "before:size-2 before:border-layl-soft before:bg-sama before:shadow-[0_0_0_1px_rgba(77,168,218,0.6)]";
-const PRAYER_NODE_MARKER = "before:mt-px before:size-1.5 before:border-layl-soft before:bg-raml";
-const PRAYER_NODE_NEXT =
-  "before:-mt-0.75 before:size-[13px] before:border-raml before:bg-fajr " +
-  "before:shadow-[0_0_0_4px_rgba(233,128,110,0.18)]";
+/** A short message where the prayer times would be. */
+function renderMessage(title: string, body = ""): void {
+  const message = element(
+    "div",
+    "grid min-h-52 place-content-center justify-items-center rounded-20 border border-line bg-white p-6 text-center"
+  );
+  message.append(element("p", "m-0 font-display text-base font-bold", title));
+  if (body) message.append(element("p", "mb-0 mt-1 text-xs text-ink", body));
+  prayerPanel.replaceChildren(message);
+}
 
 function renderNoCity(): void {
-  dateLine.textContent = text("noCityDate");
-  sourceLine.textContent = text("noCitySource");
-  const empty = element(
-    "div",
-    "grid min-h-[190px] place-content-center justify-items-center text-center text-muted"
-  );
-  empty.append(element("span", "size-10 rounded-orb border-8 border-sama opacity-75 rotate-45"));
-  empty.append(element("p", "mb-0.5 mt-3 font-display text-base text-nur", text("noCityTitle")));
-  empty.append(element("span", "max-w-[220px] text-xs", text("noCityBody")));
-  prayerPanel.replaceChildren(empty);
+  dateLine.textContent = "";
+  sourceLine.textContent = "";
+  renderMessage(text("chooseCity"), text("noCityBody"));
 }
 
 function renderLoading(city: City): void {
-  dateLine.textContent = `${cityName(city, locale)} · ${text("loadingDate")}`;
-  sourceLine.textContent = text("pendingSource");
-  const empty = element(
-    "div",
-    "grid min-h-[190px] place-content-center justify-items-center text-center text-muted"
-  );
-  empty.append(element("span", "size-10 rounded-orb border-8 border-sama opacity-75 rotate-45"));
-  empty.append(element("p", "mb-0.5 mt-3 font-display text-base text-nur", text("loadingTitle")));
-  empty.append(element("span", "max-w-[220px] text-xs", text("loadingBody")));
-  prayerPanel.replaceChildren(empty);
+  dateLine.textContent = cityName(city, locale);
+  sourceLine.textContent = "";
+  renderMessage(text("loadingTitle"));
 }
 
 function renderError(city: City): void {
-  dateLine.textContent = `${cityName(city, locale)} · ${text("unavailableDate")}`;
-  sourceLine.textContent = text("pendingSource");
-  const empty = element(
-    "div",
-    "grid min-h-[190px] place-content-center justify-items-center text-center text-muted"
-  );
-  empty.append(element("span", "size-10 rounded-orb border-8 border-sama opacity-75 rotate-45"));
-  empty.append(element("p", "mb-0.5 mt-3 font-display text-base text-nur", text("errorTitle")));
-  empty.append(element("span", "max-w-[220px] text-xs", text("errorBody")));
-  prayerPanel.replaceChildren(empty);
+  dateLine.textContent = cityName(city, locale);
+  sourceLine.textContent = "";
+  renderMessage(text("errorTitle"), text("errorBody"));
 }
 
 function renderAyah(): void {
   if (currentAyah) {
     const fragment = document.createDocumentFragment();
-    const verse = element(
-      "p",
-      "m-0 font-quran text-xl leading-[1.8] text-raml-pale",
-      `﴿${currentAyah.text}﴾`
-    );
+    const verse = element("p", "m-0 font-quran text-xl leading-loose", `﴿${currentAyah.text}﴾`);
     verse.lang = "ar";
     verse.dir = "rtl";
     const reference =
@@ -522,8 +476,8 @@ function renderAyah(): void {
     fragment.append(
       element(
         "p",
-        "mb-0 mt-1.25 text-11 text-muted",
-        `${reference} · ${text("verseNumber")} ${currentAyah.numberInSurah}`
+        "mb-0 mt-2 text-xs text-ink",
+        `${reference} · ${text("verseNumber")} ${localizedNumber(currentAyah.numberInSurah, locale)}`
       )
     );
     ayahContent.replaceChildren(fragment);
@@ -535,7 +489,7 @@ function renderAyah(): void {
       : ayahState === "loading"
         ? text("verseLoading")
         : text("verseError");
-  ayahContent.replaceChildren(element("span", "text-xs text-muted", message));
+  ayahContent.replaceChildren(element("span", "text-xs text-ink", message));
 }
 
 function renderView(): void {
@@ -612,7 +566,7 @@ function renderMethodSettings(): void {
 function renderIqamahSettings(): void {
   const city = currentCity();
   if (!city) {
-    iqamahSettings.replaceChildren(element("p", "m-0 text-11 text-raml", text("iqamahNeedsCity")));
+    iqamahSettings.replaceChildren(element("p", "m-0 text-xs text-ink", text("iqamahNeedsCity")));
     return;
   }
 
@@ -620,15 +574,12 @@ function renderIqamahSettings(): void {
   const configured = extensionSettings.iqamahByCity[city.id] ?? {};
   for (const key of prayerKeysForCity(city)) {
     const setting = configured[key];
-    const row = element(
-      "div",
-      "grid grid-cols-3 items-center gap-2 rounded-10 border border-nur/10 bg-layl/30 p-2"
-    );
-    row.append(element("strong", "text-11 text-nur", prayerNameForCity(key, city, locale)));
+    const row = element("div", "grid grid-cols-3 items-center gap-2 border-t border-line pt-2");
+    row.append(element("strong", "text-xs", prayerNameForCity(key, city, locale)));
 
     const mode = element(
       "select",
-      "min-w-0 rounded-lg border border-nur/15 bg-layl px-2 py-1.5 text-10 text-nur"
+      "min-h-9 min-w-0 rounded-lg border border-line-strong bg-white px-2 text-11 text-layl"
     );
     const modes = [
       { value: "none", label: text("iqamahNotSet") },
@@ -657,10 +608,10 @@ function renderIqamahSettings(): void {
     row.append(mode);
 
     if (setting?.mode === "offset") {
-      const editor = element("label", "flex min-w-0 items-center gap-1 text-10 text-muted");
+      const editor = element("label", "flex min-w-0 items-center gap-1 text-11 text-ink");
       const input = element(
         "input",
-        "min-w-0 w-full rounded-lg border border-nur/15 bg-layl px-2 py-1.5 text-center text-10 text-nur"
+        "min-h-9 w-full min-w-0 rounded-lg border border-line-strong bg-white px-2 text-center text-11 text-layl"
       );
       input.type = "number";
       input.min = "0";
@@ -685,7 +636,7 @@ function renderIqamahSettings(): void {
     } else if (setting?.mode === "exact") {
       const input = element(
         "input",
-        "min-w-0 w-full rounded-lg border border-nur/15 bg-layl px-2 py-1.5 text-center text-10 text-nur"
+        "min-h-9 w-full min-w-0 rounded-lg border border-line-strong bg-white px-2 text-center text-11 text-layl"
       );
       input.type = "time";
       input.value = iqamahTimeFor(setting.time, setting);
@@ -700,7 +651,7 @@ function renderIqamahSettings(): void {
       });
       row.append(input);
     } else {
-      row.append(element("span", "text-center text-10 text-muted", "—"));
+      row.append(element("span", "text-center text-11 text-ink", "—"));
     }
     fragment.append(row);
   }
