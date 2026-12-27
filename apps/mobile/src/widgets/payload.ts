@@ -6,6 +6,7 @@ import {
   formatHijriDate,
   formatPrayerTime,
   iqamahTimeFor,
+  localizedNumber,
   prayerKeysForCity,
   prayerNameForCity,
   prayerTimestamp,
@@ -43,6 +44,8 @@ export type WidgetDayPayload = {
   /** Next local 00:00 boundary in Unix ms. */
   dayEndMs?: number;
   hijriDate?: string;
+  /** The same date in parts, for the widget that sets the day large. */
+  hijri?: { day: string; month: string; year: string };
   prayers: WidgetPrayerEntry[];
   timeline: WidgetTimelineEntry[];
 };
@@ -78,6 +81,11 @@ function buildDayPayload(
     dayStartMs: timestampForLocalTime(day.requestedDate, "00:00", day.city.timeZone),
     dayEndMs: timestampForLocalTime(nextDate, "00:00", day.city.timeZone),
     hijriDate: formatHijriDate(day.hijri, locale),
+    hijri: {
+      day: localizedNumber(Number(day.hijri.day), locale),
+      month: locale === "ar" ? day.hijri.monthAr : day.hijri.monthEn,
+      year: `${localizedNumber(Number(day.hijri.year), locale)} ${locale === "ar" ? "هـ" : "AH"}`,
+    },
     prayers: prayerKeysForCity(day.city).map((key) => {
       const iqamah = cityIqamah[key];
       return {
@@ -155,6 +163,21 @@ export function widgetPayloadDays(payload: WidgetPayload): readonly WidgetDayPay
   return payload.today.date === payload.tomorrow.date
     ? [payload.today]
     : [payload.today, payload.tomorrow];
+}
+
+/** A day's rows with sunrise and sunset, or the prayers alone from an older payload. */
+export function dayRows(day: WidgetDayPayload): readonly WidgetTimelineEntry[] {
+  return (
+    day.timeline ??
+    day.prayers.map(({ key, name, time, iqamahTime }) => ({
+      id: key,
+      kind: "prayer" as const,
+      prayerKey: key,
+      name,
+      time,
+      iqamahTime,
+    }))
+  );
 }
 
 /**

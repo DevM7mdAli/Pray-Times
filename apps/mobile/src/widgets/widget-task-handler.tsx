@@ -1,15 +1,9 @@
 import type { WidgetTaskHandlerProps } from "react-native-android-widget";
 import { appStorage } from "@/lib/storage";
 import { syncPrayerScheduleInBackground } from "@/features/sync/background-sync";
-import { NextPrayerMediumWidget } from "./NextPrayerMediumWidget";
-import { NextPrayerSmallWidget } from "./NextPrayerSmallWidget";
 import { pickNextEntry, remainingCachedDays, type WidgetPayload } from "./payload";
+import { androidWidgets } from "./registry";
 import { WIDGET_PAYLOAD_STORAGE_KEY } from "./sync";
-
-const nameToWidget = {
-  NextPrayerSmall: NextPrayerSmallWidget,
-  NextPrayerMedium: NextPrayerMediumWidget,
-} as const;
 
 /** Top up the multi-day cache when fewer than two weeks remain in the stored payload. */
 const MIN_REMAINING_DAYS_BEFORE_REFRESH = 14;
@@ -33,7 +27,7 @@ async function readPayload(): Promise<WidgetPayload | undefined> {
  * + local notifications whenever the stored runway gets low.
  */
 export async function widgetTaskHandler(props: WidgetTaskHandlerProps) {
-  const Widget = nameToWidget[props.widgetInfo.widgetName as keyof typeof nameToWidget];
+  const Widget = androidWidgets[props.widgetInfo.widgetName];
   if (!Widget) return;
 
   switch (props.widgetAction) {
@@ -63,7 +57,9 @@ export async function widgetTaskHandler(props: WidgetTaskHandlerProps) {
         }
       }
 
-      if (payload) props.renderWidget(<Widget payload={payload} />);
+      if (payload) {
+        props.renderWidget(<Widget height={props.widgetInfo.height} payload={payload} />);
+      }
       break;
     }
     case "WIDGET_CLICK":

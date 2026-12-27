@@ -1,74 +1,84 @@
 "use no memo";
-import { formatRemainingTime } from "@pray-times/core";
 import { FlexWidget, TextWidget } from "react-native-android-widget";
 import { widgetLabel } from "./labels";
-import { resolveWidgetState, type WidgetPayload } from "./payload";
+import {
+  ScheduleList,
+  WidgetCard,
+  inReadingOrder,
+  nextPrayerLabel,
+  remainingLabel,
+  textAlignFor,
+  type AndroidWidgetProps,
+} from "./parts";
+import { dayRows, resolveWidgetState } from "./payload";
 import { widgetColors } from "./theme";
 
-export function NextPrayerMediumWidget({ payload }: { payload: WidgetPayload }) {
+export function NextPrayerMediumWidget({ payload, height }: AndroidWidgetProps) {
   const now = Date.now();
   const { activeDay, nextPrayer: next } = resolveWidgetState(payload, now);
-  const isRtl = payload.isRtl;
-  const align = isRtl ? "right" : "left";
-  // Active day's full timeline, like the in-app schedule card — rolls over at
-  // midnight automatically across all preloaded days in the payload.
-  const timeline =
-    activeDay.timeline ??
-    activeDay.prayers.map((entry) => ({
-      id: entry.key,
-      kind: "prayer" as const,
-      prayerKey: entry.key,
-      name: entry.name,
-      time: entry.time,
-      iqamahTime: entry.iqamahTime,
-    }));
-  const rows = timeline.map((entry) => ({
-    ...entry,
-    isNext: !next?.isTomorrow && entry.prayerKey === next?.key,
-  }));
+  const textAlign = textAlignFor(payload);
+
+  const isTall = height >= 180;
 
   const nextBlock = (
     <FlexWidget
       key="next"
-      style={{ flexDirection: "column", width: 120, justifyContent: "center" }}
+      style={{ flexDirection: "column", width: isTall ? 126 : 112, justifyContent: "center" }}
     >
       <TextWidget
-        text={widgetLabel(payload.locale, next?.isTomorrow ? "nextPrayerTomorrow" : "nextPrayer")}
-        style={{ fontSize: 11, fontWeight: "700", color: widgetColors.gold, textAlign: align }}
+        text={nextPrayerLabel(payload, next)}
+        style={{
+          width: "match_parent",
+          fontSize: isTall ? 12 : 11,
+          fontWeight: "700",
+          color: widgetColors.accent,
+          textAlign,
+        }}
       />
       <TextWidget
-        text={next?.name ?? "—"}
         maxLines={1}
+        text={next?.name ?? "—"}
         truncate="END"
         style={{
-          fontSize: 19,
+          width: "match_parent",
+          fontSize: isTall ? 25 : 19,
           fontWeight: "700",
-          color: widgetColors.white,
-          textAlign: align,
+          color: widgetColors.layl,
+          textAlign,
           marginTop: 2,
         }}
       />
       <TextWidget
         text={next?.time ?? ""}
-        style={{ fontSize: 14, color: widgetColors.gold, textAlign: align, marginTop: 2 }}
+        style={{
+          width: "match_parent",
+          fontSize: isTall ? 18 : 14,
+          color: widgetColors.accent,
+          textAlign,
+          marginTop: 2,
+        }}
       />
       {next?.iqamahTime ? (
         <TextWidget
           text={`${widgetLabel(payload.locale, "iqamah")} ${next.iqamahTime}`}
-          style={{ fontSize: 10, color: widgetColors.muted, textAlign: align, marginTop: 2 }}
+          style={{
+            width: "match_parent",
+            fontSize: 10,
+            color: widgetColors.ink,
+            textAlign,
+            marginTop: 2,
+          }}
         />
       ) : null}
       {next ? (
         <TextWidget
-          text={formatRemainingTime(
-            Math.max(0, Math.ceil((next.timestampMs - now) / 60_000)),
-            payload.locale
-          )}
+          text={remainingLabel(payload, next, now)}
           style={{
-            fontSize: 12,
+            width: "match_parent",
+            fontSize: isTall ? 14 : 12,
             fontWeight: "700",
-            color: widgetColors.muted,
-            textAlign: align,
+            color: widgetColors.ink,
+            textAlign,
             marginTop: 6,
           }}
         />
@@ -82,92 +92,28 @@ export function NextPrayerMediumWidget({ payload }: { payload: WidgetPayload }) 
       style={{
         width: 1,
         height: "match_parent",
-        backgroundColor: widgetColors.divider,
-        marginHorizontal: 14,
+        backgroundColor: widgetColors.line,
+        marginHorizontal: 9,
       }}
     />
   );
 
-  const scheduleBlock = (
-    <FlexWidget
-      key="schedule"
-      style={{ flexDirection: "column", flex: 1, justifyContent: "center" }}
-    >
-      <TextWidget
-        text={widgetLabel(payload.locale, "schedule")}
-        style={{
-          fontSize: 10,
-          fontWeight: "700",
-          color: widgetColors.muted,
-          textAlign: align,
-          marginBottom: 4,
-        }}
+  const schedule = (
+    <FlexWidget key="schedule" style={{ flex: 1, height: "match_parent" }}>
+      <ScheduleList
+        payload={payload}
+        rows={dayRows(activeDay).map((row) => ({
+          ...row,
+          isNext: !next?.isTomorrow && row.prayerKey !== undefined && row.prayerKey === next?.key,
+        }))}
+        size={isTall ? 13 : 11}
       />
-      {rows.map((row) => (
-        <FlexWidget
-          key={row.id}
-          style={{
-            flexDirection: "row",
-            width: "match_parent",
-            justifyContent: "space-between",
-            alignItems: "center",
-            paddingVertical: 1,
-            paddingHorizontal: row.isNext ? 6 : 0,
-            borderRadius: 8,
-            backgroundColor: row.isNext ? "#1A4da8da" : undefined,
-          }}
-        >
-          <FlexWidget style={{ flex: 1 }}>
-            <TextWidget
-              text={row.name}
-              maxLines={1}
-              truncate="END"
-              style={{
-                fontSize: 11,
-                fontWeight: row.kind === "prayer" ? "700" : "normal",
-                color: row.kind === "prayer" ? widgetColors.white : widgetColors.muted,
-                textAlign: align,
-              }}
-            />
-          </FlexWidget>
-          <FlexWidget style={{ flexDirection: "row", alignItems: "center", marginLeft: 6 }}>
-            <TextWidget
-              text={row.time}
-              style={{
-                fontSize: 10,
-                fontWeight: row.isNext ? "700" : "normal",
-                color: row.isNext ? widgetColors.gold : widgetColors.muted,
-              }}
-            />
-            {row.iqamahTime ? (
-              <TextWidget
-                text={` · ${row.iqamahTime}`}
-                style={{ fontSize: 10, fontWeight: "700", color: widgetColors.gold }}
-              />
-            ) : null}
-          </FlexWidget>
-        </FlexWidget>
-      ))}
     </FlexWidget>
   );
 
-  const columns = isRtl ? [scheduleBlock, divider, nextBlock] : [nextBlock, divider, scheduleBlock];
-
   return (
-    <FlexWidget
-      clickAction="OPEN_APP"
-      style={{
-        height: "match_parent",
-        width: "match_parent",
-        flexDirection: "row",
-        alignItems: "center",
-        backgroundColor: widgetColors.bgRaised,
-        borderRadius: 22,
-        padding: 16,
-      }}
-      accessibilityLabel="Pray Times"
-    >
-      {columns}
-    </FlexWidget>
+    <WidgetCard direction="row" padding={14}>
+      {inReadingOrder(payload.isRtl, [nextBlock, divider, schedule])}
+    </WidgetCard>
   );
 }

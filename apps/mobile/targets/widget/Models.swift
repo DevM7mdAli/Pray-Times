@@ -20,6 +20,12 @@ struct ScheduleRow: Codable, Hashable, Identifiable {
     let iqamahTime: String?
 }
 
+struct HijriParts: Codable {
+    let day: String
+    let month: String
+    let year: String
+}
+
 /// Mirrors `WidgetPayload` from `apps/mobile/src/widgets/payload.ts`.
 struct WidgetPayloadData: Codable {
     struct DayPayload: Codable {
@@ -27,6 +33,8 @@ struct WidgetPayloadData: Codable {
         let dayStartMs: Double?
         let dayEndMs: Double?
         let hijriDate: String?
+        /// Absent from payloads written by earlier app versions.
+        let hijri: HijriParts?
         let prayers: [PrayerRow]
         let timeline: [ScheduleRow]?
 

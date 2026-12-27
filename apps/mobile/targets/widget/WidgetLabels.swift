@@ -11,11 +11,18 @@ enum WidgetLabels {
         return isTomorrow ? "Next prayer tomorrow" : "Next prayer"
     }
 
-    static func schedule(locale: String) -> String {
-        locale == "ar" ? "مواقيت اليوم" : "Today’s schedule"
-    }
-
     static func iqamah(locale: String) -> String {
         locale == "ar" ? "الإقامة" : "Iqamah"
     }
+
+    /// The widget gallery, and a widget without times yet, know only the phone's language.
+    private static var phoneIsArabic: Bool {
+        Locale.preferredLanguages.first?.hasPrefix("ar") ?? false
+    }
+
+    static var appName: String { phoneIsArabic ? "أوقات الصلاة" : "Pray Times" }
+    static var openApp: String { phoneIsArabic ? "افتح التطبيق لعرض المواقيت" : "Open the app to load the times" }
+    static var galleryNextPrayer: String { phoneIsArabic ? "الصلاة القادمة" : "Next Prayer" }
+    static var galleryTodayTimes: String { phoneIsArabic ? "مواقيت اليوم" : "Today’s Times" }
+    static var galleryHijriDate: String { phoneIsArabic ? "التاريخ الهجري" : "Hijri Date" }
 }

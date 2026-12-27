@@ -218,6 +218,25 @@ test("multi-day widget payload rolls over at midnight and stays accurate weeks l
   assert.equal(remainingCachedDays(payload, Date.parse("2027-01-01T00:00:00+03:00")), 0);
 });
 
+test("the Hijri date widget gets each day's own date in the reader's digits", () => {
+  const days = makeVerifiedMonth(riyadh, 2026, 11).slice(21, 23);
+  const payloadFor = (locale: "ar" | "en") =>
+    buildWidgetPayload({ days, city: riyadh, locale, isRtl: locale === "ar", iqamahByCity: {} });
+
+  for (const [index, day] of days.entries()) {
+    const en = payloadFor("en").days?.[index]?.hijri;
+    assert.deepEqual(en, {
+      day: String(Number(day.hijri.day)),
+      month: day.hijri.monthEn,
+      year: `${day.hijri.year} AH`,
+    });
+    const ar = payloadFor("ar").days?.[index]?.hijri;
+    assert.equal(ar?.month, day.hijri.monthAr);
+    assert.match(ar?.day ?? "", /^[٠-٩]+$/);
+    assert.match(ar?.year ?? "", /^[٠-٩]+ هـ$/);
+  }
+});
+
 test("legacy v1 two-day widget payload still resolves safely after upgrade", () => {
   const nov = makeVerifiedMonth(riyadh, 2026, 11);
   const full = buildWidgetPayload({

@@ -1,16 +1,13 @@
 import { requestWidgetUpdate } from "react-native-android-widget";
-import { NextPrayerMediumWidget } from "./NextPrayerMediumWidget";
-import { NextPrayerSmallWidget } from "./NextPrayerSmallWidget";
 import type { WidgetPayload } from "./payload";
+import { androidWidgets } from "./registry";
 
 /** Pushes a fresh render to any home-screen instances while the app is foregrounded. */
 export async function pushAndroidWidgetUpdate(payload: WidgetPayload) {
-  await requestWidgetUpdate({
-    widgetName: "NextPrayerSmall",
-    renderWidget: () => <NextPrayerSmallWidget payload={payload} />,
-  });
-  await requestWidgetUpdate({
-    widgetName: "NextPrayerMedium",
-    renderWidget: () => <NextPrayerMediumWidget payload={payload} />,
-  });
+  for (const [widgetName, Widget] of Object.entries(androidWidgets)) {
+    await requestWidgetUpdate({
+      widgetName,
+      renderWidget: ({ height }) => <Widget height={height} payload={payload} />,
+    });
+  }
 }

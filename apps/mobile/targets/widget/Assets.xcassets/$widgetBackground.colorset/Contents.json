@@ -4,9 +4,9 @@
       "color": {
         "color-space": "display-p3",
         "components": {
-          "red": 0.06274509803921569,
-          "green": 0.13725490196078433,
-          "blue": 0.2901960784313726,
+          "red": 1,
+          "green": 1,
+          "blue": 1,
           "alpha": 1
         }
       },

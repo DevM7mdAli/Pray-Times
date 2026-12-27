@@ -63,7 +63,8 @@
             {
               "name": "NextPrayerSmall",
               "label": "Next Prayer",
-              "description": "Shows the next prayer name, time, and countdown.",
+              "description": "The next prayer and the time left.",
+              "previewImage": "./assets/widgets/next-prayer.png",
               "minWidth": "110dp",
               "minHeight": "110dp",
               "targetCellWidth": 2,
@@ -73,12 +74,61 @@
             },
             {
               "name": "NextPrayerMedium",
-              "label": "Next Prayer + Schedule",
-              "description": "Shows the next prayer alongside today's remaining schedule.",
+              "label": "Next Prayer and Schedule",
+              "description": "The next prayer and the day’s times.",
+              "previewImage": "./assets/widgets/next-prayer-and-schedule.png",
               "minWidth": "250dp",
               "minHeight": "110dp",
               "targetCellWidth": 4,
               "targetCellHeight": 2,
+              "resizeMode": "none",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "FullDay",
+              "label": "Full Day",
+              "description": "The next prayer, the day’s times and the Hijri date.",
+              "previewImage": "./assets/widgets/full-day.png",
+              "minWidth": "250dp",
+              "minHeight": "250dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 4,
+              "resizeMode": "none",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "TodayTimes",
+              "label": "Today’s Times",
+              "description": "The day’s prayers in a small card.",
+              "previewImage": "./assets/widgets/todays-times.png",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "resizeMode": "none",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "HijriDate",
+              "label": "Hijri Date",
+              "description": "The Hijri date and the next prayer.",
+              "previewImage": "./assets/widgets/hijri-date.png",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "resizeMode": "none",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "PrayerStrip",
+              "label": "Prayer Strip",
+              "description": "The day’s prayers in one row.",
+              "previewImage": "./assets/widgets/prayer-strip.png",
+              "minWidth": "250dp",
+              "minHeight": "40dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 1,
               "resizeMode": "none",
               "updatePeriodMillis": 1800000
             }

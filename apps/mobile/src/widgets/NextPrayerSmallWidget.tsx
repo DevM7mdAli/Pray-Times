@@ -1,80 +1,75 @@
 "use no memo";
-import { formatRemainingTime } from "@pray-times/core";
 import { FlexWidget, TextWidget } from "react-native-android-widget";
 import { widgetLabel } from "./labels";
-import { pickNextEntry, type WidgetPayload } from "./payload";
+import {
+  WidgetCard,
+  inReadingOrder,
+  nextPrayerLabel,
+  remainingLabel,
+  textAlignFor,
+  type AndroidWidgetProps,
+} from "./parts";
+import { pickNextEntry } from "./payload";
 import { widgetColors } from "./theme";
 
-export function NextPrayerSmallWidget({ payload }: { payload: WidgetPayload }) {
+export function NextPrayerSmallWidget({ payload, height }: AndroidWidgetProps) {
   const now = Date.now();
   const next = pickNextEntry(payload, now);
-  const isRtl = payload.isRtl;
-  const align = isRtl ? "right" : "left";
+  const textAlign = textAlignFor(payload);
 
-  const cityLabel = (
+  const isTall = height >= 180;
+
+  const city = (
     <FlexWidget key="city" style={{ flex: 1 }}>
       <TextWidget
-        text={payload.cityName}
         maxLines={1}
+        text={payload.cityName}
         truncate="END"
-        style={{ fontSize: 11, color: widgetColors.muted, textAlign: align }}
+        style={{ width: "match_parent", fontSize: 11, color: widgetColors.ink, textAlign }}
       />
     </FlexWidget>
   );
-  const remainingLabel = next ? (
+  const remaining = next ? (
     <TextWidget
       key="remaining"
-      text={formatRemainingTime(
-        Math.max(0, Math.ceil((next.timestampMs - now) / 60_000)),
-        payload.locale
-      )}
-      style={{ fontSize: 13, fontWeight: "700", color: widgetColors.white }}
+      text={remainingLabel(payload, next, now)}
+      style={{ fontSize: 13, fontWeight: "700", color: widgetColors.layl }}
     />
   ) : null;
-  const footerColumns = isRtl ? [remainingLabel, cityLabel] : [cityLabel, remainingLabel];
 
   return (
-    <FlexWidget
-      clickAction="OPEN_APP"
-      style={{
-        height: "match_parent",
-        width: "match_parent",
-        flexDirection: "column",
-        justifyContent: "space-between",
-        backgroundColor: widgetColors.bgRaised,
-        borderRadius: 22,
-        padding: 16,
-      }}
-      accessibilityLabel="Pray Times"
-    >
+    <WidgetCard spread>
       <FlexWidget style={{ flexDirection: "column", width: "match_parent" }}>
         <TextWidget
-          text={widgetLabel(payload.locale, next?.isTomorrow ? "nextPrayerTomorrow" : "nextPrayer")}
+          text={nextPrayerLabel(payload, next)}
           style={{
-            fontSize: 11,
+            width: "match_parent",
+            fontSize: isTall ? 12 : 11,
             fontWeight: "700",
-            color: widgetColors.gold,
-            textAlign: align,
+            color: widgetColors.accent,
+            textAlign,
           }}
         />
         <TextWidget
-          text={next?.name ?? "—"}
           maxLines={1}
+          text={next?.name ?? "—"}
           truncate="END"
           style={{
-            fontSize: 20,
+            width: "match_parent",
+            fontSize: isTall ? 27 : 20,
             fontWeight: "700",
-            color: widgetColors.white,
-            textAlign: align,
+            color: widgetColors.layl,
+            textAlign,
             marginTop: 2,
           }}
         />
         <TextWidget
           text={next?.time ?? ""}
           style={{
-            fontSize: 15,
-            color: widgetColors.gold,
-            textAlign: align,
+            width: "match_parent",
+            fontSize: isTall ? 20 : 15,
+            color: widgetColors.accent,
+            textAlign,
             marginTop: 2,
           }}
         />
@@ -82,10 +77,11 @@ export function NextPrayerSmallWidget({ payload }: { payload: WidgetPayload }) {
           <TextWidget
             text={`${widgetLabel(payload.locale, "iqamah")} ${next.iqamahTime}`}
             style={{
+              width: "match_parent",
               fontSize: 11,
               fontWeight: "700",
-              color: widgetColors.muted,
-              textAlign: align,
+              color: widgetColors.ink,
+              textAlign,
               marginTop: 2,
             }}
           />
@@ -97,16 +93,15 @@ export function NextPrayerSmallWidget({ payload }: { payload: WidgetPayload }) {
           style={{
             width: "match_parent",
             flexDirection: "row",
-            justifyContent: "space-between",
             alignItems: "center",
             borderTopWidth: 1,
-            borderTopColor: widgetColors.divider,
+            borderTopColor: widgetColors.line,
             paddingTop: 8,
           }}
         >
-          {footerColumns}
+          {inReadingOrder(payload.isRtl, [city, remaining])}
         </FlexWidget>
       ) : null}
-    </FlexWidget>
+    </WidgetCard>
   );
 }
