@@ -10,7 +10,6 @@ import {
   localDateFor,
   nextPrayerFor,
   prayerKeysForCity,
-  prayerMethodName,
   prayerNameForCity,
   type City,
   type PrayerDay,
@@ -149,9 +148,10 @@ async function refreshBadge(): Promise<void> {
     return;
   }
 
+  const today = localDateFor(city.timeZone);
   let day: PrayerDay;
   try {
-    day = await verifiedDay(city, localDateFor(city.timeZone));
+    day = await verifiedDay(city, today);
   } catch (error) {
     // Leave whatever the badge already shows rather than blanking it on a
     // transient network failure, and try again on the next tick.
@@ -160,7 +160,12 @@ async function refreshBadge(): Promise<void> {
     return;
   }
 
-  const next = nextPrayerFor(day);
+  let next = nextPrayerFor(day);
+  if (next.isTomorrow) {
+    // Without tomorrow's times the estimate stands until the next redraw.
+    const tomorrow = await verifiedDay(city, addDaysToLocalDate(today, 1)).catch(() => undefined);
+    next = nextPrayerFor(day, new Date(), tomorrow);
+  }
   await action.setBadgeText({ text: formatBadgeCountdown(next.minutesUntil, settings.locale) });
   await action.setBadgeBackgroundColor({ color: BADGE_BACKGROUND });
   // Safari does not implement this one, so it stays optional.
@@ -177,7 +182,7 @@ function notificationCopy(
   entry: PrayerScheduleEntry,
   day: PrayerDay,
   locale: SupportedLocale
-): { title: string; message: string; contextMessage: string } {
+): { title: string; message: string } {
   const prayer = prayerNameForCity(entry.key, day.city, locale);
   const place = cityName(day.city, locale);
   const time = formatPrayerTime(entry.time, locale);
@@ -185,24 +190,20 @@ function notificationCopy(
     ? {
         title: `حان وقت صلاة ${prayer}`,
         message: `${place} · ${time}`,
-        contextMessage: prayerMethodName(day.method, locale),
       }
     : {
         title: `It’s time for ${prayer}`,
         message: `${place} · ${time}`,
-        contextMessage: prayerMethodName(day.method, locale),
       };
 }
 
 /**
- * Firefox and Safari reject `contextMessage`, `eventTime`, `priority`, and
- * `silent`, so those are Chrome-only. Elsewhere the context line is folded into
- * the message rather than dropped.
+ * Firefox and Safari reject `eventTime`, `priority`, and `silent`, so those are
+ * Chrome-only.
  */
 function notificationOptions(copy: {
   title: string;
   message: string;
-  contextMessage?: string;
   eventTime?: number;
 }): WebExtensionNotificationOptions {
   const iconUrl = browserApi.runtime.getURL("icons/icon-128.png");
@@ -211,7 +212,7 @@ function notificationOptions(copy: {
       type: "basic",
       iconUrl,
       title: copy.title,
-      message: copy.contextMessage ? `${copy.message} · ${copy.contextMessage}` : copy.message,
+      message: copy.message,
     };
   }
   return {
@@ -219,7 +220,6 @@ function notificationOptions(copy: {
     iconUrl,
     title: copy.title,
     message: copy.message,
-    ...(copy.contextMessage ? { contextMessage: copy.contextMessage } : {}),
     ...(copy.eventTime ? { eventTime: copy.eventTime } : {}),
     priority: 1,
     silent: false,
@@ -252,7 +252,6 @@ async function deliverPrayer(entry: PrayerScheduleEntry): Promise<void> {
     notificationOptions({
       title: copy.title,
       message: copy.message,
-      contextMessage: copy.contextMessage,
       eventTime: entry.scheduledTime,
     })
   );
@@ -284,11 +283,8 @@ async function sendTestNotification(): Promise<void> {
   await notifications.create(
     "pray-times:test",
     notificationOptions({
-      title: locale === "ar" ? "إشعارات أوقات الصلاة تعمل" : "Prayer notifications are working",
-      message:
-        locale === "ar"
-          ? `سننبهك عند دخول وقت الصلاة في ${cityName(city, locale)}.`
-          : `We’ll notify you when prayer time begins in ${cityName(city, locale)}.`,
+      title: locale === "ar" ? "تنبيهات الصلاة تعمل" : "Prayer alerts are on",
+      message: cityName(city, locale),
     })
   );
 }

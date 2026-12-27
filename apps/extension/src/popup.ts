@@ -1,4 +1,5 @@
 import {
+  addDaysToLocalDate,
   CITIES,
   PRAYER_KEYS,
   allPrayerMethods,
@@ -13,7 +14,6 @@ import {
   formatHijriDate,
   formatPrayerTime,
   formatRemainingTime,
-  formatUpdatedAt,
   iqamahTimeFor,
   isPrayerMethodId,
   isRamadanSeason,
@@ -63,12 +63,11 @@ const CITY_STORAGE_KEY = "pray-times:city-id";
 const LOCALE_STORAGE_KEY = "pray-times:extension-locale";
 
 type Status = {
-  key?: "verifying" | "stale" | "unavailable" | "zoneMismatch";
+  key?: "stale";
   state?: "info" | "error";
 };
 type ViewState =
-  { kind: "no-city" } | { kind: "loading"; city: City } | { kind: "error"; city: City };
-type AyahState = "waiting" | "loading" | "error";
+  { kind: "no-city" } | { kind: "loading" } | { kind: "error"; zoneMismatch: boolean };
 
 function initialLocale(): SupportedLocale {
   try {
@@ -84,11 +83,11 @@ function initialLocale(): SupportedLocale {
 
 let locale = initialLocale();
 let currentDay: PrayerDay | undefined;
+let tomorrow: PrayerDay | undefined;
 let currentAyah: Ayah | undefined;
 let countdownTimer: number | undefined;
 let requestVersion = 0;
 let viewState: ViewState = { kind: "no-city" };
-let ayahState: AyahState = "waiting";
 let status: Status = {};
 let extensionSettings: ExtensionSettings = defaultExtensionSettings(locale);
 let permissionWasDenied = false;
@@ -101,16 +100,16 @@ const searchResults = requiredElement<HTMLUListElement>("city-search-results");
 const searchStatus = requiredElement<HTMLElement>("city-search-status");
 const detectButton = requiredElement<HTMLButtonElement>("detect-button");
 const prayerPanel = requiredElement<HTMLElement>("prayer-panel");
+const ayahSection = requiredElement<HTMLElement>("ayah-section");
 const ayahContent = requiredElement<HTMLElement>("ayah-content");
 const dateLine = requiredElement<HTMLElement>("date-line");
 const ramadanTimetableLink = requiredElement<HTMLAnchorElement>("ramadan-timetable-link");
 const statusLine = requiredElement<HTMLElement>("status-line");
-const sourceLine = requiredElement<HTMLElement>("source-line");
 const refreshButton = requiredElement<HTMLButtonElement>("refresh-button");
 const languageButton = requiredElement<HTMLButtonElement>("language-button");
 const settingsDialog = requiredElement<HTMLDialogElement>("settings-dialog");
 const methodSelect = requiredElement<HTMLSelectElement>("method-select");
-const methodHint = requiredElement<HTMLElement>("method-hint");
+const iqamahSection = requiredElement<HTMLElement>("iqamah-section");
 const iqamahSettings = requiredElement<HTMLElement>("iqamah-settings");
 const badgeToggle = requiredElement<HTMLInputElement>("badge-toggle");
 const notificationToggle = requiredElement<HTMLInputElement>("notification-toggle");
@@ -306,11 +305,6 @@ function runSearch(): void {
     });
 }
 
-function renderDate(day: PrayerDay): void {
-  dateLine.textContent = `${cityName(day.city, locale)} · ${formatHijriDate(day.hijri, locale)}`;
-  sourceLine.textContent = `${prayerMethodName(day.method, locale)} · ${text("updated")} ${formatUpdatedAt(day.fetchedAt, day.city.timeZone, locale)}`;
-}
-
 /**
  * Kept in the markup and only toggled here, so the once-a-minute redraw of the
  * prayer panel never takes keyboard focus away from it.
@@ -358,8 +352,8 @@ function ramadanPanel(day: PrayerDay): HTMLElement | undefined {
 }
 
 function renderPrayerDay(day: PrayerDay): void {
-  renderDate(day);
-  const next = nextPrayerFor(day);
+  dateLine.textContent = formatHijriDate(day.hijri, locale);
+  const next = nextPrayerFor(day, new Date(), tomorrow);
   const fragment = document.createDocumentFragment();
   const ramadan = ramadanPanel(day);
   if (ramadan) fragment.append(ramadan);
@@ -394,7 +388,7 @@ function renderPrayerDay(day: PrayerDay): void {
     "m-0 mt-3 list-none rounded-20 border border-line bg-white px-4 py-1"
   );
   for (const entry of dayTimeline(day)) {
-    const isNext = entry.kind === "prayer" && entry.key === next.key;
+    const isNext = entry.kind === "prayer" && !next.isTomorrow && entry.key === next.key;
     // Sunrise and sunset divide the day without being prayers.
     const tone = entry.kind !== "prayer" ? "text-ink" : isNext ? "font-bold" : "";
     const row = element(
@@ -444,59 +438,38 @@ function renderMessage(title: string, body = ""): void {
   prayerPanel.replaceChildren(message);
 }
 
-function renderNoCity(): void {
-  dateLine.textContent = "";
-  sourceLine.textContent = "";
-  renderMessage(text("chooseCity"), text("noCityBody"));
-}
-
-function renderLoading(city: City): void {
-  dateLine.textContent = cityName(city, locale);
-  sourceLine.textContent = "";
-  renderMessage(text("loadingTitle"));
-}
-
-function renderError(city: City): void {
-  dateLine.textContent = cityName(city, locale);
-  sourceLine.textContent = "";
-  renderMessage(text("errorTitle"), text("errorBody"));
-}
-
 function renderAyah(): void {
-  if (currentAyah) {
-    const fragment = document.createDocumentFragment();
-    const verse = element("p", "m-0 font-quran text-xl leading-loose", `﴿${currentAyah.text}﴾`);
-    verse.lang = "ar";
-    verse.dir = "rtl";
-    const reference =
-      locale === "en" && currentAyah.surah.englishName
-        ? currentAyah.surah.englishName
-        : currentAyah.surah.name;
-    fragment.append(verse);
-    fragment.append(
-      element(
-        "p",
-        "mb-0 mt-2 text-xs text-ink",
-        `${reference} · ${text("verseNumber")} ${localizedNumber(currentAyah.numberInSurah, locale)}`
-      )
-    );
-    ayahContent.replaceChildren(fragment);
-    return;
-  }
-  const message =
-    ayahState === "waiting"
-      ? text("verseWaiting")
-      : ayahState === "loading"
-        ? text("verseLoading")
-        : text("verseError");
-  ayahContent.replaceChildren(element("span", "text-xs text-ink", message));
+  ayahSection.hidden = !currentAyah;
+  if (!currentAyah) return;
+  const verse = element("p", "m-0 font-quran text-xl leading-loose", `﴿${currentAyah.text}﴾`);
+  verse.lang = "ar";
+  verse.dir = "rtl";
+  const reference =
+    locale === "en" && currentAyah.surah.englishName
+      ? currentAyah.surah.englishName
+      : currentAyah.surah.name;
+  ayahContent.replaceChildren(
+    verse,
+    element(
+      "p",
+      "mb-0 mt-2 text-xs text-ink",
+      `${reference} · ${text("verseNumber")} ${localizedNumber(currentAyah.numberInSurah, locale)}`
+    )
+  );
 }
 
 function renderView(): void {
   if (currentDay) renderPrayerDay(currentDay);
-  else if (viewState.kind === "loading") renderLoading(viewState.city);
-  else if (viewState.kind === "error") renderError(viewState.city);
-  else renderNoCity();
+  else {
+    dateLine.textContent = "";
+    if (viewState.kind === "loading") renderMessage(text("loadingTitle"));
+    else if (viewState.kind === "error")
+      renderMessage(
+        text("errorTitle"),
+        text(viewState.zoneMismatch ? "zoneMismatch" : "errorBody")
+      );
+    else prayerPanel.replaceChildren();
+  }
   renderRamadanTimetableLink();
   renderAyah();
   statusLine.textContent = status.key ? text(status.key) : "";
@@ -540,7 +513,6 @@ function renderMethodSettings(): void {
     const placeholder = element("option", undefined, text("methodNeedsCity"));
     placeholder.value = "";
     methodSelect.replaceChildren(placeholder);
-    methodHint.textContent = "";
     return;
   }
   const override = extensionSettings.methodOverrides[base.id];
@@ -549,7 +521,7 @@ function renderMethodSettings(): void {
   const automatic = element(
     "option",
     undefined,
-    `${text("methodAuto")} — ${prayerMethodName(auto, locale)}`
+    `${prayerMethodName(auto, locale)} (${text("methodDefault")})`
   );
   automatic.value = "";
   fragment.append(automatic);
@@ -560,15 +532,12 @@ function renderMethodSettings(): void {
   }
   methodSelect.replaceChildren(fragment);
   methodSelect.value = override === undefined ? "" : String(override);
-  methodHint.textContent = override === undefined ? "" : text("methodOverridden");
 }
 
 function renderIqamahSettings(): void {
   const city = currentCity();
-  if (!city) {
-    iqamahSettings.replaceChildren(element("p", "m-0 text-xs text-ink", text("iqamahNeedsCity")));
-    return;
-  }
+  iqamahSection.hidden = !city;
+  if (!city) return;
 
   const fragment = document.createDocumentFragment();
   const configured = extensionSettings.iqamahByCity[city.id] ?? {};
@@ -650,8 +619,6 @@ function renderIqamahSettings(): void {
         }
       });
       row.append(input);
-    } else {
-      row.append(element("span", "text-center text-11 text-ink", "—"));
     }
     fragment.append(row);
   }
@@ -667,16 +634,10 @@ async function renderNotificationSettings(messageKey?: ExtensionCopyKey): Promis
   const permitted = await hasNotificationPermission();
   notificationToggle.checked = extensionSettings.notificationsEnabled && permitted;
   notificationToggle.disabled = !supportsNotifications;
-  prayerNotificationOptions.disabled = !notificationToggle.checked;
-  testNotificationButton.disabled = !notificationToggle.checked || !currentCity();
+  prayerNotificationOptions.hidden = !notificationToggle.checked;
+  testNotificationButton.hidden = !notificationToggle.checked || !currentCity();
   const city = currentCity();
   const activeKeys = city ? prayerKeysForCity(city) : PRAYER_KEYS;
-  const methodDetail = document.querySelector<HTMLElement>("[data-i18n='methodDetail']");
-  if (methodDetail) {
-    methodDetail.textContent = city
-      ? prayerMethodName(prayerMethodForCity(city), locale)
-      : text("methodDetail");
-  }
   for (const key of PRAYER_KEYS) {
     const toggle = prayerToggle(key);
     toggle.checked = extensionSettings.enabledPrayers[key];
@@ -692,10 +653,8 @@ async function renderNotificationSettings(messageKey?: ExtensionCopyKey): Promis
       ? "notificationsUnsupported"
       : permissionWasDenied
         ? "permissionDenied"
-        : permitted
-          ? "permissionReady"
-          : "permissionNeeded");
-  notificationPermission.textContent = text(key);
+        : undefined);
+  notificationPermission.textContent = key ? text(key) : "";
   notificationPermission.dataset.state =
     key === "permissionDenied" || key === "testNotificationFailed" ? "error" : "info";
 }
@@ -717,12 +676,12 @@ async function loadSelectedCity(force = false): Promise<void> {
   const city = cityFor(citySelect.value);
   clearCountdown();
   currentDay = undefined;
+  tomorrow = undefined;
   currentAyah = undefined;
   status = {};
 
   if (!city) {
     viewState = { kind: "no-city" };
-    ayahState = "waiting";
     renderView();
     return;
   }
@@ -734,23 +693,29 @@ async function loadSelectedCity(force = false): Promise<void> {
   }
   const date = localDateFor(city.timeZone);
   const cached = !force ? readCachedPrayerDay(localStorage, city, date) : undefined;
-  ayahState = "loading";
   if (cached) {
     currentDay = cached;
-    setStatus("verifying");
+    tomorrow = readCachedPrayerDay(localStorage, city, addDaysToLocalDate(date, 1));
   } else {
-    viewState = { kind: "loading", city };
+    viewState = { kind: "loading" };
   }
   renderView();
   refreshButton.setAttribute("aria-busy", "true");
 
-  const [prayerResult, ayahResult] = await Promise.allSettled([
+  const tomorrowDate = addDaysToLocalDate(date, 1);
+  const [prayerResult, tomorrowResult, ayahResult] = await Promise.allSettled([
     fetchPrayerDay(city, { date }),
+    fetchPrayerDay(city, { date: tomorrowDate }),
     fetchAyah(),
   ]);
   if (requestId !== requestVersion) return;
   refreshButton.removeAttribute("aria-busy");
 
+  if (tomorrowResult.status === "fulfilled") {
+    tomorrow = tomorrowResult.value;
+    cachePrayerDay(localStorage, tomorrow);
+    await writeStoredPrayerDay(tomorrow);
+  }
   if (prayerResult.status === "fulfilled") {
     cachePrayerDay(localStorage, prayerResult.value);
     await writeStoredPrayerDay(prayerResult.value);
@@ -763,23 +728,16 @@ async function loadSelectedCity(force = false): Promise<void> {
     startCountdown();
   } else {
     currentDay = undefined;
-    viewState = { kind: "error", city };
     // A zone that disagrees with the coordinates is not a network problem, and
     // saying so would send the reader chasing the wrong fix.
     const reason: unknown = prayerResult.reason;
-    setStatus(
-      reason instanceof VerificationError && reason.field === "timeZone"
-        ? "zoneMismatch"
-        : "unavailable",
-      "error"
-    );
+    viewState = {
+      kind: "error",
+      zoneMismatch: reason instanceof VerificationError && reason.field === "timeZone",
+    };
   }
 
-  if (ayahResult.status === "fulfilled") {
-    currentAyah = ayahResult.value;
-  } else {
-    ayahState = "error";
-  }
+  if (ayahResult.status === "fulfilled") currentAyah = ayahResult.value;
   renderView();
 }
 
@@ -812,11 +770,6 @@ function applyLocale(): void {
     /* Language remains active for this popup session. */
   }
   populateCities();
-  const selectedCity = cityFor(citySelect.value || extensionSettings.cityId);
-  const methodDetail = document.querySelector<HTMLElement>("[data-i18n='methodDetail']");
-  if (methodDetail && selectedCity) {
-    methodDetail.textContent = prayerMethodName(prayerMethodForCity(selectedCity), locale);
-  }
   document.querySelectorAll<HTMLElement>("[data-prayer-label]").forEach((node) => {
     const key = node.dataset.prayerLabel;
     if (key && PRAYER_KEYS.includes(key as PrayerKey)) {
@@ -912,10 +865,6 @@ function installEvents(): void {
     settingsDialog.showModal()
   );
   requiredElement<HTMLButtonElement>("close-settings").addEventListener("click", closeSettings);
-  requiredElement<HTMLButtonElement>("close-settings-primary").addEventListener(
-    "click",
-    closeSettings
-  );
   settingsDialog.addEventListener("click", (event) => {
     if (event.target === settingsDialog) closeSettings();
   });

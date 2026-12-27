@@ -46,8 +46,8 @@
           class="inline-grid size-10 flex-none cursor-pointer place-items-center rounded-11 border border-line-strong bg-white text-layl transition-colors duration-200 hover:border-layl hover:bg-layl hover:text-nur"
           id="settings-button"
           type="button"
-          data-i18n-aria-label="settingsLabel"
-          aria-label="إعدادات المدينة وطريقة الحساب"
+          data-i18n-aria-label="settingsTitle"
+          aria-label="الإعدادات"
         >
           <svg
             class="size-[19px] fill-none stroke-current stroke-[1.7]"
@@ -66,14 +66,10 @@
         <select
           class="min-h-11 w-full cursor-pointer rounded-13 border border-line-strong bg-white px-3 font-bold text-layl"
           id="city-select"
-          aria-describedby="city-help"
         ></select>
-        <span class="sr-only" id="city-help" data-i18n="cityHelp"
-          >اختيار المدينة يحفظ على هذا الجهاز فقط.</span
-        >
         <details id="other-place">
           <summary class="w-fit cursor-pointer py-2 text-xs font-bold" data-i18n="otherPlace">
-            مدينة أخرى، أو موقعي الحالي
+            مدينة أخرى
           </summary>
           <div class="relative grid gap-2">
             <label class="sr-only" for="city-search" data-i18n="searchCity"
@@ -99,16 +95,13 @@
               hidden
             ></ul>
             <button
-              class="min-h-10 cursor-pointer justify-self-start rounded-11 border border-line-strong bg-white px-3 text-xs font-bold text-layl hover:bg-surface-panel disabled:cursor-progress disabled:opacity-60"
+              class="mb-3 min-h-10 cursor-pointer justify-self-start rounded-11 border border-line-strong bg-white px-3 text-xs font-bold text-layl hover:bg-surface-panel disabled:cursor-progress disabled:opacity-60"
               id="detect-button"
               type="button"
               data-i18n="detectLocation"
             >
               استخدم موقعي الحالي
             </button>
-            <p class="mb-2 mt-0 text-xs text-ink" data-i18n="detectNote">
-              يُقرَّب الموقع إلى نحو كيلومتر.
-            </p>
           </div>
         </details>
       </section>
@@ -121,15 +114,15 @@
       ></p>
 
       <section
-        class="min-h-52"
+        class="empty:hidden"
         id="prayer-panel"
         aria-live="polite"
         data-i18n-aria-label="extensionName"
         aria-label="مواقيت الصلاة"
       ></section>
 
-      <div class="mt-3 flex items-baseline justify-between gap-3 text-xs">
-        <p class="m-0 text-ink" id="date-line" aria-live="polite">اختر مدينة لعرض مواقيت اليوم</p>
+      <div class="flex items-baseline justify-between gap-3 text-xs">
+        <p class="m-0 mt-3 text-ink empty:hidden" id="date-line" aria-live="polite"></p>
         <a
           class="flex-none py-1 font-bold underline decoration-fajr decoration-2 underline-offset-4"
           id="ramadan-timetable-link"
@@ -140,9 +133,13 @@
           >إمساكية رمضان</a
         >
       </div>
-      <p class="m-0 mt-1 text-xs text-ink" id="source-line">اختر مدينة لعرض طريقة الحساب</p>
 
-      <section class="mt-4 border-t border-line pt-4" aria-labelledby="ayah-heading">
+      <section
+        class="mt-4 border-t border-line pt-4"
+        id="ayah-section"
+        aria-labelledby="ayah-heading"
+        hidden
+      >
         <h2 class="sr-only" id="ayah-heading" data-i18n="verseTitle">آية</h2>
         <div class="min-h-[58px]" id="ayah-content" aria-live="polite"></div>
       </section>
@@ -159,7 +156,7 @@
       id="settings-dialog"
       aria-labelledby="settings-title"
     >
-      <div class="mb-4 flex items-center justify-between gap-3">
+      <div class="mb-3 flex items-center justify-between gap-3">
         <h2
           class="m-0 font-display text-xl font-bold"
           id="settings-title"
@@ -178,7 +175,7 @@
         </button>
       </div>
 
-      <section class="mb-4 rounded-15 border border-line p-3.5">
+      <section class="border-t border-line py-4">
         <label
           class="mb-2 block font-display text-sm font-bold"
           for="method-select"
@@ -189,18 +186,11 @@
           class="min-h-10 w-full rounded-11 border border-line-strong bg-white px-3 text-xs text-layl"
           id="method-select"
         >
-          <option>اختر مدينة أولًا لعرض طرق الحساب</option>
+          <option>اختر مدينة أولًا</option>
         </select>
-        <span class="mt-1 block text-xs text-ink empty:hidden" id="method-hint"></span>
-        <p class="mb-0 mt-2 text-xs text-ink" data-i18n="accuracyNote">
-          قد تختلف المواقيت المحسوبة دقائق عن إعلان المسجد أو الجهة المحلية.
-        </p>
       </section>
 
-      <section
-        class="mb-4 rounded-15 border border-line p-3.5"
-        aria-labelledby="notifications-title"
-      >
+      <section class="border-t border-line py-4" aria-labelledby="notifications-title">
         <div class="flex items-center justify-between gap-3.5">
           <h3
             class="m-0 font-display text-sm font-bold"
@@ -223,14 +213,11 @@
           </label>
         </div>
         <p
-          class="mb-0 mt-2 text-xs text-ink data-[state=error]:text-fajr-deep"
+          class="mb-0 mt-2 text-xs text-ink empty:hidden data-[state=error]:text-fajr-deep"
           id="notification-permission"
           role="status"
         ></p>
-        <fieldset
-          class="m-0 mt-3 border-0 p-0 disabled:opacity-50"
-          id="prayer-notification-options"
-        >
+        <fieldset class="m-0 mt-3 border-0 p-0" id="prayer-notification-options">
           <legend class="sr-only" data-i18n="prayerNotifications">
             الصلوات التي تريد تنبيهًا لها
           </legend>
@@ -268,28 +255,20 @@
           </div>
         </fieldset>
         <button
-          class="mt-3 min-h-10 w-full cursor-pointer rounded-11 border border-line-strong bg-white text-xs font-bold text-layl hover:bg-surface-panel disabled:cursor-not-allowed disabled:opacity-45"
+          class="mt-3 min-h-10 w-full cursor-pointer rounded-11 border border-line-strong bg-white text-xs font-bold text-layl hover:bg-surface-panel"
           id="test-notification"
           type="button"
           data-i18n="testNotification"
         >
-          إرسال إشعار تجريبي
+          تجربة التنبيه
         </button>
-        <p class="mb-0 mt-2 text-xs text-ink" data-i18n="notificationTimingNote">
-          لا يستطيع المتصفح إيقاظ الجهاز من السكون. يظهر التنبيه المتأخر خلال ١٠ دقائق فقط.
-        </p>
       </section>
 
-      <section class="mb-4 rounded-15 border border-line p-3.5" aria-labelledby="badge-title">
+      <section class="border-t border-line py-4" aria-labelledby="badge-title">
         <div class="flex items-center justify-between gap-3.5">
-          <div>
-            <h3 class="m-0 font-display text-sm font-bold" id="badge-title" data-i18n="badgeTitle">
-              العد التنازلي على الأيقونة
-            </h3>
-            <p class="mb-0 mt-1 text-xs text-ink" data-i18n="badgeDescription">
-              الوقت المتبقي للصلاة القادمة على أيقونة الإضافة.
-            </p>
-          </div>
+          <h3 class="m-0 font-display text-sm font-bold" id="badge-title" data-i18n="badgeTitle">
+            العد التنازلي على الأيقونة
+          </h3>
           <label class="relative inline-flex flex-none">
             <span class="sr-only" data-i18n="badgeToggle">تفعيل العد التنازلي على الأيقونة</span>
             <input
@@ -305,28 +284,16 @@
         </div>
       </section>
 
-      <section class="mb-4 rounded-15 border border-line p-3.5" aria-labelledby="iqamah-title">
+      <section class="border-t border-line pt-4" id="iqamah-section" aria-labelledby="iqamah-title">
         <h3
-          class="mb-1 mt-0 font-display text-sm font-bold"
+          class="mb-3 mt-0 font-display text-sm font-bold"
           id="iqamah-title"
           data-i18n="iqamahTitle"
         >
           وقت الإقامة
         </h3>
-        <p class="mb-3 mt-0 text-xs text-ink" data-i18n="iqamahDescription">
-          وقت ثابت، أو عدد الدقائق بعد الأذان. يُحفظ لهذه المدينة فقط.
-        </p>
         <div class="grid gap-2" id="iqamah-settings"></div>
       </section>
-
-      <button
-        class="min-h-11 w-full cursor-pointer rounded-13 border-0 bg-layl font-bold text-nur hover:bg-layl-lift"
-        id="close-settings-primary"
-        type="button"
-        data-i18n="done"
-      >
-        تم
-      </button>
     </dialog>
 
     <script type="module" src="popup.js"></script>
